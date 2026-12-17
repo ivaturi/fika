@@ -143,7 +143,6 @@
     }).join("");
     const n = chainLength(progress.days);
     const both = doneToday(progress, "fras") && doneToday(progress, "ord");
-    const notes = [...progress.notebook].reverse().filter(x => expressions[x.id] || wordsById[x.id]).slice(0, 8);
     render(`
       <header class="top ruled"><span>${headerDate(today)}</span><span>${progress.level}</span></header>
       <ul class="rows tasks">${row("fras", "Fras", fras)}${row("ord", "Ord", ord)}</ul>
@@ -152,19 +151,35 @@
         <div class="dots">${dots}</div>
         <p class="hint">${both ? "Båda klara i dag." : "En dag räknas när både fras och ord är klara."}</p>
       </div>
-      ${notes.length ? `<p class="section">Anteckningsbok</p>
-      <ul class="notebook">${notes.map(x => {
-        const e = expressions[x.id], w = wordsById[x.id];
-        return `<li><button data-id="${x.id}"><span>${e ? e.text.replace(" något", "") : w.text}</span>${x.date === today ? `<span class="new">NY</span>` : `<span class="kind">${e ? "fras" : "ord"}</span>`}</button></li>`;
-      }).join("")}</ul>` : ""}
+      <ul class="rows compact links"><li><button id="notebook"><span>Anteckningsbok</span><span class="right-note">${progress.notebook.length} &nbsp;→</span></button></li>
+        <li><button id="settings"><span>Inställningar</span><span class="right-note">→</span></button></li></ul>
       <div class="grow"></div>
-      <nav class="bottom"><button id="settings">Inställningar</button>${both ? `<span class="right">Vi ses i morgon</span>` : ""}</nav>`, "home");
+      ${both ? `<nav class="bottom"><span class="right">Vi ses i morgon</span></nav>` : ""}`, "home");
     app.querySelectorAll(".task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
+    app.querySelector("#notebook").onclick = showNotebook;
+    app.querySelector("#settings").onclick = () => showSettings();
+  }
+
+  // ---- Notebook: every idiom and word gathered, newest first ----
+  function showNotebook() {
+    const progress = FikaStore.load();
+    const notes = [...progress.notebook].reverse();
+    const list = items => items.length ? `<ul class="notebook">${items.map(x => {
+      const e = expressions[x.id], w = wordsById[x.id];
+      return `<li><button data-id="${x.id}"><span>${e ? e.text.replace(" något", "") : w.text}</span>${x.date === today ? `<span class="new">NY</span>` : ""}</button></li>`;
+    }).join("")}</ul>` : `<p class="empty">Inget än.</p>`;
+    render(`
+      <header class="top"><span>Anteckningsbok</span><button id="close">Stäng</button></header>
+      <p class="section">Uttryck</p>
+      ${list(notes.filter(x => expressions[x.id]))}
+      <p class="section">Ord</p>
+      ${list(notes.filter(x => wordsById[x.id]))}
+      <div class="grow"></div>`, "notebook");
+    app.querySelector("#close").onclick = showHome;
     app.querySelectorAll(".notebook button").forEach(b => b.addEventListener("click", () => {
       const id = b.dataset.id;
       if (expressions[id]) showExpression(null, 0, expressions[id]); else showWord([wordsById[id]], 0, true);
     }));
-    app.querySelector("#settings").onclick = () => showSettings();
   }
 
   // ---- Fras: the daily piece and its idioms ----
@@ -224,7 +239,7 @@
     tap.bind();
     if (canSpeak) app.querySelector("#play").onclick = () => speak(e.text);
     app.querySelector("#next").onclick = () => {
-      if (review) return showHome();
+      if (review) return showNotebook();
       if (index + 1 < total) return showExpression(piece, index + 1);
       FikaStore.update(p => { p.read[today] = piece.id; });
       FikaStore.finish(today, "fras", piece.expressions);
@@ -329,7 +344,7 @@
     tap.bind();
     if (canSpeak) app.querySelector("#play").onclick = () => speak(`${w.text}. ${plain(w.example)}`);
     app.querySelector("#next").onclick = () => {
-      if (review) return showHome();
+      if (review) return showNotebook();
       if (index + 1 < list.length) return showWord(list, index + 1);
       FikaStore.finish(today, "ord", list.map(x => x.id));
       showHome();
