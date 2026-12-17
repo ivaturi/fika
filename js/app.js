@@ -150,26 +150,73 @@
     app.querySelector("#settings").onclick = () => showSettings();
   }
 
-  // ---- Notebook: every idiom and word gathered, newest first ----
-  function showNotebook() {
+  // ---- Notebook: an A–Ö list, like a phone's contact list (chosen 2026-12-17) ----
+  // One plain list, no letter headings. Idioms in ink, words in grey. The letter rail on the right jumps to a letter; drag along it to scrub.
+  const ALPHABET = "abcdefghijklmnopqrstuvwxyzåäö".split("");
+  const collator = new Intl.Collator("sv", { sensitivity: "base" });
+  let notebookScroll = 0;
+  function showNotebook(keepScroll) {
     const progress = FikaStore.load();
-    const notes = [...progress.notebook].reverse();
-    const list = items => items.length ? `<ul class="notebook">${items.map(x => {
+    const entries = progress.notebook.map(x => {
       const e = expressions[x.id], w = wordsById[x.id];
-      return `<li><button data-id="${x.id}"><span>${e ? e.text.replace(" något", "") : w.text}</span>${x.date === today ? `<span class="new">NY</span>` : ""}</button></li>`;
-    }).join("")}</ul>` : `<p class="empty">Inget än.</p>`;
+      if (!e && !w) return null;
+      return { id: x.id, idiom: !!e, text: e ? e.text.replace(" något", "") : w.text };
+    }).filter(Boolean).sort((a, b) => collator.compare(a.text, b.text));
+    const groups = new Map();
+    for (const x of entries) {
+      const first = x.text[0].toLowerCase();
+      const letter = ALPHABET.includes(first) ? first : "#";
+      if (!groups.has(letter)) groups.set(letter, []);
+      groups.get(letter).push(x);
+    }
+    const sections = [...groups].map(([letter, xs]) => `
+      <section class="index-group" id="letter-${letter}">
+        <ul class="index-list">${xs.map(x => `<li><button class="${x.idiom ? "idiom" : "ord"}" data-id="${x.id}">${x.text}</button></li>`).join("")}</ul>
+      </section>`).join("");
+    const rail = entries.length ? `<nav class="rail" aria-label="Bokstäver">${ALPHABET.map(l =>
+      `<span data-letter="${l}" class="${groups.has(l) ? "" : "off"}">${l}</span>`).join("")}</nav>` : "";
     render(`
       <header class="top"><span>Anteckningsbok</span><button id="close">Stäng</button></header>
-      <p class="section">Uttryck</p>
-      ${list(notes.filter(x => expressions[x.id]))}
-      <p class="section">Ord</p>
-      ${list(notes.filter(x => wordsById[x.id]))}
+      ${entries.length ? `<div class="index">${sections}</div><p class="index-key">Uttryck i svart, ord i grått</p>` : `<p class="empty">Inget än.</p>`}
+      ${rail}
       <div class="grow"></div>`, "notebook");
+    if (keepScroll) window.scrollTo(0, notebookScroll);
     app.querySelector("#close").onclick = showHome;
-    app.querySelectorAll(".notebook button").forEach(b => b.addEventListener("click", () => {
+    app.querySelectorAll(".index-list button").forEach(b => b.addEventListener("click", () => {
+      notebookScroll = window.scrollY;
       const id = b.dataset.id;
       if (expressions[id]) showExpression(null, 0, expressions[id]); else showWord([wordsById[id]], 0, true);
     }));
+    const railEl = app.querySelector(".rail");
+    if (railEl) {
+      // Like a phone's contact list: the letter is worked out from the finger's height on the rail, so
+      // the whole strip is a target. Only a change of letter scrolls, instantly, with a light tick where supported.
+      let current = null;
+      const letterAt = y => {
+        const spans = railEl.children;
+        const top = spans[0].getBoundingClientRect().top, bottom = spans[spans.length - 1].getBoundingClientRect().bottom;
+        const i = Math.floor((y - top) / (bottom - top) * ALPHABET.length);
+        return ALPHABET[Math.max(0, Math.min(ALPHABET.length - 1, i))];
+      };
+      const jump = y => {
+        const letter = letterAt(y);
+        if (letter === current) return;
+        current = letter;
+        railEl.querySelectorAll(".active").forEach(x => x.classList.remove("active"));
+        railEl.querySelector(`[data-letter="${letter}"]`).classList.add("active");
+        if (navigator.vibrate) navigator.vibrate(5);
+        for (let j = ALPHABET.indexOf(letter); j >= 0; j--) {
+          const sec = document.getElementById("letter-" + ALPHABET[j]);
+          if (sec) { sec.scrollIntoView({ block: "start", behavior: "instant" }); return; }
+        }
+        window.scrollTo(0, 0);
+      };
+      const release = () => { current = null; railEl.classList.remove("touching"); railEl.querySelectorAll(".active").forEach(x => x.classList.remove("active")); };
+      railEl.addEventListener("pointerdown", ev => { railEl.setPointerCapture(ev.pointerId); railEl.classList.add("touching"); jump(ev.clientY); });
+      railEl.addEventListener("pointermove", ev => { if (railEl.classList.contains("touching")) jump(ev.clientY); });
+      railEl.addEventListener("pointerup", release);
+      railEl.addEventListener("pointercancel", release);
+    }
   }
 
   // ---- Fras: the daily piece and its idioms ----
@@ -232,7 +279,7 @@
     if (review && srcLine) srcLine.classList.add("shown");
     if (canSpeak) app.querySelector("#play").onclick = () => speak(e.text);
     app.querySelector("#next").onclick = () => {
-      if (review) return showNotebook();
+      if (review) return showNotebook(true);
       if (index + 1 < total) return showExpression(piece, index + 1);
       FikaStore.update(p => { p.read[today] = piece.id; });
       FikaStore.finish(today, "fras", piece.expressions);
@@ -328,7 +375,7 @@
     bindReveal();
     if (canSpeak) app.querySelector("#play").onclick = () => speak(`${w.text}. ${plain(w.example)}`);
     app.querySelector("#next").onclick = () => {
-      if (review) return showNotebook();
+      if (review) return showNotebook(true);
       if (index + 1 < list.length) return showWord(list, index + 1);
       FikaStore.finish(today, "ord", list.map(x => x.id));
       showHome();
@@ -405,7 +452,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.3.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.4.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));

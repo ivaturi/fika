@@ -30,16 +30,16 @@ Each rule traces to a line in the persona below. When a design choice is unclear
 | # | Rule | Why (persona line) |
 | --- | --- | --- |
 | 1 | Idioms are first-class. Every session has at least one idiom or fixed expression, shown in context, with its register and a natural example. | Starting point: doesn't speak idiomatic Swedish |
-| 2 | Nuance over translation. Contrast near-synonyms and registers rather than giving English equivalents. | Goal: richer, nuanced Swedish |
+| 2 | Nuance over translation. Swedish first: contrast near-synonyms and registers. English is a faint aside, shown only after the reveal. | Goal: richer, nuanced Swedish |
 | 3 | Real, adult Swedish at the learner's level. No simplified text; English only as an aside the learner opens. | Starting point: advanced, good conversational Swedish |
 | 4 | Show first, name later. The learner meets an expression in a passage before any explanation. | Goal: sound like a Swede, not just be correct |
-| 5 | Answer by tapping. Choices between options; typing is optional. | Device: phone |
+| 5 | Think, then reveal. No multiple choice: the learner recalls the answer, then taps Visa. No typing. | Device: phone |
 | 6 | Warm and calm, never gamified. No scores, points or "good job". The only tally is the day chain. | Turn-offs: Duolingo vibe |
 | 7 | A complete session in about 5 minutes, whenever there's time; one phone screen at a time, one thing in focus. | Device: phone |
 | 8 | Our own text only. Passages are written for Fika in the style of the news, never copied from articles or lyrics. | Constraint: public repo, copyright |
 | 9 | Static site on GitHub Pages; progress synced to a private gist with a GitHub token limited to gists, pasted once per device. | Constraint: host on GitHub Pages |
 
-**Look (2026-12-16):** Japanese minimalism. Off-white paper, ink black, one vermilion accent, thin rules, light sans type, lots of space. No shadows, cards or emoji.
+**Look (updated 2026-12-17):** Japanese minimalism. Off-white paper, ink black, one vermilion accent, light sans type, lots of space. One thing in focus per screen: big, well-spaced type, centred on task screens. Done is shown muted and struck through. Lists are plain text, left-aligned, with no rules between rows. No shadows, cards, circles, dots, divider rules or emoji.
 
 **Voice:** warm, plain and brief, like a Swedish friend explaining a turn of phrase over fika. Never cheerleading.
 

@@ -2,6 +2,23 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.4.0 · Anteckningsbok A–Ö (unreleased)
+
+**What's new for you**
+
+- The notebook is one plain A–Ö list of every idiom and word you've met, idioms in ink and words in grey. No sections, rules or dates.
+- A letter rail down the right edge, like a phone's contact list: tap or slide along it to jump to a letter. Letters with nothing yet are faded.
+- Going back from an entry returns you to the same place in the list.
+
+**What we're testing**
+
+- Does the notebook feel like an archive you'd open to look something up, and is the rail easy to use with one thumb?
+
+**Known gaps**
+
+- No search box and no haptic tick on the rail (iPhone browsers don't allow it).
+- Entries still open with the meaning showing.
+
 ## 0.3.0 · Tänk efter (unreleased)
 
 **What's new for you**
