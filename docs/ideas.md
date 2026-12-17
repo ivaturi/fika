@@ -12,3 +12,4 @@ New ideas land here, never in the release in progress. Reviewed at each release;
 | 2026-12-17 | **Encrypt the gist** with a passphrase in the browser, so the gist only ever holds scrambled data. | Product owner |
 | 2026-12-17 | **Export / import** progress as a file, as a simple backup. | Product owner |
 | 2026-12-17 | **Keep local progress safe on iPhone:** Safari clears a site's local storage after 7 days without a visit unless the site is opened from the Home Screen. Add a gentle one-time hint to "Add to Home Screen" (and maybe ask the browser for persistent storage). | Product owner |
+| 2026-12-17 | **C2 words** for when C1 starts to feel easy (next release); other levels once a second learner joins. | Product owner |
