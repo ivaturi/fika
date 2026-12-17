@@ -64,7 +64,7 @@
       <div class="grow"></div>
       <nav class="bottom">
         ${canSpeak ? `<button id="listen">▷&nbsp; Lyssna</button>` : ""}
-        <button class="right" id="next">Närmare &nbsp;→</button>
+        <button class="right" id="next">Gå på djupet &nbsp;→</button>
       </nav>`, "piece");
     app.querySelectorAll(".mark").forEach(m => m.addEventListener("click", () => showExpression(+m.dataset.expr)));
     if (canSpeak) app.querySelector("#listen").onclick = () => speak(piece.title + ". " + piece.body.map(plain).join(" "));
