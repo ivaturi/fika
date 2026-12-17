@@ -2,7 +2,7 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
-## 0.1.0 · Idioms in the daily read (unreleased)
+## 0.1.0 · Idioms in the daily read (2026-12-17)
 
 **What's new for you**
 
