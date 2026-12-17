@@ -10,11 +10,19 @@
 //     read: { "YYYY-MM-DD": pieceId },         the piece read each day
 //     words: { "YYYY-MM-DD": [wordId] } } }    the words given each day
 // load() hands the app the current track flattened, with level on it, as before 0.7.
+//
+// Test mode: opening the app with ?test (or with ?d=, the date override) uses a separate record,
+// kept under its own localStorage keys and synced to its own gist file. Real progress is never read or written.
+// Test mode reads the real gist token (same account), but connecting or disconnecting there only changes its own.
 (function () {
-  const KEY = "fika.progress.v1";
-  const TOKEN = "fika.gist.token";
-  const GIST = "fika.gist.id";
-  const FILE = "fika-progress.json";
+  const q = new URLSearchParams(location.search);
+  const TEST = q.has("test") || q.has("d");
+  const NS = TEST ? "fika.test." : "fika.";
+  const KEY = NS + "progress.v1";
+  const TOKEN = NS + "gist.token";
+  const LIVE_TOKEN = "fika.gist.token";
+  const GIST = NS + "gist.id";
+  const FILE = TEST ? "fika-test-progress.json" : "fika-progress.json";
   const API = "https://api.github.com";
   const NONE = "-";   // the track before a level is chosen
 
@@ -75,7 +83,11 @@
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
   // ---- Gist ----
-  const token = () => localStorage.getItem(TOKEN);
+  // In test mode, an empty test token means "off"; no test token at all falls back to the real one.
+  const token = () => {
+    const own = localStorage.getItem(TOKEN);
+    return TEST && own === null ? localStorage.getItem(LIVE_TOKEN) : own;
+  };
   async function gh(path, opts = {}) {
     const res = await fetch(API + path, Object.assign({}, opts, {
       headers: { Authorization: "Bearer " + token(), Accept: "application/vnd.github+json", "Content-Type": "application/json" }
@@ -94,7 +106,7 @@
     }
     if (!id) {
       const g = await gh("/gists", { method: "POST", body: JSON.stringify({
-        description: "Fika progress", public: false, files: { [FILE]: { content: JSON.stringify(seed) } } }) });
+        description: TEST ? "Fika test progress" : "Fika progress", public: false, files: { [FILE]: { content: JSON.stringify(seed) } } }) });
       id = g.id;
     }
     localStorage.setItem(GIST, id);
@@ -122,6 +134,7 @@
   }
 
   window.FikaStore = {
+    test: TEST,
     load,
     merge,
     sync,
@@ -130,9 +143,12 @@
       localStorage.setItem(TOKEN, t.trim());
       localStorage.removeItem(GIST);
       try { return await sync(); }
-      catch (e) { localStorage.removeItem(TOKEN); throw e; }
+      catch (e) { if (TEST) localStorage.setItem(TOKEN, ""); else localStorage.removeItem(TOKEN); throw e; }
     },
-    disconnect() { localStorage.removeItem(TOKEN); localStorage.removeItem(GIST); },
+    disconnect() {
+      if (TEST) localStorage.setItem(TOKEN, ""); else localStorage.removeItem(TOKEN);
+      localStorage.removeItem(GIST);
+    },
     update(fn) { const p = load(); fn(p); saveLocal(p); sync().catch(() => {}); return p; },
     // Wipes all progress here and, when synced, in the gist; other devices follow on their next sync.
     reset() {

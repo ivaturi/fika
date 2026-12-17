@@ -53,6 +53,9 @@
     if (window.FikaStats) FikaStats.screen(name);
     if (canSpeak) speechSynthesis.cancel();
     app.innerHTML = `<div class="fade" style="display:contents">${html}</div>`;
+    // Test mode: a small vermilion word before the header on every screen (chosen option A).
+    const head = FikaStore.test && app.querySelector(".top > :first-child");
+    if (head) head.insertAdjacentHTML("afterbegin", `<span class="test-mark">${t("testMark")}</span><span class="test-sep">·</span>`);
     window.scrollTo(0, 0);
   }
   const playButton = () => canSpeak ? `<button class="play" id="play" aria-label="${t("listen")}">▷</button>` : "";
@@ -575,14 +578,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.10.1`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.11.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.10.1").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.11.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
