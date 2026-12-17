@@ -79,11 +79,18 @@
 
   // ---- Today's content ----
   // Piece: the one already read today, else the first unread, else cycle by date.
+  // Pieces come in three bands: A1–A2, B1–B2 and C1–C2 each read their own (band = the letter).
+  const band = level => (level || "C1")[0];
+  function bandPieces(progress) {
+    const list = pieces.filter(p => band(p.level) === band(progress.level));
+    return list.length ? list : pieces.filter(p => band(p.level) === "C");
+  }
   function pickPiece(progress) {
-    const byId = id => pieces.find(p => p.id === id);
+    const list = bandPieces(progress);
+    const byId = id => list.find(p => p.id === id);
     if (byId(progress.read[today])) return byId(progress.read[today]);
     const seen = new Set(Object.values(progress.read));
-    return pieces.find(p => !seen.has(p.id)) || pieces[((dayNumber(today) % pieces.length) + pieces.length) % pieces.length];
+    return list.find(p => !seen.has(p.id)) || list[((dayNumber(today) % list.length) + list.length) % list.length];
   }
   // Words: today's three if already given, else the next three unseen at the learner's level, in Kelly order.
   function pickWords(progress) {
@@ -106,7 +113,7 @@
     render(`
       <header class="top ruled"><span>Fika</span><span>${headerDate(today)}</span></header>
       <h2 class="phrase">Vilken nivå vill du läsa på?</h2>
-      <p class="lead">Nivån styr vilka ord du får varje dag. Du kan ändra den när du vill i inställningarna.</p>
+      <p class="lead">Nivån styr vilka texter och ord du får varje dag. Du kan ändra den när du vill i inställningarna.</p>
       <ul class="rows levels">${LEVELS.map(([l, name]) => `<li><button data-level="${l}"><span class="lv">${l}</span><span>${name}</span></button></li>`).join("")}</ul>
       <div class="grow"></div>`, "level");
     app.querySelectorAll("[data-level]").forEach(b => b.addEventListener("click", () => {
@@ -543,14 +550,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.7.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.8.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.7.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.8.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {

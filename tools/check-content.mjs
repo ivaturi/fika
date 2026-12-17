@@ -46,6 +46,18 @@ for (const p of pieces) {
     if (!sentences.some(s => s.includes(`[[${id}|`) && s.includes("]]"))) fail(where, `no whole sentence holds ${id}`);
   }
 }
+// Pieces come in bands (A1–A2, B1–B2, C1–C2); an idiom may come back in another band under its own id,
+// but never twice in one band, and a piece's idioms sit in its own band.
+const band = l => (l || "")[0];
+const textsInBand = new Set();
+for (const p of pieces) for (const id of p.expressions) {
+  const e = exprById[id];
+  if (!e) continue;
+  if (band(e.level) !== band(p.level)) fail(`piece ${p.id}`, `expression ${id} is ${e.level}, piece is ${p.level}`);
+  const key = band(p.level) + " " + e.text;
+  if (textsInBand.has(key)) fail(`piece ${p.id}`, `"${e.text}" already used in band ${band(p.level)}`);
+  textsInBand.add(key);
+}
 for (const e of expressions) {
   entry(e, `expression ${e.id}`);
   if (!used.has(e.id)) fail(`expression ${e.id}`, "not used by any piece");
@@ -61,5 +73,6 @@ for (const w of words) {
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
 // Mon–Sat give three words a day; Sunday is the weekly review.
 const weeks = LEVELS.map(l => `${l} ${Math.floor(words.filter(w => w.level === l).length / 3 / 6)}`).join(", ");
-console.log(`OK: ${pieces.length} pieces (about ${Math.floor(pieces.length / 6)} weeks), ${expressions.length} expressions, ` +
+const bands = ["A", "B", "C"].map(b => `${b}1–${b}2 ${pieces.filter(p => band(p.level) === b).length}`).join(", ");
+console.log(`OK: ${pieces.length} pieces (${bands}), ${expressions.length} expressions, ` +
   `${words.length} words. Weeks of words per level: ${weeks}.`);

@@ -1402,5 +1402,437 @@
    "vind-vag",
    "tjocka-slakten"
   ]
+ },
+ {
+  "id": "a-sno",
+  "topic": "Vardag · Väder",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Mycket snö i dag",
+  "body": [
+   "Det snöar mycket i hela Mellansverige i dag. Många bussar och tåg är sena.",
+   "Polisen ber alla bilister att [[a-ta-det-lugnt|ta det lugnt]] på vägarna. Det är halt och svårt att se. Många [[a-halla-tummarna|håller tummarna]] för att det ska bli bättre i morgon."
+  ],
+  "expressions": [
+   "a-ta-det-lugnt",
+   "a-halla-tummarna"
+  ]
+ },
+ {
+  "id": "a-lotto",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "En miljon på lotto",
+  "body": [
+   "En kvinna i Norrland vinner en miljon kronor på lotto. Hon köper en lott varje lördag.",
+   "– Jag [[a-tro-sina-ogon|trodde inte mina ögon]] när jag såg siffrorna, säger hon. Jag har aldrig [[a-ha-tur|haft så mycket tur]] förut."
+  ],
+  "expressions": [
+   "a-tro-sina-ogon",
+   "a-ha-tur"
+  ]
+ },
+ {
+  "id": "a-mobil",
+  "topic": "Teknik · Ekonomi",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Ny mobil eller gammal?",
+  "body": [
+   "En ny mobil kostar ofta mer än tiotusen kronor. Många unga säger att de inte [[a-ha-rad-med|har råd med]] det.",
+   "Därför köper fler begagnade telefoner. Experter [[a-halla-med|håller med]]: en gammal mobil är bra för både plånboken och miljön."
+  ],
+  "expressions": [
+   "a-ha-rad-med",
+   "a-halla-med"
+  ]
+ },
+ {
+  "id": "a-mobilfri",
+  "topic": "Samhälle · Skola",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Ingen mobil i skolan",
+  "body": [
+   "Från hösten får eleverna inte ha mobilen på lektionerna. Lärarna [[a-lagga-marke-till|lägger märke till]] en skillnad: det är lugnare i klassrummet.",
+   "Föräldrarna vill ändå [[a-ha-koll-pa|ha koll på]] sina barn. Därför kan de alltid ringa till skolans kontor."
+  ],
+  "expressions": [
+   "a-lagga-marke-till",
+   "a-ha-koll-pa"
+  ]
+ },
+ {
+  "id": "a-taget",
+  "topic": "Vardag · Resor",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Tåget är sent igen",
+  "body": [
+   "Sara [[a-ha-brattom|har bråttom]] varje morgon. Hon tar tåget till jobbet klockan sju.",
+   "I dag är tåget sent igen. Hon springer från stationen och kommer fram [[a-i-sista-minuten|i sista minuten]] till sitt möte."
+  ],
+  "expressions": [
+   "a-ha-brattom",
+   "a-i-sista-minuten"
+  ]
+ },
+ {
+  "id": "a-promenad",
+  "topic": "Hälsa",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Gå lite varje dag",
+  "body": [
+   "En ny studie visar att en promenad varje dag gör att man [[a-ma-bra|mår bra]]. Den behöver inte vara lång.",
+   "Många äldre vill [[a-halla-sig-i-form|hålla sig i form]]. Då är det bra att gå trettio minuter om dagen, säger forskarna."
+  ],
+  "expressions": [
+   "a-ma-bra",
+   "a-halla-sig-i-form"
+  ]
+ },
+ {
+  "id": "a-matpriser",
+  "topic": "Ekonomi",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Maten blir dyrare",
+  "body": [
+   "Priset på mat går upp igen. Kaffe och choklad blir mycket dyrare i år.",
+   "Många familjer [[a-ha-ont-om|har ont om]] pengar i slutet av månaden. De [[a-vanda-pa-varje-krona|vänder på varje krona]] i affären."
+  ],
+  "expressions": [
+   "a-ha-ont-om",
+   "a-vanda-pa-varje-krona"
+  ]
+ },
+ {
+  "id": "a-sommarjobb",
+  "topic": "Arbetsliv",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Första jobbet",
+  "body": [
+   "Ali är sjutton år och har sitt första sommarjobb. Han ska [[a-ta-hand-om|ta hand om]] parkerna i sin stad.",
+   "– Det är tungt ibland, men jag [[a-gora-sitt-basta|gör mitt bästa]], säger han."
+  ],
+  "expressions": [
+   "a-ta-hand-om",
+   "a-gora-sitt-basta"
+  ]
+ },
+ {
+  "id": "a-grannar",
+  "topic": "Samhälle",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Grannar som hjälper varandra",
+  "body": [
+   "Grannarna i ett hus i Malmö [[a-komma-overens|kommer bra överens]]. De äter middag tillsammans en gång i månaden.",
+   "Det finns alltid någon som [[a-stalla-upp|ställer upp]] när en granne behöver hjälp."
+  ],
+  "expressions": [
+   "a-komma-overens",
+   "a-stalla-upp"
+  ]
+ },
+ {
+  "id": "a-ai",
+  "topic": "Teknik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Datorn som skriver",
+  "body": [
+   "Fler och fler använder AI för att skriva mejl och texter. Det går snabbt och är lätt.",
+   "Men många äldre tycker att det är svårt att [[a-hanga-med|hänga med]]. – Det [[a-ta-tid|tar tid]] att lära sig något nytt, säger Eva, 72 år."
+  ],
+  "expressions": [
+   "a-hanga-med",
+   "a-ta-tid"
+  ]
+ },
+ {
+  "id": "a-fotboll",
+  "topic": "Sport",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Mål i sista sekunden",
+  "body": [
+   "Sverige spelar fotboll mot Norge i kväll. Norge leder med 1–0 nästan hela matchen.",
+   "Men Sverige [[a-ge-upp|ger inte upp]]. Efter nittio minuter gör de mål, och det blir 1–1. – Det var [[a-nara-ogat|nära ögat]], säger tränaren."
+  ],
+  "expressions": [
+   "a-ge-upp",
+   "a-nara-ogat"
+  ]
+ },
+ {
+  "id": "a-semester",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Semester hemma",
+  "body": [
+   "Många svenskar stannar hemma på semestern i år. Det är dyrt att resa.",
+   "– Jag vill bara vila och [[a-ladda-batterierna|ladda batterierna]], säger Johan. Vi [[a-ha-det-bra|har det bra]] i stugan."
+  ],
+  "expressions": [
+   "a-ladda-batterierna",
+   "a-ha-det-bra"
+  ]
+ },
+ {
+  "id": "b-cykel",
+  "topic": "Samhälle · Trafik",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Fler cyklar till jobbet",
+  "body": [
+   "Cyklandet i de större städerna har [[b-ta-fart|tagit fart]] de senaste åren. I flera kommuner cyklar nu var fjärde invånare till jobbet minst en gång i veckan.",
+   "Politikerna har [[b-satta-ribban-hogt|satt ribban högt]]: om fem år ska hälften av alla korta resor göras med cykel. Kritiker menar att målet blir svårt att nå utan fler cykelbanor."
+  ],
+  "expressions": [
+   "b-ta-fart",
+   "b-satta-ribban-hogt"
+  ]
+ },
+ {
+  "id": "b-elpris",
+  "topic": "Ekonomi · Energi",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Elpriset stiger igen",
+  "body": [
+   "Elpriset i södra Sverige är nu det högsta sedan förra vintern. Många hushåll tvingas [[b-dra-at-svangremmen|dra åt svångremmen]] inför jul.",
+   "Att priserna skulle stiga har [[b-ligga-i-luften|legat i luften]] länge, menar experter. Kylan och lite vind gör att det finns mindre el att sälja."
+  ],
+  "expressions": [
+   "b-dra-at-svangremmen",
+   "b-ligga-i-luften"
+  ]
+ },
+ {
+  "id": "b-skolmat",
+  "topic": "Samhälle · Skola",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Eleverna protesterar mot maten",
+  "body": [
+   "Eleverna på en gymnasieskola har [[b-fa-nog|fått nog]] av kall och smaklös lunch. I veckan skrev över trehundra av dem under en protestlista.",
+   "Nu lovar kommunen att [[b-ta-tag-i|ta tag i]] problemet. En ny kock börjar redan efter jullovet."
+  ],
+  "expressions": [
+   "b-fa-nog",
+   "b-ta-tag-i"
+  ]
+ },
+ {
+  "id": "b-kontoret",
+  "topic": "Arbetsliv",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Tillbaka till kontoret?",
+  "body": [
+   "Allt fler företag vill att de anställda ska komma tillbaka till kontoret. Men många [[b-sta-pa-sig|står på sig]] och vill fortsätta jobba hemifrån några dagar i veckan.",
+   "Forskare menar att frihet och produktivitet ofta [[b-ga-hand-i-hand|går hand i hand]]. Den som får välja själv jobbar sällan sämre."
+  ],
+  "expressions": [
+   "b-sta-pa-sig",
+   "b-ga-hand-i-hand"
+  ]
+ },
+ {
+  "id": "b-bedragare",
+  "topic": "Teknik · Brott",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Falska samtal från ”banken”",
+  "body": [
+   "Polisen varnar för bedragare som ringer och säger att de kommer från banken. Tusentals personer [[b-ga-pa|gick på]] bluffen förra året.",
+   "– Lägg på och ring banken själv. Det är bättre att [[b-ta-det-sakra|ta det säkra före det osäkra]], säger en polis."
+  ],
+  "expressions": [
+   "b-ga-pa",
+   "b-ta-det-sakra"
+  ]
+ },
+ {
+  "id": "b-unga-politik",
+  "topic": "Samhälle · Politik",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Unga vill bli hörda",
+  "body": [
+   "Många unga känner att de inte [[b-komma-till-tals|kommer till tals]] i politiken. Bara en liten del av riksdagens ledamöter är under trettio år.",
+   "Men något håller på att hända. Fler unga har [[b-fa-upp-ogonen|fått upp ögonen för]] frågor som klimat och bostäder, och engagemanget växer."
+  ],
+  "expressions": [
+   "b-komma-till-tals",
+   "b-fa-upp-ogonen"
+  ]
+ },
+ {
+  "id": "b-bostad",
+  "topic": "Samhälle · Boende",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Svårt att hitta första bostaden",
+  "body": [
+   "I storstäderna kan det ta tio år i bostadskön innan man får ett eget kontrakt. Många unga bor kvar hemma långt upp i tjugoårsåldern.",
+   "Bostadsmarknaden har [[b-kora-fast|kört fast]], menar flera ekonomer. Men nu byggs fler hyresrätter, och vissa tycker sig [[b-ljuset-i-tunneln|se ljuset i tunneln]]."
+  ],
+  "expressions": [
+   "b-kora-fast",
+   "b-ljuset-i-tunneln"
+  ]
+ },
+ {
+  "id": "b-cupen",
+  "topic": "Sport",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Det lilla laget som vann",
+  "body": [
+   "Ingen trodde på det lilla laget från Jämtland. Ändå var det de som [[b-ta-hem|tog hem]] cupen i helgen.",
+   "Laget har nu [[b-sla-igenom|slagit igenom]] på allvar, och flera större klubbar vill redan köpa deras bästa spelare."
+  ],
+  "expressions": [
+   "b-ta-hem",
+   "b-sla-igenom"
+  ]
+ },
+ {
+  "id": "b-vardkoer",
+  "topic": "Samhälle · Vård",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Vårdköerna växer",
+  "body": [
+   "Väntetiderna i vården har blivit längre i nästan alla regioner. Särskilt ortopedin [[b-ligga-efter|ligger efter]], och många väntar mer än ett år på en ny höft.",
+   "Regeringen har gett regionerna mer pengar, men personalen [[b-racka-till|räcker inte till]]. – Vi behöver fler sjuksköterskor, inte bara fler kronor, säger en läkare."
+  ],
+  "expressions": [
+   "b-ligga-efter",
+   "b-racka-till"
+  ]
+ },
+ {
+  "id": "b-ai-jobbet",
+  "topic": "Teknik · Arbetsliv",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "AI på jobbet",
+  "body": [
+   "Allt fler arbetsplatser använder AI för att skriva, översätta och sammanfatta. Många anställda har svårt att [[b-halla-jamna-steg|hålla jämna steg]] med utvecklingen.",
+   "Facket vill nu att arbetsgivarna [[b-ta-sitt-ansvar|tar sitt ansvar]] och erbjuder utbildning på arbetstid."
+  ],
+  "expressions": [
+   "b-halla-jamna-steg",
+   "b-ta-sitt-ansvar"
+  ]
+ },
+ {
+  "id": "b-skogsbrand",
+  "topic": "Miljö",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Skogen brinner oftare",
+  "body": [
+   "Somrarna blir varmare och torrare, och skogsbränderna blir fler. De stora bränderna för några år sedan var [[b-vackarklocka|en väckarklocka]] för många kommuner.",
+   "Nu satsar man på fler brandmän och bättre beredskap. [[b-pa-sikt|På sikt]] måste skogen ändå skötas på ett annat sätt, menar forskare."
+  ],
+  "expressions": [
+   "b-vackarklocka",
+   "b-pa-sikt"
+  ]
+ },
+ {
+  "id": "b-bibliotek",
+  "topic": "Samhälle · Kultur",
+  "minutes": 3,
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Biblioteket som aldrig stänger",
+  "body": [
+   "Ett bibliotek i en förort [[b-ga-i-braschen|går i bräschen]] för en ny idé: det har öppet till tio på kvällen, även när ingen personal är på plats.",
+   "Besökarna använder sitt lånekort för att komma in. Hittills har det fungerat bra, och flera andra kommuner vill nu [[b-ta-efter|ta efter]]."
+  ],
+  "expressions": [
+   "b-ga-i-braschen",
+   "b-ta-efter"
+  ]
  }
 ]
