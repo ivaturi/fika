@@ -2,6 +2,20 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.10.1 · Tap anywhere (2026-12-17)
+
+**What's new for you**
+
+- On word, phrase and Sunday screens, tap anywhere to reveal the meaning, the underlined words included. The hint now says so.
+
+**What we're testing**
+
+- Does the reveal now work on the first tap, wherever you tap?
+
+**Known gaps**
+
+- None new.
+
 ## 0.10.0 · English or Swedish (2026-12-17)
 
 **What's new for you**
