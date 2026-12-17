@@ -1,0 +1,62 @@
+// Checks data/*.json against Fika's content format. Run before every commit that touches content:
+//   node tools/check-content.mjs
+// Format (see data/README.md):
+//   pieces.json       [{ id, topic, minutes, title, level, source, body: [paragraph], expressions: [expressionId] }]
+//   expressions.json  [{ id, text, meaning, level, source, register?, note?, question?, choices?, answer?, recall? }]
+//   words.json        [{ id, text, marker, pos, meaning, example, level, source }]
+import { readFileSync } from "node:fs";
+
+const load = f => JSON.parse(readFileSync(`data/${f}.json`, "utf8"));
+const pieces = load("pieces"), expressions = load("expressions"), words = load("words");
+const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
+const errors = [];
+const fail = (where, msg) => errors.push(`${where}: ${msg}`);
+
+function unique(list, name) {
+  const seen = new Set();
+  for (const x of list) { if (seen.has(x.id)) fail(name, `duplicate id ${x.id}`); seen.add(x.id); }
+}
+unique(pieces, "pieces"); unique(expressions, "expressions"); unique(words, "words");
+const exprById = Object.fromEntries(expressions.map(e => [e.id, e]));
+
+const entry = (x, where) => {
+  for (const k of ["id", "text", "meaning", "level", "source"]) if (!x[k]) fail(where, `missing ${k}`);
+  if (x.level && !LEVELS.includes(x.level)) fail(where, `bad level ${x.level}`);
+  if (x.source && !x.source.name) fail(where, "source needs a name");
+};
+
+const used = new Set();
+for (const p of pieces) {
+  const where = `piece ${p.id}`;
+  for (const k of ["id", "topic", "title", "level", "source", "body", "expressions"]) if (!p[k]) fail(where, `missing ${k}`);
+  if (p.expressions.length < 2) fail(where, "needs at least two idioms");
+  const text = p.body.join(" ");
+  const marks = [...text.matchAll(/\[\[([^|\]]+)\|([^\]]+)\]\]/g)].map(m => m[1]);
+  for (const id of p.expressions) {
+    if (!exprById[id]) fail(where, `unknown expression ${id}`);
+    if (marks.filter(m => m === id).length !== 1) fail(where, `expression ${id} must be marked exactly once`);
+    if (used.has(id)) fail(where, `expression ${id} is used by another piece`);
+    used.add(id);
+  }
+  for (const m of marks) if (!p.expressions.includes(m)) fail(where, `mark ${m} is not in its expressions`);
+  // The Sunday recall uses the sentence that holds the mark, so it must be findable.
+  for (const id of p.expressions) {
+    const sentences = text.match(/[^.!?]+[.!?]+/g) || [];
+    if (!exprById[id] || exprById[id].recall) continue;
+    if (!sentences.some(s => s.includes(`[[${id}|`) && s.includes("]]"))) fail(where, `no whole sentence holds ${id}`);
+  }
+}
+for (const e of expressions) {
+  entry(e, `expression ${e.id}`);
+  if (!used.has(e.id)) fail(`expression ${e.id}`, "not used by any piece");
+  if (e.choices && !(e.answer >= 0 && e.answer < e.choices.length)) fail(`expression ${e.id}`, "answer out of range");
+}
+for (const w of words) {
+  entry(w, `word ${w.id}`);
+  if ((w.example.match(/\[\[/g) || []).length !== 1) fail(`word ${w.id}`, "example needs exactly one [[mark]]");
+}
+
+if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
+const days = Math.min(pieces.length, Math.floor(words.filter(w => w.level === "C1").length / 3));
+console.log(`OK: ${pieces.length} pieces, ${expressions.length} expressions, ${words.length} words. ` +
+  `About ${Math.floor(days / 6)} weeks of Mon–Sat content at C1.`);

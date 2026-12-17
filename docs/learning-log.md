@@ -2,6 +2,12 @@
 
 One entry per increment: what we tried, what we learned, what's next. Newest first.
 
+## 2026-12-17 · 0.2 increment 1 accepted
+
+- Tried: a home with Fras and Ord, three Kelly words a day at a chosen CEFR level, a notebook screen, settings with level and sources.
+- Learned: the home screen went through eight rounds. Anything beyond the two tasks competed for attention; shapes (circles, dots) felt foreign to the app. What stuck: two big centred words, struck through when done, and the streak number alone on its own centred line.
+- Next: 13 weeks of pieces and words, then release 0.2.0.
+
 ## 2026-12-16 · Increment 1 accepted
 
 - Tried: daily piece → two expressions → chain and notebook, in the minimal look.

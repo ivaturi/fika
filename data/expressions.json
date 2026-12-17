@@ -1,0 +1,2057 @@
+[
+ {
+  "id": "sopa-under-mattan",
+  "text": "sopa något under mattan",
+  "meaning": "gömma ett problem i stället för att ta itu med det",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt · Debatt",
+  "note": "Jämför <em>lägga locket på</em>: mer aktivt, man tystar ner något som redan är på väg ut.",
+  "question": "Vad menar kritikerna?",
+  "choices": [
+   "De har städat upp efter sig.",
+   "De har gömt problemen i stället för att lösa dem.",
+   "De har skjutit upp beslutet."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Utredningen visade att ledningen hade ___ i flera år.",
+   "choices": [
+    "sopat problemen under mattan",
+    "lagt korten på bordet",
+    "dragit sitt strå till stacken"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ligga-steget-fore",
+  "text": "ligga steget före",
+  "meaning": "vara längre fram än andra, hinna före",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ligga i framkant</em>: om teknik och forskning, utan känslan av ett lopp mot någon.",
+  "question": "Vad betyder det att bolagen ligger steget före?",
+  "choices": [
+   "De följer reglerna noga.",
+   "De har tappat mark.",
+   "De är redan längre fram än lagstiftarna."
+  ],
+  "answer": 2,
+  "recall": {
+   "sentence": "Konkurrenterna har redan släppt sin nya modell, så de ___.",
+   "choices": [
+    "hankar sig fram",
+    "ligger steget före",
+    "håller god min"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hanka-sig-fram",
+  "text": "hanka sig fram",
+  "meaning": "klara sig knappt och provisoriskt",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>klara sig</em>: neutralt. <em>Hanka sig fram</em> betonar att det går trögt och bara för stunden.",
+  "question": "Hur har de unga vuxna det?",
+  "choices": [
+   "De har det bekvämt.",
+   "De klarar sig, men knappt och provisoriskt.",
+   "De flyttar ofta utomlands."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Efter konkursen fick han ___ på timjobb i ett halvår.",
+   "choices": [
+    "ligga steget före",
+    "dra öronen åt sig",
+    "hanka sig fram"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "dra-sitt-stra",
+  "text": "dra sitt strå till stacken",
+  "meaning": "bidra med sin del till något gemensamt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dra_sitt_str%C3%A5_till_stacken"
+  },
+  "register": "Neutralt · Lite högtidligt",
+  "note": "Jämför <em>hjälpa till</em>: vardagligt och konkret. <em>Dra sitt strå till stacken</em> betonar ett litet bidrag till något gemensamt.",
+  "question": "Vad vill kommunalråden?",
+  "choices": [
+   "Att alla bidrar med sin del.",
+   "Att någon annan tar ansvaret.",
+   "Att man väntar och ser."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "Alla i föreningen ___ när taket skulle läggas om.",
+   "choices": [
+    "drog sitt strå till stacken",
+    "gick som katten kring het gröt",
+    "sopade det under mattan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ga-pa-tomgang",
+  "text": "gå på tomgång",
+  "meaning": "vara igång utan att leda någonstans",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>stå still</em>: helt stopp. På tomgång går motorn, men ingenting rör sig framåt.",
+  "question": "Vad menar ledningen?",
+  "choices": [
+   "Samarbetet har stannat helt.",
+   "Samarbetet har blivit för intensivt.",
+   "Samarbetet rullar på utan att leda någonstans."
+  ],
+  "answer": 2,
+  "recall": {
+   "sentence": "Utan en tydlig ledare har projektet ___ sedan i våras.",
+   "choices": [
+    "lagt alla ägg i samma korg",
+    "gått på tomgång",
+    "legat steget före"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "halla-god-min",
+  "text": "hålla god min",
+  "meaning": "dölja sitt missnöje och se nöjd ut",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Hela uttrycket är <em>hålla god min i elakt spel</em>. Jämför <em>bita ihop</em>: att uthärda något jobbigt, inte nödvändigtvis att dölja det.",
+  "question": "Hur reagerar de anställda?",
+  "choices": [
+   "De döljer sitt missnöje.",
+   "De protesterar öppet.",
+   "De håller med ledningen."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "Hon blev inte vald, men hon ___ och gratulerade sin kollega.",
+   "choices": [
+    "drog öronen åt sig",
+    "gick över ån efter vatten",
+    "höll god min"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lagga-korten",
+  "text": "lägga korten på bordet",
+  "meaning": "redovisa allt öppet",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Politik",
+  "note": "Jämför <em>visa sina kort</em>: nästan samma, men oftare om att avslöja sina avsikter i en förhandling.",
+  "question": "Vad kräver oppositionen?",
+  "choices": [
+   "Att ministern redovisar allt öppet.",
+   "Att ministern avgår.",
+   "Att ministern skjuter upp stödet."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "Till slut fick vd:n ___ och berätta hur illa det stod till.",
+   "choices": [
+    "lägga korten på bordet",
+    "hanka sig fram",
+    "gå på tomgång"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "katten-grot",
+  "text": "gå som katten kring het gröt",
+  "meaning": "undvika att komma till saken",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_som_katten_kring_het_gr%C3%B6t"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>slingra sig</em>: mer negativt. Den som slingrar sig försöker aktivt komma undan en fråga.",
+  "question": "Hur förklarar elbolagen prisskillnaden?",
+  "choices": [
+   "Rakt och tydligt.",
+   "De undviker att komma till saken.",
+   "De vägrar svara."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Han ___ i en kvart innan han kom till saken.",
+   "choices": [
+    "låg steget före",
+    "gick som katten kring het gröt",
+    "drog sitt strå till stacken"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nypa-salt",
+  "text": "ta något med en nypa salt",
+  "meaning": "vara lite skeptisk till något",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_med_en_nypa_salt"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ifrågasätta</em>: starkare och mer formellt. En nypa salt är en mild reservation.",
+  "question": "Vad säger forskarna om studierna?",
+  "choices": [
+   "Att de är helt felaktiga.",
+   "Att man ska vara lite skeptisk till dem.",
+   "Att de bevisar att förbudet fungerar."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Sådana enkäter ska man ___; urvalet är litet.",
+   "choices": [
+    "hålla god min i",
+    "gå på tomgång med",
+    "ta med en nypa salt"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "dra-oronen",
+  "text": "dra öronen åt sig",
+  "meaning": "bli försiktig och tveksam",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>bli misstänksam</em>: mer direkt. Den som drar öronen åt sig har fått en varningssignal och håller igen.",
+  "question": "Hur reagerar kommunerna?",
+  "choices": [
+   "De blir försiktiga och tveksamma.",
+   "De jublar.",
+   "De slutar lyssna."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "När säljaren lovade dubbel avkastning ___.",
+   "choices": [
+    "drog vi öronen åt oss",
+    "lade vi korten på bordet",
+    "hankade vi oss fram"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "agg-korg",
+  "text": "lägga alla ägg i samma korg",
+  "meaning": "satsa allt på en enda sak",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>satsa allt på ett kort</em>: motsatsen, och sägs ofta med en viss beundran för modet.",
+  "question": "Vad menar grundarna?",
+  "choices": [
+   "Att man ska sprida riskerna.",
+   "Att man ska välja en enda investerare.",
+   "Att man ska spara pengarna."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "Sprid sparandet på flera fonder, så att du inte ___.",
+   "choices": [
+    "går som katten kring het gröt",
+    "lägger alla ägg i samma korg",
+    "sopar något under mattan"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "over-an",
+  "text": "gå över ån efter vatten",
+  "meaning": "leta långt bort efter något som finns nära",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>krångla till det</em>: mer allmänt. Över ån efter vatten handlar om att söka långt bort det som finns nära.",
+  "question": "Vad tycker riskkapitalisterna?",
+  "choices": [
+   "Att bolagen är modiga.",
+   "Att bolagen letar långt bort efter det som finns nära.",
+   "Att bolagen borde flytta till USA."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Varför anlita en konsult från London när experten sitter i rummet bredvid? Det är att ___.",
+   "choices": [
+    "gå över ån efter vatten",
+    "hålla god min",
+    "ligga steget före"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "satta-kappar",
+  "text": "sätta käppar i hjulen",
+  "meaning": "försvåra eller hindra något som andra försöker genomföra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_k%C3%A4ppar_i_hjulen#Swedish"
+  },
+  "register": "Neutralt · Debatt",
+  "note": "Jämför <em>lägga hinder i vägen</em>: mer formellt. <em>Sätta käppar i hjulen</em> antyder ofta att hindret är medvetet."
+ },
+ {
+  "id": "ta-tjuren",
+  "text": "ta tjuren vid hornen",
+  "meaning": "ta itu med ett svårt problem direkt och modigt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_tjuren_vid_hornen#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ta itu med</em>: neutralt och sakligt. <em>Ta tjuren vid hornen</em> betonar mod inför något obekvämt."
+ },
+ {
+  "id": "sura-applet",
+  "text": "bita i det sura äpplet",
+  "meaning": "tvingas göra något obehagligt som inte går att undvika",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/bita_i_det_sura_%C3%A4pplet#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>svälja förtreten</em>: man accepterar en förolämpning. <em>Bita i det sura äpplet</em> handlar om ett nödvändigt, otrevligt beslut."
+ },
+ {
+  "id": "grevens-tid",
+  "text": "i grevens tid",
+  "meaning": "i sista stund, precis innan det blir för sent",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/i_grevens_tid#Swedish"
+  },
+  "register": "Neutralt · Lite ålderdomligt",
+  "note": "Jämför <em>i sista minuten</em>: vardagligt och neutralt. <em>I grevens tid</em> har en lätt litterär klang."
+ },
+ {
+  "id": "mellan-stolar",
+  "text": "falla mellan två stolar",
+  "meaning": "hamna utanför eftersom ingen tar ansvar",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/falla_mellan_tv%C3%A5_stolar#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>hamna i kläm</em>: att drabbas mellan två parter. <em>Falla mellan två stolar</em> betonar att ingen tar ansvaret."
+ },
+ {
+  "id": "rinna-sanden",
+  "text": "rinna ut i sanden",
+  "meaning": "sakta upphöra utan att leda till något",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/rinna_ut_i_sanden#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>gå i stöpet</em>: något misslyckas. <em>Rinna ut i sanden</em> antyder att det bara tynar bort."
+ },
+ {
+  "id": "lagga-locket",
+  "text": "lägga locket på",
+  "meaning": "tysta ner något så att det inte blir känt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/l%C3%A4gga_locket_p%C3%A5#Swedish"
+  },
+  "register": "Neutralt · Debatt",
+  "note": "Jämför <em>sopa under mattan</em>: dölja ett problem. <em>Lägga locket på</em> betonar att man aktivt hindrar information från att komma ut."
+ },
+ {
+  "id": "under-stol",
+  "text": "sticka under stol med",
+  "meaning": "dölja eller hålla inne med något",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sticka_under_stol_med#Swedish"
+  },
+  "register": "Neutralt · Ofta nekande",
+  "note": "Används ofta nekande: <em>jag ska inte sticka under stol med att…</em> betyder att man ärligt erkänner något."
+ },
+ {
+  "id": "is-i-magen",
+  "text": "ha is i magen",
+  "meaning": "hålla sig lugn och inte agera förhastat",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_is_i_magen#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>hålla huvudet kallt</em>: tänka klart under press. <em>Ha is i magen</em> handlar mer om att våga vänta."
+ },
+ {
+  "id": "sakta-backarna",
+  "text": "sakta i backarna",
+  "meaning": "ta det lugnt, inte gå för fort fram",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sakta_i_backarna#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta som uppmaning. Jämför <em>ta det försiktigt</em>: neutralt. <em>Sakta i backarna</em> har en lätt varnande ton."
+ },
+ {
+  "id": "handduken",
+  "text": "kasta in handduken",
+  "meaning": "ge upp",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kasta_in_handduken#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Från boxningen. Jämför <em>ge upp</em>: neutralt. <em>Kasta in handduken</em> antyder att man har kämpat länge."
+ },
+ {
+  "id": "stopet",
+  "text": "gå i stöpet",
+  "meaning": "misslyckas, inte bli av",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_i_st%C3%B6pet#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>spricka</em>, som i <em>förhandlingarna sprack</em>: plötsligt. <em>Gå i stöpet</em> gäller ofta planer och projekt."
+ },
+ {
+  "id": "korta",
+  "text": "komma till korta",
+  "meaning": "inte räcka till, misslyckas jämfört med andra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/komma_till_korta#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>halka efter</em>: om rörelse över tid. <em>Komma till korta</em> handlar om att inte nå upp till en nivå."
+ },
+ {
+  "id": "ta-itu",
+  "text": "ta itu med",
+  "meaning": "börja arbeta med att lösa något",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_itu_med#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>hantera</em>: mer byråkratiskt. <em>Ta itu med</em> betonar beslutsamhet."
+ },
+ {
+  "id": "kappan",
+  "text": "vända kappan efter vinden",
+  "meaning": "ändra åsikt efter vad som är populärt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/v%C3%A4nda_kappan_efter_vinden#Swedish"
+  },
+  "register": "Neutralt · Kritiskt",
+  "note": "Jämför <em>ompröva</em>: neutralt och positivt. <em>Vända kappan efter vinden</em> är alltid kritiskt."
+ },
+ {
+  "id": "valet-kvalet",
+  "text": "stå i valet och kvalet",
+  "meaning": "vara osäker och tveka mellan två alternativ",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/st%C3%A5_i_valet_och_kvalet#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>tveka</em>: kort och neutralt. <em>Stå i valet och kvalet</em> betonar att valet är svårt."
+ },
+ {
+  "id": "droppe-havet",
+  "text": "en droppe i havet",
+  "meaning": "en alldeles för liten insats jämfört med behovet",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/en_droppe_i_havet#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>en struntsumma</em>: vardagligt och nedsättande. <em>En droppe i havet</em> handlar om proportionen."
+ },
+ {
+  "id": "langa-loppet",
+  "text": "i det långa loppet",
+  "meaning": "på lång sikt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/i_det_l%C3%A5nga_loppet#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>på sikt</em>: mer formellt. Kortformen <em>i längden</em> är vanlig i tal."
+ },
+ {
+  "id": "droppen",
+  "text": "droppen som fick bägaren att rinna över",
+  "meaning": "det sista i en rad irritationer som gör att någon reagerar",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/droppen_som_fick_b%C3%A4garen_att_rinna_%C3%B6ver#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>sista halmstrået</em>: en sista utväg, något helt annat. Blanda inte ihop dem."
+ },
+ {
+  "id": "taket",
+  "text": "gå i taket",
+  "meaning": "bli mycket arg",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_i_taket#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>bli upprörd</em>: neutralt. <em>Gå i taket</em> är plötsligt och häftigt."
+ },
+ {
+  "id": "nara-ogat",
+  "text": "nära ögat",
+  "meaning": "nästan en olycka, det var mycket nära",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/n%C3%A4ra_%C3%B6gat#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>det var på håret</em>: samma sak. Båda är vardagliga."
+ },
+ {
+  "id": "tummarna",
+  "text": "hålla tummarna",
+  "meaning": "hoppas att något ska gå bra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A5lla_tummarna#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "På engelska korsar man fingrarna; på svenska håller man tummarna."
+ },
+ {
+  "id": "manken",
+  "text": "lägga manken till",
+  "meaning": "anstränga sig extra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/l%C3%A4gga_manken_till#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Från hästar som drar. Jämför <em>ta i</em>: vardagligt och kort."
+ },
+ {
+  "id": "smort",
+  "text": "gå som smort",
+  "meaning": "gå mycket lätt och smidigt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_som_smort#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>gå som på räls</em>: samma sak. Båda kan användas ironiskt."
+ },
+ {
+  "id": "badvattnet",
+  "text": "kasta ut barnet med badvattnet",
+  "meaning": "ta bort något bra när man gör sig av med något dåligt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kasta_ut_barnet_med_badvattnet#Swedish"
+  },
+  "register": "Neutralt · Debatt",
+  "note": "Vanligt i debatt om reformer. Jämför <em>gå för långt</em>: mer allmänt."
+ },
+ {
+  "id": "vatten-huvudet",
+  "text": "ta sig vatten över huvudet",
+  "meaning": "ta på sig mer än man klarar",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_sig_vatten_%C3%B6ver_huvudet#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ta sig an</em>: neutralt och positivt. <em>Ta sig vatten över huvudet</em> varnar."
+ },
+ {
+  "id": "bladet",
+  "text": "ta bladet från munnen",
+  "meaning": "säga rakt ut vad man tycker",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_bladet_fr%C3%A5n_munnen#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>säga som det är</em>: vardagligt. <em>Ta bladet från munnen</em> antyder att man tidigare har hållit inne med något."
+ },
+ {
+  "id": "skagget",
+  "text": "tala ur skägget",
+  "meaning": "tala tydligt och rakt på sak",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tala_ur_sk%C3%A4gget#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta som uppmaning: <em>tala ur skägget!</em> Jämför <em>sluta linda in det</em>."
+ },
+ {
+  "id": "foten",
+  "text": "sätta ner foten",
+  "meaning": "bestämt säga nej, sätta stopp",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_ner_foten#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>säga ifrån</em>: att protestera. <em>Sätta ner foten</em> betonar att man har makten att stoppa."
+ },
+ {
+  "id": "patrull",
+  "text": "stöta på patrull",
+  "meaning": "möta motstånd",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/st%C3%B6ta_p%C3%A5_patrull#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>möta motstånd</em>: neutralt. <em>Stöta på patrull</em> är lite skämtsamt och vardagligt."
+ },
+ {
+  "id": "raven",
+  "text": "ha en räv bakom örat",
+  "meaning": "vara listig och ha dolda avsikter",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_en_r%C3%A4v_bakom_%C3%B6rat#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>vara slug</em>: neutralt. Uttrycket kan också vara lite beundrande."
+ },
+ {
+  "id": "ljuset",
+  "text": "föra bakom ljuset",
+  "meaning": "lura, vilseleda",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%B6ra_bakom_ljuset#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>lura</em>: vardagligt. <em>Föra bakom ljuset</em> används ofta i nyheter och domar."
+ },
+ {
+  "id": "rubicon",
+  "text": "gå över Rubicon",
+  "meaning": "ta ett avgörande steg som inte går att ångra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_%C3%B6ver_Rubicon#Swedish"
+  },
+  "register": "Formellt · Litterärt",
+  "note": "Efter Caesar. Jämför <em>bränna sina broar</em>: betonar att man själv tar bort vägen tillbaka."
+ },
+ {
+  "id": "tarningen",
+  "text": "tärningen är kastad",
+  "meaning": "beslutet är fattat och går inte att ändra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/t%C3%A4rningen_%C3%A4r_kastad#Swedish"
+  },
+  "register": "Formellt · Litterärt",
+  "note": "Också efter Caesar. Sägs ofta som en kommentar i stunden."
+ },
+ {
+  "id": "vattenglas",
+  "text": "storm i ett vattenglas",
+  "meaning": "mycket uppståndelse kring något oviktigt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/storm_i_ett_vattenglas#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>mycket väsen för ingenting</em>: samma sak, efter Shakespeare."
+ },
+ {
+  "id": "hona",
+  "text": "göra en höna av en fjäder",
+  "meaning": "överdriva något litet",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%B6ra_en_h%C3%B6na_av_en_fj%C3%A4der#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Från H.C. Andersens saga. Jämför <em>överdriva</em>: neutralt och allmänt."
+ },
+ {
+  "id": "i-la",
+  "text": "ligga i lä",
+  "meaning": "vara skyddad; också: vara underlägsen",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ligga_i_l%C3%A4#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Två betydelser: <em>ligga i lä för vinden</em> (skyddad) och <em>ligga i lä jämfört med</em> (sämre)."
+ },
+ {
+  "id": "rycka-upp",
+  "text": "rycka upp sig",
+  "meaning": "skärpa sig och ta tag i saker",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/rycka_upp_sig#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>skärpa sig</em>: mer tillrättavisande. <em>Rycka upp sig</em> kan också vara uppmuntrande."
+ },
+ {
+  "id": "punkt",
+  "text": "sätta punkt för",
+  "meaning": "avsluta, få slut på",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_punkt_f%C3%B6r#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>avsluta</em>: neutralt. <em>Sätta punkt för</em> betonar att något definitivt tar slut."
+ },
+ {
+  "id": "sacken",
+  "text": "knyta ihop säcken",
+  "meaning": "slutföra, få alla delar på plats",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/knyta_ihop_s%C3%A4cken#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>avrunda</em>: neutralt. <em>Knyta ihop säcken</em> antyder att mycket ska falla på plats."
+ },
+ {
+  "id": "kikaren",
+  "text": "ha något i kikaren",
+  "meaning": "vara intresserad av och sikta på något",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_n%C3%A5got_i_kikaren#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>sikta på</em>: neutralt. <em>Ha i kikaren</em> antyder att man bevakar något länge."
+ },
+ {
+  "id": "ugglor",
+  "text": "ana ugglor i mossen",
+  "meaning": "misstänka att något inte står rätt till",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ana_ugglor_i_mossen#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>misstänka</em>: neutralt och direkt. Uttrycket har en antydan om att något döljs."
+ },
+ {
+  "id": "egna-hander",
+  "text": "ta saken i egna händer",
+  "meaning": "själv göra något i stället för att vänta på andra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_saken_i_egna_h%C3%A4nder#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Kan vara positivt eller varnande, beroende på sammanhang."
+ },
+ {
+  "id": "nasan",
+  "text": "lägga näsan i blöt",
+  "meaning": "lägga sig i något som inte angår en",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/l%C3%A4gga_n%C3%A4san_i_bl%C3%B6t#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>lägga sig i</em>: neutralt och vanligt. Uttrycket är lite mer färgstarkt."
+ },
+ {
+  "id": "tal-tanka",
+  "text": "det tål att tänka på",
+  "meaning": "det är värt att fundera över",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/det_t%C3%A5l_att_t%C3%A4nka_p%C3%A5#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>det är intressant</em>: svagare. Uttrycket säger att något är viktigare än det verkar."
+ },
+ {
+  "id": "tvista-larde",
+  "text": "därom tvista de lärde",
+  "meaning": "det är en omstridd fråga som experterna inte är eniga om",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/d%C3%A4rom_tvista_de_l%C3%A4rde#Swedish"
+  },
+  "register": "Formellt · Skämtsamt",
+  "note": "Ålderdomlig verbform (<em>tvista</em> i plural). Används ofta med glimten i ögat."
+ },
+ {
+  "id": "samma-bat",
+  "text": "sitta i samma båt",
+  "meaning": "vara i samma situation",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sitta_i_samma_b%C3%A5t#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>dela öde</em>: mer dramatiskt. <em>Sitta i samma båt</em> uppmanar ofta till samarbete."
+ },
+ {
+  "id": "kortaste-straet",
+  "text": "dra det kortaste strået",
+  "meaning": "förlora, få den sämsta lotten",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dra_det_kortaste_str%C3%A5et#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Från lottdragning. Jämför <em>bli förloraren</em>."
+ },
+ {
+  "id": "kalla-fotter",
+  "text": "få kalla fötter",
+  "meaning": "bli nervös och dra sig ur",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_kalla_f%C3%B6tter#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>ångra sig</em>: neutralt. <em>Få kalla fötter</em> betonar nervositeten."
+ },
+ {
+  "id": "galen-tunna",
+  "text": "hoppa i galen tunna",
+  "meaning": "välja fel, göra ett misstag",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/hoppa_i_galen_tunna#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>göra fel val</em>: neutralt. Uttrycket är lite gammaldags och skämtsamt."
+ },
+ {
+  "id": "broar",
+  "text": "bränna sina broar",
+  "meaning": "göra det omöjligt att gå tillbaka",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/br%C3%A4nna_sina_broar#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>gå över Rubicon</em>: ta ett avgörande steg. <em>Bränna sina broar</em> betonar att vägen tillbaka är stängd."
+ },
+ {
+  "id": "fornuft",
+  "text": "ta sitt förnuft till fånga",
+  "meaning": "börja tänka och handla förnuftigt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_sitt_f%C3%B6rnuft_till_f%C3%A5nga#Swedish"
+  },
+  "register": "Neutralt · Lite högtidligt",
+  "note": "Ofta som uppmaning till någon som har handlat oklokt."
+ },
+ {
+  "id": "bukt",
+  "text": "få bukt med",
+  "meaning": "få kontroll över, lösa ett problem",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_bukt_med#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>komma till rätta med</em>: något mer formellt."
+ },
+ {
+  "id": "sinom-tid",
+  "text": "i sinom tid",
+  "meaning": "när tiden är mogen, så småningom",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/i_sinom_tid#Swedish"
+  },
+  "register": "Formellt",
+  "note": "Ålderdomlig form. Kan låta undvikande när en politiker säger det."
+ },
+ {
+  "id": "latsidan",
+  "text": "ligga på latsidan",
+  "meaning": "vara lat, inte anstränga sig",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ligga_p%C3%A5_latsidan#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>slöa</em>: vardagligt verb. Uttrycket har en lätt anklagande ton."
+ },
+ {
+  "id": "slita-hund",
+  "text": "slita hund",
+  "meaning": "arbeta mycket hårt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/slita_hund#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>jobba ihjäl sig</em>: överdrivet. <em>Slita hund</em> betonar tungt och slitsamt arbete."
+ },
+ {
+  "id": "franvaro",
+  "text": "lysa med sin frånvaro",
+  "meaning": "märkas just genom att inte vara där",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lysa_med_sin_fr%C3%A5nvaro#Swedish"
+  },
+  "register": "Neutralt · Ironiskt",
+  "note": "Ironiskt: frånvaron syns tydligt. Ofta om personer som borde ha varit med."
+ },
+ {
+  "id": "galleriet",
+  "text": "spel för galleriet",
+  "meaning": "något som görs för att synas, inte för att verka",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/spel_f%C3%B6r_galleriet#Swedish"
+  },
+  "register": "Neutralt · Kritiskt",
+  "note": "Jämför <em>tomma ord</em>: samma kritik, om ord snarare än handling."
+ },
+ {
+  "id": "foten-sjalv",
+  "text": "skjuta sig själv i foten",
+  "meaning": "skada sig själv genom en egen dumhet",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/skjuta_sig_sj%C3%A4lv_i_foten#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>göra bort sig</em>: om pinsamhet. Här betonas att man förstör för sig själv."
+ },
+ {
+  "id": "klaveret",
+  "text": "trampa i klaveret",
+  "meaning": "göra eller säga något klumpigt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/trampa_i_klaveret#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>göra en tabbe</em>: samma nivå. <em>Trampa i klaveret</em> gäller ofta sociala missar."
+ },
+ {
+  "id": "notskal",
+  "text": "i ett nötskal",
+  "meaning": "kort sammanfattat",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/i_ett_n%C3%B6tskal#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>kort sagt</em>: neutralt. <em>I ett nötskal</em> inleder ofta en sammanfattning."
+ },
+ {
+  "id": "kardemumman",
+  "text": "summan av kardemumman",
+  "meaning": "slutsatsen, det hela sammantaget",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/summan_av_kardemumman#Swedish"
+  },
+  "register": "Vardagligt · Skämtsamt",
+  "note": "Från Kardemummastaden. Lätt skämtsamt, passar i tal och krönikor."
+ },
+ {
+  "id": "rod-trad",
+  "text": "röd tråd",
+  "meaning": "det som binder ihop en helhet",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/r%C3%B6d_tr%C3%A5d#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>tema</em>: neutralt. <em>Röd tråd</em> används mycket om texter och resonemang."
+ },
+ {
+  "id": "a-till-o",
+  "text": "från A till Ö",
+  "meaning": "helt och hållet, från början till slut",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fr%C3%A5n_A_till_%C3%96#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "På engelska: from A to Z. På svenska slutar alfabetet med Ö."
+ },
+ {
+  "id": "ond-cirkel",
+  "text": "ond cirkel",
+  "meaning": "en situation där problemen förstärker varandra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ond_cirkel#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Motsatsen är <em>god cirkel</em>, men den används mer sällan."
+ },
+ {
+  "id": "risigt",
+  "text": "ligga risigt till",
+  "meaning": "vara i en dålig eller osäker situation",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ligga_risigt_till#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>ligga illa till</em>: samma nivå. <em>Risigt</em> låter lite mer vardagligt."
+ },
+ {
+  "id": "hal-is",
+  "text": "på hal is",
+  "meaning": "i en riskabel situation",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/p%C3%A5_hal_is#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>i farozonen</em>: neutralt. <em>På hal is</em> antyder att det kan gå fel när som helst."
+ },
+ {
+  "id": "cykla",
+  "text": "vara ute och cykla",
+  "meaning": "ha fel, inte veta vad man talar om",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_ute_och_cykla#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>ha fel</em>: neutralt. Uttrycket är lite nedsättande."
+ },
+ {
+  "id": "bar",
+  "text": "lika som bär",
+  "meaning": "mycket lika",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lika_som_b%C3%A4r#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>som två droppar vatten</em>: samma betydelse."
+ },
+ {
+  "id": "korvspad",
+  "text": "klart som korvspad",
+  "meaning": "självklart",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/klart_som_korvspad#Swedish"
+  },
+  "register": "Vardagligt · Skämtsamt",
+  "note": "Skämtsamt. Jämför <em>självklart</em>: neutralt."
+ },
+ {
+  "id": "ruinens",
+  "text": "stå på ruinens brant",
+  "meaning": "vara nära ekonomisk kollaps",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/st%C3%A5_p%C3%A5_ruinens_brant#Swedish"
+  },
+  "register": "Formellt · Dramatiskt",
+  "note": "Jämför <em>vara nära konkurs</em>: neutralt. Uttrycket är dramatiskt och skriftspråkligt."
+ },
+ {
+  "id": "raga",
+  "text": "till råga på allt",
+  "meaning": "som om inte det vore nog",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/till_r%C3%A5ga_p%C3%A5_allt#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>dessutom</em>: neutralt. <em>Till råga på allt</em> markerar att det är för mycket."
+ },
+ {
+  "id": "blodad",
+  "text": "få blodad tand",
+  "meaning": "bli sugen på mer efter en första framgång",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_blodad_tand#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>bli inspirerad</em>: neutralt. <em>Få blodad tand</em> betonar viljan till mer."
+ },
+ {
+  "id": "flugor",
+  "text": "slå två flugor i en smäll",
+  "meaning": "nå två mål med en handling",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sl%C3%A5_tv%C3%A5_flugor_i_en_sm%C3%A4ll#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "På engelska dödar man två fåglar med en sten."
+ },
+ {
+  "id": "forvag",
+  "text": "gå händelserna i förväg",
+  "meaning": "dra slutsatser innan något har hänt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_h%C3%A4ndelserna_i_f%C3%B6rv%C3%A4g#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>förhasta sig</em>: att handla för snabbt."
+ },
+ {
+  "id": "forskott",
+  "text": "ta inte ut segern i förskott",
+  "meaning": "räkna inte med att vinna innan det är klart",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_inte_ut_segern_i_f%C3%B6rskott#Swedish"
+  },
+  "register": "Neutralt · Varnande",
+  "note": "Ett ordspråk som nästan alltid används som varning."
+ },
+ {
+  "id": "sopa-banan",
+  "text": "sopa banan med någon",
+  "meaning": "vinna stort över någon",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sopa_banan_med_n%C3%A5gon#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Varianter: <em>sopa golvet med någon</em>, <em>sopa mattan med någon</em>."
+ },
+ {
+  "id": "spon-backen",
+  "text": "stå som spön i backen",
+  "meaning": "vara väldigt många",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/st%C3%A5_som_sp%C3%B6n_i_backen#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>myllra</em>: om rörelse. Uttrycket handlar om mängden."
+ },
+ {
+  "id": "offensiven",
+  "text": "gå på offensiven",
+  "meaning": "börja agera aktivt och angripa",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_p%C3%A5_offensiven#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ta initiativet</em>: neutralt. Uttrycket har en militär ton."
+ },
+ {
+  "id": "harda-bud",
+  "text": "hårda bud",
+  "meaning": "tuffa krav eller besked",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A5rda_bud#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta som kommentar: <em>det är hårda bud</em>."
+ },
+ {
+  "id": "band",
+  "text": "lägga band på",
+  "meaning": "hålla tillbaka, begränsa",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/l%C3%A4gga_band_p%C3%A5#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>tygla</em>: om känslor och hästar. <em>Lägga band på sig</em> betyder att behärska sig."
+ },
+ {
+  "id": "huvudet-kallt",
+  "text": "hålla huvudet kallt",
+  "meaning": "hålla sig lugn och tänka klart",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A5lla_huvudet_kallt#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ha is i magen</em>: våga vänta. <em>Hålla huvudet kallt</em> handlar om att tänka klart."
+ },
+ {
+  "id": "klockan",
+  "text": "kamp mot klockan",
+  "meaning": "ett arbete där tiden är knapp",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kamp_mot_klockan#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Används ofta i nyheter om räddningar och förhandlingar."
+ },
+ {
+  "id": "ljusa-dagen",
+  "text": "mitt på ljusa dagen",
+  "meaning": "på dagtid, fullt synligt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/mitt_p%C3%A5_ljusa_dagen#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Används ofta om brott: <em>rånet skedde mitt på ljusa dagen</em>, alltså oväntat öppet."
+ },
+ {
+  "id": "smida",
+  "text": "smida medan järnet är varmt",
+  "meaning": "ta vara på ett gynnsamt läge",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/smida_medan_j%C3%A4rnet_%C3%A4r_varmt#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>passa på</em>: vardagligt och kort."
+ },
+ {
+  "id": "kvarn",
+  "text": "först till kvarn",
+  "meaning": "den som kommer först får först",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%B6rst_till_kvarn#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Hela ordspråket: <em>först till kvarn får först mala</em>."
+ },
+ {
+  "id": "tonen",
+  "text": "sätta tonen",
+  "meaning": "bestämma stämningen för det som följer",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_tonen#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ange tonen</em>: samma betydelse."
+ },
+ {
+  "id": "sista-versen",
+  "text": "sjunga på sista versen",
+  "meaning": "vara nära slutet",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sjunga_p%C3%A5_sista_versen#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Används om saker som snart tar slut eller dör ut."
+ },
+ {
+  "id": "graven",
+  "text": "ta med sig något i graven",
+  "meaning": "dö utan att avslöja en hemlighet",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_med_sig_n%C3%A5got_i_graven#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>bära på en hemlighet</em>: om levande."
+ },
+ {
+  "id": "muren",
+  "text": "tiga som muren",
+  "meaning": "inte säga ett ord",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tiga_som_muren#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>hålla tyst</em>: neutralt. Uttrycket betonar total tystnad."
+ },
+ {
+  "id": "hogt-spel",
+  "text": "högt spel",
+  "meaning": "en situation med stora risker",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%B6gt_spel#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>riskabelt</em>: neutralt. <em>Högt spel</em> betonar insatsen."
+ },
+ {
+  "id": "hasard",
+  "text": "spela hasard",
+  "meaning": "ta stora risker, chansa",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/spela_hasard#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Hasardspel är spel om pengar där turen avgör."
+ },
+ {
+  "id": "forsta-stenen",
+  "text": "kasta första stenen",
+  "meaning": "vara först med att anklaga någon",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kasta_f%C3%B6rsta_stenen#Swedish"
+  },
+  "register": "Neutralt · Bibliskt",
+  "note": "Från Johannesevangeliet. Ofta nekande: <em>ingen kan kasta första stenen</em>."
+ },
+ {
+  "id": "glashus",
+  "text": "kasta sten i glashus",
+  "meaning": "kritisera andra för något man själv gör",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kasta_sten_i_glashus#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Ordspråket: <em>den som sitter i glashus ska inte kasta sten</em>."
+ },
+ {
+  "id": "ordning",
+  "text": "ordning och reda",
+  "meaning": "välorganiserat och korrekt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ordning_och_reda#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Längre variant: <em>ordning och reda, pengar på fredag</em>."
+ },
+ {
+  "id": "pricken",
+  "text": "sätta pricken över i",
+  "meaning": "göra det sista som gör något fullständigt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_pricken_%C3%B6ver_i#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>fullborda</em>: formellt."
+ },
+ {
+  "id": "som-man-lar",
+  "text": "leva som man lär",
+  "meaning": "göra som man själv säger att andra ska göra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/leva_som_man_l%C3%A4r#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Ofta nekande eller kritiskt."
+ },
+ {
+  "id": "snack-verkstad",
+  "text": "mycket snack och lite verkstad",
+  "meaning": "mycket prat men lite handling",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/mycket_snack_och_lite_verkstad#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Vanligt i politisk debatt. Kortform: <em>mindre snack, mer verkstad</em>."
+ },
+ {
+  "id": "hardhandskarna",
+  "text": "ta i med hårdhandskarna",
+  "meaning": "ta hårdare tag, vara strängare",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_i_med_h%C3%A5rdhandskarna#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>skärpa tonen</em>: om ord. Uttrycket handlar om handling."
+ },
+ {
+  "id": "storslaggan",
+  "text": "ta till storsläggan",
+  "meaning": "använda alltför kraftfulla medel",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_till_storsl%C3%A4ggan#Swedish"
+  },
+  "register": "Vardagligt · Kritiskt",
+  "note": "Antyder nästan alltid att det är överdrivet."
+ },
+ {
+  "id": "tapeten",
+  "text": "vara på tapeten",
+  "meaning": "vara aktuell och diskuteras",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_p%C3%A5_tapeten#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>vara aktuell</em>: neutralt."
+ },
+ {
+  "id": "terrangen",
+  "text": "sondera terrängen",
+  "meaning": "försiktigt undersöka läget",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sondera_terr%C3%A4ngen#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>känna sig för</em>: samma betydelse, mer vardagligt."
+ },
+ {
+  "id": "rals",
+  "text": "gå som på räls",
+  "meaning": "gå mycket smidigt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_som_p%C3%A5_r%C3%A4ls#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>gå som smort</em>: samma sak. Ironiskt här, eftersom det är tåg."
+ },
+ {
+  "id": "gilla-laget",
+  "text": "gilla läget",
+  "meaning": "acceptera situationen som den är",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/gilla_l%C3%A4get#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Säger inte att man tycker om läget, bara att man accepterar det."
+ },
+ {
+  "id": "pipa",
+  "text": "dansa efter någons pipa",
+  "meaning": "lyda någon annan utan protester",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dansa_efter_n%C3%A5gons_pipa#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Ofta nekande: <em>vi tänker inte dansa efter deras pipa</em>."
+ },
+ {
+  "id": "berget",
+  "text": "sitta som berget",
+  "meaning": "sitta fast, inte rubbas",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sitta_som_berget#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Kan gälla både personer som inte ger med sig och föremål som sitter fast."
+ },
+ {
+  "id": "stormen",
+  "text": "lugnet före stormen",
+  "meaning": "en lugn period innan något dramatiskt händer",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lugnet_f%C3%B6re_stormen#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Används ofta i efterhand eller som varning."
+ },
+ {
+  "id": "flakt",
+  "text": "frisk fläkt",
+  "meaning": "något nytt och uppfriskande",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/frisk_fl%C3%A4kt#Swedish"
+  },
+  "register": "Neutralt · Positivt",
+  "note": "Om personer och idéer som bryter mot det gamla."
+ },
+ {
+  "id": "mynt",
+  "text": "två sidor av samma mynt",
+  "meaning": "två saker som hänger ihop och inte kan skiljas åt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tv%C3%A5_sidor_av_samma_mynt#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>hänga ihop</em>: neutralt."
+ },
+ {
+  "id": "appel-paron",
+  "text": "äpplen och päron",
+  "meaning": "saker som inte går att jämföra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%C3%A4pplen_och_p%C3%A4ron#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Används nästan alltid med <em>jämföra</em>."
+ },
+ {
+  "id": "skylla",
+  "text": "få skylla sig själv",
+  "meaning": "ha sig själv att skylla",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_skylla_sig_sj%C3%A4lv#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>ha sig själv att skylla</em>: något mer formellt."
+ },
+ {
+  "id": "kast",
+  "text": "stå sitt kast",
+  "meaning": "ta konsekvenserna av sitt handlande",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/st%C3%A5_sitt_kast#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ta ansvar</em>: neutralt. Uttrycket har en lätt hotfull ton."
+ },
+ {
+  "id": "lyckans-ost",
+  "text": "lyckans ost",
+  "meaning": "stor tur",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lyckans_ost#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta i <em>få lyckans ost</em>. Jämför <em>ha tur</em>: neutralt."
+ },
+ {
+  "id": "priset",
+  "text": "ta priset",
+  "meaning": "vara det mest anmärkningsvärda",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_priset#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Används om både bra och dåliga saker, ofta ironiskt."
+ },
+ {
+  "id": "sommarna",
+  "text": "syna i sömmarna",
+  "meaning": "granska noggrant",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/syna_i_s%C3%B6mmarna#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>granska</em>: neutralt. Uttrycket antyder att man letar efter fel."
+ },
+ {
+  "id": "stav",
+  "text": "stick i stäv",
+  "meaning": "rakt emot, i motsats till",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/stick_i_st%C3%A4v#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Ofta med <em>går stick i stäv med</em>."
+ },
+ {
+  "id": "orden",
+  "text": "ta någon på orden",
+  "meaning": "hålla någon ansvarig för det den har sagt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_n%C3%A5gon_p%C3%A5_orden#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>hålla någon till sitt ord</em>: samma sak."
+ },
+ {
+  "id": "fraga",
+  "text": "inte komma på fråga",
+  "meaning": "vara helt uteslutet",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/inte_komma_p%C3%A5_fr%C3%A5ga#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>vara uteslutet</em>: formellt."
+ },
+ {
+  "id": "pass",
+  "text": "komma väl till pass",
+  "meaning": "vara mycket användbart när det behövs",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/komma_v%C3%A4l_till_pass#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Kortare variant: <em>komma till pass</em>."
+ },
+ {
+  "id": "guldkant",
+  "text": "guldkant",
+  "meaning": "något extra som gör livet trevligare",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/guldkant#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Oftast i <em>guldkant på tillvaron</em>."
+ },
+ {
+  "id": "leva-in",
+  "text": "leva sig in",
+  "meaning": "känna sig in i någon annans situation",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/leva_sig_in#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Ofta med <em>i</em>: <em>leva sig in i rollen</em>."
+ },
+ {
+  "id": "idel-ora",
+  "text": "vara idel öra",
+  "meaning": "lyssna mycket uppmärksamt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_idel_%C3%B6ra#Swedish"
+  },
+  "register": "Neutralt · Lite högtidligt",
+  "note": "<em>Idel</em> betyder bara, enbart. Man är bara öron."
+ },
+ {
+  "id": "vatt-torrt",
+  "text": "i vått och torrt",
+  "meaning": "i både goda och dåliga tider",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/i_v%C3%A5tt_och_torrt#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Används ofta om trohet och vänskap."
+ },
+ {
+  "id": "val-ve",
+  "text": "väl och ve",
+  "meaning": "välbefinnande, hur någon har det",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/v%C3%A4l_och_ve#Swedish"
+  },
+  "register": "Formellt",
+  "note": "Ålderdomligt par: <em>väl</em> (gott) och <em>ve</em> (ont)."
+ },
+ {
+  "id": "aning",
+  "text": "inte ha en aning",
+  "meaning": "inte veta något alls",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/inte_ha_en_aning#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Varianter: <em>inte ha en susning</em>, <em>inte ha den blekaste aning</em>."
+ },
+ {
+  "id": "ta-ton",
+  "text": "ta ton",
+  "meaning": "börja uppträda högdraget eller krävande",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_ton#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>bli kaxig</em>: mer vardagligt."
+ },
+ {
+  "id": "staende-fot",
+  "text": "på stående fot",
+  "meaning": "omedelbart, utan förberedelse",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/p%C3%A5_st%C3%A5ende_fot#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>direkt</em>: neutralt."
+ },
+ {
+  "id": "rak-arm",
+  "text": "på rak arm",
+  "meaning": "utan att behöva tänka efter eller kolla",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/p%C3%A5_rak_arm#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta nekande: <em>det kan jag inte säga på rak arm</em>."
+ },
+ {
+  "id": "kniven",
+  "text": "under kniven",
+  "meaning": "under en operation",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/under_kniven#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta med <em>hamna</em> eller <em>gå</em> under kniven."
+ },
+ {
+  "id": "battring",
+  "text": "på bättringsvägen",
+  "meaning": "på väg att bli bättre",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/p%C3%A5_b%C3%A4ttringsv%C3%A4gen#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Används om både sjuka och verksamheter."
+ },
+ {
+  "id": "agnarna",
+  "text": "skilja agnarna från vetet",
+  "meaning": "sortera ut det värdefulla från det värdelösa",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/skilja_agnarna_fr%C3%A5n_vetet#Swedish"
+  },
+  "register": "Neutralt · Bibliskt",
+  "note": "Från tröskningen: agnarna är skalet, vetet det man vill ha."
+ },
+ {
+  "id": "pa-plats",
+  "text": "sätta någon på plats",
+  "meaning": "tillrättavisa någon som har gått för långt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_n%C3%A5gon_p%C3%A5_plats#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Passiv form: <em>bli satt på plats</em>."
+ },
+ {
+  "id": "gallfeber",
+  "text": "reta gallfeber på",
+  "meaning": "göra någon mycket irriterad",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/reta_gallfeber_p%C3%A5#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>reta upp</em>: neutralt."
+ },
+ {
+  "id": "halsen",
+  "text": "sätta i halsen",
+  "meaning": "bli så förvånad att man nästan sätter i halsen",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_i_halsen#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta <em>sätta kaffet i halsen</em>."
+ },
+ {
+  "id": "graven-vanda",
+  "text": "vända sig i graven",
+  "meaning": "om en död person: skulle bli mycket upprörd",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/v%C3%A4nda_sig_i_graven#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Används om vad avlidna skulle ha tyckt."
+ },
+ {
+  "id": "tidens-tand",
+  "text": "tidens tand",
+  "meaning": "slitaget som tiden orsakar",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tidens_tand#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Ofta med <em>tidens tand har satt sina spår</em>."
+ },
+ {
+  "id": "koloss",
+  "text": "en koloss på lerfötter",
+  "meaning": "något stort och mäktigt med svag grund",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/en_koloss_p%C3%A5_lerf%C3%B6tter#Swedish"
+  },
+  "register": "Neutralt · Litterärt",
+  "note": "Från Daniels bok i Bibeln."
+ },
+ {
+  "id": "sparlaga",
+  "text": "på sparlåga",
+  "meaning": "med lägsta möjliga aktivitet",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/p%C3%A5_sparl%C3%A5ga#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Om verksamheter som drar ner men inte stänger."
+ },
+ {
+  "id": "rag",
+  "text": "ha råg i ryggen",
+  "meaning": "vara modig och stå på sig",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_r%C3%A5g_i_ryggen#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>ha ryggrad</em>: samma betydelse."
+ },
+ {
+  "id": "framfotterna",
+  "text": "visa framfötterna",
+  "meaning": "visa vad man går för",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/visa_framf%C3%B6tterna#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>visa vad man kan</em>: neutralt."
+ },
+ {
+  "id": "millimetrarna",
+  "text": "ha millimetrarna på sin sida",
+  "meaning": "vinna med minsta möjliga marginal",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_millimetrarna_p%C3%A5_sin_sida#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Vanligt i sportjournalistik."
+ },
+ {
+  "id": "hack-hal",
+  "text": "hack i häl",
+  "meaning": "tätt efter",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/hack_i_h%C3%A4l#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>tätt efter</em>: neutralt."
+ },
+ {
+  "id": "vind-vag",
+  "text": "vind för våg",
+  "meaning": "utan tillsyn, åt sitt öde",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vind_f%C3%B6r_v%C3%A5g#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Används ofta med <em>lämna</em>."
+ },
+ {
+  "id": "tjocka-slakten",
+  "text": "tjocka släkten",
+  "meaning": "stor släkt, även avlägsna släktingar",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tjocka_sl%C3%A4kten#Swedish"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta om stora släktmöten och fester."
+ }
+]

@@ -62,3 +62,9 @@ The product owner is also the learner, so every increment is seen by the learner
 Milestone: 0.1 Idioms in the daily read.
 
 Hypothesis: if each session hands the learner one or two real idioms in a news piece worth reading anyway, the chain stays unbroken for 7 days.
+
+## Release 0.2
+
+Milestone: 0.2 Fras och Ord.
+
+Hypothesis: with a daily piece and three levelled words, each a few minutes, the chain stays unbroken for 7 days even though a day needs both.
