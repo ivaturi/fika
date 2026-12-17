@@ -23,18 +23,18 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .top {
   display: flex; justify-content: space-between; align-items: center;
-  font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--soft);
+  font-size: .85rem; letter-spacing: .03em; text-transform: lowercase; color: var(--soft);
   padding-bottom: 1.1rem;
 }
 .top.ruled { border-bottom: 1px solid var(--rule); }
-.top button { letter-spacing: .2em; text-transform: uppercase; color: var(--soft); }
+.top button { letter-spacing: .03em; text-transform: lowercase; color: var(--soft); }
 .grow { flex: 1; }
 .bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 1.5rem; font-size: 1.05rem; font-weight: 400; }
 .bottom button { padding: .5rem 0; }
 .bottom .right { margin-left: auto; }
 
 /* Piece */
-.kicker { margin-top: 2rem; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); font-weight: 400; }
+.kicker { margin-top: 2rem; font-size: .82rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; }
 h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; letter-spacing: -.01em; }
 .body { margin-top: 1.4rem; font-size: 1.08rem; line-height: 1.85; color: #3a3936; }
 .body p + p { margin-top: 1rem; }
@@ -42,7 +42,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 
 /* Expression */
 .phrase { margin-top: 2.4rem; font-size: 2rem; line-height: 1.2; font-weight: 300; letter-spacing: -.01em; }
-.register { margin-top: .9rem; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--faint); font-weight: 400; }
+.register { margin-top: .9rem; font-size: .82rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; }
 .play { font-size: 1rem; color: var(--soft); padding: .25rem; }
 
 /* Chain */
@@ -53,7 +53,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .dot.done { background: var(--ink); border-color: var(--ink); }
 .dot.today.done { background: var(--red); border-color: var(--red); }
 .dot.future { border-color: var(--rule); }
-.section { margin-top: 1.8rem; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); font-weight: 400; }
+.section { margin-top: 1.8rem; font-size: .82rem; letter-spacing: .03em; text-transform: lowercase; color: var(--soft); font-weight: 400; }
 .empty { margin-top: 1rem; color: var(--faint); }
 
 .fade { animation: fade .35s ease-out; }
@@ -79,7 +79,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .rows li { border-bottom: 1px solid var(--rule); }
 .rows button { display: flex; align-items: baseline; gap: 1rem; width: 100%; padding: 1rem 0; font-size: 1.05rem; }
 .hint { margin-top: .9rem; font-size: .85rem; color: var(--faint); line-height: 1.5; }
-.kind { font-size: .7rem; letter-spacing: .15em; text-transform: uppercase; color: var(--faint); }
+.kind { font-size: .8rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); }
 .lead { margin-top: 1rem; color: var(--soft); line-height: 1.7; }
 .levels { margin-top: 1.8rem; }
 .levels.compact { margin-top: .4rem; }
@@ -96,7 +96,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .example { margin-top: 1.6rem; font-size: 1.1rem; line-height: 1.7; color: #3a3936; }
 .mark.plain { cursor: default; }
 .top button#home { font: inherit; }
-.bottom.quiet button { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); font-weight: 400; }
+.bottom.quiet button { font-size: .9rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; }
 .streak { display: flex; align-items: baseline; gap: .6rem; padding-top: 1rem; }
 .streak-n { font-size: 2.6rem; font-weight: 300; line-height: 1; }
 .streak-label { color: var(--soft); font-size: .95rem; }
@@ -122,7 +122,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .reveal.shown { cursor: default; }
 .reveal.shown .prompt { opacity: 0; }
 .reveal.shown .meaning { opacity: 1; }
-.reveal-nav .centre { margin: 0 auto; font-size: .85rem; letter-spacing: .15em; text-transform: uppercase; }
+.reveal-nav .centre { margin: 0 auto; font-size: .85rem; letter-spacing: .03em; text-transform: lowercase; }
 .reveal-nav #next { display: none; }
 .reveal-nav.shown .centre { display: none; }
 .reveal-nav.shown #next { display: block; }
@@ -150,7 +150,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .rail { position: fixed; top: 50%; transform: translateY(-50%); right: max(0rem, calc((100vw - 34rem) / 2));
   width: 2.4rem; display: flex; flex-direction: column; align-items: center; padding: .5rem 0;
   touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
-.rail span { font-size: .66rem; line-height: 1.45; letter-spacing: .05em; color: var(--soft); font-weight: 400; text-transform: uppercase; pointer-events: none; }
+.rail span { font-size: .66rem; line-height: 1.45; letter-spacing: .05em; color: var(--soft); font-weight: 400; text-transform: lowercase; pointer-events: none; }
 .rail span.off { color: var(--rule); }
 .rail span.active { color: var(--red); }
 /* Versions: only what's new, newest first; plain and small (0.5) */
@@ -166,11 +166,11 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .version em { font-style: normal; color: var(--ink); }
 /* Börja om: small grey link at the bottom of settings, swipe to confirm (0.7) */
 .reset-link { margin-top: 2.6rem; text-align: center; }
-.reset-link button { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); font-weight: 400; padding: .5rem 0; }
+.reset-link button { font-size: .9rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; padding: .5rem 0; }
 .swipe { position: relative; height: 3.2rem; display: flex; align-items: center; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; outline: none; }
 .swipe::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--rule); }
 .swipe-fill { position: absolute; left: 0; bottom: 0; height: 1px; width: 0; background: var(--red); z-index: 1; }
-.swipe-text { width: 100%; text-align: center; font-size: .8rem; letter-spacing: .15em; text-transform: uppercase; color: var(--faint); font-weight: 400; pointer-events: none; }
+.swipe-text { width: 100%; text-align: center; font-size: .8rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; pointer-events: none; }
 .swipe-knob { position: absolute; left: 0; top: 0; height: 100%; width: 3rem; display: flex; align-items: center; font-size: 1.5rem; color: var(--red); pointer-events: none; }
 .swipe.animate .swipe-knob, .swipe.animate .swipe-fill { transition: transform .3s ease-out, width .3s ease-out; }
 .swipe:focus-visible .swipe-text { color: var(--soft); }
@@ -184,3 +184,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .lang-switch { display: flex; gap: 2rem; padding: .8rem 0 .2rem; font-size: 1.05rem; }
 .lang-switch button { color: var(--faint); }
 .lang-switch button.current { color: var(--ink); font-weight: 500; }
+
+/* All lowercase (chosen 2026-12-17): the app's own labels and buttons are lowercase; Swedish content keeps its capitals. */
+.home-task, .bottom button, .tagline, .lang-switch button, .rows button { text-transform: lowercase; }
+.rows .lv { text-transform: none; }
