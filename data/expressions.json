@@ -5260,5 +5260,1868 @@
    "name": "Fika"
   },
   "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-stallning",
+  "text": "ta ställning",
+  "meaning": "bestämma vad man tycker",
+  "english": {
+   "word": "take a stand",
+   "definition": "to decide what your position is"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Debatt",
+  "note": "<em>Ta ställning till</em> en fråga, <em>ta ställning för</em> en sida."
+ },
+ {
+  "id": "b-ett-steg-i-ratt-riktning",
+  "text": "ett steg i rätt riktning",
+  "meaning": "en förbättring, även om den inte räcker hela vägen",
+  "english": {
+   "word": "a step in the right direction",
+   "definition": "an improvement, even if not enough"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Debatt"
+ },
+ {
+  "id": "b-ga-till-botten-med",
+  "text": "gå till botten med",
+  "meaning": "undersöka något noga tills man vet sanningen",
+  "english": {
+   "word": "get to the bottom of",
+   "definition": "to investigate until you find the truth"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ha-ett-finger-med",
+  "text": "ha ett finger med i spelet",
+  "meaning": "vara inblandad i något, ofta i hemlighet",
+  "english": {
+   "word": "have a hand in",
+   "definition": "to be involved, often secretly"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-fa-vind-i-seglen",
+  "text": "få vind i seglen",
+  "meaning": "få framgång och fart",
+  "english": {
+   "word": "get the wind in your sails",
+   "definition": "to start doing well"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Motsatsen: <em>få motvind</em>."
+ },
+ {
+  "id": "b-ligga-i-framkant",
+  "text": "ligga i framkant",
+  "meaning": "vara bland de första och mest moderna",
+  "english": {
+   "word": "be at the cutting edge",
+   "definition": "to be among the first and most advanced"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-kasta-ljus-over",
+  "text": "kasta ljus över",
+  "meaning": "göra något lättare att förstå",
+  "english": {
+   "word": "shed light on",
+   "definition": "to make something easier to understand"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Formellt"
+ },
+ {
+  "id": "b-satta-fingret-pa",
+  "text": "sätta fingret på",
+  "meaning": "peka ut exakt vad problemet är",
+  "english": {
+   "word": "put your finger on",
+   "definition": "to identify exactly what the problem is"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ga-pa-knana",
+  "text": "gå på knäna",
+  "meaning": "ha mycket svårt, nästan inte orka",
+  "english": {
+   "word": "be on its knees",
+   "definition": "to be struggling badly"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-fa-kalla-handen",
+  "text": "få kalla handen",
+  "meaning": "bli avvisad",
+  "english": {
+   "word": "get the cold shoulder",
+   "definition": "to be turned away"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-fa-sparken",
+  "text": "få sparken",
+  "meaning": "bli avskedad",
+  "english": {
+   "word": "get the sack",
+   "definition": "to be fired"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Formellt: <em>bli uppsagd</em>."
+ },
+ {
+  "id": "b-manga-jarn-i-elden",
+  "text": "ha många järn i elden",
+  "meaning": "hålla på med många saker samtidigt",
+  "english": {
+   "word": "have many irons in the fire",
+   "definition": "to be working on many things at once"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-vanda-trenden",
+  "text": "vända trenden",
+  "meaning": "få en utveckling att gå åt andra hållet",
+  "english": {
+   "word": "turn the tide",
+   "definition": "to reverse a development"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Nyheter"
+ },
+ {
+  "id": "b-satta-pa-kartan",
+  "text": "sätta något på kartan",
+  "meaning": "göra något känt",
+  "english": {
+   "word": "put on the map",
+   "definition": "to make something known"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-i-sista-stund",
+  "text": "i sista stund",
+  "meaning": "precis innan det är för sent",
+  "english": {
+   "word": "at the eleventh hour",
+   "definition": "just before it is too late"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ro-i-land",
+  "text": "ro något i land",
+  "meaning": "lyckas genomföra något svårt",
+  "english": {
+   "word": "pull off",
+   "definition": "to succeed with something difficult"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Ro i land</em> ett avtal, ett projekt, en seger."
+ },
+ {
+  "id": "b-dra-nytta-av",
+  "text": "dra nytta av",
+  "meaning": "använda något till sin fördel",
+  "english": {
+   "word": "take advantage of",
+   "definition": "to use something to your benefit"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-till-sig",
+  "text": "ta till sig",
+  "meaning": "förstå och acceptera något nytt",
+  "english": {
+   "word": "embrace",
+   "definition": "to understand and accept something new"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ga-over-styr",
+  "text": "gå över styr",
+  "meaning": "komma helt utom kontroll",
+  "english": {
+   "word": "get out of hand",
+   "definition": "to go completely out of control"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-sta-pa-spel",
+  "text": "stå på spel",
+  "meaning": "kunna förloras",
+  "english": {
+   "word": "be at stake",
+   "definition": "to be at risk of being lost"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-i-ropet",
+  "text": "vara i ropet",
+  "meaning": "vara populär just nu",
+  "english": {
+   "word": "be in vogue",
+   "definition": "to be popular right now"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-bada-fotterna",
+  "text": "ha båda fötterna på jorden",
+  "meaning": "vara realistisk och lugn",
+  "english": {
+   "word": "have both feet on the ground",
+   "definition": "to be realistic and level-headed"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-mala-upp",
+  "text": "måla upp",
+  "meaning": "beskriva något på ett visst sätt",
+  "english": {
+   "word": "paint a picture of",
+   "definition": "to describe something in a certain way"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Ofta: <em>måla upp en bild av</em>."
+ },
+ {
+  "id": "b-fran-ord-till-handling",
+  "text": "gå från ord till handling",
+  "meaning": "börja göra det man har pratat om",
+  "english": {
+   "word": "put words into action",
+   "definition": "to start doing what you have talked about"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Debatt"
+ },
+ {
+  "id": "b-leva-ur-hand-i-mun",
+  "text": "leva ur hand i mun",
+  "meaning": "ha precis så mycket pengar att det räcker dag för dag",
+  "english": {
+   "word": "live hand to mouth",
+   "definition": "to have only just enough money from day to day"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-latta-pa-trycket",
+  "text": "lätta på trycket",
+  "meaning": "minska en press eller belastning",
+  "english": {
+   "word": "ease the pressure",
+   "definition": "to reduce pressure or strain"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Vardagligt också: gå på toaletten."
+ },
+ {
+  "id": "b-sla-larm",
+  "text": "slå larm",
+  "meaning": "varna för ett allvarligt problem",
+  "english": {
+   "word": "sound the alarm",
+   "definition": "to warn about a serious problem"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Nyheter"
+ },
+ {
+  "id": "b-ett-slag-i-luften",
+  "text": "ett slag i luften",
+  "meaning": "något som inte ger någon effekt",
+  "english": {
+   "word": "a waste of effort",
+   "definition": "something that has no effect"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-komma-pa-tal",
+  "text": "komma på tal",
+  "meaning": "bli diskuterat",
+  "english": {
+   "word": "come up",
+   "definition": "to be talked about"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-falla-platt",
+  "text": "falla platt",
+  "meaning": "misslyckas helt",
+  "english": {
+   "word": "fall flat",
+   "definition": "to fail completely"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-tveeggat-svard",
+  "text": "ett tveeggat svärd",
+  "meaning": "något som har både fördelar och nackdelar",
+  "english": {
+   "word": "a double-edged sword",
+   "definition": "something with both good and bad sides"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-pulsen-pa",
+  "text": "ta pulsen på",
+  "meaning": "undersöka hur något står till",
+  "english": {
+   "word": "take the pulse of",
+   "definition": "to check how something is doing"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-toppen-av-isberget",
+  "text": "toppen av isberget",
+  "meaning": "en liten synlig del av ett mycket större problem",
+  "english": {
+   "word": "the tip of the iceberg",
+   "definition": "a small visible part of a much bigger problem"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-hamna-pa-efterkalken",
+  "text": "hamna på efterkälken",
+  "meaning": "komma efter de andra",
+  "english": {
+   "word": "fall behind",
+   "definition": "to end up behind the others"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-stalla-till-det",
+  "text": "ställa till det",
+  "meaning": "skapa problem",
+  "english": {
+   "word": "cause trouble",
+   "definition": "to create problems"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-satta-stopp-for",
+  "text": "sätta stopp för",
+  "meaning": "få något att sluta",
+  "english": {
+   "word": "put a stop to",
+   "definition": "to make something end"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-gora-succe",
+  "text": "göra succé",
+  "meaning": "bli en stor framgång",
+  "english": {
+   "word": "be a hit",
+   "definition": "to be a big success"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ga-hem",
+  "text": "gå hem",
+  "meaning": "bli uppskattad",
+  "english": {
+   "word": "go down well",
+   "definition": "to be appreciated"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Skämtet gick hem.</em>"
+ },
+ {
+  "id": "b-fa-ett-lyft",
+  "text": "få ett lyft",
+  "meaning": "bli bättre",
+  "english": {
+   "word": "get a boost",
+   "definition": "to get better"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-basta-av-tva-varldar",
+  "text": "det bästa av två världar",
+  "meaning": "fördelarna från två olika saker samtidigt",
+  "english": {
+   "word": "the best of both worlds",
+   "definition": "the advantages of two things at once"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ligga-lagt",
+  "text": "ligga lågt",
+  "meaning": "vänta och inte göra något",
+  "english": {
+   "word": "lie low",
+   "definition": "to wait and not act"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-se-ljust-pa",
+  "text": "se ljust på",
+  "meaning": "vara optimistisk om",
+  "english": {
+   "word": "be optimistic about",
+   "definition": "to see something positively"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Motsatsen: <em>se mörkt på</em>."
+ },
+ {
+  "id": "b-saga-ifran",
+  "text": "säga ifrån",
+  "meaning": "tydligt visa att man inte accepterar något",
+  "english": {
+   "word": "speak out",
+   "definition": "to clearly say you will not accept something"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-sta-upp-for",
+  "text": "stå upp för",
+  "meaning": "försvara",
+  "english": {
+   "word": "stand up for",
+   "definition": "to defend"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-falla-i-glomska",
+  "text": "falla i glömska",
+  "meaning": "bli bortglömd",
+  "english": {
+   "word": "fall into oblivion",
+   "definition": "to be forgotten"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Formellt"
+ },
+ {
+  "id": "b-tappa-mark",
+  "text": "tappa mark",
+  "meaning": "förlora sin position",
+  "english": {
+   "word": "lose ground",
+   "definition": "to lose your position"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Motsatsen: <em>vinna mark</em>."
+ },
+ {
+  "id": "b-meningarna-gar-isar",
+  "text": "meningarna går isär",
+  "meaning": "människor tycker olika",
+  "english": {
+   "word": "opinions differ",
+   "definition": "people disagree"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-hanga-lost",
+  "text": "hänga löst",
+  "meaning": "vara osäker, kunna försvinna",
+  "english": {
+   "word": "hang by a thread",
+   "definition": "to be uncertain; at risk of being lost"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Hans jobb hänger löst.</em>"
+ },
+ {
+  "id": "b-peka-finger",
+  "text": "peka finger",
+  "meaning": "skylla på någon annan",
+  "english": {
+   "word": "point fingers",
+   "definition": "to blame someone else"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-bara-hundhuvudet",
+  "text": "bära hundhuvudet",
+  "meaning": "få skulden",
+  "english": {
+   "word": "take the blame",
+   "definition": "to be blamed"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-lagga-pa-is",
+  "text": "lägga på is",
+  "meaning": "pausa något",
+  "english": {
+   "word": "put on ice",
+   "definition": "to put something on hold"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ga-om-intet",
+  "text": "gå om intet",
+  "meaning": "inte bli av, misslyckas",
+  "english": {
+   "word": "come to nothing",
+   "definition": "to fail; to not happen"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Formellt"
+ },
+ {
+  "id": "b-med-nod-och-nappe",
+  "text": "med nöd och näppe",
+  "meaning": "precis, nästan inte",
+  "english": {
+   "word": "by the skin of your teeth",
+   "definition": "only just"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-sta-for-notan",
+  "text": "stå för notan",
+  "meaning": "betala",
+  "english": {
+   "word": "foot the bill",
+   "definition": "to pay"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-tappa-traden",
+  "text": "tappa tråden",
+  "meaning": "inte längre kunna följa med",
+  "english": {
+   "word": "lose the thread",
+   "definition": "to lose track of what is going on"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ha-pa-kann",
+  "text": "ha på känn",
+  "meaning": "ana något",
+  "english": {
+   "word": "have a hunch",
+   "definition": "to sense something"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-komma-ikapp",
+  "text": "komma ikapp",
+  "meaning": "nå samma nivå som de andra",
+  "english": {
+   "word": "catch up",
+   "definition": "to reach the same level as others"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ess-i-rockarmen",
+  "text": "ett ess i rockärmen",
+  "meaning": "en dold fördel man kan använda",
+  "english": {
+   "word": "an ace up your sleeve",
+   "definition": "a hidden advantage"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-fa-det-att-ga-runt",
+  "text": "få det att gå runt",
+  "meaning": "klara ekonomin",
+  "english": {
+   "word": "make ends meet",
+   "definition": "to manage financially"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-ta-skeden",
+  "text": "ta skeden i vacker hand",
+  "meaning": "acceptera något man inte gillar",
+  "english": {
+   "word": "grin and bear it",
+   "definition": "to accept something you dislike"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-hamna-i-skymundan",
+  "text": "hamna i skymundan",
+  "meaning": "inte synas eller få uppmärksamhet",
+  "english": {
+   "word": "be overlooked",
+   "definition": "to be left out of sight"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-forsta-steget",
+  "text": "ta första steget",
+  "meaning": "börja med något svårt",
+  "english": {
+   "word": "take the first step",
+   "definition": "to begin something difficult"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-hamna-i-fokus",
+  "text": "hamna i fokus",
+  "meaning": "få mycket uppmärksamhet",
+  "english": {
+   "word": "come into focus",
+   "definition": "to get a lot of attention"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Nyheter"
+ },
+ {
+  "id": "b-skrapa-pa-ytan",
+  "text": "skrapa på ytan",
+  "meaning": "bara ta upp det mest ytliga",
+  "english": {
+   "word": "scratch the surface",
+   "definition": "to deal only with the most superficial part"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-fa-luft-under-vingarna",
+  "text": "få luft under vingarna",
+  "meaning": "börja lyckas och växa",
+  "english": {
+   "word": "take off",
+   "definition": "to start succeeding and growing"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-ligga-i-startgroparna",
+  "text": "ligga i startgroparna",
+  "meaning": "vara redo att börja",
+  "english": {
+   "word": "be on the starting blocks",
+   "definition": "to be ready to begin"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-ta-ett-steg-tillbaka",
+  "text": "ta ett steg tillbaka",
+  "meaning": "dra sig undan, avgå eller vänta",
+  "english": {
+   "word": "step back",
+   "definition": "to withdraw or step down"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-avstand-fran",
+  "text": "ta avstånd från",
+  "meaning": "visa att man inte stöder något",
+  "english": {
+   "word": "distance yourself from",
+   "definition": "to show you do not support something"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Formellt"
+ },
+ {
+  "id": "b-vanda-blad",
+  "text": "vända blad",
+  "meaning": "börja ett nytt liv",
+  "english": {
+   "word": "turn over a new leaf",
+   "definition": "to start a new life"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-brinna-for",
+  "text": "brinna för",
+  "meaning": "vara mycket engagerad i något",
+  "english": {
+   "word": "be passionate about",
+   "definition": "to care deeply about something"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-sta-i-centrum",
+  "text": "stå i centrum",
+  "meaning": "vara viktigast och få mest uppmärksamhet",
+  "english": {
+   "word": "be the centre of attention",
+   "definition": "to be the most important focus"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-till-orda",
+  "text": "ta till orda",
+  "meaning": "börja tala, ofta inför många",
+  "english": {
+   "word": "take the floor",
+   "definition": "to begin speaking, often to many"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Formellt"
+ },
+ {
+  "id": "b-lagga-grunden",
+  "text": "lägga grunden",
+  "meaning": "skapa början till något",
+  "english": {
+   "word": "lay the foundation",
+   "definition": "to create the basis for something"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-i-langden",
+  "text": "i längden",
+  "meaning": "på lång sikt",
+  "english": {
+   "word": "in the long run",
+   "definition": "over a long time"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-bara-frukt",
+  "text": "bära frukt",
+  "meaning": "ge resultat",
+  "english": {
+   "word": "bear fruit",
+   "definition": "to produce results"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-sig-an",
+  "text": "ta sig an",
+  "meaning": "börja arbeta med",
+  "english": {
+   "word": "take on",
+   "definition": "to start working on"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-halla-igen",
+  "text": "hålla igen",
+  "meaning": "vara försiktig, spendera mindre",
+  "english": {
+   "word": "hold back",
+   "definition": "to be cautious; spend less"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-dra-i-nodbromsen",
+  "text": "dra i nödbromsen",
+  "meaning": "snabbt stoppa något för att undvika en kris",
+  "english": {
+   "word": "pull the emergency brake",
+   "definition": "to stop something quickly to avoid a crisis"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-het-potatis",
+  "text": "en het potatis",
+  "meaning": "en fråga som är svår och känslig",
+  "english": {
+   "word": "a hot potato",
+   "definition": "a difficult, sensitive issue"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-fingertoppskansla",
+  "text": "ha fingertoppskänsla",
+  "meaning": "ha känsla för hur man ska hantera något fint",
+  "english": {
+   "word": "have a fine touch",
+   "definition": "to have a feel for handling something delicately"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ga-i-sta",
+  "text": "gå i stå",
+  "meaning": "sluta röra sig framåt",
+  "english": {
+   "word": "stall",
+   "definition": "to stop making progress"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-bollen-ligger-hos",
+  "text": "bollen ligger hos någon",
+  "meaning": "det är den andra partens tur att agera",
+  "english": {
+   "word": "the ball is in someone's court",
+   "definition": "it is the other side's turn to act"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-fa-ett-ord-med",
+  "text": "få ett ord med i laget",
+  "meaning": "få vara med och bestämma",
+  "english": {
+   "word": "get a word in",
+   "definition": "to have a say"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-sticka-ut-hakan",
+  "text": "sticka ut hakan",
+  "meaning": "våga säga något som kan få kritik",
+  "english": {
+   "word": "stick your neck out",
+   "definition": "to dare to say something risky"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-dra-sig-ur",
+  "text": "dra sig ur",
+  "meaning": "inte längre vara med",
+  "english": {
+   "word": "pull out",
+   "definition": "to withdraw"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-inte-att-leka-med",
+  "text": "inte vara att leka med",
+  "meaning": "vara allvarligt eller stort",
+  "english": {
+   "word": "be no joke",
+   "definition": "to be serious or significant"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-hoppa-av",
+  "text": "hoppa av",
+  "meaning": "sluta innan man är klar",
+  "english": {
+   "word": "drop out",
+   "definition": "to quit before finishing"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-ligga-i-farozonen",
+  "text": "ligga i farozonen",
+  "meaning": "riskera att drabbas",
+  "english": {
+   "word": "be at risk",
+   "definition": "to be in danger of being affected"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-ett-krafttag",
+  "text": "ta ett krafttag",
+  "meaning": "göra en stor ansträngning",
+  "english": {
+   "word": "make a concerted effort",
+   "definition": "to make a big effort"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Debatt"
+ },
+ {
+  "id": "b-hogre-vaxel",
+  "text": "lägga i en högre växel",
+  "meaning": "öka tempot",
+  "english": {
+   "word": "shift up a gear",
+   "definition": "to speed up"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Från bilkörning: mer fart, högre växel."
+ },
+ {
+  "id": "b-na-vags-ande",
+  "text": "nå vägs ände",
+  "meaning": "komma till slutet",
+  "english": {
+   "word": "reach the end of the road",
+   "definition": "to come to an end"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Formellt"
+ },
+ {
+  "id": "b-sitta-pa-tva-stolar",
+  "text": "sitta på två stolar",
+  "meaning": "försöka stödja två motsatta sidor",
+  "english": {
+   "word": "sit on the fence",
+   "definition": "to try to support two opposing sides"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Debatt",
+  "note": "Jämför <em>falla mellan två stolar</em>: inte passa någonstans."
+ },
+ {
+  "id": "b-ge-gront-ljus",
+  "text": "ge grönt ljus",
+  "meaning": "tillåta något",
+  "english": {
+   "word": "give the green light",
+   "definition": "to allow something"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-kasta-en-skugga",
+  "text": "kasta en skugga över",
+  "meaning": "göra något mindre positivt",
+  "english": {
+   "word": "cast a shadow over",
+   "definition": "to make something less positive"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-halla-i-taktpinnen",
+  "text": "hålla i taktpinnen",
+  "meaning": "leda",
+  "english": {
+   "word": "call the tune",
+   "definition": "to be in charge"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Bokstavligt: dirigentens pinne."
+ },
+ {
+  "id": "b-sla-an",
+  "text": "slå an",
+  "meaning": "bli väl mottagen",
+  "english": {
+   "word": "strike a chord",
+   "definition": "to be well received"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-spela-med-oppna-kort",
+  "text": "spela med öppna kort",
+  "meaning": "vara ärlig och inte dölja något",
+  "english": {
+   "word": "lay your cards on the table",
+   "definition": "to be honest and hide nothing"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ha-ryggen-fri",
+  "text": "ha ryggen fri",
+  "meaning": "vara skyddad mot kritik eller straff",
+  "english": {
+   "word": "be covered",
+   "definition": "to be protected from blame"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-kopa-grisen-i-sacken",
+  "text": "köpa grisen i säcken",
+  "meaning": "köpa något utan att veta hur det är",
+  "english": {
+   "word": "buy a pig in a poke",
+   "definition": "to buy something without checking it"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-ga-ut-hart",
+  "text": "gå ut hårt",
+  "meaning": "börja eller reagera mycket kraftfullt",
+  "english": {
+   "word": "come out strongly",
+   "definition": "to start or react forcefully"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-ga-pa-hogvarv",
+  "text": "gå på högvarv",
+  "meaning": "arbeta mycket intensivt",
+  "english": {
+   "word": "run at full throttle",
+   "definition": "to work very intensively"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-pa-lopande-band",
+  "text": "på löpande band",
+  "meaning": "hela tiden, en efter en",
+  "english": {
+   "word": "one after another",
+   "definition": "continuously, in a steady stream"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-halla-lag-profil",
+  "text": "hålla en låg profil",
+  "meaning": "inte synas mycket",
+  "english": {
+   "word": "keep a low profile",
+   "definition": "to avoid attention"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-strid",
+  "text": "ta strid",
+  "meaning": "kämpa för något",
+  "english": {
+   "word": "put up a fight",
+   "definition": "to fight for something"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-sta-och-stampa",
+  "text": "stå och stampa",
+  "meaning": "inte komma framåt",
+  "english": {
+   "word": "be marking time",
+   "definition": "to make no progress"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-satta-fart-pa",
+  "text": "sätta fart på",
+  "meaning": "få något att gå snabbare",
+  "english": {
+   "word": "speed up",
+   "definition": "to make something go faster"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-livspusslet",
+  "text": "få livspusslet att gå ihop",
+  "meaning": "hinna med jobb, familj och fritid",
+  "english": {
+   "word": "juggle work and life",
+   "definition": "to fit together work, family and free time"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Livspusslet</em> är ett mycket vanligt ord i svensk debatt."
+ },
+ {
+  "id": "b-halla-dorren-oppen",
+  "text": "hålla dörren öppen",
+  "meaning": "inte säga nej till en möjlighet",
+  "english": {
+   "word": "keep the door open",
+   "definition": "to not rule something out"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-sla-knut",
+  "text": "slå knut på sig själv",
+  "meaning": "anstränga sig väldigt mycket",
+  "english": {
+   "word": "bend over backwards",
+   "definition": "to try extremely hard"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-i-takt-med-tiden",
+  "text": "i takt med tiden",
+  "meaning": "på samma sätt som samhället förändras",
+  "english": {
+   "word": "keep up with the times",
+   "definition": "in step with how society changes"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-ut-svangarna",
+  "text": "ta ut svängarna",
+  "meaning": "våga mer, vara djärv",
+  "english": {
+   "word": "go all out",
+   "definition": "to be bold"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-rida-pa-vagen",
+  "text": "rida på vågen",
+  "meaning": "använda en populär trend",
+  "english": {
+   "word": "ride the wave",
+   "definition": "to take advantage of a trend"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-lagga-pa-hyllan",
+  "text": "lägga på hyllan",
+  "meaning": "sluta med eller skjuta upp en plan",
+  "english": {
+   "word": "shelve",
+   "definition": "to drop or postpone a plan"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-tidsfraga",
+  "text": "vara en tidsfråga",
+  "meaning": "kommer säkert att hända",
+  "english": {
+   "word": "be a matter of time",
+   "definition": "is sure to happen"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-tappa-sugen",
+  "text": "tappa sugen",
+  "meaning": "förlora lusten eller energin",
+  "english": {
+   "word": "lose heart",
+   "definition": "to lose motivation"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-fa-grepp-om",
+  "text": "få grepp om",
+  "meaning": "förstå eller kontrollera",
+  "english": {
+   "word": "get a grip on",
+   "definition": "to understand or control"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ta-igen",
+  "text": "ta igen",
+  "meaning": "göra det man har missat",
+  "english": {
+   "word": "make up for",
+   "definition": "to catch up on what was missed"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-pa-gron-kvist",
+  "text": "komma på grön kvist",
+  "meaning": "få det bättre, särskilt ekonomiskt",
+  "english": {
+   "word": "get back on your feet",
+   "definition": "to be doing better, especially financially"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-sista-ordet",
+  "text": "det sista ordet är inte sagt",
+  "meaning": "saken är inte avgjord än",
+  "english": {
+   "word": "it's not over yet",
+   "definition": "the matter is not decided"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ligga-nara-till-hands",
+  "text": "ligga nära till hands",
+  "meaning": "vara troligt eller naturligt",
+  "english": {
+   "word": "be likely",
+   "definition": "to seem likely or natural"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Formellt"
+ },
+ {
+  "id": "b-huvudet-ovanfor",
+  "text": "hålla huvudet ovanför vattenytan",
+  "meaning": "nätt och jämnt klara sig",
+  "english": {
+   "word": "keep your head above water",
+   "definition": "to just about manage"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-ga-sin-egen-vag",
+  "text": "gå sin egen väg",
+  "meaning": "göra annorlunda än andra",
+  "english": {
+   "word": "go your own way",
+   "definition": "to do things differently from others"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-i-samma-veva",
+  "text": "i samma veva",
+  "meaning": "samtidigt, i samband med",
+  "english": {
+   "word": "at the same time",
+   "definition": "while at it"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-dra-ett-streck",
+  "text": "dra ett streck över",
+  "meaning": "glömma något och gå vidare",
+  "english": {
+   "word": "draw a line under",
+   "definition": "to put something behind you"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-vinna-mark",
+  "text": "vinna mark",
+  "meaning": "få mer stöd eller bli mer utbredd",
+  "english": {
+   "word": "gain ground",
+   "definition": "to gain support or spread"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-sta-sig-slatt",
+  "text": "stå sig slätt",
+  "meaning": "verka svag i jämförelse",
+  "english": {
+   "word": "pale in comparison",
+   "definition": "to look weak by comparison"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "b-pa-gang",
+  "text": "vara på gång",
+  "meaning": "vara på väg att hända",
+  "english": {
+   "word": "be in the works",
+   "definition": "to be about to happen"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-spela-roll",
+  "text": "spela en stor roll",
+  "meaning": "vara mycket viktig",
+  "english": {
+   "word": "play a big part",
+   "definition": "to be very important"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Det spelar ingen roll</em> = det är inte viktigt."
+ },
+ {
+  "id": "b-komma-till-skott",
+  "text": "komma till skott",
+  "meaning": "äntligen börja göra något",
+  "english": {
+   "word": "get round to",
+   "definition": "to finally get started"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-dra-igang",
+  "text": "dra igång",
+  "meaning": "börja",
+  "english": {
+   "word": "kick off",
+   "definition": "to start"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-dela-pa-kakan",
+  "text": "dela på kakan",
+  "meaning": "dela fördelarna",
+  "english": {
+   "word": "share the pie",
+   "definition": "to share the benefits"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "b-dra-lardom-av",
+  "text": "dra lärdom av",
+  "meaning": "lära sig av erfarenhet",
+  "english": {
+   "word": "learn from",
+   "definition": "to learn from experience"
+  },
+  "level": "B2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
  }
 ]
