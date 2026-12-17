@@ -129,9 +129,8 @@
       : `Inga fler ord på ${progress.level} än`;
     const row = (kind, name, sub) => {
       const done = doneToday(progress, kind);
-      return `<li><button class="task${done ? " done" : ""}" data-kind="${kind}">
-        <span class="task-name">${name}</span><span class="task-sub">${sub}</span>
-        <span class="task-state">${done ? "Klar" : "→"}</span></button></li>`;
+      return `<li><button class="task${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? ", klar" : ""}">
+        <span class="task-name">${name}</span></button></li>`;
     };
     const n = chainLength(progress.days);
     const both = doneToday(progress, "fras") && doneToday(progress, "ord");
@@ -140,7 +139,7 @@
       <header class="top"><span>${headerDate(today)}</span></header>
       <ul class="tasks">${row("fras", "Fras", fras)}${row("ord", "Ord", ord)}</ul>
       <div class="grow"></div>
-      <div class="streak"><span class="streak-n">${n}</span><span class="streak-label">${n === 1 ? "dag i rad" : "dagar i rad"}${both ? " · vi ses i morgon" : ""}</span></div>
+      <div class="streak"><span class="streak-n">${n}</span><span class="streak-label">${n === 1 ? "dag i rad" : "dagar i rad"}</span></div>
       <nav class="bottom quiet"><button id="notebook">Anteckningsbok</button><button class="right" id="settings">Inställningar</button></nav>`, "home");
     app.querySelectorAll(".task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = showNotebook;

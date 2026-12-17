@@ -132,3 +132,11 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .streak-n { font-size: 2.6rem; font-weight: 300; line-height: 1; }
 .streak-label { color: var(--soft); font-size: .95rem; }
 .tasks .task { width: 100%; }
+/* More minimal home: two words, a red dot when done */
+.tasks { margin-top: 3rem; }
+.tasks .task { display: flex !important; align-items: center; padding: 1rem 0 !important; }
+.tasks .task-name { font-size: 2.4rem; }
+.tasks .task.done .task-name { color: var(--faint); }
+.tasks .task.done::after { content: ""; width: .55rem; height: .55rem; margin-left: 1rem; border-radius: 50%; background: var(--red); }
+.streak-n { font-size: 2rem; }
+.streak-label { font-size: .85rem; color: var(--faint); }
