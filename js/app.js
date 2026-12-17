@@ -150,26 +150,60 @@
     app.querySelector("#settings").onclick = () => showSettings();
   }
 
-  // ---- Notebook: every idiom and word gathered, newest first ----
-  function showNotebook() {
+  // ---- Notebook: an A–Ö index, like a phone's contact list (chosen 2026-12-17) ----
+  // Idioms in ink, words in grey. The letter rail on the right jumps to a letter; drag along it to scrub.
+  const ALPHABET = "abcdefghijklmnopqrstuvwxyzåäö".split("");
+  const collator = new Intl.Collator("sv", { sensitivity: "base" });
+  let notebookScroll = 0;
+  function showNotebook(keepScroll) {
     const progress = FikaStore.load();
-    const notes = [...progress.notebook].reverse();
-    const list = items => items.length ? `<ul class="notebook">${items.map(x => {
+    const entries = progress.notebook.map(x => {
       const e = expressions[x.id], w = wordsById[x.id];
-      return `<li><button data-id="${x.id}"><span>${e ? e.text.replace(" något", "") : w.text}</span>${x.date === today ? `<span class="new">NY</span>` : ""}</button></li>`;
-    }).join("")}</ul>` : `<p class="empty">Inget än.</p>`;
+      if (!e && !w) return null;
+      return { id: x.id, idiom: !!e, text: e ? e.text.replace(" något", "") : w.text };
+    }).filter(Boolean).sort((a, b) => collator.compare(a.text, b.text));
+    const groups = new Map();
+    for (const x of entries) {
+      const first = x.text[0].toLowerCase();
+      const letter = ALPHABET.includes(first) ? first : "#";
+      if (!groups.has(letter)) groups.set(letter, []);
+      groups.get(letter).push(x);
+    }
+    const sections = [...groups].map(([letter, xs]) => `
+      <section class="index-group" id="letter-${letter}">
+        <p class="index-letter">${letter}</p>
+        <ul class="index-list">${xs.map(x => `<li><button class="${x.idiom ? "idiom" : "ord"}" data-id="${x.id}">${x.text}</button></li>`).join("")}</ul>
+      </section>`).join("");
+    const rail = entries.length ? `<nav class="rail" aria-label="Bokstäver">${ALPHABET.map(l =>
+      `<span data-letter="${l}" class="${groups.has(l) ? "" : "off"}">${l}</span>`).join("")}</nav>` : "";
     render(`
       <header class="top"><span>Anteckningsbok</span><button id="close">Stäng</button></header>
-      <p class="section">Uttryck</p>
-      ${list(notes.filter(x => expressions[x.id]))}
-      <p class="section">Ord</p>
-      ${list(notes.filter(x => wordsById[x.id]))}
+      ${entries.length ? `<div class="index">${sections}</div><p class="index-key">Uttryck i svart, ord i grått</p>` : `<p class="empty">Inget än.</p>`}
+      ${rail}
       <div class="grow"></div>`, "notebook");
+    if (keepScroll) window.scrollTo(0, notebookScroll);
     app.querySelector("#close").onclick = showHome;
-    app.querySelectorAll(".notebook button").forEach(b => b.addEventListener("click", () => {
+    app.querySelectorAll(".index-list button").forEach(b => b.addEventListener("click", () => {
+      notebookScroll = window.scrollY;
       const id = b.dataset.id;
       if (expressions[id]) showExpression(null, 0, expressions[id]); else showWord([wordsById[id]], 0, true);
     }));
+    const railEl = app.querySelector(".rail");
+    if (railEl) {
+      // Jump to the letter under the finger, or the nearest earlier letter that has entries.
+      const jump = (x, y) => {
+        const t = document.elementFromPoint(x, y);
+        if (!t || !t.dataset || !t.dataset.letter) return;
+        const i = ALPHABET.indexOf(t.dataset.letter);
+        for (let j = i; j >= 0; j--) {
+          const sec = document.getElementById("letter-" + ALPHABET[j]);
+          if (sec) { sec.scrollIntoView({ block: "start" }); return; }
+        }
+        window.scrollTo(0, 0);
+      };
+      railEl.addEventListener("pointerdown", ev => { railEl.setPointerCapture(ev.pointerId); jump(ev.clientX, ev.clientY); });
+      railEl.addEventListener("pointermove", ev => { if (ev.buttons) jump(ev.clientX, ev.clientY); });
+    }
   }
 
   // ---- Fras: the daily piece and its idioms ----
@@ -232,7 +266,7 @@
     if (review && srcLine) srcLine.classList.add("shown");
     if (canSpeak) app.querySelector("#play").onclick = () => speak(e.text);
     app.querySelector("#next").onclick = () => {
-      if (review) return showNotebook();
+      if (review) return showNotebook(true);
       if (index + 1 < total) return showExpression(piece, index + 1);
       FikaStore.update(p => { p.read[today] = piece.id; });
       FikaStore.finish(today, "fras", piece.expressions);
@@ -328,7 +362,7 @@
     bindReveal();
     if (canSpeak) app.querySelector("#play").onclick = () => speak(`${w.text}. ${plain(w.example)}`);
     app.querySelector("#next").onclick = () => {
-      if (review) return showNotebook();
+      if (review) return showNotebook(true);
       if (index + 1 < list.length) return showWord(list, index + 1);
       FikaStore.finish(today, "ord", list.map(x => x.id));
       showHome();
