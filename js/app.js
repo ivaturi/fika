@@ -440,18 +440,15 @@
     }
     return list;
   }
-  function longDate(iso) {
-    return new Intl.DateTimeFormat("sv-SE", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(asDate(iso));
-  }
   function showVersions() {
     render(`
       <header class="top"><span>Versioner</span><button id="close">Stäng</button></header>
-      <div class="versions">${versions.map(v => `
-        <section class="version">
-          <h2><span class="v-number">${v.number}</span> ${inline(v.name)}</h2>
-          ${v.date ? `<p class="v-date">${longDate(v.date)}</p>` : ""}
-          ${v.parts.map(p => `<p class="v-label">${inline(p.label)}</p><ul>${p.items.map(i => `<li>${inline(i)}</li>`).join("")}</ul>`).join("")}
-        </section>`).join("")}
+      <div class="versions">${versions.map(v => {
+        const news = (v.parts[0] || { items: [] }).items;
+        return `<section class="version">
+          <h2><span class="v-number">${v.number}</span>${inline(v.name)}</h2>
+          <ul>${news.map(i => `<li>${inline(i)}</li>`).join("")}</ul>
+        </section>`; }).join("")}
       </div>`, "versions");
     app.querySelector("#close").onclick = () => showSettings();
   }

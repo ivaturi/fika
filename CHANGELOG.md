@@ -6,7 +6,7 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 
 **What's new for you**
 
-- *Inställningar* shows which version of Fika you have. Tap it to read every version's notes, newest first.
+- *Inställningar* shows which version of Fika you have. Tap it to see what's new in each version, newest first.
 
 **What we're testing**
 
