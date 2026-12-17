@@ -1967,5 +1967,3125 @@
    "definition": "to make legitimate; to prove one's identity"
   },
   "example": "Valet ska [[legitimera]] den nya regimen."
+ },
+ "vara (vardagl. va)": {
+  "meaning": "finnas, ha en egenskap",
+  "english": {
+   "word": "to be",
+   "definition": "to exist or have a quality"
+  },
+  "example": "Kaffet [[är]] varmt."
+ },
+ "ha": {
+  "meaning": "äga, ha något hos sig",
+  "english": {
+   "word": "to have",
+   "definition": "to own or hold something"
+  },
+  "example": "Vi [[har]] en katt hemma."
+ },
+ "kunna": {
+  "meaning": "klara av något, veta hur",
+  "english": {
+   "word": "can",
+   "definition": "to be able to; to know how"
+  },
+  "example": "Jag [[kan]] cykla till jobbet."
+ },
+ "inte (formellt: icke, ej)": {
+  "meaning": "ordet som säger nej i en mening",
+  "english": {
+   "word": "not",
+   "definition": "the word that makes a sentence negative"
+  },
+  "example": "Hon dricker [[inte]] kaffe på kvällen."
+ },
+ "liten": {
+  "meaning": "inte stor",
+  "english": {
+   "word": "small",
+   "definition": "not big"
+  },
+  "example": "Vi bor i en [[liten]] lägenhet."
+ },
+ "få@A1": {
+  "meaning": "ta emot något; ha lov att",
+  "english": {
+   "word": "to get; may",
+   "definition": "to receive something; to be allowed"
+  },
+  "example": "Jag [[fick]] ett brev i dag."
+ },
+ "så@A1": {
+  "meaning": "på det sättet; väldigt",
+  "english": {
+   "word": "so",
+   "definition": "in that way; very"
+  },
+  "example": "Det är [[så]] kallt ute i dag."
+ },
+ "bli": {
+  "meaning": "börja vara något",
+  "english": {
+   "word": "to become",
+   "definition": "to come to be"
+  },
+  "example": "Det [[blir]] mörkt tidigt på vintern."
+ },
+ "komma": {
+  "meaning": "gå eller resa hit",
+  "english": {
+   "word": "to come",
+   "definition": "to move towards here"
+  },
+  "example": "Bussen [[kommer]] om fem minuter."
+ },
+ "mycket@A1": {
+  "meaning": "i hög grad",
+  "english": {
+   "word": "very; a lot",
+   "definition": "to a high degree"
+  },
+  "example": "Hon tycker [[mycket]] om att läsa."
+ },
+ "vilja@A1": {
+  "meaning": "ha lust till, önska",
+  "english": {
+   "word": "to want",
+   "definition": "to wish for something"
+  },
+  "example": "[[Vill]] du ha te?"
+ },
+ "göra": {
+  "meaning": "utföra, arbeta med",
+  "english": {
+   "word": "to do; to make",
+   "definition": "to carry out an action"
+  },
+  "example": "Vad ska vi [[göra]] i helgen?"
+ },
+ "ta (el. taga)": {
+  "meaning": "gripa om och flytta; välja",
+  "english": {
+   "word": "to take",
+   "definition": "to pick up or choose"
+  },
+  "example": "Jag [[tar]] bussen till stan."
+ },
+ "när": {
+  "meaning": "vid vilken tid",
+  "english": {
+   "word": "when",
+   "definition": "at what time"
+  },
+  "example": "[[När]] börjar filmen?"
+ },
+ "se": {
+  "meaning": "använda ögonen",
+  "english": {
+   "word": "to see",
+   "definition": "to notice with the eyes"
+  },
+  "example": "Jag [[ser]] havet från fönstret."
+ },
+ "stor": {
+  "meaning": "inte liten",
+  "english": {
+   "word": "big",
+   "definition": "large in size"
+  },
+  "example": "De har en [[stor]] trädgård."
+ },
+ "nu@A1": {
+  "meaning": "i detta ögonblick",
+  "english": {
+   "word": "now",
+   "definition": "at this moment"
+  },
+  "example": "Vi måste gå [[nu]]."
+ },
+ "gå": {
+  "meaning": "röra sig till fots; åka iväg",
+  "english": {
+   "word": "to walk; to go",
+   "definition": "to move on foot; to leave"
+  },
+  "example": "Jag [[går]] till affären."
+ },
+ "säga": {
+  "meaning": "tala, berätta med ord",
+  "english": {
+   "word": "to say",
+   "definition": "to put into words"
+  },
+  "example": "Vad [[sa]] läkaren?"
+ },
+ "år": {
+  "meaning": "tolv månader",
+  "english": {
+   "word": "year",
+   "definition": "twelve months"
+  },
+  "example": "Hon har bott här i tre [[år]]."
+ },
+ "äga": {
+  "meaning": "ha något som sitt",
+  "english": {
+   "word": "to own",
+   "definition": "to have as one's property"
+  },
+  "example": "De [[äger]] ett sommarhus."
+ },
+ "betyda": {
+  "meaning": "ha en mening",
+  "english": {
+   "word": "to mean",
+   "definition": "to have a meaning"
+  },
+  "example": "Vad [[betyder]] det här ordet?"
+ },
+ "också (vardagl. oxå)": {
+  "meaning": "även, dessutom",
+  "english": {
+   "word": "also",
+   "definition": "in addition; too"
+  },
+  "example": "Jag vill [[också]] ha en kopp."
+ },
+ "där": {
+  "meaning": "på den platsen",
+  "english": {
+   "word": "there",
+   "definition": "in that place"
+  },
+  "example": "Affären ligger [[där]] borta."
+ },
+ "då": {
+  "meaning": "vid den tiden; i så fall",
+  "english": {
+   "word": "then",
+   "definition": "at that time; in that case"
+  },
+  "example": "[[Då]] ses vi i morgon."
+ },
+ "hur": {
+  "meaning": "på vilket sätt",
+  "english": {
+   "word": "how",
+   "definition": "in what way"
+  },
+  "example": "[[Hur]] mår du?"
+ },
+ "bara@A1": {
+  "meaning": "inte mer än",
+  "english": {
+   "word": "only; just",
+   "definition": "no more than"
+  },
+  "example": "Jag vill [[bara]] ha vatten."
+ },
+ "ut": {
+  "meaning": "från insidan till utsidan",
+  "english": {
+   "word": "out",
+   "definition": "from inside to outside"
+  },
+  "example": "Barnen springer [[ut]] i snön."
+ },
+ "ny": {
+  "meaning": "som inte funnits länge",
+  "english": {
+   "word": "new",
+   "definition": "not old; recently made"
+  },
+  "example": "Hon har köpt en [[ny]] cykel."
+ },
+ "bra@A1": {
+  "meaning": "som man tycker om; god",
+  "english": {
+   "word": "good",
+   "definition": "of good quality"
+  },
+  "example": "Det var en [[bra]] film."
+ },
+ "lite": {
+  "meaning": "inte mycket",
+  "english": {
+   "word": "a little",
+   "definition": "a small amount"
+  },
+  "example": "Kan jag få [[lite]] mjölk?"
+ },
+ "in": {
+  "meaning": "från utsidan till insidan",
+  "english": {
+   "word": "in; into",
+   "definition": "from outside to inside"
+  },
+  "example": "Kom [[in]], det är kallt!"
+ },
+ "ge (formellt giva)": {
+  "meaning": "låta någon få",
+  "english": {
+   "word": "to give",
+   "definition": "to let someone have"
+  },
+  "example": "Jag [[ger]] blommor till mamma."
+ },
+ "del": {
+  "meaning": "en bit av något",
+  "english": {
+   "word": "part",
+   "definition": "a piece of a whole"
+  },
+  "example": "En [[del]] av klassen är sjuk."
+ },
+ "här": {
+  "meaning": "på den här platsen",
+  "english": {
+   "word": "here",
+   "definition": "in this place"
+  },
+  "example": "Jag bor [[här]]."
+ },
+ "även": {
+  "meaning": "också",
+  "english": {
+   "word": "also; even",
+   "definition": "in addition; too"
+  },
+  "example": "Museet är öppet [[även]] på söndagar."
+ },
+ "skriva": {
+  "meaning": "sätta ord på papper eller skärm",
+  "english": {
+   "word": "to write",
+   "definition": "to put words on paper or a screen"
+  },
+  "example": "Jag [[skriver]] ett mejl."
+ },
+ "tid": {
+  "meaning": "det som klockan mäter",
+  "english": {
+   "word": "time",
+   "definition": "what the clock measures"
+  },
+  "example": "Har du [[tid]] i morgon?"
+ },
+ "ju@A1": {
+  "meaning": "som vi båda vet",
+  "english": {
+   "word": "you know; of course",
+   "definition": "as we both know"
+  },
+  "example": "Det är [[ju]] lördag i dag."
+ },
+ "sedan (vardagl. sen)@A1": {
+  "meaning": "efter det",
+  "english": {
+   "word": "then; afterwards",
+   "definition": "after that"
+  },
+  "example": "Vi äter först och [[sedan]] går vi ut."
+ },
+ "börja": {
+  "meaning": "sätta igång",
+  "english": {
+   "word": "to begin",
+   "definition": "to start"
+  },
+  "example": "Skolan [[börjar]] klockan åtta."
+ },
+ "hel": {
+  "meaning": "inte trasig; all",
+  "english": {
+   "word": "whole",
+   "definition": "complete; not broken"
+  },
+  "example": "Han åt en [[hel]] pizza."
+ },
+ "dag": {
+  "meaning": "tiden från morgon till kväll",
+  "english": {
+   "word": "day",
+   "definition": "the time from morning to evening"
+  },
+  "example": "Det var en fin [[dag]]."
+ },
+ "människa": {
+  "meaning": "en person",
+  "english": {
+   "word": "human being",
+   "definition": "a person"
+  },
+  "example": "Det bor många [[människor]] i staden."
+ },
+ "land": {
+  "meaning": "ett område med egen stat",
+  "english": {
+   "word": "country",
+   "definition": "an area with its own state"
+  },
+  "example": "Sverige är ett stort [[land]]."
+ },
+ "svensk@A1": {
+  "meaning": "som kommer från Sverige",
+  "english": {
+   "word": "Swedish",
+   "definition": "coming from Sweden"
+  },
+  "example": "Jag gillar [[svensk]] mat."
+ },
+ "fråga@A1": {
+  "meaning": "det man frågar om",
+  "english": {
+   "word": "question",
+   "definition": "something you ask"
+  },
+  "example": "Får jag ställa en [[fråga]]?"
+ },
+ "tro@A1": {
+  "meaning": "tycka att något är sant",
+  "english": {
+   "word": "to believe; to think",
+   "definition": "to consider something true"
+  },
+  "example": "Jag [[tror]] att det blir regn."
+ },
+ "tycka": {
+  "meaning": "ha en åsikt",
+  "english": {
+   "word": "to think; to feel",
+   "definition": "to have an opinion"
+  },
+  "example": "Vad [[tycker]] du om boken?"
+ },
+ "veta": {
+  "meaning": "ha kunskap om",
+  "english": {
+   "word": "to know",
+   "definition": "to have knowledge of"
+  },
+  "example": "Jag [[vet]] inte var nycklarna är."
+ },
+ "idag (el. i dag)": {
+  "meaning": "den här dagen",
+  "english": {
+   "word": "today",
+   "definition": "this day"
+  },
+  "example": "Vi har lektion [[i dag]]."
+ },
+ "försöka": {
+  "meaning": "göra ett försök",
+  "english": {
+   "word": "to try",
+   "definition": "to make an attempt"
+  },
+  "example": "Jag ska [[försöka]] komma i tid."
+ },
+ "behöva": {
+  "meaning": "måste ha",
+  "english": {
+   "word": "to need",
+   "definition": "to require"
+  },
+  "example": "Vi [[behöver]] köpa bröd."
+ },
+ "känna": {
+  "meaning": "märka med kroppen; vara bekant med",
+  "english": {
+   "word": "to feel; to know",
+   "definition": "to sense; to be acquainted with"
+  },
+  "example": "Jag [[känner]] hennes bror."
+ },
+ "läsa": {
+  "meaning": "ta in text med ögonen",
+  "english": {
+   "word": "to read",
+   "definition": "to take in written words"
+  },
+  "example": "Hon [[läser]] tidningen varje morgon."
+ },
+ "kanske": {
+  "meaning": "det är möjligt",
+  "english": {
+   "word": "maybe",
+   "definition": "possibly"
+  },
+  "example": "Vi ses [[kanske]] i morgon."
+ },
+ "låta": {
+  "meaning": "ge lov; ha ett visst ljud",
+  "english": {
+   "word": "to let; to sound",
+   "definition": "to allow; to give an impression by sound"
+  },
+  "example": "Det [[låter]] bra!"
+ },
+ "sätt": {
+  "meaning": "hur man gör något",
+  "english": {
+   "word": "way",
+   "definition": "how something is done"
+  },
+  "example": "Det finns många [[sätt]] att laga fisk."
+ },
+ "gång": {
+  "meaning": "ett tillfälle",
+  "english": {
+   "word": "time (occasion)",
+   "definition": "one occasion"
+  },
+  "example": "Jag har varit i Rom en [[gång]]."
+ },
+ "stå": {
+  "meaning": "vara upprätt på fötterna",
+  "english": {
+   "word": "to stand",
+   "definition": "to be upright on one's feet"
+  },
+  "example": "Vi fick [[stå]] hela vägen på tåget."
+ },
+ "visa@A1": {
+  "meaning": "låta någon se",
+  "english": {
+   "word": "to show",
+   "definition": "to let someone see"
+  },
+  "example": "Kan du [[visa]] vägen?"
+ },
+ "använda": {
+  "meaning": "ta till hjälp",
+  "english": {
+   "word": "to use",
+   "definition": "to make use of"
+  },
+  "example": "Jag [[använder]] telefonen som klocka."
+ },
+ "vända": {
+  "meaning": "byta riktning",
+  "english": {
+   "word": "to turn",
+   "definition": "to change direction"
+  },
+  "example": "[[Vänd]] till höger vid kyrkan."
+ },
+ "hålla": {
+  "meaning": "ha i handen",
+  "english": {
+   "word": "to hold",
+   "definition": "to have in one's hand"
+  },
+  "example": "Hon [[håller]] barnet i handen."
+ },
+ "helt": {
+  "meaning": "fullständigt",
+  "english": {
+   "word": "completely",
+   "definition": "fully"
+  },
+  "example": "Jag är [[helt]] slut."
+ },
+ "fler": {
+  "meaning": "ett större antal",
+  "english": {
+   "word": "more",
+   "definition": "a greater number"
+  },
+  "example": "Vi behöver [[fler]] stolar."
+ },
+ "barn": {
+  "meaning": "en ung människa",
+  "english": {
+   "word": "child",
+   "definition": "a young person"
+  },
+  "example": "De har två [[barn]]."
+ },
+ "tänka": {
+  "meaning": "använda huvudet",
+  "english": {
+   "word": "to think",
+   "definition": "to use one's mind"
+  },
+  "example": "Jag måste [[tänka]] på saken."
+ },
+ "viktig": {
+  "meaning": "som betyder mycket",
+  "english": {
+   "word": "important",
+   "definition": "of great value"
+  },
+  "example": "Det här mötet är [[viktigt]]."
+ },
+ "liv": {
+  "meaning": "tiden man lever",
+  "english": {
+   "word": "life",
+   "definition": "the time one is alive"
+  },
+  "example": "Hon har bott i Malmö hela sitt [[liv]]."
+ },
+ "värld": {
+  "meaning": "jorden och allt på den",
+  "english": {
+   "word": "world",
+   "definition": "the earth and everything on it"
+  },
+  "example": "Han vill resa runt [[världen]]."
+ },
+ "egen": {
+  "meaning": "som tillhör en själv",
+  "english": {
+   "word": "own",
+   "definition": "belonging to oneself"
+  },
+  "example": "Hon har ett [[eget]] rum."
+ },
+ "sak": {
+  "meaning": "ett ting",
+  "english": {
+   "word": "thing",
+   "definition": "an object or matter"
+  },
+  "example": "Packa dina [[saker]], vi åker snart."
+ },
+ "länge": {
+  "meaning": "under lång tid",
+  "english": {
+   "word": "for a long time",
+   "definition": "over a long period"
+  },
+  "example": "Vi har väntat [[länge]]."
+ },
+ "person": {
+  "meaning": "en människa",
+  "english": {
+   "word": "person",
+   "definition": "a human being"
+  },
+  "example": "Bordet har plats för sex [[personer]]."
+ },
+ "ligga": {
+  "meaning": "vara vågrät; finnas på en plats",
+  "english": {
+   "word": "to lie",
+   "definition": "to rest flat; to be located"
+  },
+  "example": "Boken [[ligger]] på bordet."
+ },
+ "son": {
+  "meaning": "ett barn som är pojke",
+  "english": {
+   "word": "son",
+   "definition": "a male child"
+  },
+  "example": "Deras [[son]] går i skolan."
+ },
+ "redan": {
+  "meaning": "tidigare än väntat",
+  "english": {
+   "word": "already",
+   "definition": "earlier than expected"
+  },
+  "example": "Är du [[redan]] hemma?"
+ },
+ "kvinna": {
+  "meaning": "en vuxen människa som är hon",
+  "english": {
+   "word": "woman",
+   "definition": "an adult female"
+  },
+  "example": "En [[kvinna]] satt på bänken."
+ },
+ "problem": {
+  "meaning": "något som är svårt",
+  "english": {
+   "word": "problem",
+   "definition": "a difficulty"
+  },
+  "example": "Vi har ett [[problem]] med bilen."
+ },
+ "aldrig": {
+  "meaning": "inte någon gång",
+  "english": {
+   "word": "never",
+   "definition": "not at any time"
+  },
+  "example": "Jag har [[aldrig]] varit i Kiruna."
+ },
+ "ofta": {
+  "meaning": "många gånger",
+  "english": {
+   "word": "often",
+   "definition": "many times"
+  },
+  "example": "Vi äter [[ofta]] fisk."
+ },
+ "normal": {
+  "meaning": "som det brukar vara",
+  "english": {
+   "word": "normal",
+   "definition": "usual; ordinary"
+  },
+  "example": "Det är [[normalt]] att vara trött efter en lång dag."
+ },
+ "rikta": {
+  "meaning": "vända mot ett visst håll",
+  "english": {
+   "word": "to aim; to direct",
+   "definition": "to point towards something"
+  },
+  "example": "Han [[riktade]] kameran mot scenen."
+ },
+ "kurs": {
+  "meaning": "en serie lektioner",
+  "english": {
+   "word": "course",
+   "definition": "a series of lessons"
+  },
+  "example": "Jag går en [[kurs]] i svenska."
+ },
+ "påstående": {
+  "meaning": "något som någon säger är sant",
+  "english": {
+   "word": "claim; statement",
+   "definition": "something said to be true"
+  },
+  "example": "Hans [[påstående]] visade sig vara fel."
+ },
+ "märklig": {
+  "meaning": "konstig, ovanlig",
+  "english": {
+   "word": "strange; remarkable",
+   "definition": "unusual; odd"
+  },
+  "example": "Det var en [[märklig]] historia."
+ },
+ "öst": {
+  "meaning": "väderstrecket där solen går upp",
+  "english": {
+   "word": "east",
+   "definition": "the direction where the sun rises"
+  },
+  "example": "Vinden kommer från [[öst]]."
+ },
+ "affär": {
+  "meaning": "en butik; en affärsuppgörelse",
+  "english": {
+   "word": "shop; deal",
+   "definition": "a store; a business deal"
+  },
+  "example": "[[Affären]] stänger klockan sex."
+ },
+ "tidigt": {
+  "meaning": "i god tid, inte sent",
+  "english": {
+   "word": "early",
+   "definition": "before the usual time"
+  },
+  "example": "Jag går upp [[tidigt]] på måndagar."
+ },
+ "upplevelse": {
+  "meaning": "något man varit med om",
+  "english": {
+   "word": "experience",
+   "definition": "something one has lived through"
+  },
+  "example": "Resan var en stor [[upplevelse]]."
+ },
+ "riktning": {
+  "meaning": "det håll något går åt",
+  "english": {
+   "word": "direction",
+   "definition": "the way something moves"
+  },
+  "example": "Vi gick i fel [[riktning]]."
+ },
+ "vetenskap": {
+  "meaning": "systematisk kunskap och forskning",
+  "english": {
+   "word": "science",
+   "definition": "systematic knowledge and research"
+  },
+  "example": "[[Vetenskapen]] kan inte svara på allt."
+ },
+ "avsnitt": {
+  "meaning": "en del av en serie eller text",
+  "english": {
+   "word": "episode; section",
+   "definition": "one part of a series or text"
+  },
+  "example": "Har du sett sista [[avsnittet]]?"
+ },
+ "handel": {
+  "meaning": "att köpa och sälja",
+  "english": {
+   "word": "trade",
+   "definition": "buying and selling"
+  },
+  "example": "[[Handeln]] med Norge ökar."
+ },
+ "sträckning": {
+  "meaning": "den väg något går",
+  "english": {
+   "word": "route; stretch",
+   "definition": "the course something follows"
+  },
+  "example": "Den nya vägens [[sträckning]] är inte bestämd."
+ },
+ "locka": {
+  "meaning": "få någon att vilja komma",
+  "english": {
+   "word": "to attract; to tempt",
+   "definition": "to make someone want to come"
+  },
+  "example": "Solen [[lockade]] ut folk i parken."
+ },
+ "redovisa": {
+  "meaning": "visa och förklara ett resultat",
+  "english": {
+   "word": "to report; to present",
+   "definition": "to account for results"
+  },
+  "example": "Eleverna ska [[redovisa]] sitt arbete på fredag."
+ },
+ "uttalande": {
+  "meaning": "något man säger offentligt",
+  "english": {
+   "word": "statement",
+   "definition": "something said publicly"
+  },
+  "example": "Ministern gjorde ett kort [[uttalande]]."
+ },
+ "störa": {
+  "meaning": "avbryta, besvära",
+  "english": {
+   "word": "to disturb",
+   "definition": "to interrupt or bother"
+  },
+  "example": "Förlåt att jag [[stör]]."
+ },
+ "någonstans (vardagl. nånstans)": {
+  "meaning": "på något ställe",
+  "english": {
+   "word": "somewhere",
+   "definition": "in some place"
+  },
+  "example": "Mina nycklar ligger [[någonstans]] här."
+ },
+ "respekt": {
+  "meaning": "aktning för någon",
+  "english": {
+   "word": "respect",
+   "definition": "regard for someone"
+  },
+  "example": "Vi måste visa [[respekt]] för varandra."
+ },
+ "rapportera": {
+  "meaning": "berätta om något som hänt",
+  "english": {
+   "word": "to report",
+   "definition": "to tell about an event"
+  },
+  "example": "Tidningen [[rapporterade]] om branden."
+ },
+ "knappt": {
+  "meaning": "nästan inte",
+  "english": {
+   "word": "barely",
+   "definition": "almost not"
+  },
+  "example": "Jag sov [[knappt]] i natt."
+ },
+ "direkt@A2": {
+  "meaning": "rak, utan omväg",
+  "english": {
+   "word": "direct",
+   "definition": "straight, without detour"
+  },
+  "example": "Vi tog ett [[direkt]] flyg till Rom."
+ },
+ "enkelt": {
+  "meaning": "på ett lätt sätt",
+  "english": {
+   "word": "simply; easily",
+   "definition": "in an easy way"
+  },
+  "example": "Det går [[enkelt]] att boka på nätet."
+ },
+ "omständighet": {
+  "meaning": "något som påverkar en situation",
+  "english": {
+   "word": "circumstance",
+   "definition": "a condition affecting a situation"
+  },
+  "example": "Under vissa [[omständigheter]] kan man få hjälp."
+ },
+ "hänsyn": {
+  "meaning": "omtanke om andra",
+  "english": {
+   "word": "consideration",
+   "definition": "thought for others"
+  },
+  "example": "Ta [[hänsyn]] till grannarna."
+ },
+ "ikväll (el. i kväll)": {
+  "meaning": "den här kvällen",
+  "english": {
+   "word": "tonight",
+   "definition": "this evening"
+  },
+  "example": "Ska vi äta ute [[i kväll]]?"
+ },
+ "begära": {
+  "meaning": "be om något bestämt",
+  "english": {
+   "word": "to request; to demand",
+   "definition": "to ask for formally"
+  },
+  "example": "Hon [[begärde]] att få tala med chefen."
+ },
+ "rubrik": {
+  "meaning": "en överskrift i en text",
+  "english": {
+   "word": "headline",
+   "definition": "a title above a text"
+  },
+  "example": "[[Rubriken]] lockade många läsare."
+ },
+ "producera": {
+  "meaning": "tillverka",
+  "english": {
+   "word": "to produce",
+   "definition": "to make"
+  },
+  "example": "Fabriken [[producerar]] bildelar."
+ },
+ "utsträckning": {
+  "meaning": "hur långt något når",
+  "english": {
+   "word": "extent",
+   "definition": "how far something goes"
+  },
+  "example": "I vilken [[utsträckning]] påverkar det oss?"
+ },
+ "anonym": {
+  "meaning": "utan namn",
+  "english": {
+   "word": "anonymous",
+   "definition": "without a name given"
+  },
+  "example": "Han ville vara [[anonym]]."
+ },
+ "begå": {
+  "meaning": "göra något dåligt",
+  "english": {
+   "word": "to commit",
+   "definition": "to do something wrong"
+  },
+  "example": "Han [[begick]] ett stort misstag."
+ },
+ "institution": {
+  "meaning": "en organisation, t.ex. inom ett universitet",
+  "english": {
+   "word": "institution; department",
+   "definition": "an established organisation"
+  },
+  "example": "Hon arbetar vid en [[institution]] på universitetet."
+ },
+ "förstöra": {
+  "meaning": "göra så att något går sönder",
+  "english": {
+   "word": "to destroy; to ruin",
+   "definition": "to damage beyond use"
+  },
+  "example": "Regnet [[förstörde]] vår picknick."
+ },
+ "boll": {
+  "meaning": "en rund sak man leker med",
+  "english": {
+   "word": "ball",
+   "definition": "a round object for games"
+  },
+  "example": "Barnen sparkar [[boll]] på gården."
+ },
+ "grunda": {
+  "meaning": "starta, bilda",
+  "english": {
+   "word": "to found",
+   "definition": "to establish"
+  },
+  "example": "Företaget [[grundades]] 1990."
+ },
+ "luft": {
+  "meaning": "det vi andas",
+  "english": {
+   "word": "air",
+   "definition": "what we breathe"
+  },
+  "example": "Öppna fönstret, vi behöver frisk [[luft]]."
+ },
+ "industri": {
+  "meaning": "tillverkning i stor skala",
+  "english": {
+   "word": "industry",
+   "definition": "large-scale manufacturing"
+  },
+  "example": "Staden växte kring [[industrin]]."
+ },
+ "tåg": {
+  "meaning": "ett fordon som går på räls",
+  "english": {
+   "word": "train",
+   "definition": "a vehicle on rails"
+  },
+  "example": "[[Tåget]] är tio minuter försenat."
+ },
+ "skada@A2": {
+  "meaning": "göra illa",
+  "english": {
+   "word": "to hurt; to damage",
+   "definition": "to harm"
+  },
+  "example": "Hon [[skadade]] foten i trappan."
+ },
+ "nordisk": {
+  "meaning": "från Norden",
+  "english": {
+   "word": "Nordic",
+   "definition": "from the Nordic countries"
+  },
+  "example": "Vi lagade ett [[nordiskt]] julbord."
+ },
+ "uppfylla": {
+  "meaning": "göra verklighet av",
+  "english": {
+   "word": "to fulfil",
+   "definition": "to make come true"
+  },
+  "example": "Han [[uppfyllde]] sin dröm om att segla."
+ },
+ "akta": {
+  "meaning": "vara försiktig med",
+  "english": {
+   "word": "to watch out; to take care",
+   "definition": "to be careful with"
+  },
+  "example": "[[Akta]] dig för isen!"
+ },
+ "förhandling": {
+  "meaning": "samtal för att komma överens",
+  "english": {
+   "word": "negotiation",
+   "definition": "talks to reach agreement"
+  },
+  "example": "[[Förhandlingarna]] fortsätter i morgon."
+ },
+ "syfta": {
+  "meaning": "peka på, mena",
+  "english": {
+   "word": "to refer; to aim",
+   "definition": "to point to; to mean"
+  },
+  "example": "Vad [[syftar]] du på?"
+ },
+ "bror (el. broder, vardagl. brorsa)": {
+  "meaning": "ett manligt syskon",
+  "english": {
+   "word": "brother",
+   "definition": "a male sibling"
+  },
+  "example": "Min [[bror]] bor i Umeå."
+ },
+ "byggnad": {
+  "meaning": "ett hus eller annan konstruktion",
+  "english": {
+   "word": "building",
+   "definition": "a house or other structure"
+  },
+  "example": "Skolan är en gammal [[byggnad]]."
+ },
+ "hälft": {
+  "meaning": "en av två lika delar",
+  "english": {
+   "word": "half",
+   "definition": "one of two equal parts"
+  },
+  "example": "Hon åt [[hälften]] av kakan."
+ },
+ "skrift": {
+  "meaning": "text; ett sätt att skriva",
+  "english": {
+   "word": "writing; script",
+   "definition": "text; a writing system"
+  },
+  "example": "Arabisk [[skrift]] läses från höger."
+ },
+ "ansvarig": {
+  "meaning": "som har ansvar",
+  "english": {
+   "word": "responsible",
+   "definition": "in charge"
+  },
+  "example": "Vem är [[ansvarig]] för projektet?"
+ },
+ "allmänhet": {
+  "meaning": "folk i allmänhet",
+  "english": {
+   "word": "the public",
+   "definition": "people in general"
+  },
+  "example": "Museet är öppet för [[allmänheten]]."
+ },
+ "orsaka": {
+  "meaning": "göra att något händer",
+  "english": {
+   "word": "to cause",
+   "definition": "to make something happen"
+  },
+  "example": "Stormen [[orsakade]] stora skador."
+ },
+ "drygt": {
+  "meaning": "lite mer än",
+  "english": {
+   "word": "just over",
+   "definition": "slightly more than"
+  },
+  "example": "Resan tar [[drygt]] två timmar."
+ },
+ "bloggare": {
+  "meaning": "en som skriver en blogg",
+  "english": {
+   "word": "blogger",
+   "definition": "someone who writes a blog"
+  },
+  "example": "Hon är en känd [[bloggare]]."
+ },
+ "tävling": {
+  "meaning": "ett försök att vinna mot andra",
+  "english": {
+   "word": "competition",
+   "definition": "a contest"
+  },
+  "example": "Han vann [[tävlingen]]."
+ },
+ "kommunikation": {
+  "meaning": "att föra över information",
+  "english": {
+   "word": "communication",
+   "definition": "passing on information"
+  },
+  "example": "God [[kommunikation]] är viktig i ett team."
+ },
+ "kritisk": {
+  "meaning": "som granskar noga; allvarlig",
+  "english": {
+   "word": "critical",
+   "definition": "judging carefully; serious"
+  },
+  "example": "Läget är [[kritiskt]]."
+ },
+ "plocka": {
+  "meaning": "ta upp en sak i taget",
+  "english": {
+   "word": "to pick",
+   "definition": "to gather one by one"
+  },
+  "example": "Vi [[plockade]] blåbär i skogen."
+ },
+ "patient": {
+  "meaning": "en som får vård",
+  "english": {
+   "word": "patient",
+   "definition": "a person receiving care"
+  },
+  "example": "Läkaren har många [[patienter]] i dag."
+ },
+ "sjunga": {
+  "meaning": "göra musik med rösten",
+  "english": {
+   "word": "to sing",
+   "definition": "to make music with the voice"
+  },
+  "example": "Hon [[sjunger]] i en kör."
+ },
+ "vakna": {
+  "meaning": "sluta sova",
+  "english": {
+   "word": "to wake up",
+   "definition": "to stop sleeping"
+  },
+  "example": "Jag [[vaknade]] klockan sex."
+ },
+ "hälsa@A2": {
+  "meaning": "hur man mår i kroppen",
+  "english": {
+   "word": "health",
+   "definition": "the state of one's body"
+  },
+  "example": "Motion är bra för [[hälsan]]."
+ },
+ "centrum": {
+  "meaning": "mitten; stadens mitt",
+  "english": {
+   "word": "centre",
+   "definition": "the middle; town centre"
+  },
+  "example": "Vi bor nära [[centrum]]."
+ },
+ "otroligt": {
+  "meaning": "väldigt, mycket",
+  "english": {
+   "word": "incredibly",
+   "definition": "extremely"
+  },
+  "example": "Det var [[otroligt]] vackert."
+ },
+ "roligt": {
+  "meaning": "på ett kul sätt",
+  "english": {
+   "word": "fun",
+   "definition": "in an enjoyable way"
+  },
+  "example": "Vi hade [[roligt]] på festen."
+ },
+ "mörk": {
+  "meaning": "utan ljus",
+  "english": {
+   "word": "dark",
+   "definition": "without light"
+  },
+  "example": "Det är [[mörkt]] ute redan klockan fyra."
+ },
+ "träna": {
+  "meaning": "öva, motionera",
+  "english": {
+   "word": "to train; to exercise",
+   "definition": "to practise; to work out"
+  },
+  "example": "Jag [[tränar]] tre gånger i veckan."
+ },
+ "bord": {
+  "meaning": "en möbel med skiva och ben",
+  "english": {
+   "word": "table",
+   "definition": "furniture with a top and legs"
+  },
+  "example": "Maten står på [[bordet]]."
+ },
+ "dansk@A2": {
+  "meaning": "från Danmark",
+  "english": {
+   "word": "Danish",
+   "definition": "from Denmark"
+  },
+  "example": "Han läser en [[dansk]] roman."
+ },
+ "vidta": {
+  "meaning": "sätta in, genomföra",
+  "english": {
+   "word": "to take (measures)",
+   "definition": "to carry out measures"
+  },
+  "example": "Kommunen måste [[vidta]] åtgärder."
+ },
+ "väljare": {
+  "meaning": "en som röstar",
+  "english": {
+   "word": "voter",
+   "definition": "a person who votes"
+  },
+  "example": "Många [[väljare]] har inte bestämt sig."
+ },
+ "uppmana": {
+  "meaning": "be någon starkt att göra något",
+  "english": {
+   "word": "to urge",
+   "definition": "to strongly ask someone"
+  },
+  "example": "Polisen [[uppmanar]] alla att stanna hemma."
+ },
+ "publik": {
+  "meaning": "de som tittar eller lyssnar",
+  "english": {
+   "word": "audience",
+   "definition": "people watching or listening"
+  },
+  "example": "[[Publiken]] applåderade länge."
+ },
+ "lida": {
+  "meaning": "ha ont, må dåligt",
+  "english": {
+   "word": "to suffer",
+   "definition": "to feel pain or hardship"
+  },
+  "example": "Många [[lider]] av vintermörkret."
+ },
+ "motstånd": {
+  "meaning": "kraft eller vilja emot något",
+  "english": {
+   "word": "resistance",
+   "definition": "force or will against something"
+  },
+  "example": "Förslaget mötte hårt [[motstånd]]."
+ },
+ "lägenhet": {
+  "meaning": "en bostad i ett hus med flera bostäder",
+  "english": {
+   "word": "apartment",
+   "definition": "a home in a building with several homes"
+  },
+  "example": "De köpte en [[lägenhet]] i stan."
+ },
+ "rädd": {
+  "meaning": "som känner rädsla",
+  "english": {
+   "word": "afraid",
+   "definition": "feeling fear"
+  },
+  "example": "Hunden är [[rädd]] för åska."
+ },
+ "önskan": {
+  "meaning": "något man vill ha",
+  "english": {
+   "word": "wish",
+   "definition": "something one wants"
+  },
+  "example": "Hennes största [[önskan]] är att resa."
+ },
+ "konsert": {
+  "meaning": "ett framförande av musik",
+  "english": {
+   "word": "concert",
+   "definition": "a musical performance"
+  },
+  "example": "Vi gick på [[konsert]] i går."
+ },
+ "teckning": {
+  "meaning": "en bild gjord med penna",
+  "english": {
+   "word": "drawing",
+   "definition": "a picture made with a pen or pencil"
+  },
+  "example": "Barnet gav mig en [[teckning]]."
+ },
+ "avgå": {
+  "meaning": "lämna en tjänst; (om tåg, flyg) åka iväg",
+  "english": {
+   "word": "to resign; to depart",
+   "definition": "to leave a post; to leave (of transport)"
+  },
+  "example": "Ministern [[avgick]] efter skandalen."
+ },
+ "grav": {
+  "meaning": "plats där en död är begravd",
+  "english": {
+   "word": "grave",
+   "definition": "where a dead person is buried"
+  },
+  "example": "Vi tände ljus på morfars [[grav]]."
+ },
+ "agenda": {
+  "meaning": "lista över vad som ska tas upp",
+  "english": {
+   "word": "agenda",
+   "definition": "a list of items to discuss"
+  },
+  "example": "Vad står på [[agendan]] i dag?"
+ },
+ "samfund": {
+  "meaning": "en religiös eller lärd sammanslutning",
+  "english": {
+   "word": "community; society",
+   "definition": "a religious or learned association"
+  },
+  "example": "Hon är medlem i ett kristet [[samfund]]."
+ },
+ "krets": {
+  "meaning": "en grupp människor; en cirkel",
+  "english": {
+   "word": "circle",
+   "definition": "a group of people; a ring"
+  },
+  "example": "Han har en liten [[krets]] av vänner."
+ },
+ "kunglig": {
+  "meaning": "som hör till kungen",
+  "english": {
+   "word": "royal",
+   "definition": "belonging to the king"
+  },
+  "example": "Vi besökte det [[kungliga]] slottet."
+ },
+ "anmälan": {
+  "meaning": "meddelande om att man vill vara med, eller om ett brott",
+  "english": {
+   "word": "registration; report",
+   "definition": "signing up; reporting a crime"
+  },
+  "example": "Polisen tog emot en [[anmälan]] om stöld."
+ },
+ "inneha": {
+  "meaning": "ha en post eller sak",
+  "english": {
+   "word": "to hold",
+   "definition": "to have a position or item"
+  },
+  "example": "Hon [[innehar]] rekordet sedan 2015."
+ },
+ "soffa": {
+  "meaning": "en möbel för flera att sitta i",
+  "english": {
+   "word": "sofa",
+   "definition": "a seat for several people"
+  },
+  "example": "Katten sover i [[soffan]]."
+ },
+ "stabilitet": {
+  "meaning": "att vara stadig och lugn",
+  "english": {
+   "word": "stability",
+   "definition": "steadiness"
+  },
+  "example": "Marknaden behöver [[stabilitet]]."
+ },
+ "förnuft": {
+  "meaning": "förmågan att tänka klart",
+  "english": {
+   "word": "reason",
+   "definition": "the ability to think clearly"
+  },
+  "example": "Använd ditt sunda [[förnuft]]."
+ },
+ "därav": {
+  "meaning": "av det skälet",
+  "english": {
+   "word": "hence",
+   "definition": "for that reason"
+  },
+  "example": "Han var sjuk, [[därav]] frånvaron."
+ },
+ "tredjedel": {
+  "meaning": "en av tre lika delar",
+  "english": {
+   "word": "third",
+   "definition": "one of three equal parts"
+  },
+  "example": "En [[tredjedel]] av budgeten går till skolan."
+ },
+ "ovanstående": {
+  "meaning": "som står ovanför i texten",
+  "english": {
+   "word": "above-mentioned",
+   "definition": "written above"
+  },
+  "example": "Läs [[ovanstående]] text noga."
+ },
+ "trovärdig": {
+  "meaning": "som man kan tro på",
+  "english": {
+   "word": "credible",
+   "definition": "believable"
+  },
+  "example": "Vittnet var inte särskilt [[trovärdigt]]."
+ },
+ "strunta": {
+  "meaning": "inte bry sig om",
+  "english": {
+   "word": "to ignore; not care",
+   "definition": "to pay no attention"
+  },
+  "example": "Han [[struntade]] i varningen."
+ },
+ "akademisk": {
+  "meaning": "som hör till universitet och forskning",
+  "english": {
+   "word": "academic",
+   "definition": "relating to university and research"
+  },
+  "example": "Hon har en lång [[akademisk]] karriär."
+ },
+ "permanent": {
+  "meaning": "som varar för alltid",
+  "english": {
+   "word": "permanent",
+   "definition": "lasting indefinitely"
+  },
+  "example": "Lösningen är inte [[permanent]]."
+ },
+ "nyttig": {
+  "meaning": "bra för en",
+  "english": {
+   "word": "healthy; useful",
+   "definition": "good for you"
+  },
+  "example": "Grönsaker är [[nyttiga]]."
+ },
+ "invändning": {
+  "meaning": "något man säger emot",
+  "english": {
+   "word": "objection",
+   "definition": "a reason against"
+  },
+  "example": "Har någon en [[invändning]]?"
+ },
+ "våning": {
+  "meaning": "ett plan i ett hus",
+  "english": {
+   "word": "floor",
+   "definition": "a level of a building"
+  },
+  "example": "Vi bor på tredje [[våningen]]."
+ },
+ "långsamt": {
+  "meaning": "inte fort",
+  "english": {
+   "word": "slowly",
+   "definition": "at low speed"
+  },
+  "example": "Kör [[långsamt]] förbi skolan."
+ },
+ "vild": {
+  "meaning": "inte tam; okontrollerad",
+  "english": {
+   "word": "wild",
+   "definition": "not tame; uncontrolled"
+  },
+  "example": "Det finns [[vilda]] djur i skogen."
+ },
+ "propaganda": {
+  "meaning": "ensidig information för att påverka",
+  "english": {
+   "word": "propaganda",
+   "definition": "one-sided information to persuade"
+  },
+  "example": "Kriget följdes av mycket [[propaganda]]."
+ },
+ "troende@B1": {
+  "meaning": "som tror på en gud",
+  "english": {
+   "word": "religious; believer",
+   "definition": "having religious faith"
+  },
+  "example": "Hon är [[troende]] och går i kyrkan."
+ },
+ "exemplar": {
+  "meaning": "ett av flera likadana föremål",
+  "english": {
+   "word": "copy; specimen",
+   "definition": "one of several identical items"
+  },
+  "example": "Boken trycktes i tusen [[exemplar]]."
+ },
+ "resolution": {
+  "meaning": "ett formellt beslut",
+  "english": {
+   "word": "resolution",
+   "definition": "a formal decision"
+  },
+  "example": "FN antog en [[resolution]] om kriget."
+ },
+ "ekonomiskt": {
+  "meaning": "när det gäller pengar",
+  "english": {
+   "word": "economically; financially",
+   "definition": "in terms of money"
+  },
+  "example": "Det är [[ekonomiskt]] svårt för många familjer."
+ },
+ "formulering": {
+  "meaning": "sättet något är uttryckt på",
+  "english": {
+   "word": "wording",
+   "definition": "the way something is expressed"
+  },
+  "example": "[[Formuleringen]] i avtalet är oklar."
+ },
+ "instämma": {
+  "meaning": "hålla med",
+  "english": {
+   "word": "to agree",
+   "definition": "to concur"
+  },
+  "example": "Jag [[instämmer]] helt."
+ },
+ "halvår": {
+  "meaning": "sex månader",
+  "english": {
+   "word": "half-year",
+   "definition": "six months"
+  },
+  "example": "Hon bodde i Spanien ett [[halvår]]."
+ },
+ "debattera": {
+  "meaning": "diskutera offentligt",
+  "english": {
+   "word": "to debate",
+   "definition": "to discuss publicly"
+  },
+  "example": "Riksdagen [[debatterade]] frågan i går."
+ },
+ "yttersta": {
+  "meaning": "längst ut; störst möjliga",
+  "english": {
+   "word": "outermost; utmost",
+   "definition": "furthest out; greatest possible"
+  },
+  "example": "Det är av [[yttersta]] vikt."
+ },
+ "torr": {
+  "meaning": "utan vatten",
+  "english": {
+   "word": "dry",
+   "definition": "without water"
+  },
+  "example": "Luften är [[torr]] på vintern."
+ },
+ "söt": {
+  "meaning": "som smakar socker; gullig",
+  "english": {
+   "word": "sweet; cute",
+   "definition": "tasting of sugar; pretty"
+  },
+  "example": "Vilken [[söt]] hund!"
+ },
+ "socialist": {
+  "meaning": "anhängare av socialism",
+  "english": {
+   "word": "socialist",
+   "definition": "a supporter of socialism"
+  },
+  "example": "Han har alltid varit [[socialist]]."
+ },
+ "anordna": {
+  "meaning": "ordna, arrangera",
+  "english": {
+   "word": "to organise",
+   "definition": "to arrange"
+  },
+  "example": "Skolan [[anordnar]] en fest i maj."
+ },
+ "besviken": {
+  "meaning": "ledsen för att något inte blev som man hoppats",
+  "english": {
+   "word": "disappointed",
+   "definition": "sad that hopes were not met"
+  },
+  "example": "Jag blev [[besviken]] på filmen."
+ },
+ "lektion": {
+  "meaning": "ett undervisningspass",
+  "english": {
+   "word": "lesson",
+   "definition": "a period of teaching"
+  },
+  "example": "[[Lektionen]] börjar kvart över nio."
+ },
+ "ledsen": {
+  "meaning": "sorgsen",
+  "english": {
+   "word": "sad; sorry",
+   "definition": "unhappy"
+  },
+  "example": "Hon blev [[ledsen]] när han åkte."
+ },
+ "sistnämnd": {
+  "meaning": "som nämndes sist",
+  "english": {
+   "word": "last-mentioned",
+   "definition": "the latter"
+  },
+  "example": "Det [[sistnämnda]] förslaget fick flest röster."
+ },
+ "tragisk": {
+  "meaning": "mycket sorglig",
+  "english": {
+   "word": "tragic",
+   "definition": "very sad"
+  },
+  "example": "Det var en [[tragisk]] olycka."
+ },
+ "teater": {
+  "meaning": "konst som spelas på scen; byggnaden för den",
+  "english": {
+   "word": "theatre",
+   "definition": "drama on stage; the building"
+  },
+  "example": "Vi ska gå på [[teater]] i helgen."
+ },
+ "försäkra": {
+  "meaning": "skydda med en försäkring; lova",
+  "english": {
+   "word": "to insure; to assure",
+   "definition": "to protect with insurance; to promise"
+  },
+  "example": "Har du [[försäkrat]] huset?"
+ },
+ "ideal": {
+  "meaning": "det man strävar efter",
+  "english": {
+   "word": "ideal",
+   "definition": "a perfect model to aim for"
+  },
+  "example": "Han lever efter sina [[ideal]]."
+ },
+ "vice": {
+  "meaning": "ställföreträdande",
+  "english": {
+   "word": "vice; deputy",
+   "definition": "second in rank"
+  },
+  "example": "Hon är [[vice]] ordförande."
+ },
+ "hantering": {
+  "meaning": "sättet att ta hand om något",
+  "english": {
+   "word": "handling",
+   "definition": "the way something is dealt with"
+  },
+  "example": "Regeringens [[hantering]] av krisen kritiseras."
+ },
+ "målsättning": {
+  "meaning": "det man vill nå",
+  "english": {
+   "word": "goal; aim",
+   "definition": "what one aims to achieve"
+  },
+  "example": "Vår [[målsättning]] är att halvera utsläppen."
+ },
+ "begripa": {
+  "meaning": "förstå",
+  "english": {
+   "word": "to understand",
+   "definition": "to grasp"
+  },
+  "example": "Jag [[begriper]] inte vad han menar."
+ },
+ "upphov": {
+  "meaning": "början, orsak",
+  "english": {
+   "word": "origin; cause",
+   "definition": "the source of something"
+  },
+  "example": "Vem gav [[upphov]] till ryktet?"
+ },
+ "kränka": {
+  "meaning": "såra någons värdighet eller rätt",
+  "english": {
+   "word": "to violate; to offend",
+   "definition": "to hurt someone's dignity or rights"
+  },
+  "example": "Han kände sig [[kränkt]] av kommentaren."
+ },
+ "i morse (el. imorse)": {
+  "meaning": "tidigare i dag på morgonen",
+  "english": {
+   "word": "this morning",
+   "definition": "earlier today, in the morning"
+  },
+  "example": "Jag sprang fem kilometer [[i morse]]."
+ },
+ "hals": {
+  "meaning": "delen mellan huvud och kropp",
+  "english": {
+   "word": "throat; neck",
+   "definition": "the part between head and body"
+  },
+  "example": "Jag har ont i [[halsen]]."
+ },
+ "journalistik": {
+  "meaning": "arbetet att ta fram och skriva nyheter",
+  "english": {
+   "word": "journalism",
+   "definition": "the work of reporting news"
+  },
+  "example": "Hon studerar [[journalistik]] i Göteborg."
+ },
+ "intäkt": {
+  "meaning": "pengar som kommer in",
+  "english": {
+   "word": "revenue; income",
+   "definition": "money coming in"
+  },
+  "example": "Företagets [[intäkter]] ökade i år."
+ },
+ "mjuk": {
+  "meaning": "inte hård",
+  "english": {
+   "word": "soft",
+   "definition": "not hard"
+  },
+  "example": "Kudden är skön och [[mjuk]]."
+ },
+ "grå": {
+  "meaning": "färgen mellan svart och vitt",
+  "english": {
+   "word": "grey",
+   "definition": "the colour between black and white"
+  },
+  "example": "Himlen är [[grå]] i dag."
+ },
+ "profil": {
+  "meaning": "utseende från sidan; den bild man ger utåt",
+  "english": {
+   "word": "profile",
+   "definition": "side view; public image"
+  },
+  "example": "Företaget vill ha en tydligare [[profil]]."
+ },
+ "krossa": {
+  "meaning": "slå sönder i bitar",
+  "english": {
+   "word": "to crush; to smash",
+   "definition": "to break into pieces"
+  },
+  "example": "Någon har [[krossat]] fönstret."
+ },
+ "partiledare": {
+  "meaning": "den som leder ett politiskt parti",
+  "english": {
+   "word": "party leader",
+   "definition": "the head of a political party"
+  },
+  "example": "[[Partiledarna]] debatterade i tv."
+ },
+ "övertyga": {
+  "meaning": "få någon att tro något",
+  "english": {
+   "word": "to convince",
+   "definition": "to make someone believe"
+  },
+  "example": "Hon [[övertygade]] mig att följa med."
+ },
+ "romersk": {
+  "meaning": "från Rom eller romarriket",
+  "english": {
+   "word": "Roman",
+   "definition": "from Rome or the Roman Empire"
+  },
+  "example": "Vi besökte en [[romersk]] ruin."
+ },
+ "sörja": {
+  "meaning": "känna sorg",
+  "english": {
+   "word": "to mourn",
+   "definition": "to grieve"
+  },
+  "example": "Hela byn [[sörjer]] honom."
+ },
+ "inspirera": {
+  "meaning": "ge lust och idéer",
+  "english": {
+   "word": "to inspire",
+   "definition": "to give ideas and drive"
+  },
+  "example": "Hennes tal [[inspirerade]] många unga."
+ },
+ "övertygelse": {
+  "meaning": "en fast tro",
+  "english": {
+   "word": "conviction",
+   "definition": "a firm belief"
+  },
+  "example": "Han handlade efter sin [[övertygelse]]."
+ },
+ "stackars": {
+  "meaning": "som man tycker synd om",
+  "english": {
+   "word": "poor (pitiable)",
+   "definition": "deserving pity"
+  },
+  "example": "[[Stackars]] hund, den är alldeles blöt."
+ },
+ "sänkning": {
+  "meaning": "att något blir lägre",
+  "english": {
+   "word": "reduction; cut",
+   "definition": "a lowering"
+  },
+  "example": "Riksbanken beslutade om en [[sänkning]] av räntan."
+ },
+ "potential": {
+  "meaning": "möjlighet att utvecklas",
+  "english": {
+   "word": "potential",
+   "definition": "capacity to develop"
+  },
+  "example": "Projektet har stor [[potential]]."
+ },
+ "antagande": {
+  "meaning": "något man tror utan bevis",
+  "english": {
+   "word": "assumption",
+   "definition": "something believed without proof"
+  },
+  "example": "Det är bara ett [[antagande]]."
+ },
+ "tilldela": {
+  "meaning": "ge någon något officiellt",
+  "english": {
+   "word": "to award; to allocate",
+   "definition": "to give officially"
+  },
+  "example": "Hon [[tilldelades]] Nobelpriset."
+ },
+ "biljett": {
+  "meaning": "ett papper eller en kod som ger rätt att åka eller komma in",
+  "english": {
+   "word": "ticket",
+   "definition": "a pass to travel or enter"
+  },
+  "example": "Har du köpt [[biljett]] till tåget?"
+ },
+ "motsätta": {
+  "meaning": "vara emot (motsätta sig)",
+  "english": {
+   "word": "to oppose",
+   "definition": "to be against"
+  },
+  "example": "Många [[motsätter]] sig planen."
+ },
+ "komplex": {
+  "meaning": "invecklad",
+  "english": {
+   "word": "complex",
+   "definition": "complicated"
+  },
+  "example": "Frågan är mer [[komplex]] än man tror."
+ },
+ "skadad": {
+  "meaning": "som har fått en skada",
+  "english": {
+   "word": "injured; damaged",
+   "definition": "hurt or harmed"
+  },
+  "example": "Två personer blev [[skadade]] i olyckan."
+ },
+ "realitet": {
+  "meaning": "verklighet",
+  "english": {
+   "word": "reality",
+   "definition": "what actually exists"
+  },
+  "example": "Planen måste möta [[realiteten]]."
+ },
+ "marknadsföra": {
+  "meaning": "göra reklam för",
+  "english": {
+   "word": "to market",
+   "definition": "to promote"
+  },
+  "example": "Företaget [[marknadsför]] sina produkter på nätet."
+ },
+ "vitt": {
+  "meaning": "brett, långt",
+  "english": {
+   "word": "widely",
+   "definition": "far and broadly"
+  },
+  "example": "Åsikterna går [[vitt]] isär."
+ },
+ "vrede": {
+  "meaning": "stark ilska",
+  "english": {
+   "word": "wrath",
+   "definition": "intense anger"
+  },
+  "example": "Beslutet väckte folkets [[vrede]]."
+ },
+ "statistisk": {
+  "meaning": "som bygger på siffror och statistik",
+  "english": {
+   "word": "statistical",
+   "definition": "based on statistics"
+  },
+  "example": "Det finns inget [[statistiskt]] samband."
+ },
+ "ödmjuk": {
+  "meaning": "inte högmodig",
+  "english": {
+   "word": "humble",
+   "definition": "modest"
+  },
+  "example": "Hon är [[ödmjuk]] trots sin framgång."
+ },
+ "i natt": {
+  "meaning": "den här natten eller natten som var",
+  "english": {
+   "word": "tonight; last night",
+   "definition": "this coming or past night"
+  },
+  "example": "Det ska bli minusgrader [[i natt]]."
+ },
+ "klarhet": {
+  "meaning": "att något är tydligt",
+  "english": {
+   "word": "clarity",
+   "definition": "clearness"
+  },
+  "example": "Vi behöver [[klarhet]] i frågan."
+ },
+ "långsiktigt": {
+  "meaning": "med tanke på framtiden",
+  "english": {
+   "word": "in the long term",
+   "definition": "with the future in mind"
+  },
+  "example": "Vi måste tänka [[långsiktigt]]."
+ },
+ "anstränga": {
+  "meaning": "använda mycket kraft (anstränga sig)",
+  "english": {
+   "word": "to make an effort",
+   "definition": "to exert oneself"
+  },
+  "example": "Du behöver inte [[anstränga]] dig så mycket."
+ },
+ "generös": {
+  "meaning": "givmild",
+  "english": {
+   "word": "generous",
+   "definition": "giving freely"
+  },
+  "example": "Han är alltid [[generös]] mot sina vänner."
+ },
+ "mellanrum": {
+  "meaning": "avstånd mellan två saker",
+  "english": {
+   "word": "gap",
+   "definition": "a space between things"
+  },
+  "example": "Lämna ett [[mellanrum]] mellan raderna."
+ },
+ "sken": {
+  "meaning": "ljus; falskt intryck",
+  "english": {
+   "word": "glow; appearance",
+   "definition": "light; a false impression"
+  },
+  "example": "Han gav [[sken]] av att vara lugn."
+ },
+ "upplösning": {
+  "meaning": "att något upphör; skärpa i en bild",
+  "english": {
+   "word": "dissolution; resolution",
+   "definition": "breaking up; image sharpness"
+  },
+  "example": "Bilden har hög [[upplösning]]."
+ },
+ "vistelse": {
+  "meaning": "tid man bor någonstans",
+  "english": {
+   "word": "stay",
+   "definition": "a period spent somewhere"
+  },
+  "example": "Vår [[vistelse]] i Lissabon blev kort."
+ },
+ "växla": {
+  "meaning": "byta",
+  "english": {
+   "word": "to change; to exchange",
+   "definition": "to switch or swap"
+  },
+  "example": "Kan du [[växla]] en hundralapp?"
+ },
+ "strukturell": {
+  "meaning": "som rör uppbyggnaden",
+  "english": {
+   "word": "structural",
+   "definition": "relating to structure"
+  },
+  "example": "Problemen är [[strukturella]], inte tillfälliga."
+ },
+ "förvärva": {
+  "meaning": "skaffa sig",
+  "english": {
+   "word": "to acquire",
+   "definition": "to obtain"
+  },
+  "example": "Bolaget har [[förvärvat]] en konkurrent."
+ },
+ "regi": {
+  "meaning": "ledning av en film eller pjäs",
+  "english": {
+   "word": "direction",
+   "definition": "the directing of a film or play"
+  },
+  "example": "Pjäsen sätts upp i hennes [[regi]]."
+ },
+ "redogörelse": {
+  "meaning": "en noggrann beskrivning",
+  "english": {
+   "word": "account; report",
+   "definition": "a detailed description"
+  },
+  "example": "Hon lämnade en [[redogörelse]] för händelsen."
+ },
+ "statsmakt": {
+  "meaning": "den makt staten har",
+  "english": {
+   "word": "state power",
+   "definition": "the authority of the state"
+  },
+  "example": "Pressen kallas ibland den tredje [[statsmakten]]."
+ },
+ "relativ": {
+  "meaning": "jämförd med något annat",
+  "english": {
+   "word": "relative",
+   "definition": "compared to something else"
+  },
+  "example": "Allt är [[relativt]]."
+ },
+ "vindkraft": {
+  "meaning": "energi från vinden",
+  "english": {
+   "word": "wind power",
+   "definition": "energy from wind"
+  },
+  "example": "[[Vindkraften]] byggs ut i norr."
+ },
+ "måltid": {
+  "meaning": "ett tillfälle då man äter",
+  "english": {
+   "word": "meal",
+   "definition": "an occasion of eating"
+  },
+  "example": "Frukost är dagens viktigaste [[måltid]]."
+ },
+ "till synes": {
+  "meaning": "som det ser ut",
+  "english": {
+   "word": "seemingly",
+   "definition": "apparently"
+  },
+  "example": "Han var [[till synes]] oberörd."
+ },
+ "belöna": {
+  "meaning": "ge något som tack",
+  "english": {
+   "word": "to reward",
+   "definition": "to give something in return"
+  },
+  "example": "Hunden [[belönas]] med godis."
+ },
+ "importera": {
+  "meaning": "köpa in från utlandet",
+  "english": {
+   "word": "to import",
+   "definition": "to bring in from abroad"
+  },
+  "example": "Sverige [[importerar]] mycket frukt."
+ },
+ "liter": {
+  "meaning": "ett mått på volym",
+  "english": {
+   "word": "litre",
+   "definition": "a unit of volume"
+  },
+  "example": "Köp en [[liter]] mjölk."
+ },
+ "rentav": {
+  "meaning": "till och med",
+  "english": {
+   "word": "even; downright",
+   "definition": "actually even"
+  },
+  "example": "Det var [[rentav]] farligt."
+ },
+ "stormakt": {
+  "meaning": "ett mäktigt land",
+  "english": {
+   "word": "great power",
+   "definition": "a powerful country"
+  },
+  "example": "Sverige var en gång en [[stormakt]]."
+ },
+ "samtida": {
+  "meaning": "som lever eller sker samtidigt",
+  "english": {
+   "word": "contemporary",
+   "definition": "of the same time"
+  },
+  "example": "Hon skriver om [[samtida]] konst."
+ },
+ "legal": {
+  "meaning": "laglig",
+  "english": {
+   "word": "legal",
+   "definition": "permitted by law"
+  },
+  "example": "Är det [[legalt]] att flyga drönare här?"
+ },
+ "principiell": {
+  "meaning": "som gäller en princip",
+  "english": {
+   "word": "principled; fundamental",
+   "definition": "relating to a principle"
+  },
+  "example": "Det är en [[principiell]] fråga."
+ },
+ "valfrihet": {
+  "meaning": "rätten att välja",
+  "english": {
+   "word": "freedom of choice",
+   "definition": "the right to choose"
+  },
+  "example": "Reformen gav patienterna [[valfrihet]]."
+ },
+ "tydlighet": {
+  "meaning": "att vara klar och lätt att förstå",
+  "english": {
+   "word": "clarity",
+   "definition": "being clear"
+  },
+  "example": "Personalen efterlyser mer [[tydlighet]]."
+ },
+ "växthusgas": {
+  "meaning": "gas som värmer upp jorden",
+  "english": {
+   "word": "greenhouse gas",
+   "definition": "a gas that warms the planet"
+  },
+  "example": "Koldioxid är en [[växthusgas]]."
+ },
+ "evenemang": {
+  "meaning": "ett större arrangemang",
+  "english": {
+   "word": "event",
+   "definition": "an organised occasion"
+  },
+  "example": "Festivalen är årets största [[evenemang]]."
+ },
+ "lösenord": {
+  "meaning": "hemligt ord för inloggning",
+  "english": {
+   "word": "password",
+   "definition": "a secret word for logging in"
+  },
+  "example": "Byt [[lösenord]] regelbundet."
+ },
+ "dialekt": {
+  "meaning": "variant av ett språk som talas i ett område",
+  "english": {
+   "word": "dialect",
+   "definition": "a regional form of a language"
+  },
+  "example": "Hon talar skånsk [[dialekt]]."
+ },
+ "behärska": {
+  "meaning": "kunna väl; kontrollera",
+  "english": {
+   "word": "to master; to control",
+   "definition": "to know well; to keep in check"
+  },
+  "example": "Han [[behärskar]] fyra språk."
+ },
+ "föregångare": {
+  "meaning": "den som var före",
+  "english": {
+   "word": "predecessor",
+   "definition": "the one who came before"
+  },
+  "example": "Hon är mer populär än sin [[föregångare]]."
+ },
+ "seg": {
+  "meaning": "svår att tugga; långsam",
+  "english": {
+   "word": "tough; slow",
+   "definition": "chewy; sluggish"
+  },
+  "example": "Datorn är så [[seg]] i dag."
+ },
+ "licens": {
+  "meaning": "tillstånd",
+  "english": {
+   "word": "licence",
+   "definition": "official permission"
+  },
+  "example": "Restaurangen saknar [[licens]] för alkohol."
+ },
+ "platt": {
+  "meaning": "slät och jämn",
+  "english": {
+   "word": "flat",
+   "definition": "level and even"
+  },
+  "example": "Landskapet är [[platt]] i Skåne."
+ },
+ "iver": {
+  "meaning": "stor lust och energi",
+  "english": {
+   "word": "eagerness",
+   "definition": "strong enthusiasm"
+  },
+  "example": "I sin [[iver]] glömde hon jackan."
+ },
+ "resenär": {
+  "meaning": "en som reser",
+  "english": {
+   "word": "traveller",
+   "definition": "a person on a journey"
+  },
+  "example": "Många [[resenärer]] drabbades av förseningen."
+ },
+ "utrota": {
+  "meaning": "förinta helt",
+  "english": {
+   "word": "to eradicate",
+   "definition": "to wipe out"
+  },
+  "example": "Målet är att [[utrota]] sjukdomen."
+ },
+ "uppfinna": {
+  "meaning": "skapa något nytt",
+  "english": {
+   "word": "to invent",
+   "definition": "to create something new"
+  },
+  "example": "Vem [[uppfann]] telefonen?"
+ },
+ "omvänd": {
+  "meaning": "motsatt",
+  "english": {
+   "word": "reverse",
+   "definition": "opposite"
+  },
+  "example": "Det fick [[omvänd]] effekt."
+ },
+ "dagordning": {
+  "meaning": "lista för ett möte",
+  "english": {
+   "word": "agenda",
+   "definition": "a list for a meeting"
+  },
+  "example": "Frågan står på [[dagordningen]]."
+ },
+ "perfekt@B2": {
+  "meaning": "felfritt",
+  "english": {
+   "word": "perfectly",
+   "definition": "without fault"
+  },
+  "example": "Klänningen passar [[perfekt]]."
+ },
+ "splittring": {
+  "meaning": "att en grupp delas",
+  "english": {
+   "word": "division; split",
+   "definition": "a breaking apart of a group"
+  },
+  "example": "Frågan skapade [[splittring]] i partiet."
+ },
+ "inbilla": {
+  "meaning": "tro något felaktigt (inbilla sig)",
+  "english": {
+   "word": "to imagine",
+   "definition": "to believe falsely"
+  },
+  "example": "Hon [[inbillar]] sig att hon är sjuk."
+ },
+ "avge": {
+  "meaning": "lämna ifrån sig",
+  "english": {
+   "word": "to give off; to submit",
+   "definition": "to emit; to deliver"
+  },
+  "example": "Utredningen ska [[avge]] sin rapport i vår."
+ },
+ "partnerskap": {
+  "meaning": "samarbete",
+  "english": {
+   "word": "partnership",
+   "definition": "cooperation"
+  },
+  "example": "De har ingått ett [[partnerskap]]."
+ },
+ "löna sig": {
+  "meaning": "ge något tillbaka",
+  "english": {
+   "word": "to pay off",
+   "definition": "to be worth it"
+  },
+  "example": "Det [[lönar sig]] att plugga."
+ },
+ "brutal": {
+  "meaning": "mycket våldsam",
+  "english": {
+   "word": "brutal",
+   "definition": "very violent"
+  },
+  "example": "Det var ett [[brutalt]] angrepp."
+ },
+ "konstruera": {
+  "meaning": "bygga, planera",
+  "english": {
+   "word": "to construct; to design",
+   "definition": "to build or design"
+  },
+  "example": "Bron [[konstruerades]] på 1960-talet."
+ },
+ "ärlighet": {
+  "meaning": "att vara ärlig",
+  "english": {
+   "word": "honesty",
+   "definition": "being truthful"
+  },
+  "example": "[[Ärlighet]] varar längst."
+ },
+ "bekväm": {
+  "meaning": "skön",
+  "english": {
+   "word": "comfortable",
+   "definition": "pleasant to use"
+  },
+  "example": "Skorna är väldigt [[bekväma]]."
+ },
+ "presskonferens": {
+  "meaning": "möte där journalister får ställa frågor",
+  "english": {
+   "word": "press conference",
+   "definition": "a meeting where journalists ask questions"
+  },
+  "example": "Polisen höll en [[presskonferens]]."
+ },
+ "osannolik": {
+  "meaning": "inte trolig",
+  "english": {
+   "word": "unlikely",
+   "definition": "improbable"
+  },
+  "example": "Det är [[osannolikt]] att det snöar i maj."
+ },
+ "totalitär": {
+  "meaning": "med total statlig kontroll",
+  "english": {
+   "word": "totalitarian",
+   "definition": "with total state control"
+  },
+  "example": "Landet styrdes av en [[totalitär]] regim."
+ },
+ "åtgärda": {
+  "meaning": "rätta till",
+  "english": {
+   "word": "to fix; to remedy",
+   "definition": "to put right"
+  },
+  "example": "Felet ska [[åtgärdas]] i morgon."
+ },
+ "flickvän": {
+  "meaning": "en flicka eller kvinna man är ihop med",
+  "english": {
+   "word": "girlfriend",
+   "definition": "a female partner"
+  },
+  "example": "Han träffade sin [[flickvän]] på jobbet."
+ },
+ "norrut": {
+  "meaning": "mot norr",
+  "english": {
+   "word": "northwards",
+   "definition": "towards the north"
+  },
+  "example": "Vi körde [[norrut]] hela dagen."
+ },
+ "arbetstillfälle": {
+  "meaning": "ett jobb",
+  "english": {
+   "word": "job opportunity",
+   "definition": "a job"
+  },
+  "example": "Fabriken skapar hundra nya [[arbetstillfällen]]."
+ },
+ "inträde": {
+  "meaning": "rätt att komma in; avgift för det",
+  "english": {
+   "word": "admission; entry",
+   "definition": "the right or fee to enter"
+  },
+  "example": "[[Inträdet]] kostar 100 kronor."
+ },
+ "släpa": {
+  "meaning": "dra efter sig",
+  "english": {
+   "word": "to drag",
+   "definition": "to pull along"
+  },
+  "example": "Han [[släpade]] väskan uppför trappan."
+ },
+ "övervägande@B2": {
+  "meaning": "att tänka igenom noga",
+  "english": {
+   "word": "consideration",
+   "definition": "careful thought"
+  },
+  "example": "Efter noga [[övervägande]] tackade hon nej."
+ },
+ "skilsmässa": {
+  "meaning": "att ett äktenskap upphör",
+  "english": {
+   "word": "divorce",
+   "definition": "the end of a marriage"
+  },
+  "example": "De gick igenom en svår [[skilsmässa]]."
+ },
+ "utforska": {
+  "meaning": "undersöka något okänt",
+  "english": {
+   "word": "to explore",
+   "definition": "to investigate the unknown"
+  },
+  "example": "Vi vill [[utforska]] rymden."
+ },
+ "tyngd": {
+  "meaning": "vikt",
+  "english": {
+   "word": "weight",
+   "definition": "heaviness"
+  },
+  "example": "Isen höll inte för [[tyngden]]."
+ },
+ "invadera": {
+  "meaning": "gå in i ett land med militär",
+  "english": {
+   "word": "to invade",
+   "definition": "to enter a country with force"
+  },
+  "example": "Armén [[invaderade]] landet i mars."
+ },
+ "personuppgift": {
+  "meaning": "uppgift om en enskild person",
+  "english": {
+   "word": "personal data",
+   "definition": "information about an individual"
+  },
+  "example": "Skydda dina [[personuppgifter]]."
+ },
+ "förhand": {
+  "meaning": "(på förhand) i förväg",
+  "english": {
+   "word": "in advance",
+   "definition": "beforehand"
+  },
+  "example": "Jag visste det på [[förhand]]."
+ },
+ "gruppering": {
+  "meaning": "en grupp inom en större grupp",
+  "english": {
+   "word": "grouping; faction",
+   "definition": "a group within a larger whole"
+  },
+  "example": "Det finns flera [[grupperingar]] inom partiet."
+ },
+ "övertid": {
+  "meaning": "arbete utöver ordinarie tid",
+  "english": {
+   "word": "overtime",
+   "definition": "work beyond normal hours"
+  },
+  "example": "Sjuksköterskorna jobbar mycket [[övertid]]."
+ },
+ "allergisk": {
+  "meaning": "som reagerar med allergi",
+  "english": {
+   "word": "allergic",
+   "definition": "reacting with an allergy"
+  },
+  "example": "Jag är [[allergisk]] mot nötter."
+ },
+ "eskalera": {
+  "meaning": "trappas upp",
+  "english": {
+   "word": "to escalate",
+   "definition": "to grow more intense"
+  },
+  "example": "Konflikten [[eskalerade]] snabbt."
+ },
+ "föreståndare": {
+  "meaning": "den som leder en institution",
+  "english": {
+   "word": "manager; director",
+   "definition": "the head of an institution"
+  },
+  "example": "Hon är [[föreståndare]] för förskolan."
+ },
+ "spanare": {
+  "meaning": "polis som spanar i det dolda",
+  "english": {
+   "word": "surveillance officer",
+   "definition": "a police officer who watches covertly"
+  },
+  "example": "[[Spanarna]] följde bilen genom stan."
+ },
+ "instruktör": {
+  "meaning": "en som lär ut en färdighet",
+  "english": {
+   "word": "instructor",
+   "definition": "someone who teaches a skill"
+  },
+  "example": "Min [[instruktör]] på gymmet är sträng."
+ },
+ "mugg": {
+  "meaning": "en kopp med öra, ofta utan fat",
+  "english": {
+   "word": "mug",
+   "definition": "a cup with a handle"
+  },
+  "example": "Hon drack te ur en stor [[mugg]]."
+ },
+ "granat": {
+  "meaning": "en sprängladdning som kastas eller skjuts",
+  "english": {
+   "word": "grenade; shell",
+   "definition": "an explosive thrown or fired"
+  },
+  "example": "En [[granat]] slog ner nära sjukhuset."
+ },
+ "ofrivillig": {
+  "meaning": "inte självvald",
+  "english": {
+   "word": "involuntary",
+   "definition": "not freely chosen"
+  },
+  "example": "Det blev en [[ofrivillig]] paus i karriären."
+ },
+ "subtil": {
+  "meaning": "fin och svår att märka",
+  "english": {
+   "word": "subtle",
+   "definition": "delicate and hard to notice"
+  },
+  "example": "Skillnaden är [[subtil]] men viktig."
+ },
+ "successiv": {
+  "meaning": "som sker steg för steg",
+  "english": {
+   "word": "gradual",
+   "definition": "happening step by step"
+  },
+  "example": "Det blev en [[successiv]] övergång till elbilar."
+ },
+ "välvilja": {
+  "meaning": "vänlig inställning",
+  "english": {
+   "word": "goodwill",
+   "definition": "a kind attitude"
+  },
+  "example": "Projektet bygger på grannarnas [[välvilja]]."
+ },
+ "banal": {
+  "meaning": "alldaglig och platt",
+  "english": {
+   "word": "banal",
+   "definition": "trite"
+  },
+  "example": "Dialogen i filmen var [[banal]]."
+ },
+ "hektar": {
+  "meaning": "ytmått på 10 000 kvadratmeter",
+  "english": {
+   "word": "hectare",
+   "definition": "10,000 square metres"
+  },
+  "example": "Branden förstörde 500 [[hektar]] skog."
+ },
+ "avvärja": {
+  "meaning": "hindra något hotande",
+  "english": {
+   "word": "to avert",
+   "definition": "to prevent a threat"
+  },
+  "example": "Polisen lyckades [[avvärja]] attacken."
+ },
+ "hållplats": {
+  "meaning": "ställe där bussen stannar",
+  "english": {
+   "word": "stop",
+   "definition": "where a bus or tram stops"
+  },
+  "example": "Gå av vid nästa [[hållplats]]."
+ },
+ "härma": {
+  "meaning": "göra likadant som någon",
+  "english": {
+   "word": "to imitate",
+   "definition": "to copy someone"
+  },
+  "example": "Barnet [[härmar]] allt pappa gör."
+ },
+ "distributör": {
+  "meaning": "ett företag som sprider varor",
+  "english": {
+   "word": "distributor",
+   "definition": "a firm that delivers goods"
+  },
+  "example": "Filmen saknar svensk [[distributör]]."
+ },
+ "hårdvara": {
+  "meaning": "datorns fysiska delar",
+  "english": {
+   "word": "hardware",
+   "definition": "the physical parts of a computer"
+  },
+  "example": "Felet sitter i [[hårdvaran]], inte i programmet."
+ },
+ "grop": {
+  "meaning": "en fördjupning i marken",
+  "english": {
+   "word": "pit; hole",
+   "definition": "a hollow in the ground"
+  },
+  "example": "Bilen körde ner i en [[grop]]."
+ },
+ "repetera": {
+  "meaning": "upprepa, öva igen",
+  "english": {
+   "word": "to repeat; to rehearse",
+   "definition": "to go over again"
+  },
+  "example": "Skådespelarna [[repeterar]] varje kväll."
+ },
+ "utrotning": {
+  "meaning": "att en art eller grupp förintas",
+  "english": {
+   "word": "extinction; extermination",
+   "definition": "the wiping out of a species"
+  },
+  "example": "Vargen var hotad av [[utrotning]]."
+ },
+ "grannskap": {
+  "meaning": "området runt där man bor",
+  "english": {
+   "word": "neighbourhood",
+   "definition": "the area around one's home"
+  },
+  "example": "Vi har ett lugnt [[grannskap]]."
+ },
+ "kamel": {
+  "meaning": "ett ökendjur med puckel",
+  "english": {
+   "word": "camel",
+   "definition": "a humped desert animal"
+  },
+  "example": "De red på [[kamel]] i Marocko."
+ },
+ "avlopp": {
+  "meaning": "rör som för bort smutsvatten",
+  "english": {
+   "word": "drain; sewer",
+   "definition": "a pipe for waste water"
+  },
+  "example": "[[Avloppet]] i köket är stopp."
+ },
+ "hjälpsam": {
+  "meaning": "som gärna hjälper",
+  "english": {
+   "word": "helpful",
+   "definition": "willing to help"
+  },
+  "example": "Personalen var mycket [[hjälpsam]]."
+ },
+ "ämnesområde": {
+  "meaning": "ett fält av kunskap",
+  "english": {
+   "word": "subject area",
+   "definition": "a field of knowledge"
+  },
+  "example": "Det ligger utanför mitt [[ämnesområde]]."
+ },
+ "ändlös": {
+  "meaning": "utan slut",
+  "english": {
+   "word": "endless",
+   "definition": "without end"
+  },
+  "example": "Mötet kändes [[ändlöst]]."
+ },
+ "flamma@C2": {
+  "meaning": "låga; gammal kärlek",
+  "english": {
+   "word": "flame",
+   "definition": "a fire's tongue; a past sweetheart"
+  },
+  "example": "Hon träffade en gammal [[flamma]] på festen."
+ },
+ "livmoder": {
+  "meaning": "organ där fostret växer",
+  "english": {
+   "word": "womb",
+   "definition": "the organ where a fetus grows"
+  },
+  "example": "Fostret växer i [[livmodern]]."
+ },
+ "reduktion": {
+  "meaning": "minskning",
+  "english": {
+   "word": "reduction",
+   "definition": "a decrease"
+  },
+  "example": "Företaget planerar en [[reduktion]] av personalen."
+ },
+ "susa": {
+  "meaning": "låta som vind; röra sig fort",
+  "english": {
+   "word": "to whistle; to rush",
+   "definition": "to hiss like wind; to move fast"
+  },
+  "example": "Vinden [[susade]] i träden."
+ },
+ "funktionalitet": {
+  "meaning": "vad något kan göra",
+  "english": {
+   "word": "functionality",
+   "definition": "what something can do"
+  },
+  "example": "Appen har fått ny [[funktionalitet]]."
+ },
+ "kulminera": {
+  "meaning": "nå sin höjdpunkt",
+  "english": {
+   "word": "to culminate",
+   "definition": "to reach a peak"
+  },
+  "example": "Protesterna [[kulminerade]] i en storstrejk."
+ },
+ "slät": {
+  "meaning": "jämn, utan veck",
+  "english": {
+   "word": "smooth",
+   "definition": "even, without wrinkles"
+  },
+  "example": "Ytan ska vara helt [[slät]]."
+ },
+ "hysteri": {
+  "meaning": "okontrollerad upphetsning",
+  "english": {
+   "word": "hysteria",
+   "definition": "uncontrolled excitement"
+  },
+  "example": "Medierna piskade upp en [[hysteri]] kring fallet."
+ },
+ "rulle": {
+  "meaning": "något upprullat",
+  "english": {
+   "word": "roll",
+   "definition": "something rolled up"
+  },
+  "example": "Köp en [[rulle]] tejp."
+ },
+ "nattlig": {
+  "meaning": "som sker på natten",
+  "english": {
+   "word": "nocturnal; nightly",
+   "definition": "happening at night"
+  },
+  "example": "Hon tog en [[nattlig]] promenad."
+ },
+ "stråle": {
+  "meaning": "smalt flöde av ljus eller vatten",
+  "english": {
+   "word": "beam; jet",
+   "definition": "a narrow stream of light or water"
+  },
+  "example": "En [[stråle]] av solljus föll in."
+ },
+ "avskilja": {
+  "meaning": "skilja från resten",
+  "english": {
+   "word": "to separate",
+   "definition": "to set apart"
+  },
+  "example": "Patienten [[avskildes]] från de andra."
+ },
+ "värdesätta": {
+  "meaning": "uppskatta",
+  "english": {
+   "word": "to value",
+   "definition": "to appreciate"
+  },
+  "example": "Jag [[värdesätter]] din ärlighet."
+ },
+ "bark": {
+  "meaning": "trädets yttre skal",
+  "english": {
+   "word": "bark",
+   "definition": "the outer layer of a tree"
+  },
+  "example": "Älgen åt [[bark]] från tallen."
+ },
+ "nalle": {
+  "meaning": "en mjuk leksaksbjörn",
+  "english": {
+   "word": "teddy bear",
+   "definition": "a soft toy bear"
+  },
+  "example": "Barnet somnade med sin [[nalle]]."
+ },
+ "fångst": {
+  "meaning": "det som fångats",
+  "english": {
+   "word": "catch",
+   "definition": "what has been caught"
+  },
+  "example": "Fiskarna var nöjda med dagens [[fångst]]."
+ },
+ "revolutionerande": {
+  "meaning": "som förändrar allt",
+  "english": {
+   "word": "revolutionary",
+   "definition": "radically new"
+  },
+  "example": "Uppfinningen var [[revolutionerande]]."
+ },
+ "ark@C2": {
+  "meaning": "ett pappersblad",
+  "english": {
+   "word": "sheet",
+   "definition": "a piece of paper"
+  },
+  "example": "Ta ett [[ark]] och skriv ner ditt svar."
+ },
+ "fåtölj": {
+  "meaning": "en stoppad stol med armstöd",
+  "english": {
+   "word": "armchair",
+   "definition": "an upholstered chair with arms"
+  },
+  "example": "Morfar sitter i sin [[fåtölj]] och läser."
+ },
+ "ogiltig": {
+  "meaning": "som inte gäller",
+  "english": {
+   "word": "invalid",
+   "definition": "not valid"
+  },
+  "example": "Biljetten är [[ogiltig]]."
+ },
+ "hygien": {
+  "meaning": "renlighet för hälsans skull",
+  "english": {
+   "word": "hygiene",
+   "definition": "cleanliness for health"
+  },
+  "example": "God [[hygien]] minskar smittan."
+ },
+ "tegel": {
+  "meaning": "brända lerstenar för byggen",
+  "english": {
+   "word": "brick",
+   "definition": "fired clay blocks for building"
+  },
+  "example": "Huset är byggt i rött [[tegel]]."
+ },
+ "accelerera": {
+  "meaning": "öka farten",
+  "english": {
+   "word": "to accelerate",
+   "definition": "to speed up"
+  },
+  "example": "Bilen [[accelererar]] snabbt."
+ },
+ "gedigen": {
+  "meaning": "grundlig och solid",
+  "english": {
+   "word": "thorough; solid",
+   "definition": "well-made and reliable"
+  },
+  "example": "Hon har en [[gedigen]] utbildning."
+ },
+ "känslighet": {
+  "meaning": "att lätt påverkas",
+  "english": {
+   "word": "sensitivity",
+   "definition": "being easily affected"
+  },
+  "example": "Hans [[känslighet]] för kritik är stor."
+ },
+ "sluttning": {
+  "meaning": "lutande mark",
+  "english": {
+   "word": "slope",
+   "definition": "sloping ground"
+  },
+  "example": "Huset ligger i en [[sluttning]] mot sjön."
+ },
+ "utsökt": {
+  "meaning": "mycket fin",
+  "english": {
+   "word": "exquisite",
+   "definition": "extremely fine"
+  },
+  "example": "Maten var [[utsökt]]."
+ },
+ "analogi": {
+  "meaning": "en jämförelse som visar likhet",
+  "english": {
+   "word": "analogy",
+   "definition": "a comparison showing similarity"
+  },
+  "example": "Han drog en [[analogi]] till 1930-talet."
+ },
+ "avliden@C2": {
+  "meaning": "död",
+  "english": {
+   "word": "deceased",
+   "definition": "dead"
+  },
+  "example": "Hennes [[avlidne]] far var präst."
+ },
+ "specifikation": {
+  "meaning": "detaljerad beskrivning",
+  "english": {
+   "word": "specification",
+   "definition": "a detailed description"
+  },
+  "example": "Läs [[specifikationen]] innan du köper."
+ },
+ "samordnare": {
+  "meaning": "en som samordnar",
+  "english": {
+   "word": "coordinator",
+   "definition": "someone who coordinates"
+  },
+  "example": "Hon arbetar som [[samordnare]] på kommunen."
+ },
+ "stöt": {
+  "meaning": "en hård knuff; en elektrisk chock",
+  "english": {
+   "word": "blow; shock",
+   "definition": "a hard push; an electric shock"
+  },
+  "example": "Han fick en [[stöt]] av sladden."
+ },
+ "bandit": {
+  "meaning": "en rånare",
+  "english": {
+   "word": "bandit",
+   "definition": "a robber"
+  },
+  "example": "[[Banditerna]] rånade tåget."
+ },
+ "devalvering": {
+  "meaning": "sänkning av en valutas värde",
+  "english": {
+   "word": "devaluation",
+   "definition": "lowering a currency's value"
+  },
+  "example": "[[Devalveringen]] 1982 gynnade exporten."
+ },
+ "internationalisering": {
+  "meaning": "att något blir internationellt",
+  "english": {
+   "word": "internationalisation",
+   "definition": "becoming international"
+  },
+  "example": "Universitetet satsar på [[internationalisering]]."
+ },
+ "kölvatten": {
+  "meaning": "vattnet bakom en båt; följderna av något",
+  "english": {
+   "word": "wake",
+   "definition": "water behind a boat; aftermath"
+  },
+  "example": "I krigets [[kölvatten]] följde svält."
+ },
+ "frige": {
+  "meaning": "släppa fri",
+  "english": {
+   "word": "to release",
+   "definition": "to set free"
+  },
+  "example": "Gisslan [[frigavs]] efter tre dagar."
+ },
+ "åska@C2": {
+  "meaning": "blixt och muller vid oväder",
+  "english": {
+   "word": "thunder",
+   "definition": "the rumbling in a storm"
+  },
+  "example": "Hunden är rädd för [[åskan]]."
+ },
+ "badkar": {
+  "meaning": "ett kar att bada i",
+  "english": {
+   "word": "bathtub",
+   "definition": "a tub for bathing"
+  },
+  "example": "Barnen leker i [[badkaret]]."
+ },
+ "obligation": {
+  "meaning": "ett lån i form av värdepapper",
+  "english": {
+   "word": "bond",
+   "definition": "a debt security"
+  },
+  "example": "Staten säljer [[obligationer]] för att låna pengar."
+ },
+ "vertikal": {
+  "meaning": "lodrät",
+  "english": {
+   "word": "vertical",
+   "definition": "upright"
+  },
+  "example": "Dra en [[vertikal]] linje."
+ },
+ "sommarlov": {
+  "meaning": "skolans ledighet på sommaren",
+  "english": {
+   "word": "summer holiday",
+   "definition": "the school break in summer"
+  },
+  "example": "Barnen längtar efter [[sommarlovet]]."
+ },
+ "volontär": {
+  "meaning": "en som arbetar frivilligt",
+  "english": {
+   "word": "volunteer",
+   "definition": "someone who works unpaid"
+  },
+  "example": "Hon jobbar som [[volontär]] på ett härbärge."
+ },
+ "likgiltighet": {
+  "meaning": "att inte bry sig",
+  "english": {
+   "word": "indifference",
+   "definition": "lack of interest"
+  },
+  "example": "Hans [[likgiltighet]] gjorde henne arg."
+ },
+ "mottaglig": {
+  "meaning": "lätt att påverka eller smitta",
+  "english": {
+   "word": "susceptible; receptive",
+   "definition": "easily influenced or infected"
+  },
+  "example": "Barn är mer [[mottagliga]] för infektioner."
+ },
+ "noggrannhet": {
+  "meaning": "att vara noggrann",
+  "english": {
+   "word": "precision; care",
+   "definition": "carefulness"
+  },
+  "example": "Jobbet kräver stor [[noggrannhet]]."
+ },
+ "tjat": {
+  "meaning": "upprepat tjatande",
+  "english": {
+   "word": "nagging",
+   "definition": "repeated pestering"
+  },
+  "example": "Jag är trött på ditt [[tjat]]."
+ },
+ "addera": {
+  "meaning": "lägga ihop",
+  "english": {
+   "word": "to add",
+   "definition": "to sum up"
+  },
+  "example": "[[Addera]] de två talen."
  }
 }
