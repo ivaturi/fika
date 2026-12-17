@@ -6,5 +6,8 @@ A calm daily read on the phone for making good Swedish richer: idioms, nuance an
 - [Learning log](docs/learning-log.md)
 - [Ideas parking lot](docs/ideas.md)
 - [Changelog](CHANGELOG.md)
+- [Content format and sources](data/README.md), [credits](data/CREDITS.md)
 
-Run locally: open `index.html` in a browser. Add `?d=2026-12-20` to the URL to try a given day (e.g. a Sunday).
+Run locally: serve the folder (e.g. `python3 -m http.server`) and open it in a browser; the app loads `data/*.json`. Add `?d=2026-12-20` to the URL to try a given day (e.g. a Sunday).
+
+Check content after any change: `node tools/check-content.mjs`.

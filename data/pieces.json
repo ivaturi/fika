@@ -124,5 +124,1283 @@
    "agg-korg",
    "over-an"
   ]
+ },
+ {
+  "id": "tandvard",
+  "topic": "Samhälle · Vård",
+  "minutes": 3,
+  "title": "Tandvården blir billigare, men först 2028",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter år av kritik har regeringen till slut fått [[sura-applet|bita i det sura äpplet]]: tandvården ska bli en del av högkostnadsskyddet. Reformen kostar miljarder, och finansministern medger att pengarna måste tas från annat håll.",
+   "Patientföreningarna välkomnar beskedet men menar att det kommer [[grevens-tid|i grevens tid]]. Var femte vuxen säger i dag att de har avstått från att gå till tandläkaren av ekonomiska skäl."
+  ],
+  "expressions": [
+   "sura-applet",
+   "grevens-tid"
+  ]
+ },
+ {
+  "id": "hemtjanst",
+  "topic": "Samhälle · Äldre",
+  "minutes": 3,
+  "title": "Ingen vill ta ansvar för de äldres mediciner",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "En granskning visar att äldre med hemtjänst ofta [[mellan-stolar|faller mellan två stolar]]. Regionen ansvarar för läkemedlen, kommunen för omsorgen, och ingen kontrollerar att medicinen faktiskt tas.",
+   "Frågan har utretts två gånger tidigare, men båda gångerna har arbetet [[rinna-sanden|runnit ut i sanden]]. Nu kräver anhöriga att regeringen ställer tydliga krav."
+  ],
+  "expressions": [
+   "mellan-stolar",
+   "rinna-sanden"
+  ]
+ },
+ {
+  "id": "visselblasare",
+  "topic": "Samhälle · Arbetsliv",
+  "minutes": 3,
+  "title": "Visselblåsaren som ingen ville lyssna på",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "När en sjuksköterska larmade om brister på akuten valde ledningen att [[lagga-locket|lägga locket på]]. Hon omplacerades, och rapporten nådde aldrig regionstyrelsen.",
+   "I dag erkänner sjukhusdirektören att man inte borde ha [[under-stol|stuckit under stol med]] problemen. Två patienter dog i väntan på vård under den tiden."
+  ],
+  "expressions": [
+   "lagga-locket",
+   "under-stol"
+  ]
+ },
+ {
+  "id": "borsfall",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "Börsen rasar, men experterna lugnar",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter tre dagar av fallande kurser uppmanar analytikerna småsparare att [[is-i-magen|ha is i magen]]. Historiskt har börsen alltid återhämtat sig, säger de, även om det kan ta tid.",
+   "Andra manar till att [[sakta-backarna|sakta i backarna]]. Den som har lånat för att köpa aktier kan tvingas sälja i ett dåligt läge."
+  ],
+  "expressions": [
+   "is-i-magen",
+   "sakta-backarna"
+  ]
+ },
+ {
+  "id": "startup-konkurs",
+  "topic": "Teknik · Ekonomi",
+  "minutes": 3,
+  "title": "Uppmärksammade appbolaget ger upp",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Bolaget som skulle revolutionera matleveranser har [[handduken|kastat in handduken]]. Efter fem år och en halv miljard i riskkapital fanns det inte längre någon som ville skjuta till pengar.",
+   "Grundaren säger att planerna [[stopet|gick i stöpet]] när räntorna steg. Ett hundratal anställda förlorar jobbet."
+  ],
+  "expressions": [
+   "handduken",
+   "stopet"
+  ]
+ },
+ {
+  "id": "skolresultat",
+  "topic": "Samhälle · Skola",
+  "minutes": 3,
+  "title": "Svenska elever halkar efter i matematik",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Den nya mätningen visar att svenska femtonåringar [[korta|kommer till korta]] i matematik jämfört med de nordiska grannarna. Särskilt problemlösning har blivit sämre.",
+   "Skolministern lovar att [[ta-itu|ta itu med]] lärarbristen, som hon kallar den viktigaste orsaken. Lärarfacket menar att det har sagts förut."
+  ],
+  "expressions": [
+   "korta",
+   "ta-itu"
+  ]
+ },
+ {
+  "id": "partibyte",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Partiet byter fot i migrationsfrågan",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Kritikerna anklagar partiledaren för att [[kappan|vända kappan efter vinden]]. För ett år sedan var partiet emot de nya reglerna, nu röstar det för dem.",
+   "Inom partiet erkänner flera ledamöter att de länge [[valet-kvalet|stod i valet och kvalet]]. Opinionen vägde till slut tyngst."
+  ],
+  "expressions": [
+   "kappan",
+   "valet-kvalet"
+  ]
+ },
+ {
+  "id": "klimatbistand",
+  "topic": "Klimat · Politik",
+  "minutes": 3,
+  "title": "Klimatpengarna räcker inte långt",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Sverige har lovat två miljarder till klimatanpassning i fattiga länder. Biståndsorganisationerna kallar summan [[droppe-havet|en droppe i havet]] jämfört med behoven.",
+   "Regeringen svarar att stödet ska ses som en början. [[langa-loppet|I det långa loppet]], säger ministern, måste privata investeringar stå för det mesta."
+  ],
+  "expressions": [
+   "droppe-havet",
+   "langa-loppet"
+  ]
+ },
+ {
+  "id": "pendeltag",
+  "topic": "Samhälle · Trafik",
+  "minutes": 3,
+  "title": "Pendlarna har fått nog",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I måndags stod tusentals resenärer i två timmar utan information. För många blev det [[droppen|droppen som fick bägaren att rinna över]].",
+   "Kommunpolitikerna [[taket|gick i taket]] när trafikbolaget samtidigt meddelade att biljetterna blir dyrare. Nu kräver de att regionen bryter avtalet."
+  ],
+  "expressions": [
+   "droppen",
+   "taket"
+  ]
+ },
+ {
+  "id": "rymdbolag",
+  "topic": "Teknik",
+  "minutes": 3,
+  "title": "Svensk satellit nästan förlorad",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Uppskjutningen från Esrange höll på att sluta illa. Raketen avvek från kursen och var [[nara-ogat|nära ögat]] att tvingas sprängas.",
+   "Ingenjörerna [[tummarna|höll tummarna]] i kontrollrummet tills satelliten till slut nådde rätt bana. Nästa uppskjutning planeras till våren."
+  ],
+  "expressions": [
+   "nara-ogat",
+   "tummarna"
+  ]
+ },
+ {
+  "id": "vardbemanning",
+  "topic": "Samhälle · Vård",
+  "minutes": 3,
+  "title": "Vårdpersonalen räddade sommaren",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Inför sommaren varnade regionen för stängda avdelningar. Men personalen [[manken|lade manken till]], tog extrapass och flyttade sina semestrar.",
+   "Enligt regiondirektören [[smort|gick sommaren som smort]]. Fackförbundet påpekar att det är personalen som har betalat priset."
+  ],
+  "expressions": [
+   "manken",
+   "smort"
+  ]
+ },
+ {
+  "id": "reform-kritik",
+  "topic": "Politik · Skola",
+  "minutes": 3,
+  "title": "Kritik mot betygsreformen",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Utredarna ville rätta till orättvisa betyg men riskerar enligt kritikerna att [[badvattnet|kasta ut barnet med badvattnet]]. Även det som fungerar i dag rivs upp.",
+   "Flera skolforskare menar att regeringen har [[vatten-huvudet|tagit sig vatten över huvudet]]. Reformen ska vara klar på två år, något ingen tror är möjligt."
+  ],
+  "expressions": [
+   "badvattnet",
+   "vatten-huvudet"
+  ]
+ },
+ {
+  "id": "kommunchef",
+  "topic": "Samhälle · Politik",
+  "minutes": 3,
+  "title": "Kommunchefen säger vad alla tänker",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "På ett slutet möte med fullmäktige tog kommunchefen [[bladet|bladet från munnen]]. Kommunen har inte råd med både ny simhall och ny skola, sa hon, och någon måste välja.",
+   "Flera ledamöter tackade henne efteråt för att hon [[skagget|talade ur skägget]]. Andra tyckte att hon gick över gränsen för en tjänsteman."
+  ],
+  "expressions": [
+   "bladet",
+   "skagget"
+  ]
+ },
+ {
+  "id": "vindkraft-veto",
+  "topic": "Klimat · Politik",
+  "minutes": 3,
+  "title": "Kommunerna stoppar vindkraften",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Allt fler kommuner [[foten|sätter ner foten]] mot nya vindkraftsparker. I år har sju av tio ansökningar stoppats med det kommunala vetot.",
+   "Även regeringens förslag om ersättning till bygden har [[patrull|stött på patrull]]. Kommunerna vill ha mer än pengar, säger Sveriges Kommuner och Regioner."
+  ],
+  "expressions": [
+   "foten",
+   "patrull"
+  ]
+ },
+ {
+  "id": "bedragare",
+  "topic": "Samhälle · Brott",
+  "minutes": 3,
+  "title": "Bedragarna blir allt skickligare",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Polisen varnar för en ny typ av telefonbedrägeri. Den som ringer [[raven|har en räv bakom örat]] och utger sig för att vara från banken, med rätt namn och personnummer.",
+   "Bara i höstas har tusentals äldre [[ljuset|förts bakom ljuset]]. Bankerna lovar nu att införa en fördröjning på stora överföringar."
+  ],
+  "expressions": [
+   "raven",
+   "ljuset"
+  ]
+ },
+ {
+  "id": "eu-medlemskap",
+  "topic": "Politik · Utrikes",
+  "minutes": 3,
+  "title": "Grannlandet tar steget",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Med folkomröstningens ja har landet [[rubicon|gått över Rubicon]]. Det finns ingen väg tillbaka till den gamla neutraliteten, säger statsministern.",
+   "Vid presskonferensen sammanfattade hon det med orden [[tarningen|tärningen är kastad]]. Nu börjar de långa förhandlingarna med Bryssel."
+  ],
+  "expressions": [
+   "rubicon",
+   "tarningen"
+  ]
+ },
+ {
+  "id": "sociala-medier",
+  "topic": "Teknik · Samhälle",
+  "minutes": 3,
+  "title": "Upprördheten som försvann på en dag",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I tisdags exploderade sociala medier över ett citat från en minister. På onsdagen visade det sig vara taget ur sitt sammanhang, och det hela var en [[vattenglas|storm i ett vattenglas]].",
+   "Medieforskaren menar att det är typiskt för vår tid: man [[hona|gör en höna av en fjäder]], och sedan går man vidare till nästa."
+  ],
+  "expressions": [
+   "vattenglas",
+   "hona"
+  ]
+ },
+ {
+  "id": "skatteplanering",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "Bolagen som slipper skatt",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Granskningen visar att flera storbolag har lagt sina vinster i länder där de [[i-la|ligger i lä]] för den svenska skatten.",
+   "Finansministern kräver att bolagen [[rycka-upp|rycker upp sig]] och tar sitt samhällsansvar. Men utan nya EU-regler kan hon inte göra mycket mer än att protestera."
+  ],
+  "expressions": [
+   "i-la",
+   "rycka-upp"
+  ]
+ },
+ {
+  "id": "lang-strejk",
+  "topic": "Arbetsliv",
+  "minutes": 3,
+  "title": "Strejken är över efter sju veckor",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I natt enades parterna om ett nytt avtal som [[punkt|sätter punkt för]] den längsta hamnstrejken på trettio år.",
+   "Medlarna har arbetat dygnet runt för att [[sacken|knyta ihop säcken]]. Avtalet ska nu godkännas av medlemmarna."
+  ],
+  "expressions": [
+   "punkt",
+   "sacken"
+  ]
+ },
+ {
+  "id": "uppkop",
+  "topic": "Ekonomi · Teknik",
+  "minutes": 3,
+  "title": "Vem köper upp spelbolaget?",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Ryktena har gått i veckor. Enligt källor har ett amerikanskt bolag länge [[kikaren|haft det svenska spelbolaget i kikaren]].",
+   "Aktieägarna [[ugglor|anade ugglor i mossen]] när styrelsen plötsligt sköt upp bolagsstämman. I dag kom beskedet: ett bud på tolv miljarder."
+  ],
+  "expressions": [
+   "kikaren",
+   "ugglor"
+  ]
+ },
+ {
+  "id": "grannar-snorojning",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Grannarna plogar själva",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I en by utanför Östersund tröttnade invånarna på att vänta på kommunens plogbil. De [[egna-hander|tog saken i egna händer]] och köpte en egen traktor.",
+   "Kommunen är inte förtjust. Den som [[nasan|lägger näsan i blöt]] i vinterväghållningen tar också ett ansvar, säger gatuchefen."
+  ],
+  "expressions": [
+   "egna-hander",
+   "nasan"
+  ]
+ },
+ {
+  "id": "ai-forskning",
+  "topic": "Teknik · Vetenskap",
+  "minutes": 3,
+  "title": "Kan maskiner förstå?",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Ny forskning visar att stora språkmodeller klarar uppgifter som kräver resonemang. Det betyder inte att de förstår, säger forskarna, men [[tal-tanka|det tål att tänka på]].",
+   "Om maskiner någonsin kan bli medvetna? [[tvista-larde|Därom tvista de lärde]], och svaret beror på vem man frågar."
+  ],
+  "expressions": [
+   "tal-tanka",
+   "tvista-larde"
+  ]
+ },
+ {
+  "id": "exporttullar",
+  "topic": "Ekonomi · Utrikes",
+  "minutes": 3,
+  "title": "Tullarna slår mot hela Norden",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "De nya amerikanska tullarna drabbar alla nordiska exportföretag. [[samma-bat|Vi sitter i samma båt]], säger den danske näringsministern, och föreslår ett gemensamt svar.",
+   "Men det är de små underleverantörerna som [[kortaste-straet|drar det kortaste strået]]. De saknar marginaler för att flytta produktionen."
+  ],
+  "expressions": [
+   "samma-bat",
+   "kortaste-straet"
+  ]
+ },
+ {
+  "id": "husköp",
+  "topic": "Samhälle · Ekonomi",
+  "minutes": 3,
+  "title": "Köparna drar sig ur",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Allt fler bostadsköpare [[kalla-fotter|får kalla fötter]] efter att ha lagt bud. Mäklarna rapporterar att affärer spricker i sista stund.",
+   "En ekonom varnar för att [[galen-tunna|hoppa i galen tunna]] genom att köpa i panik. Det är bättre att vänta än att låna mer än man klarar."
+  ],
+  "expressions": [
+   "kalla-fotter",
+   "galen-tunna"
+  ]
+ },
+ {
+  "id": "brexit-svensk",
+  "topic": "Utrikes · Ekonomi",
+  "minutes": 3,
+  "title": "Svenska bolag lämnar London",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Allt fler svenska finansbolag flyttar hem från London. Ett av dem har [[broar|bränt sina broar]] helt och sålt kontoret i City.",
+   "Branschorganisationen uppmanar regeringen att [[fornuft|ta sitt förnuft till fånga]] och sänka stämpelskatten. Annars hamnar bolagen i Amsterdam i stället för Stockholm."
+  ],
+  "expressions": [
+   "broar",
+   "fornuft"
+  ]
+ },
+ {
+  "id": "gangvald",
+  "topic": "Samhälle · Brott",
+  "minutes": 3,
+  "title": "Regeringen lovar nya grepp mot gängen",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Justitieministern säger att regeringen ska [[bukt|få bukt med]] gängvåldet under mandatperioden. Ett nytt paket med fyrtio åtgärder presenterades i dag.",
+   "Kritikerna frågar när effekterna syns. [[sinom-tid|I sinom tid]], svarar ministern, och hänvisar till att förebyggande arbete tar år."
+  ],
+  "expressions": [
+   "bukt",
+   "sinom-tid"
+  ]
+ },
+ {
+  "id": "arbetstid",
+  "topic": "Arbetsliv",
+  "minutes": 3,
+  "title": "Fyradagarsveckan provas i Göteborg",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Kritikerna befarade att de anställda skulle [[latsidan|ligga på latsidan]] när arbetsveckan kortades. Utvärderingen visar motsatsen: sjukfrånvaron minskade och produktiviteten var oförändrad.",
+   "Undersköterskorna, som tidigare [[slita-hund|slet hund]] fem dagar i veckan, säger att de äntligen hinner återhämta sig."
+  ],
+  "expressions": [
+   "latsidan",
+   "slita-hund"
+  ]
+ },
+ {
+  "id": "klimatmote",
+  "topic": "Klimat · Politik",
+  "minutes": 3,
+  "title": "Klimatmötet utan de största",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Vid toppmötet i Genève var det de två största utsläpparna som [[franvaro|lyste med sin frånvaro]]. Det gjorde överenskommelsen nästan meningslös.",
+   "Den gemensamma deklarationen kallas av kritiker för [[galleriet|spel för galleriet]]. Inga bindande mål, inga pengar."
+  ],
+  "expressions": [
+   "franvaro",
+   "galleriet"
+  ]
+ },
+ {
+  "id": "vd-intervju",
+  "topic": "Ekonomi · Medier",
+  "minutes": 3,
+  "title": "Vd:n som pratade bort sig",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I en radiointervju sa vd:n att kunderna ”får skylla sig själva” om de inte läser villkoren. Kommunikationschefen medger att han [[foten-sjalv|sköt sig själv i foten]].",
+   "Det var inte första gången han [[klaveret|trampade i klaveret]]. Förra året skämtade han om att stänga kundtjänsten helt."
+  ],
+  "expressions": [
+   "foten-sjalv",
+   "klaveret"
+  ]
+ },
+ {
+  "id": "budget-kort",
+  "topic": "Ekonomi · Politik",
+  "minutes": 3,
+  "title": "Budgeten i korthet",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "[[notskal|I ett nötskal]]: mer pengar till försvar och polis, mindre till bistånd, och en skattesänkning för pensionärer. Totalt omfattar budgeten fyrtio miljarder i reformer.",
+   "Oppositionen har läst den noga. [[kardemumman|Summan av kardemumman]], säger de, är att barnfamiljerna får betala."
+  ],
+  "expressions": [
+   "notskal",
+   "kardemumman"
+  ]
+ },
+ {
+  "id": "romanrecension",
+  "topic": "Kultur",
+  "minutes": 3,
+  "title": "Ny roman om tre generationer",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Romanen spänner över hundra år, men den [[rod-trad|röda tråden]] är tystnaden i familjen: det ingen säger, det alla vet.",
+   "Författaren skildrar Norrlands industrisamhälle [[a-till-o|från A till Ö]], från sågverken till nedläggningarna. Ibland blir detaljerna för många."
+  ],
+  "expressions": [
+   "rod-trad",
+   "a-till-o"
+  ]
+ },
+ {
+  "id": "skulder",
+  "topic": "Samhälle · Ekonomi",
+  "minutes": 3,
+  "title": "Fler fastnar i skulder",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Allt fler unga hamnar i en [[ond-cirkel|ond cirkel]] av snabblån: ett lån betalar ett annat, och räntorna växer.",
+   "Hos Kronofogden säger man att många [[risigt|ligger risigt till]] redan innan de fyllt tjugofem. Budgetrådgivningen har köer på flera månader."
+  ],
+  "expressions": [
+   "ond-cirkel",
+   "risigt"
+  ]
+ },
+ {
+  "id": "minister-kritik",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Ministerns uppgifter stämmer inte",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter KU-förhöret befinner sig ministern [[hal-is|på hal is]]. Hennes uppgifter om när hon fick veta om läckan går inte ihop med mejlen.",
+   "Oppositionen menar att hon [[cykla|är ute och cyklar]] när hon påstår att ingen informerade henne. Ett misstroendevotum kan bli aktuellt."
+  ],
+  "expressions": [
+   "hal-is",
+   "cykla"
+  ]
+ },
+ {
+  "id": "tvilling-modeller",
+  "topic": "Teknik",
+  "minutes": 3,
+  "title": "Telefonerna är lika som bär",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Två av årets mobiler är [[bar|lika som bär]]: samma kamera, samma skärm, samma processor. Det skiljer bara tusen kronor och en logga.",
+   "Att tillverkaren gör så är [[korvspad|klart som korvspad]], säger en analytiker: man vill fånga både de som köper billigt och de som köper märke."
+  ],
+  "expressions": [
+   "bar",
+   "korvspad"
+  ]
+ },
+ {
+  "id": "tidning-kris",
+  "topic": "Medier",
+  "minutes": 3,
+  "title": "Lokaltidningen kämpar för sin överlevnad",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Tidningen har förlorat hälften av prenumeranterna på tio år och [[ruinens|står på ruinens brant]]. Ägarna förhandlar om en försäljning.",
+   "[[raga|Till råga på allt]] har tryckeriet höjt priset med trettio procent. Redaktionen överväger att bara ge ut tidningen digitalt."
+  ],
+  "expressions": [
+   "ruinens",
+   "raga"
+  ]
+ },
+ {
+  "id": "elcyklar",
+  "topic": "Samhälle · Trafik",
+  "minutes": 3,
+  "title": "Kommunen lånar ut elcyklar",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Försöket med lånecyklar blev en succé. Kommunen har [[blodad|fått blodad tand]] och vill nu utöka med lastcyklar och fler stationer.",
+   "Tanken är att [[flugor|slå två flugor i en smäll]]: färre bilar i centrum och bättre folkhälsa."
+  ],
+  "expressions": [
+   "blodad",
+   "flugor"
+  ]
+ },
+ {
+  "id": "valet-matning",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Opinionen svänger, men valet är långt borta",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Den senaste mätningen ger oppositionen egen majoritet. Men statsvetaren varnar för att [[forvag|gå händelserna i förväg]]: det är fortfarande tio månader kvar.",
+   "Även oppositionsledaren är försiktig. [[forskott|Ta inte ut segern i förskott]], sa hon till partistyrelsen, och påminde om valet för fyra år sedan."
+  ],
+  "expressions": [
+   "forvag",
+   "forskott"
+  ]
+ },
+ {
+  "id": "hockey-final",
+  "topic": "Sport",
+  "minutes": 3,
+  "title": "Luleå krossade motståndet",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I finalens första match [[sopa-banan|sopade Luleå banan med]] Frölunda och vann med sex mål mot ett.",
+   "Efter matchen [[spon-backen|stod supportrarna som spön i backen]] utanför arenan för att hylla laget."
+  ],
+  "expressions": [
+   "sopa-banan",
+   "spon-backen"
+  ]
+ },
+ {
+  "id": "fack-lon",
+  "topic": "Arbetsliv",
+  "minutes": 3,
+  "title": "Facket går till motattack",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter flera år av reallönesänkningar har Kommunal bestämt sig för att [[offensiven|gå på offensiven]]. Förbundet kräver åtta procent på två år.",
+   "Arbetsgivarna kallar kravet [[harda-bud|hårda bud]] i ett läge där kommunerna redan går med underskott."
+  ],
+  "expressions": [
+   "offensiven",
+   "harda-bud"
+  ]
+ },
+ {
+  "id": "krisberedskap",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Myndigheten vill att vi förbereder oss",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Myndigheten för civilt försvar uppmanar hushållen att ha mat och vatten för en vecka. Samtidigt vill man [[band|lägga band på]] paniken: det finns inget akut hot.",
+   "Det viktigaste i en kris, säger generaldirektören, är att [[huvudet-kallt|hålla huvudet kallt]] och lyssna på radion."
+  ],
+  "expressions": [
+   "band",
+   "huvudet-kallt"
+  ]
+ },
+ {
+  "id": "fartygsbrand",
+  "topic": "Samhälle · Nyheter",
+  "minutes": 3,
+  "title": "Räddningen i Östersjön",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "När branden bröt ut ombord på färjan blev det en [[klockan|kamp mot klockan]]. Fyrahundra passagerare skulle evakueras innan röken nådde salongerna.",
+   "Att olyckan hände [[ljusa-dagen|mitt på ljusa dagen]] och nära land räddade troligen många liv, säger räddningsledaren."
+  ],
+  "expressions": [
+   "klockan",
+   "ljusa-dagen"
+  ]
+ },
+ {
+  "id": "vatgas-investering",
+  "topic": "Ekonomi · Energi",
+  "minutes": 3,
+  "title": "Vätgasbolaget tar in pengar",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Med starka resultat i ryggen vill bolaget [[smida|smida medan järnet är varmt]] och gör en nyemission på två miljarder.",
+   "Intresset är stort. [[kvarn|Först till kvarn]] gäller, säger finanschefen, eftersom emissionen är begränsad."
+  ],
+  "expressions": [
+   "smida",
+   "kvarn"
+  ]
+ },
+ {
+  "id": "talmannen",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Den nya talmannen sätter tonen",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I sitt första tal ville den nya talmannen [[tonen|sätta tonen]] för mandatperioden: mer respekt, färre personangrepp.",
+   "Några ledamöter fnissade. Den gamla debattkulturen [[sista-versen|sjunger på sista versen]], menade hon, men flera tvivlar."
+  ],
+  "expressions": [
+   "tonen",
+   "sista-versen"
+  ]
+ },
+ {
+  "id": "mordgata",
+  "topic": "Samhälle · Brott",
+  "minutes": 3,
+  "title": "Det olösta fallet från 1986",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Utredaren som ledde arbetet i tjugo år tror att gärningsmannen [[graven|tog sanningen med sig i graven]].",
+   "Vittnena som fanns har [[muren|tigit som muren]], och de tekniska bevisen är för svaga för att väcka åtal."
+  ],
+  "expressions": [
+   "graven",
+   "muren"
+  ]
+ },
+ {
+  "id": "kryptohandel",
+  "topic": "Ekonomi · Teknik",
+  "minutes": 3,
+  "title": "Pensionärernas kryptoförluster",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Allt fler äldre lockas att placera sparpengar i kryptovalutor. Det är [[hogt-spel|högt spel]], varnar Finansinspektionen, och många förlorar allt.",
+   "En man i Västerås beskriver hur han [[hasard|spelade hasard]] med hela sitt sparkapital efter tips i en chattgrupp."
+  ],
+  "expressions": [
+   "hogt-spel",
+   "hasard"
+  ]
+ },
+ {
+  "id": "politiker-skandal",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Alla har sina skelett i garderoben",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "När ministern kritiserade oppositionsledaren för hennes reseräkningar kom svaret snabbt: den som är utan skuld ska [[forsta-stenen|kasta första stenen]].",
+   "Det visade sig att ministern själv hade gjort likadant. Den som [[glashus|kastar sten i glashus]] får räkna med motangrepp."
+  ],
+  "expressions": [
+   "forsta-stenen",
+   "glashus"
+  ]
+ },
+ {
+  "id": "ny-myndighet",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Ordning i myndighetsdjungeln",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Den nya generaldirektören lovar [[ordning|ordning och reda]] efter en period av skandaler och personalflykt.",
+   "Det som återstår för att [[pricken|sätta pricken över i]] är att få ett nytt IT-system på plats. Det beräknas ta två år."
+  ],
+  "expressions": [
+   "ordning",
+   "pricken"
+  ]
+ },
+ {
+  "id": "klimatlöften",
+  "topic": "Klimat",
+  "minutes": 3,
+  "title": "Bolagen som inte lever som de lär",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Granskningen visar att få storbolag [[som-man-lar|lever som de lär]] när det gäller klimatet. Utsläppen har ökat hos två av tre.",
+   "Miljöorganisationerna kallar det [[snack-verkstad|mycket snack och lite verkstad]]. Bolagen hänvisar till att målen gäller 2040."
+  ],
+  "expressions": [
+   "som-man-lar",
+   "snack-verkstad"
+  ]
+ },
+ {
+  "id": "narkotika-skolor",
+  "topic": "Samhälle · Skola",
+  "minutes": 3,
+  "title": "Hundar i skolorna?",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Regeringen vill [[hardhandskarna|ta i med hårdhandskarna]] mot droghandeln i skolorna och tillåta narkotikahundar i korridorerna.",
+   "Rektorerna är tveksamma. Att [[storslaggan|ta till storsläggan]] riskerar att skada förtroendet mellan elever och vuxna, säger deras förbund."
+  ],
+  "expressions": [
+   "hardhandskarna",
+   "storslaggan"
+  ]
+ },
+ {
+  "id": "skolval",
+  "topic": "Samhälle · Skola",
+  "minutes": 3,
+  "title": "Det fria skolvalet ifrågasätts",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Frågan om vinster i skolan har kommit tillbaka. Den lär [[tapeten|vara på tapeten]] länge efter att ännu en friskolekoncern gått i konkurs.",
+   "Utbildningsministern har börjat [[terrangen|sondera terrängen]] bland partierna för en blocköverskridande överenskommelse."
+  ],
+  "expressions": [
+   "tapeten",
+   "terrangen"
+  ]
+ },
+ {
+  "id": "tagbygge",
+  "topic": "Samhälle · Trafik",
+  "minutes": 3,
+  "title": "Nya stambanan blir försenad",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Bygget av den nya järnvägen skulle [[rals|gå som på räls]], lovade dåvarande infrastrukturministern. I dag ligger projektet sju år efter tidsplanen.",
+   "Pendlarna mellan Linköping och Norrköping har inget annat val än att [[gilla-laget|gilla läget]] och åka de gamla tågen ett tag till."
+  ],
+  "expressions": [
+   "rals",
+   "gilla-laget"
+  ]
+ },
+ {
+  "id": "eu-politik",
+  "topic": "Utrikes · Politik",
+  "minutes": 3,
+  "title": "Ungern trotsar Bryssel",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Den ungerska regeringen vägrar [[pipa|dansa efter Bryssels pipa]] och blockerar stödpaketet till Ukraina för tredje gången.",
+   "EU-kommissionen [[berget|sitter som berget]] och håller inne miljardbelopp till Ungern tills rättsstatsfrågorna är lösta."
+  ],
+  "expressions": [
+   "pipa",
+   "berget"
+  ]
+ },
+ {
+  "id": "ny-partiledare",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Den nya partiledaren får fart på partiet",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter år av interna strider beskrivs hösten som [[stormen|lugnet före stormen]]. Partiet väljer ny ledare i mars.",
+   "Kandidaten från Malmö kallas av medlemmarna en [[flakt|frisk fläkt]], med nya idéer om bostäder och klimat."
+  ],
+  "expressions": [
+   "stormen",
+   "flakt"
+  ]
+ },
+ {
+  "id": "inflation-ranta",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "Inflationen och räntan hänger ihop",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Ekonomen förklarar att räntan och inflationen är [[mynt|två sidor av samma mynt]] för Riksbanken: höjer man den ena, pressar man den andra.",
+   "Att jämföra dagens räntor med nittiotalets är däremot att jämföra [[appel-paron|äpplen och päron]], eftersom villkoren var helt andra."
+  ],
+  "expressions": [
+   "mynt",
+   "appel-paron"
+  ]
+ },
+ {
+  "id": "lastbilsforbud",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Åkerierna tvingas följa nya regler",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Åkerierna fick god tid på sig att anpassa sig till de nya utsläppskraven. De som struntade i det [[skylla|får skylla sig själva]], säger miljöministern.",
+   "Branschen svarar att regeringen själv får [[kast|stå sitt kast]] om leveranserna till landsbygden stoppas."
+  ],
+  "expressions": [
+   "skylla",
+   "kast"
+  ]
+ },
+ {
+  "id": "lotteri",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Miljonvinsten som gick till fel person",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "När en kvinna i Umeå vann fem miljoner trodde hon att hon hade [[lyckans-ost|fått lyckans ost]]. Men lotten visade sig vara hennes grannes.",
+   "Det som [[priset|tar priset]] är att grannen hade slängt lotten i soporna. Nu ska tingsrätten avgöra vem pengarna tillhör."
+  ],
+  "expressions": [
+   "lyckans-ost",
+   "priset"
+  ]
+ },
+ {
+  "id": "granskning-region",
+  "topic": "Samhälle · Vård",
+  "minutes": 3,
+  "title": "Revisorerna granskar regionens avtal",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter larm om dyra hyrläkare har revisorerna fått i uppdrag att [[sommarna|syna avtalen i sömmarna]]. Det första de hittade var en ersättning på tre miljoner.",
+   "Kostnaderna går [[stav|stick i stäv]] med regionens eget beslut om att halvera inhyrningen."
+  ],
+  "expressions": [
+   "sommarna",
+   "stav"
+  ]
+ },
+ {
+  "id": "lofte-skatt",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Väljarna tar ministern på orden",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Finansministern lovade före valet att bensinskatten inte skulle höjas. Nu vill väljarna [[orden|ta henne på orden]].",
+   "En höjning [[fraga|kommer inte på fråga]], säger hon, även om budgetutrymmet har krympt."
+  ],
+  "expressions": [
+   "orden",
+   "fraga"
+  ]
+ },
+ {
+  "id": "pension-sparande",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "Ett buffertsparande kommer väl till pass",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Många hushåll har märkt att ett buffertsparande [[pass|kommer väl till pass]] när elräkningen plötsligt fördubblas.",
+   "Det som tidigare var [[guldkant|guldkant]] på tillvaron, som resor och restaurangbesök, är det första som stryks."
+  ],
+  "expressions": [
+   "pass",
+   "guldkant"
+  ]
+ },
+ {
+  "id": "teater-recension",
+  "topic": "Kultur",
+  "minutes": 3,
+  "title": "Strindberg på Dramaten",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Skådespelaren [[leva-in|lever sig in]] i rollen som Kaptenen så starkt att publiken glömmer att det är teater.",
+   "Under monologen i andra akten är salongen [[idel-ora|idel öra]]. Ingen hostar, ingen prasslar."
+  ],
+  "expressions": [
+   "leva-in",
+   "idel-ora"
+  ]
+ },
+ {
+  "id": "kommun-samarbete",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Grannkommunerna slår ihop sina skolor",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Två små kommuner i Dalarna har samarbetat [[vatt-torrt|i vått och torrt]] i trettio år. Nu tar de nästa steg och slår ihop sina gymnasieskolor.",
+   "Kommunalråden säger att elevernas [[val-ve|väl och ve]] måste gå före lokalpatriotismen."
+  ],
+  "expressions": [
+   "vatt-torrt",
+   "val-ve"
+  ]
+ },
+ {
+  "id": "dataintrang",
+  "topic": "Teknik · Samhälle",
+  "minutes": 3,
+  "title": "Hackarna låg i systemet i månader",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Kommunens IT-avdelning [[aning|hade inte en aning]] om att hackarna hade varit inne i systemen sedan i våras.",
+   "När utpressningsbrevet kom började hackarna [[ta-ton|ta ton]] och krävde tio miljoner i kryptovaluta."
+  ],
+  "expressions": [
+   "aning",
+   "ta-ton"
+  ]
+ },
+ {
+  "id": "avgang",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Ministern avgick på stående fot",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter avslöjandet om hennes privata affärer avgick ministern [[staende-fot|på stående fot]]. Statsministern hade inte ens hunnit kommentera.",
+   "Ingen kan [[rak-arm|på rak arm]] säga vem som tar över. Statsrådsberedningen säger att besked kommer i veckan."
+  ],
+  "expressions": [
+   "staende-fot",
+   "rak-arm"
+  ]
+ },
+ {
+  "id": "operationsko",
+  "topic": "Samhälle · Vård",
+  "minutes": 3,
+  "title": "Köerna till operation krymper",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Allt färre patienter behöver vänta mer än tre månader på att [[kniven|hamna under kniven]], visar nya siffror.",
+   "Regionerna menar att vården är [[battring|på bättringsvägen]] efter pandemin, men personalbristen är fortfarande stor."
+  ],
+  "expressions": [
+   "kniven",
+   "battring"
+  ]
+ },
+ {
+  "id": "rekrytering",
+  "topic": "Arbetsliv",
+  "minutes": 3,
+  "title": "När AI sorterar jobbansökningar",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Bolagen använder AI för att [[agnarna|skilja agnarna från vetet]] bland tusentals ansökningar. Men kritiker varnar för att algoritmerna missgynnar vissa grupper.",
+   "En chef som blev [[pa-plats|satt på plats]] av sin egen HR-avdelning säger att tekniken aldrig kan ersätta en intervju."
+  ],
+  "expressions": [
+   "agnarna",
+   "pa-plats"
+  ]
+ },
+ {
+  "id": "byggregler",
+  "topic": "Samhälle · Bostäder",
+  "minutes": 3,
+  "title": "Byggbolagen och de oändliga reglerna",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Byggherrarna säger att de nya tillgänglighetskraven [[gallfeber|retar gallfeber på]] hela branschen: varje lägenhet ska ha plats för en rullstol i badrummet.",
+   "Boverkets chef [[halsen|satte nästan kaffet i halsen]] när hon hörde kritiken, eftersom branschen själv var med och tog fram reglerna."
+  ],
+  "expressions": [
+   "gallfeber",
+   "halsen"
+  ]
+ },
+ {
+  "id": "stadsplan",
+  "topic": "Samhälle · Kultur",
+  "minutes": 3,
+  "title": "Det gamla stadshuset ska rivas",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Arkitekten som ritade stadshuset skulle [[graven-vanda|vända sig i graven]] om han visste vad som planeras, säger kulturföreningen.",
+   "Politikerna menar att [[tidens-tand|tidens tand]] har gjort byggnaden omöjlig att renovera."
+  ],
+  "expressions": [
+   "graven-vanda",
+   "tidens-tand"
+  ]
+ },
+ {
+  "id": "kinesisk-ekonomi",
+  "topic": "Ekonomi · Utrikes",
+  "minutes": 3,
+  "title": "Är Kinas tillväxt hållbar?",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Flera ekonomer beskriver Kinas fastighetssektor som [[koloss|en koloss på lerfötter]]: enorm, men byggd på skulder.",
+   "Byggandet i många städer går nu [[sparlaga|på sparlåga]], och de halvfärdiga husen står tomma."
+  ],
+  "expressions": [
+   "koloss",
+   "sparlaga"
+  ]
+ },
+ {
+  "id": "ung-ledare",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Ungdomsförbundets nya ordförande",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Den nya ordföranden är bara tjugo år men [[rag|har råg i ryggen]] och vägrar backa i frågan om sänkt rösträttsålder.",
+   "Redan första veckan [[framfotterna|visade hon framfötterna]] i en debatt mot partiets ekonomiske talesperson."
+  ],
+  "expressions": [
+   "rag",
+   "framfotterna"
+  ]
+ },
+ {
+  "id": "skidor",
+  "topic": "Sport",
+  "minutes": 3,
+  "title": "Spännande avgörande i Falun",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Svenskan [[millimetrarna|hade millimetrarna på sin sida]] när hon vann sprinten med en skidspets.",
+   "Norskan låg [[hack-hal|hack i häl]] genom hela finalen men orkade inte gå förbi på upploppet."
+  ],
+  "expressions": [
+   "millimetrarna",
+   "hack-hal"
+  ]
+ },
+ {
+  "id": "aldreboende",
+  "topic": "Samhälle · Äldre",
+  "minutes": 3,
+  "title": "Ensamma äldre lämnas åt sitt öde",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Utredningen visar att många äldre på boenden lämnas [[vind-vag|vind för våg]] på helgerna, när personalen är som minst.",
+   "För den som saknar [[tjocka-slakten|tjocka släkten]] blir det ofta dagar utan ett enda samtal."
+  ],
+  "expressions": [
+   "vind-vag",
+   "tjocka-slakten"
+  ]
  }
 ]

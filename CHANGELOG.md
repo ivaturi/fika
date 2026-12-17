@@ -2,6 +2,30 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.2.0 · Fras och Ord (unreleased)
+
+**What's new for you**
+
+- A calm home with two words, *Fras* and *Ord*. Each is struck through when it's done, and you can do them in any order.
+- *Fras*: a daily piece with two idioms from Wiktionary's list of Swedish idioms. About 13 weeks of pieces (78 pieces, 156 idioms), each idiom with its register and a short note.
+- *Ord*: three new words a day from the Swedish Kelly list at your CEFR level, in frequency order. Each word comes with an example sentence and a tap question. About 13 weeks of C1 words (246).
+- Your level is asked once on first launch and can be changed in *Inställningar*, next to sync.
+- The day chain counts a day only when both Fras and Ord are done.
+- Sundays: *Veckans uttryck* and *Veckans ord*, gap sentences with the week's idioms and words.
+- The notebook has its own screen, with idioms and words.
+- Sources are credited in *Inställningar*.
+
+**What we're testing**
+
+- Does adding three levelled words keep the session short enough that the chain stays unbroken for 7 days, now that a day needs both?
+
+**Known gaps**
+
+- Words with meanings exist only for C1 so far. Other levels show "no more words yet".
+- Kelly sets levels by frequency, so some C1 words feel easy.
+- Wrong choices are drawn from other entries and can sometimes be close in meaning.
+- No spaced review beyond Sundays, no typing, no live news.
+
 ## 0.1.0 · Idioms in the daily read (2026-12-17)
 
 **What's new for you**
