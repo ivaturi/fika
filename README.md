@@ -10,4 +10,6 @@ A calm daily read on the phone for making good Swedish richer: idioms, nuance an
 
 Run locally: serve the folder (e.g. `python3 -m http.server`) and open it in a browser; the app loads `data/*.json`. Add `?d=2026-12-20` to the URL to try a given day (e.g. a Sunday).
 
+Visit counts: anonymous screen counts go to GoatCounter (site code `SITE` in `js/stats.js`); nothing is counted on localhost or when the browser sends Do Not Track.
+
 Check content after any change: `node tools/check-content.mjs`.

@@ -2,6 +2,21 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.9.0 · Anonyma besök (2026-12-17)
+
+**What's new for you**
+
+- Fika counts anonymous visits with GoatCounter, so we can see which parts get used: which screens are opened (*Fras*, *Ord*, the Sunday review, the notebook, *Inställningar*) and when a Fras or Ord session is finished. It never sends what you read, your words, your notebook or your level. No cookies.
+- A quiet line at the bottom of *Inställningar* says so. If your browser asks not to be tracked (Do Not Track or Global Privacy Control), Fika counts nothing and the line says that instead.
+
+**What we're testing**
+
+- Do the counts answer the question "which parts get used?" once more people have the app?
+
+**Known gaps**
+
+- Ad blockers often block GoatCounter too, so the numbers are a floor, not a total.
+
 ## 0.8.0 · Fras på din nivå (2026-12-17)
 
 **What's new for you**
