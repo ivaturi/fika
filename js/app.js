@@ -55,20 +55,26 @@
   }
   const playButton = canSpeak ? `<button class="play" id="play" aria-label="Lyssna">▷</button>` : "";
 
-  // A tap question: the right answer is shown whichever is picked (no scoring).
-  function quiz(choices, answer, onAnswer) {
-    return {
-      html: choices.map((c, i) => `<button class="choice${i === answer ? " right" : ""}" data-i="${i}"><span>${c}</span></button>`).join(""),
-      bind() {
-        const box = app.querySelector(".quiz");
-        box.querySelectorAll(".choice").forEach(b => b.addEventListener("click", () => {
-          if (box.classList.contains("answered")) return;
-          b.classList.add("picked");
-          box.classList.add("answered");
-          if (onAnswer) onAnswer();
-        }));
-      }
+  // Think, then reveal (chosen 2026-12-17): no choices. The learner recalls the answer, then taps
+  // Visa (or the prompt) to see it. The English sits faint under the Swedish (chosen 2026-12-17).
+  const english = en => en ? `<span class="en"><span class="en-word">${en.word}</span><span class="en-def">${en.definition}</span></span>` : "";
+  function reveal(prompt, answer, shown) {
+    return `<div class="reveal${shown ? " shown" : ""}" id="reveal" role="button" tabindex="0" aria-live="polite">
+        <span class="prompt">${prompt}<br>tryck sedan för att se.</span>
+        <span class="meaning">${answer}</span>
+      </div>`;
+  }
+  const revealNav = (label, shown) => `<nav class="bottom reveal-nav${shown ? " shown" : ""}"><button class="centre" id="show">Visa</button><button class="right" id="next">${label} &nbsp;→</button></nav>`;
+  function bindReveal(onShow) {
+    const box = app.querySelector("#reveal"), nav = app.querySelector(".reveal-nav");
+    const show = () => {
+      if (box.classList.contains("shown")) return;
+      box.classList.add("shown"); nav.classList.add("shown");
+      if (onShow) onShow();
     };
+    box.addEventListener("click", show);
+    box.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); show(); } });
+    app.querySelector("#show").onclick = show;
   }
 
   // ---- Today's content ----
@@ -194,33 +200,36 @@
     app.querySelector("#home").onclick = showHome;
   }
 
-  // The question for an expression: hand-written if the entry has one, else "what does it mean" with
-  // two other expressions' meanings as the other choices.
-  function expressionQuestion(e) {
-    if (e.choices) return { question: e.question, choices: e.choices, answer: e.answer };
-    const others = stableShuffle(Object.values(expressions).filter(x => x.id !== e.id && x.meaning), e.id).slice(0, 2).map(x => x.meaning);
-    const choices = stableShuffle([e.meaning, ...others], e.id + "q");
-    return { question: `Vad betyder <em>${e.text}</em>?`, choices, answer: choices.indexOf(e.meaning) };
+  // The sentence in its piece that holds an expression, with the expression marked; "" if none.
+  function contextFor(e) {
+    const piece = pieces.find(p => p.expressions.includes(e.id));
+    if (!piece) return "";
+    const sentences = piece.body.join(" ").match(/[^.!?]+[.!?]+/g) || piece.body;
+    const s = sentences.find(x => x.includes(`[[${e.id}|`) && x.includes("]]"));
+    return s ? s.trim().replace(MARK, (_, id, t) => id === e.id ? `<span class="mark plain">${t}</span>` : t) : "";
   }
 
   // piece + index: in today's piece; review: opened from the notebook
   function showExpression(piece, index, review) {
     const e = review || expressions[piece.expressions[index]];
     const total = review ? 1 : piece.expressions.length;
-    const q = expressionQuestion(e);
-    const tap = quiz(q.choices, q.answer);
+    const context = contextFor(e);
+    const src = e.source && e.source.name === "Wiktionary" ? ` <a class="src" href="${e.source.url}" target="_blank" rel="noopener">Wiktionary</a>` : "";
     render(`
       <header class="top"><span>${review ? "Anteckningsbok" : `Uttryck ${index + 1} / ${total}`}</span>${playButton}</header>
-      <h2 class="phrase">${e.text}</h2>
-      <p class="register">${e.register || ""}</p>
-      <div class="quiz">
-        <p class="question">${q.question}</p>
-        ${tap.html}
-        <p class="note">${e.note || e.meaning}${e.source && e.source.name === "Wiktionary" ? ` <a class="src" href="${e.source.url}" target="_blank" rel="noopener">Wiktionary</a>` : ""}</p>
+      <div class="card">
+        <h2 class="word long">${e.text}</h2>
+        <p class="register">${e.register || ""}</p>
+        ${context ? `<p class="example centred">${context}</p>` : ""}
+        <div class="grow"></div>
+        ${reveal("Vad betyder det? Tänk efter,", `${e.meaning}${e.note ? `<span class="sv-note">${e.note}</span>` : ""}${english(e.english)}`, !!review)}
+        ${src ? `<p class="src-line">${src}</p>` : ""}
+        <div class="grow"></div>
       </div>
-      <div class="grow"></div>
-      <nav class="bottom"><button class="right" id="next">${review ? "Tillbaka" : "Nästa"} &nbsp;→</button></nav>`, "expr");
-    tap.bind();
+      ${revealNav(review ? "Tillbaka" : "Nästa", !!review)}`, "expr");
+    const srcLine = app.querySelector(".src-line");
+    bindReveal(() => srcLine && srcLine.classList.add("shown"));
+    if (review && srcLine) srcLine.classList.add("shown");
     if (canSpeak) app.querySelector("#play").onclick = () => speak(e.text);
     app.querySelector("#next").onclick = () => {
       if (review) return showNotebook();
@@ -232,36 +241,33 @@
   }
 
   // Sunday: a gap sentence for each idiom of the week. Hand-written if the entry has one, else the
-  // sentence from its piece, with base forms as choices; the gap fills with the form used in the piece.
+  // sentence from its piece; Visa fills the gap with the form used.
   function recallFor(e) {
-    if (e.recall) return { sentence: e.recall.sentence, choices: e.recall.choices, answer: e.recall.answer, fill: e.recall.choices[e.recall.answer] };
+    if (e.recall) return { sentence: e.recall.sentence, fill: e.recall.choices[e.recall.answer] };
     const piece = pieces.find(p => p.expressions.includes(e.id));
     const sentences = piece.body.join(" ").match(/[^.!?]+[.!?]+/g) || piece.body;
     const s = sentences.find(x => x.includes(`[[${e.id}|`)).trim();
     let fill = "";
     const sentence = s.replace(MARK, (_, id, t) => id === e.id ? (fill = t, "___") : t);
-    const others = stableShuffle(Object.values(expressions).filter(x => x.id !== e.id), e.id + "r").slice(0, 2).map(x => x.text);
-    const choices = stableShuffle([e.text, ...others], e.id + "rc");
-    return { sentence, choices, answer: choices.indexOf(e.text), fill };
+    return { sentence, fill };
   }
 
-  function gapScreen({ label, index, total, sentence, choices, answer, fill, note, onNext }) {
+  function gapScreen({ label, index, total, sentence, fill, prompt, answer, onNext }) {
     const [before, after] = sentence.split("___");
-    const tap = quiz(choices, answer, () => {
+    render(`
+      <header class="top"><span>${label} · ${index + 1} / ${total}</span><span>${headerDate(today)}</span></header>
+      <div class="card">
+        <p class="gap-sentence">${before}<span class="gap">&nbsp;</span>${after}</p>
+        <div class="grow"></div>
+        ${reveal(prompt, answer)}
+        <div class="grow"></div>
+      </div>
+      ${revealNav("Nästa")}`, "recall");
+    bindReveal(() => {
       const gap = app.querySelector(".gap");
       gap.textContent = fill;
       gap.classList.add("filled");
     });
-    render(`
-      <header class="top ruled"><span>${label} · ${index + 1} / ${total}</span><span>${headerDate(today)}</span></header>
-      <p class="gap-sentence">${before}<span class="gap">&nbsp;</span>${after}</p>
-      <div class="quiz">
-        ${tap.html}
-        <p class="note">${note}</p>
-      </div>
-      <div class="grow"></div>
-      <nav class="bottom"><button class="right" id="next">Nästa &nbsp;→</button></nav>`, "recall");
-    tap.bind();
     app.querySelector("#next").onclick = onNext;
   }
 
@@ -270,7 +276,8 @@
     const r = recallFor(e);
     gapScreen({
       label: "Veckans uttryck", index, total: items.length, ...r,
-      note: `${e.text}${e.register ? " · " + e.register.toLowerCase() : ""}`,
+      prompt: "Vilket uttryck saknas? Tänk efter,",
+      answer: `${e.text}<span class="sv-note">${e.meaning}</span>${english(e.english)}`,
       onNext: () => {
         if (index + 1 < items.length) return showRecall(items, index + 1);
         FikaStore.finish(today, "fras", []);
@@ -303,13 +310,6 @@
     app.querySelector("#settings").onclick = () => showSettings();
   }
 
-  function wordChoices(w) {
-    const same = words.filter(x => x.id !== w.id && x.pos === w.pos);
-    const pool = same.length >= 2 ? same : words.filter(x => x.id !== w.id);
-    return stableShuffle(pool, w.id).slice(0, 2);
-  }
-
-  // Think, then reveal (chosen 2026-12-17): no choices; the learner recalls the meaning, then taps to see it.
   function showWord(list, index, review) {
     const w = list[index];
     const example = w.example.replace(WORD_MARK, `<span class="mark plain">$1</span>`);
@@ -321,18 +321,11 @@
         <p class="register">${meta}</p>
         <p class="example centred">${example}</p>
         <div class="grow"></div>
-        <button class="reveal${review ? " shown" : ""}" id="reveal" aria-live="polite">
-          <span class="prompt">Vad betyder det? Tänk efter,<br>tryck sedan för att se.</span>
-          <span class="meaning">${w.meaning}${w.english ? `<span class="en"><span class="en-word">${w.english.word}</span><span class="en-def">${w.english.definition}</span></span>` : ""}</span>
-        </button>
+        ${reveal("Vad betyder det? Tänk efter,", `${w.meaning}${english(w.english)}`, review)}
         <div class="grow"></div>
       </div>
-      <nav class="bottom reveal-nav"><button class="centre" id="show">Visa</button><button class="right" id="next">${review ? "Tillbaka" : "Nästa"} &nbsp;→</button></nav>`, "word");
-    const nav = app.querySelector(".bottom");
-    const show = () => { app.querySelector("#reveal").classList.add("shown"); nav.classList.add("shown"); };
-    if (review) nav.classList.add("shown");
-    app.querySelector("#reveal").onclick = show;
-    app.querySelector("#show").onclick = show;
+      ${revealNav(review ? "Tillbaka" : "Nästa", review)}`, "word");
+    bindReveal();
     if (canSpeak) app.querySelector("#play").onclick = () => speak(`${w.text}. ${plain(w.example)}`);
     app.querySelector("#next").onclick = () => {
       if (review) return showNotebook();
@@ -346,10 +339,10 @@
     const w = items[index];
     let fill = "";
     const sentence = w.example.replace(WORD_MARK, (_, t) => (fill = t, "___"));
-    const choices = stableShuffle([w.text, ...wordChoices(w).map(x => x.text)], w.id + "rc");
     gapScreen({
-      label: "Veckans ord", index, total: items.length, sentence, choices, answer: choices.indexOf(w.text), fill,
-      note: `${w.text} · ${w.meaning}`,
+      label: "Veckans ord", index, total: items.length, sentence, fill,
+      prompt: "Vilket ord saknas? Tänk efter,",
+      answer: `${w.text}<span class="sv-note">${w.meaning}</span>${english(w.english)}`,
       onNext: () => {
         if (index + 1 < items.length) return showWordRecall(items, index + 1);
         FikaStore.finish(today, "ord", []);
@@ -412,7 +405,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.2.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.3.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));

@@ -2,7 +2,7 @@
 //   node tools/check-content.mjs
 // Format (see data/README.md):
 //   pieces.json       [{ id, topic, minutes, title, level, source, body: [paragraph], expressions: [expressionId] }]
-//   expressions.json  [{ id, text, meaning, level, source, register?, note?, question?, choices?, answer?, recall? }]
+//   expressions.json  [{ id, text, meaning, english: { word, definition }, level, source, register?, note?, question?, choices?, answer?, recall? }]
 //   words.json        [{ id, text, marker, pos, meaning, english: { word, definition }, example, level, source }]
 import { readFileSync } from "node:fs";
 
@@ -49,6 +49,7 @@ for (const p of pieces) {
 for (const e of expressions) {
   entry(e, `expression ${e.id}`);
   if (!used.has(e.id)) fail(`expression ${e.id}`, "not used by any piece");
+  if (!e.english || !e.english.word || !e.english.definition) fail(`expression ${e.id}`, "missing english word or definition");
   if (e.choices && !(e.answer >= 0 && e.answer < e.choices.length)) fail(`expression ${e.id}`, "answer out of range");
 }
 for (const w of words) {

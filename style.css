@@ -43,17 +43,6 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 /* Expression */
 .phrase { margin-top: 2.4rem; font-size: 2rem; line-height: 1.2; font-weight: 300; letter-spacing: -.01em; }
 .register { margin-top: .9rem; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--faint); font-weight: 400; }
-.question { margin-top: 2.2rem; padding-bottom: .9rem; border-bottom: 1px solid var(--rule); color: var(--soft); }
-.choice { display: flex; gap: 1rem; align-items: flex-start; width: 100%; padding: 1.05rem 0; border-bottom: 1px solid var(--rule); font-size: 1.05rem; line-height: 1.45; }
-.choice span { flex: 1; }
-.choice::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-top: .45rem; border-radius: 50%; }
-.answered .choice { cursor: default; color: var(--faint); }
-.answered .choice.right { color: var(--ink); font-weight: 500; }
-.answered .choice.right::after { background: var(--red); }
-.answered .choice.picked:not(.right) { color: var(--soft); text-decoration: line-through; text-decoration-color: var(--faint); }
-.note { margin-top: 1.6rem; color: var(--soft); line-height: 1.7; opacity: 0; transition: opacity .4s; }
-.answered .note { opacity: 1; }
-.note em { font-style: normal; text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: .25em; }
 .play { font-size: 1rem; color: var(--soft); padding: .25rem; }
 
 /* Chain */
@@ -73,7 +62,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 
 .fade { animation: fade .35s ease-out; }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .fade { animation: none; } .note { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .fade { animation: none; } }
 
 /* Sunday recall */
 .gap-sentence { margin-top: 1rem; font-size: 1.35rem; line-height: 1.6; font-weight: 300; padding-bottom: 1.6rem; border-bottom: 1px solid var(--rule); }
@@ -106,7 +95,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .right-note { margin-left: auto; color: var(--soft); font-size: .9rem; }
 .credits { margin-top: .6rem; font-size: .85rem; line-height: 1.6; color: var(--soft); }
 .credits p + p { margin-top: .5rem; }
-.credits a, .note a.src { color: var(--soft); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: .25em; }
+.credits a, a.src { color: var(--soft); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: .25em; }
 .marker { color: var(--faint); font-size: 1.2rem; }
 .example { margin-top: 1.6rem; font-size: 1.1rem; line-height: 1.7; color: #3a3936; }
 .mark.plain { cursor: default; }
@@ -129,7 +118,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .word { margin-top: 3.5rem; font-size: 3rem; font-weight: 300; line-height: 1.05; letter-spacing: -.01em; }
 .card .register { margin-top: .8rem; }
 .example.centred { margin-top: 1.8rem; max-width: 19rem; font-size: 1.02rem; color: var(--soft); }
-.reveal { display: grid; width: 100%; padding: 1.5rem 0; text-align: center; }
+.reveal { display: grid; cursor: pointer; width: 100%; padding: 1.5rem 0; text-align: center; }
 .reveal > span { grid-area: 1 / 1; align-self: center; transition: opacity .35s; }
 .reveal .prompt { color: var(--faint); font-size: 1.05rem; line-height: 1.5; }
 .reveal .meaning { opacity: 0; font-size: 1.3rem; line-height: 1.5; font-weight: 400; }
@@ -145,3 +134,10 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .en { display: block; margin-top: 1.6rem; }
 .en-word { display: block; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--faint); font-weight: 400; }
 .en-def { display: block; margin-top: .45rem; font-size: .95rem; line-height: 1.5; color: var(--faint); font-weight: 300; }
+/* Fras and Sunday in the same pattern */
+.word.long { font-size: 2.2rem; line-height: 1.2; }
+.sv-note { display: block; margin-top: .9rem; font-size: .95rem; line-height: 1.6; color: var(--soft); font-weight: 300; }
+.sv-note em { font-style: normal; text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: .25em; }
+.src-line { font-size: .8rem; opacity: 0; transition: opacity .35s; }
+.src-line.shown { opacity: 1; }
+.card .gap-sentence { margin-top: 3.5rem; border: 0; padding: 0; font-size: 1.45rem; line-height: 1.7; }

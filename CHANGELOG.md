@@ -2,6 +2,25 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.3.0 · Tänk efter (unreleased)
+
+**What's new for you**
+
+- No more multiple choice. Every question is now *think, then reveal*: you see the word, idiom or gap sentence, recall the answer yourself, and tap *Visa* to see it.
+- *Ord* and *Fras* show the word or idiom large and centred, with its example sentence; the idiom's sentence comes from its piece.
+- After *Visa*, the English word or idiom and a short English definition sit faint under the Swedish meaning. Written for all 246 words and 156 idioms.
+- Sundays: *Visa* fills the gap and shows the idiom or word with its meaning and English.
+- The notebook opens with the meaning already showing.
+
+**What we're testing**
+
+- Does recalling before revealing feel more like real reading than picking from three, without slowing the session down?
+
+**Known gaps**
+
+- No way to mark a word as "knew it" or "didn't"; nothing is scored, by design.
+- The hand-written choices in the first 12 idioms are no longer used (kept in the data for now).
+
 ## 0.2.0 · Fras och Ord (unreleased)
 
 **What's new for you**
