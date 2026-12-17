@@ -133,22 +133,14 @@
         <span class="task-name">${name}</span><span class="task-sub">${sub}</span>
         <span class="task-state">${done ? "Klar" : "→"}</span></button></li>`;
     };
-    const set = new Set(progress.days);
-    const dow = (asDate(today).getUTCDay() + 6) % 7;
-    const monday = addDays(today, -dow - 7);
-    const dots = Array.from({ length: 14 }, (_, i) => {
-      const d = addDays(monday, i);
-      const cls = ["dot", set.has(d) && "done", d === today && "today", d > today && "future"].filter(Boolean).join(" ");
-      return `<span class="${cls}" title="${d}"></span>`;
-    }).join("");
     const n = chainLength(progress.days);
     const both = doneToday(progress, "fras") && doneToday(progress, "ord");
-    // One thing in focus: the two tasks. The chain shows only once both are done.
+    // One thing in focus: the two tasks. The chain is a quiet number near the bottom.
     render(`
-      <header class="top ruled"><span>${headerDate(today)}</span><span>${n === 1 ? "1 dag i rad" : n + " dagar i rad"}</span></header>
-      <ul class="rows tasks">${row("fras", "Fras", fras)}${row("ord", "Ord", ord)}</ul>
-      ${both ? `<div class="chain"><div class="dots">${dots}</div><p class="hint">Vi ses i morgon.</p></div>` : ""}
+      <header class="top"><span>${headerDate(today)}</span></header>
+      <ul class="tasks">${row("fras", "Fras", fras)}${row("ord", "Ord", ord)}</ul>
       <div class="grow"></div>
+      <div class="streak"><span class="streak-n">${n}</span><span class="streak-label">${n === 1 ? "dag i rad" : "dagar i rad"}${both ? " · vi ses i morgon" : ""}</span></div>
       <nav class="bottom quiet"><button id="notebook">Anteckningsbok</button><button class="right" id="settings">Inställningar</button></nav>`, "home");
     app.querySelectorAll(".task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = showNotebook;
