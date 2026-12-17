@@ -8,6 +8,7 @@
 
   const STR = {
     en: {
+      tagline: "A little Swedish with your coffee",
       fras: "Phrases", ord: "Words",
       weekFras: "Weekly phrases", weekOrd: "Weekly words",
       newWords: (n, level) => n === 3 ? `Three new words · ${level}` : `${n} new ${n === 1 ? "word" : "words"} · ${level}`,
@@ -60,6 +61,7 @@
       locale: "en-GB",
     },
     sv: {
+      tagline: "Lite svenska till kaffet",
       fras: "Fras", ord: "Ord",
       weekFras: "Veckans uttryck", weekOrd: "Veckans ord",
       newWords: (n, level) => n === 3 ? `Tre nya ord · ${level}` : `${n} nya ord · ${level}`,

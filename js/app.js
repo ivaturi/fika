@@ -151,6 +151,7 @@
     // One thing in focus: the two tasks. The chain is a quiet number near the bottom.
     render(`
       <header class="top"><span>${headerDate(today)}</span></header>
+      <p class="tagline">${t("tagline")}</p>
       <div class="home-tasks">${row("fras", t("fras"), fras)}${row("ord", t("ord"), ord)}</div>
       <div class="streak"><span class="streak-n">${n}</span><span class="streak-label">${t("days", n)}</span></div>
       <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button><button class="right" id="settings">${t("settings")}</button></nav>`, "home");

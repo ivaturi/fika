@@ -8,6 +8,7 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 
 - Fika speaks English or Swedish. Pick it under *Language* at the top of Settings. New devices start in English; a device that already had Fika keeps Swedish until you switch.
 - Only the app's own words change. In English the two daily tasks are *Phrases* and *Words*. The pieces, idioms, words and meanings stay Swedish.
+- Home has a quiet line under the date: *A little Swedish with your coffee* (*Lite svenska till kaffet* in Swedish).
 - The English under a meaning is now a quiet footnote just above *Next*, after you reveal, so the Swedish stands alone.
 
 **What we're testing**
