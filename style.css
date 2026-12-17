@@ -140,8 +140,8 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .tasks .task.done::after { content: ""; width: .55rem; height: .55rem; margin-left: 1rem; border-radius: 50%; background: var(--red); }
 .streak-n { font-size: 2rem; }
 .streak-label { font-size: .85rem; color: var(--faint); }
-/* Home: two circles (chosen 2026-12-17) */
-.circles { flex: 1; display: flex; justify-content: center; align-items: center; gap: 1.6rem; }
-.circle { width: 8.5rem; height: 8.5rem; border-radius: 50%; border: 1px solid var(--ink); display: flex; align-items: center; justify-content: center; text-align: center; font-size: 1.8rem; font-weight: 300; transition: background .3s, color .3s; }
-.circle.done { border-color: var(--red); background: var(--red); color: var(--paper); }
+/* Home: two big words; done is muted and struck through, like a task (chosen 2026-12-17) */
+.home-tasks { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6rem; }
+.home-task { font-size: 3.6rem; font-weight: 300; line-height: 1; padding: .4rem 1.2rem; text-align: center; }
+.home-task.done { color: var(--faint); text-decoration: line-through; text-decoration-thickness: 1px; text-decoration-color: var(--faint); }
 .streak { justify-content: center; }

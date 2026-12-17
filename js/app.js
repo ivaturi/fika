@@ -129,17 +129,17 @@
       : `Inga fler ord på ${progress.level} än`;
     const row = (kind, name, sub) => {
       const done = doneToday(progress, kind);
-      return `<button class="circle${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? ", klar" : ""}">${name}</button>`;
+      return `<button class="home-task${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? ", klar" : ""}">${name}</button>`;
     };
     const n = chainLength(progress.days);
     const both = doneToday(progress, "fras") && doneToday(progress, "ord");
     // One thing in focus: the two tasks. The chain is a quiet number near the bottom.
     render(`
       <header class="top"><span>${headerDate(today)}</span></header>
-      <div class="circles">${row("fras", "Fras", fras)}${row("ord", "Ord", ord)}</div>
+      <div class="home-tasks">${row("fras", "Fras", fras)}${row("ord", "Ord", ord)}</div>
       <div class="streak"><span class="streak-n">${n}</span><span class="streak-label">${n === 1 ? "dag i rad" : "dagar i rad"}</span></div>
       <nav class="bottom quiet"><button id="notebook">Anteckningsbok</button><button class="right" id="settings">Inställningar</button></nav>`, "home");
-    app.querySelectorAll(".circle").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
+    app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = showNotebook;
     app.querySelector("#settings").onclick = () => showSettings();
   }
