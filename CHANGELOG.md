@@ -2,7 +2,22 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
-## 0.4.0 · Anteckningsbok A–Ö (unreleased)
+## 0.5.0 · Versioner (2026-12-17)
+
+**What's new for you**
+
+- *Inställningar* shows which version of Fika you have. Tap it to see what's new in each version, newest first.
+
+**What we're testing**
+
+- Is it easy to see what changed since you last looked, without it getting in the way?
+
+**Known gaps**
+
+- The notes are in English, as they are written in the changelog.
+- Nothing tells you a new version has arrived; you look when you're curious.
+
+## 0.4.0 · Anteckningsbok A–Ö (2026-12-17)
 
 **What's new for you**
 
@@ -19,7 +34,7 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 - No search box and no haptic tick on the rail (iPhone browsers don't allow it).
 - Entries still open with the meaning showing.
 
-## 0.3.0 · Tänk efter (unreleased)
+## 0.3.0 · Tänk efter (2026-12-17)
 
 **What's new for you**
 
@@ -38,7 +53,7 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 - No way to mark a word as "knew it" or "didn't"; nothing is scored, by design.
 - The hand-written choices in the first 12 idioms are no longer used (kept in the data for now).
 
-## 0.2.0 · Fras och Ord (unreleased)
+## 0.2.0 · Fras och Ord (2026-12-17)
 
 **What's new for you**
 
