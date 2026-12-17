@@ -194,6 +194,8 @@
       const jump = (x, y) => {
         const t = document.elementFromPoint(x, y);
         if (!t || !t.dataset || !t.dataset.letter) return;
+        railEl.querySelectorAll(".active").forEach(x => x.classList.remove("active"));
+        t.classList.add("active");
         const i = ALPHABET.indexOf(t.dataset.letter);
         for (let j = i; j >= 0; j--) {
           const sec = document.getElementById("letter-" + ALPHABET[j]);
@@ -203,6 +205,9 @@
       };
       railEl.addEventListener("pointerdown", ev => { railEl.setPointerCapture(ev.pointerId); jump(ev.clientX, ev.clientY); });
       railEl.addEventListener("pointermove", ev => { if (ev.buttons) jump(ev.clientX, ev.clientY); });
+      const release = () => railEl.querySelectorAll(".active").forEach(x => x.classList.remove("active"));
+      railEl.addEventListener("pointerup", release);
+      railEl.addEventListener("pointercancel", release);
     }
   }
 
