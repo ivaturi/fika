@@ -14,7 +14,7 @@ Every entry has `id`, `text`, `meaning`, `level` (A1–C2) and `source` (`{ name
 
 | Script | Source | Writes |
 | --- | --- | --- |
-| `tools/import-kelly.mjs kelly.csv` | Swedish Kelly list (level, rank, word class) plus our meanings in `sources/kelly-meanings.json` | `words.json` |
+| `tools/import-kelly.mjs kelly.csv` | Swedish Kelly list (level, rank, word class) plus our meanings in `sources/kelly-meanings.json`. Only lemmas with a meaning are written, so leaving out Kelly's function words, numbers and names at A1 is a matter of not writing them a meaning. Dictionary notes such as "(vardagl. va)" are dropped from the word shown. | `words.json` |
 | `tools/import-wiktionary.mjs` | Wiktionary's category of Swedish idioms | `sources/wiktionary-idioms.json`, the pool pieces pick idioms from |
 
 Credits and licences: [CREDITS.md](CREDITS.md).

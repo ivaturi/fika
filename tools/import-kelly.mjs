@@ -37,13 +37,17 @@ const unmarked = [];
 // A lemma that Kelly lists more than once (e.g. "trots" as preposition and noun) is keyed "lemma@LEVEL".
 const count = rows.reduce((a, r) => (a[r["Lemma"]] = (a[r["Lemma"]] || 0) + 1, a), {});
 const keyOf = r => count[r["Lemma"]] > 1 ? `${r["Lemma"]}@${r["CEFR Level"]}` : r["Lemma"];
+const written = new Set();
 for (const r of rows) {
   const m = meanings[keyOf(r)];
-  if (!m) continue;
+  // Kelly can list one lemma twice at a level (e.g. "mycket" as adverb and adjective): one meaning, one word.
+  if (!m || written.has(keyOf(r))) continue;
+  written.add(keyOf(r));
   if (!/\[\[[^\]]+\]\]/.test(m.example)) unmarked.push(r["Lemma"]);
   words.push({
     id: "kelly-" + r["ID"],
-    text: r["Lemma"],
+    // Drop dictionary notes such as "vara (vardagl. va)" from the word shown.
+    text: r["Lemma"].replace(/\s*\(.*\)\s*$/, ""),
     marker: r["Marker"] || "",
     pos: POS[r["POS"]] || r["POS"],
     meaning: m.meaning,
