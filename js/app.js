@@ -1,6 +1,6 @@
 (function () {
   const app = document.getElementById("app");
-  let pieces = [], expressions = {}, words = [], wordsById = {};
+  let pieces = [], expressions = {}, words = [], wordsById = {}, versions = [];
 
   // ---- Dates (the device's local day; ?d=YYYY-MM-DD overrides for testing) ----
   const override = new URLSearchParams(location.search).get("d");
@@ -408,6 +408,8 @@
       <p class="hint">Nya ord kommer från den nivå du väljer. Dagens ord ändras inte.</p>
       <p class="section">Synk</p>
       <ul class="rows compact"><li><button id="sync"><span>Privat gist på GitHub</span><span class="right-note">${FikaStore.hasToken() ? "på" : "av"} &nbsp;→</span></button></li></ul>
+      ${versions.length ? `<p class="section">Version</p>
+      <ul class="rows compact"><li><button id="versions"><span>Fika ${versions[0].number}</span><span class="right-note">historik &nbsp;→</span></button></li></ul>` : ""}
       <p class="section">Källor</p>
       <div class="credits">
         <p>Idiomen kommer från Wiktionarys lista över <a href="https://en.wiktionary.org/wiki/Category:Swedish_idioms" target="_blank" rel="noopener">svenska idiom</a> (CC BY-SA 4.0).</p>
@@ -418,6 +420,40 @@
     app.querySelector("#close").onclick = showHome;
     app.querySelectorAll("[data-level]").forEach(b => b.addEventListener("click", () => { FikaStore.setLevel(b.dataset.level); showSettings(); }));
     app.querySelector("#sync").onclick = () => showSync();
+    if (versions.length) app.querySelector("#versions").onclick = showVersions;
+  }
+
+  // ---- Versions: read straight from CHANGELOG.md, so the history is written once ----
+  const escapeHtml = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const inline = t => escapeHtml(t).replace(/\*\*(.+?)\*\*/g, "$1").replace(/\*(.+?)\*/g, "<em>$1</em>");
+  function parseChangelog(md) {
+    const list = [];
+    let v = null, part = null;
+    for (const line of md.split("\n")) {
+      const head = line.match(/^## (\S+) · (.+?)(?: \((.+)\))?\s*$/);
+      if (head) { v = { number: head[1], name: head[2], date: head[3] && /^\d{4}-\d\d-\d\d$/.test(head[3]) ? head[3] : "", parts: [] }; list.push(v); part = null; continue; }
+      if (!v) continue;
+      const label = line.match(/^\*\*(.+)\*\*\s*$/);
+      if (label) { part = { label: label[1], items: [] }; v.parts.push(part); continue; }
+      const item = line.match(/^- (.+)/);
+      if (item && part) part.items.push(item[1]);
+    }
+    return list;
+  }
+  function longDate(iso) {
+    return new Intl.DateTimeFormat("sv-SE", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(asDate(iso));
+  }
+  function showVersions() {
+    render(`
+      <header class="top"><span>Versioner</span><button id="close">Stäng</button></header>
+      <div class="versions">${versions.map(v => `
+        <section class="version">
+          <h2><span class="v-number">${v.number}</span> ${inline(v.name)}</h2>
+          ${v.date ? `<p class="v-date">${longDate(v.date)}</p>` : ""}
+          ${v.parts.map(p => `<p class="v-label">${inline(p.label)}</p><ul>${p.items.map(i => `<li>${inline(i)}</li>`).join("")}</ul>`).join("")}
+        </section>`).join("")}
+      </div>`, "versions");
+    app.querySelector("#close").onclick = () => showSettings();
   }
 
   function showSync(message) {
@@ -452,13 +488,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.4.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.5.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
+    fetch("CHANGELOG.md?v=0.5.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
