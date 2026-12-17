@@ -3,6 +3,10 @@
   "id": "sopa-under-mattan",
   "text": "sopa något under mattan",
   "meaning": "gömma ett problem i stället för att ta itu med det",
+  "english": {
+   "word": "sweep something under the carpet",
+   "definition": "to hide a problem instead of dealing with it"
+  },
   "level": "C1",
   "source": {
    "name": "Fika"
@@ -30,6 +34,10 @@
   "id": "ligga-steget-fore",
   "text": "ligga steget före",
   "meaning": "vara längre fram än andra, hinna före",
+  "english": {
+   "word": "stay one step ahead",
+   "definition": "to be further along than others"
+  },
   "level": "C1",
   "source": {
    "name": "Fika"
@@ -57,6 +65,10 @@
   "id": "hanka-sig-fram",
   "text": "hanka sig fram",
   "meaning": "klara sig knappt och provisoriskt",
+  "english": {
+   "word": "scrape by",
+   "definition": "to barely manage, by makeshift means"
+  },
   "level": "C1",
   "source": {
    "name": "Fika"
@@ -84,6 +96,10 @@
   "id": "dra-sitt-stra",
   "text": "dra sitt strå till stacken",
   "meaning": "bidra med sin del till något gemensamt",
+  "english": {
+   "word": "do one's bit",
+   "definition": "to contribute one's share to a shared effort"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -112,6 +128,10 @@
   "id": "ga-pa-tomgang",
   "text": "gå på tomgång",
   "meaning": "vara igång utan att leda någonstans",
+  "english": {
+   "word": "tick over, idle",
+   "definition": "to keep running without getting anywhere"
+  },
   "level": "C1",
   "source": {
    "name": "Fika"
@@ -139,6 +159,10 @@
   "id": "halla-god-min",
   "text": "hålla god min",
   "meaning": "dölja sitt missnöje och se nöjd ut",
+  "english": {
+   "word": "keep a straight face",
+   "definition": "to hide displeasure and look content"
+  },
   "level": "C1",
   "source": {
    "name": "Fika"
@@ -166,6 +190,10 @@
   "id": "lagga-korten",
   "text": "lägga korten på bordet",
   "meaning": "redovisa allt öppet",
+  "english": {
+   "word": "put one's cards on the table",
+   "definition": "to reveal everything openly"
+  },
   "level": "C1",
   "source": {
    "name": "Fika"
@@ -193,6 +221,10 @@
   "id": "katten-grot",
   "text": "gå som katten kring het gröt",
   "meaning": "undvika att komma till saken",
+  "english": {
+   "word": "beat about the bush",
+   "definition": "to avoid getting to the point"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -221,6 +253,10 @@
   "id": "nypa-salt",
   "text": "ta något med en nypa salt",
   "meaning": "vara lite skeptisk till något",
+  "english": {
+   "word": "take something with a pinch of salt",
+   "definition": "to be a little sceptical of something"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -249,6 +285,10 @@
   "id": "dra-oronen",
   "text": "dra öronen åt sig",
   "meaning": "bli försiktig och tveksam",
+  "english": {
+   "word": "have second thoughts",
+   "definition": "to become cautious and hesitant"
+  },
   "level": "C1",
   "source": {
    "name": "Fika"
@@ -276,6 +316,10 @@
   "id": "agg-korg",
   "text": "lägga alla ägg i samma korg",
   "meaning": "satsa allt på en enda sak",
+  "english": {
+   "word": "put all one's eggs in one basket",
+   "definition": "to stake everything on a single thing"
+  },
   "level": "C1",
   "source": {
    "name": "Fika"
@@ -303,6 +347,10 @@
   "id": "over-an",
   "text": "gå över ån efter vatten",
   "meaning": "leta långt bort efter något som finns nära",
+  "english": {
+   "word": "look far afield for what is close by",
+   "definition": "to search far away for something near at hand"
+  },
   "level": "C1",
   "source": {
    "name": "Fika"
@@ -330,6 +378,10 @@
   "id": "satta-kappar",
   "text": "sätta käppar i hjulen",
   "meaning": "försvåra eller hindra något som andra försöker genomföra",
+  "english": {
+   "word": "put a spoke in someone's wheel",
+   "definition": "to hinder what others are trying to do"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -342,6 +394,10 @@
   "id": "ta-tjuren",
   "text": "ta tjuren vid hornen",
   "meaning": "ta itu med ett svårt problem direkt och modigt",
+  "english": {
+   "word": "take the bull by the horns",
+   "definition": "to tackle a hard problem directly and bravely"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -354,6 +410,10 @@
   "id": "sura-applet",
   "text": "bita i det sura äpplet",
   "meaning": "tvingas göra något obehagligt som inte går att undvika",
+  "english": {
+   "word": "bite the bullet",
+   "definition": "to be forced to do something unpleasant but unavoidable"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -366,6 +426,10 @@
   "id": "grevens-tid",
   "text": "i grevens tid",
   "meaning": "i sista stund, precis innan det blir för sent",
+  "english": {
+   "word": "in the nick of time",
+   "definition": "at the last moment, just before it is too late"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -378,6 +442,10 @@
   "id": "mellan-stolar",
   "text": "falla mellan två stolar",
   "meaning": "hamna utanför eftersom ingen tar ansvar",
+  "english": {
+   "word": "fall between two stools",
+   "definition": "to be left out because no one takes responsibility"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -390,6 +458,10 @@
   "id": "rinna-sanden",
   "text": "rinna ut i sanden",
   "meaning": "sakta upphöra utan att leda till något",
+  "english": {
+   "word": "peter out",
+   "definition": "to slowly stop without leading anywhere"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -402,6 +474,10 @@
   "id": "lagga-locket",
   "text": "lägga locket på",
   "meaning": "tysta ner något så att det inte blir känt",
+  "english": {
+   "word": "put a lid on it",
+   "definition": "to hush something up so it doesn't become known"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -414,6 +490,10 @@
   "id": "under-stol",
   "text": "sticka under stol med",
   "meaning": "dölja eller hålla inne med något",
+  "english": {
+   "word": "keep under wraps",
+   "definition": "to hide or keep quiet about something"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -426,6 +506,10 @@
   "id": "is-i-magen",
   "text": "ha is i magen",
   "meaning": "hålla sig lugn och inte agera förhastat",
+  "english": {
+   "word": "keep a cool head",
+   "definition": "to stay calm and not act rashly"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -438,6 +522,10 @@
   "id": "sakta-backarna",
   "text": "sakta i backarna",
   "meaning": "ta det lugnt, inte gå för fort fram",
+  "english": {
+   "word": "easy does it",
+   "definition": "take it easy, don't rush ahead"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -450,6 +538,10 @@
   "id": "handduken",
   "text": "kasta in handduken",
   "meaning": "ge upp",
+  "english": {
+   "word": "throw in the towel",
+   "definition": "to give up"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -462,6 +554,10 @@
   "id": "stopet",
   "text": "gå i stöpet",
   "meaning": "misslyckas, inte bli av",
+  "english": {
+   "word": "fall through",
+   "definition": "to fail, not happen"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -474,6 +570,10 @@
   "id": "korta",
   "text": "komma till korta",
   "meaning": "inte räcka till, misslyckas jämfört med andra",
+  "english": {
+   "word": "fall short",
+   "definition": "to not be enough, to fail compared with others"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -486,6 +586,10 @@
   "id": "ta-itu",
   "text": "ta itu med",
   "meaning": "börja arbeta med att lösa något",
+  "english": {
+   "word": "deal with, tackle",
+   "definition": "to start working on solving something"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -498,6 +602,10 @@
   "id": "kappan",
   "text": "vända kappan efter vinden",
   "meaning": "ändra åsikt efter vad som är populärt",
+  "english": {
+   "word": "trim one's sails to the wind",
+   "definition": "to change one's views to what is popular"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -510,6 +618,10 @@
   "id": "valet-kvalet",
   "text": "stå i valet och kvalet",
   "meaning": "vara osäker och tveka mellan två alternativ",
+  "english": {
+   "word": "be torn, be in two minds",
+   "definition": "to be unsure and hesitate between two options"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -522,6 +634,10 @@
   "id": "droppe-havet",
   "text": "en droppe i havet",
   "meaning": "en alldeles för liten insats jämfört med behovet",
+  "english": {
+   "word": "a drop in the ocean",
+   "definition": "far too small an effort compared with the need"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -534,6 +650,10 @@
   "id": "langa-loppet",
   "text": "i det långa loppet",
   "meaning": "på lång sikt",
+  "english": {
+   "word": "in the long run",
+   "definition": "over the long term"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -546,6 +666,10 @@
   "id": "droppen",
   "text": "droppen som fick bägaren att rinna över",
   "meaning": "det sista i en rad irritationer som gör att någon reagerar",
+  "english": {
+   "word": "the last straw",
+   "definition": "the final irritation that makes someone react"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -558,6 +682,10 @@
   "id": "taket",
   "text": "gå i taket",
   "meaning": "bli mycket arg",
+  "english": {
+   "word": "hit the roof",
+   "definition": "to become very angry"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -570,6 +698,10 @@
   "id": "nara-ogat",
   "text": "nära ögat",
   "meaning": "nästan en olycka, det var mycket nära",
+  "english": {
+   "word": "a close call",
+   "definition": "almost an accident; it was very close"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -582,6 +714,10 @@
   "id": "tummarna",
   "text": "hålla tummarna",
   "meaning": "hoppas att något ska gå bra",
+  "english": {
+   "word": "keep one's fingers crossed",
+   "definition": "to hope something goes well"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -594,6 +730,10 @@
   "id": "manken",
   "text": "lägga manken till",
   "meaning": "anstränga sig extra",
+  "english": {
+   "word": "put one's shoulder to the wheel",
+   "definition": "to make an extra effort"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -606,6 +746,10 @@
   "id": "smort",
   "text": "gå som smort",
   "meaning": "gå mycket lätt och smidigt",
+  "english": {
+   "word": "go like clockwork",
+   "definition": "to go very easily and smoothly"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -618,6 +762,10 @@
   "id": "badvattnet",
   "text": "kasta ut barnet med badvattnet",
   "meaning": "ta bort något bra när man gör sig av med något dåligt",
+  "english": {
+   "word": "throw the baby out with the bathwater",
+   "definition": "to discard something good while getting rid of the bad"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -630,6 +778,10 @@
   "id": "vatten-huvudet",
   "text": "ta sig vatten över huvudet",
   "meaning": "ta på sig mer än man klarar",
+  "english": {
+   "word": "bite off more than one can chew",
+   "definition": "to take on more than one can handle"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -642,6 +794,10 @@
   "id": "bladet",
   "text": "ta bladet från munnen",
   "meaning": "säga rakt ut vad man tycker",
+  "english": {
+   "word": "not mince words",
+   "definition": "to say outright what one thinks"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -654,6 +810,10 @@
   "id": "skagget",
   "text": "tala ur skägget",
   "meaning": "tala tydligt och rakt på sak",
+  "english": {
+   "word": "speak plainly",
+   "definition": "to speak clearly and to the point"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -666,6 +826,10 @@
   "id": "foten",
   "text": "sätta ner foten",
   "meaning": "bestämt säga nej, sätta stopp",
+  "english": {
+   "word": "put one's foot down",
+   "definition": "to firmly say no, to put a stop to it"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -678,6 +842,10 @@
   "id": "patrull",
   "text": "stöta på patrull",
   "meaning": "möta motstånd",
+  "english": {
+   "word": "meet resistance",
+   "definition": "to run into opposition"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -690,6 +858,10 @@
   "id": "raven",
   "text": "ha en räv bakom örat",
   "meaning": "vara listig och ha dolda avsikter",
+  "english": {
+   "word": "be a sly fox",
+   "definition": "to be cunning and have hidden motives"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -702,6 +874,10 @@
   "id": "ljuset",
   "text": "föra bakom ljuset",
   "meaning": "lura, vilseleda",
+  "english": {
+   "word": "pull the wool over someone's eyes",
+   "definition": "to deceive, mislead"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -714,6 +890,10 @@
   "id": "rubicon",
   "text": "gå över Rubicon",
   "meaning": "ta ett avgörande steg som inte går att ångra",
+  "english": {
+   "word": "cross the Rubicon",
+   "definition": "to take a decisive step that cannot be undone"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -726,6 +906,10 @@
   "id": "tarningen",
   "text": "tärningen är kastad",
   "meaning": "beslutet är fattat och går inte att ändra",
+  "english": {
+   "word": "the die is cast",
+   "definition": "the decision is made and cannot be changed"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -738,6 +922,10 @@
   "id": "vattenglas",
   "text": "storm i ett vattenglas",
   "meaning": "mycket uppståndelse kring något oviktigt",
+  "english": {
+   "word": "a storm in a teacup",
+   "definition": "a great fuss about something unimportant"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -750,6 +938,10 @@
   "id": "hona",
   "text": "göra en höna av en fjäder",
   "meaning": "överdriva något litet",
+  "english": {
+   "word": "make a mountain out of a molehill",
+   "definition": "to exaggerate something small"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -762,6 +954,10 @@
   "id": "i-la",
   "text": "ligga i lä",
   "meaning": "vara skyddad; också: vara underlägsen",
+  "english": {
+   "word": "be outclassed; be in the lee",
+   "definition": "to be sheltered; also: to be outmatched"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -774,6 +970,10 @@
   "id": "rycka-upp",
   "text": "rycka upp sig",
   "meaning": "skärpa sig och ta tag i saker",
+  "english": {
+   "word": "pull oneself together",
+   "definition": "to shape up and get on with things"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -786,6 +986,10 @@
   "id": "punkt",
   "text": "sätta punkt för",
   "meaning": "avsluta, få slut på",
+  "english": {
+   "word": "put an end to",
+   "definition": "to finish, bring to a stop"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -798,6 +1002,10 @@
   "id": "sacken",
   "text": "knyta ihop säcken",
   "meaning": "slutföra, få alla delar på plats",
+  "english": {
+   "word": "tie up loose ends",
+   "definition": "to complete, get all the parts in place"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -810,6 +1018,10 @@
   "id": "kikaren",
   "text": "ha något i kikaren",
   "meaning": "vara intresserad av och sikta på något",
+  "english": {
+   "word": "have one's eye on something",
+   "definition": "to be interested in and aim for something"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -822,6 +1034,10 @@
   "id": "ugglor",
   "text": "ana ugglor i mossen",
   "meaning": "misstänka att något inte står rätt till",
+  "english": {
+   "word": "smell a rat",
+   "definition": "to suspect something is not right"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -834,6 +1050,10 @@
   "id": "egna-hander",
   "text": "ta saken i egna händer",
   "meaning": "själv göra något i stället för att vänta på andra",
+  "english": {
+   "word": "take matters into one's own hands",
+   "definition": "to act oneself instead of waiting for others"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -846,6 +1066,10 @@
   "id": "nasan",
   "text": "lägga näsan i blöt",
   "meaning": "lägga sig i något som inte angår en",
+  "english": {
+   "word": "poke one's nose in",
+   "definition": "to meddle in what doesn't concern one"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -858,6 +1082,10 @@
   "id": "tal-tanka",
   "text": "det tål att tänka på",
   "meaning": "det är värt att fundera över",
+  "english": {
+   "word": "food for thought",
+   "definition": "worth thinking about"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -870,6 +1098,10 @@
   "id": "tvista-larde",
   "text": "därom tvista de lärde",
   "meaning": "det är en omstridd fråga som experterna inte är eniga om",
+  "english": {
+   "word": "that is a moot point",
+   "definition": "a contested question on which experts disagree"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -882,6 +1114,10 @@
   "id": "samma-bat",
   "text": "sitta i samma båt",
   "meaning": "vara i samma situation",
+  "english": {
+   "word": "be in the same boat",
+   "definition": "to be in the same situation"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -894,6 +1130,10 @@
   "id": "kortaste-straet",
   "text": "dra det kortaste strået",
   "meaning": "förlora, få den sämsta lotten",
+  "english": {
+   "word": "draw the short straw",
+   "definition": "to lose, get the worst lot"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -906,6 +1146,10 @@
   "id": "kalla-fotter",
   "text": "få kalla fötter",
   "meaning": "bli nervös och dra sig ur",
+  "english": {
+   "word": "get cold feet",
+   "definition": "to get nervous and back out"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -918,6 +1162,10 @@
   "id": "galen-tunna",
   "text": "hoppa i galen tunna",
   "meaning": "välja fel, göra ett misstag",
+  "english": {
+   "word": "back the wrong horse",
+   "definition": "to choose wrongly, make a mistake"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -930,6 +1178,10 @@
   "id": "broar",
   "text": "bränna sina broar",
   "meaning": "göra det omöjligt att gå tillbaka",
+  "english": {
+   "word": "burn one's bridges",
+   "definition": "to make it impossible to go back"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -942,6 +1194,10 @@
   "id": "fornuft",
   "text": "ta sitt förnuft till fånga",
   "meaning": "börja tänka och handla förnuftigt",
+  "english": {
+   "word": "come to one's senses",
+   "definition": "to start thinking and acting sensibly"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -954,6 +1210,10 @@
   "id": "bukt",
   "text": "få bukt med",
   "meaning": "få kontroll över, lösa ett problem",
+  "english": {
+   "word": "get the better of",
+   "definition": "to gain control over, solve a problem"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -966,6 +1226,10 @@
   "id": "sinom-tid",
   "text": "i sinom tid",
   "meaning": "när tiden är mogen, så småningom",
+  "english": {
+   "word": "in due course",
+   "definition": "when the time is right, eventually"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -978,6 +1242,10 @@
   "id": "latsidan",
   "text": "ligga på latsidan",
   "meaning": "vara lat, inte anstränga sig",
+  "english": {
+   "word": "be on the lazy side",
+   "definition": "to be lazy, not make an effort"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -990,6 +1258,10 @@
   "id": "slita-hund",
   "text": "slita hund",
   "meaning": "arbeta mycket hårt",
+  "english": {
+   "word": "work like a dog",
+   "definition": "to work very hard"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1002,6 +1274,10 @@
   "id": "franvaro",
   "text": "lysa med sin frånvaro",
   "meaning": "märkas just genom att inte vara där",
+  "english": {
+   "word": "be conspicuous by one's absence",
+   "definition": "to be noticed precisely by not being there"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1014,6 +1290,10 @@
   "id": "galleriet",
   "text": "spel för galleriet",
   "meaning": "något som görs för att synas, inte för att verka",
+  "english": {
+   "word": "playing to the gallery",
+   "definition": "something done for show, not for effect"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1026,6 +1306,10 @@
   "id": "foten-sjalv",
   "text": "skjuta sig själv i foten",
   "meaning": "skada sig själv genom en egen dumhet",
+  "english": {
+   "word": "shoot oneself in the foot",
+   "definition": "to harm oneself through one's own folly"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1038,6 +1322,10 @@
   "id": "klaveret",
   "text": "trampa i klaveret",
   "meaning": "göra eller säga något klumpigt",
+  "english": {
+   "word": "put one's foot in it",
+   "definition": "to do or say something clumsy"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1050,6 +1338,10 @@
   "id": "notskal",
   "text": "i ett nötskal",
   "meaning": "kort sammanfattat",
+  "english": {
+   "word": "in a nutshell",
+   "definition": "briefly summarised"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1062,6 +1354,10 @@
   "id": "kardemumman",
   "text": "summan av kardemumman",
   "meaning": "slutsatsen, det hela sammantaget",
+  "english": {
+   "word": "the long and the short of it",
+   "definition": "the conclusion, all things considered"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1074,6 +1370,10 @@
   "id": "rod-trad",
   "text": "röd tråd",
   "meaning": "det som binder ihop en helhet",
+  "english": {
+   "word": "common thread",
+   "definition": "what ties a whole together"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1086,6 +1386,10 @@
   "id": "a-till-o",
   "text": "från A till Ö",
   "meaning": "helt och hållet, från början till slut",
+  "english": {
+   "word": "from A to Z",
+   "definition": "completely, from start to finish"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1098,6 +1402,10 @@
   "id": "ond-cirkel",
   "text": "ond cirkel",
   "meaning": "en situation där problemen förstärker varandra",
+  "english": {
+   "word": "vicious circle",
+   "definition": "a situation where problems reinforce each other"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1110,6 +1418,10 @@
   "id": "risigt",
   "text": "ligga risigt till",
   "meaning": "vara i en dålig eller osäker situation",
+  "english": {
+   "word": "be in a tight spot",
+   "definition": "to be in a bad or uncertain situation"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1122,6 +1434,10 @@
   "id": "hal-is",
   "text": "på hal is",
   "meaning": "i en riskabel situation",
+  "english": {
+   "word": "on thin ice",
+   "definition": "in a risky situation"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1134,6 +1450,10 @@
   "id": "cykla",
   "text": "vara ute och cykla",
   "meaning": "ha fel, inte veta vad man talar om",
+  "english": {
+   "word": "be way off the mark",
+   "definition": "to be wrong, not know what one is talking about"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1146,6 +1466,10 @@
   "id": "bar",
   "text": "lika som bär",
   "meaning": "mycket lika",
+  "english": {
+   "word": "like two peas in a pod",
+   "definition": "very alike"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1158,6 +1482,10 @@
   "id": "korvspad",
   "text": "klart som korvspad",
   "meaning": "självklart",
+  "english": {
+   "word": "crystal clear, obviously",
+   "definition": "self-evident"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1170,6 +1498,10 @@
   "id": "ruinens",
   "text": "stå på ruinens brant",
   "meaning": "vara nära ekonomisk kollaps",
+  "english": {
+   "word": "on the brink of ruin",
+   "definition": "close to financial collapse"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1182,6 +1514,10 @@
   "id": "raga",
   "text": "till råga på allt",
   "meaning": "som om inte det vore nog",
+  "english": {
+   "word": "to top it all",
+   "definition": "as if that weren't enough"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1194,6 +1530,10 @@
   "id": "blodad",
   "text": "få blodad tand",
   "meaning": "bli sugen på mer efter en första framgång",
+  "english": {
+   "word": "get a taste for it",
+   "definition": "to want more after a first success"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1206,6 +1546,10 @@
   "id": "flugor",
   "text": "slå två flugor i en smäll",
   "meaning": "nå två mål med en handling",
+  "english": {
+   "word": "kill two birds with one stone",
+   "definition": "to reach two goals with one action"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1218,6 +1562,10 @@
   "id": "forvag",
   "text": "gå händelserna i förväg",
   "meaning": "dra slutsatser innan något har hänt",
+  "english": {
+   "word": "jump the gun",
+   "definition": "to draw conclusions before something has happened"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1230,6 +1578,10 @@
   "id": "forskott",
   "text": "ta inte ut segern i förskott",
   "meaning": "räkna inte med att vinna innan det är klart",
+  "english": {
+   "word": "don't count your chickens",
+   "definition": "don't count on winning before it is settled"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1242,6 +1594,10 @@
   "id": "sopa-banan",
   "text": "sopa banan med någon",
   "meaning": "vinna stort över någon",
+  "english": {
+   "word": "wipe the floor with someone",
+   "definition": "to beat someone by a wide margin"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1254,6 +1610,10 @@
   "id": "spon-backen",
   "text": "stå som spön i backen",
   "meaning": "vara väldigt många",
+  "english": {
+   "word": "spring up like mushrooms",
+   "definition": "to be very numerous"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1266,6 +1626,10 @@
   "id": "offensiven",
   "text": "gå på offensiven",
   "meaning": "börja agera aktivt och angripa",
+  "english": {
+   "word": "go on the offensive",
+   "definition": "to start acting forcefully and attack"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1278,6 +1642,10 @@
   "id": "harda-bud",
   "text": "hårda bud",
   "meaning": "tuffa krav eller besked",
+  "english": {
+   "word": "tough talk",
+   "definition": "harsh demands or news"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1290,6 +1658,10 @@
   "id": "band",
   "text": "lägga band på",
   "meaning": "hålla tillbaka, begränsa",
+  "english": {
+   "word": "rein in",
+   "definition": "to hold back, limit"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1302,6 +1674,10 @@
   "id": "huvudet-kallt",
   "text": "hålla huvudet kallt",
   "meaning": "hålla sig lugn och tänka klart",
+  "english": {
+   "word": "keep one's head",
+   "definition": "to stay calm and think clearly"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1314,6 +1690,10 @@
   "id": "klockan",
   "text": "kamp mot klockan",
   "meaning": "ett arbete där tiden är knapp",
+  "english": {
+   "word": "race against the clock",
+   "definition": "work where time is short"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1326,6 +1706,10 @@
   "id": "ljusa-dagen",
   "text": "mitt på ljusa dagen",
   "meaning": "på dagtid, fullt synligt",
+  "english": {
+   "word": "in broad daylight",
+   "definition": "by day, in full view"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1338,6 +1722,10 @@
   "id": "smida",
   "text": "smida medan järnet är varmt",
   "meaning": "ta vara på ett gynnsamt läge",
+  "english": {
+   "word": "strike while the iron is hot",
+   "definition": "to seize a favourable moment"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1350,6 +1738,10 @@
   "id": "kvarn",
   "text": "först till kvarn",
   "meaning": "den som kommer först får först",
+  "english": {
+   "word": "first come, first served",
+   "definition": "whoever comes first gets served first"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1362,6 +1754,10 @@
   "id": "tonen",
   "text": "sätta tonen",
   "meaning": "bestämma stämningen för det som följer",
+  "english": {
+   "word": "set the tone",
+   "definition": "to set the mood for what follows"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1374,6 +1770,10 @@
   "id": "sista-versen",
   "text": "sjunga på sista versen",
   "meaning": "vara nära slutet",
+  "english": {
+   "word": "be on one's last legs",
+   "definition": "to be near the end"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1386,6 +1786,10 @@
   "id": "graven",
   "text": "ta med sig något i graven",
   "meaning": "dö utan att avslöja en hemlighet",
+  "english": {
+   "word": "take something to the grave",
+   "definition": "to die without revealing a secret"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1398,6 +1802,10 @@
   "id": "muren",
   "text": "tiga som muren",
   "meaning": "inte säga ett ord",
+  "english": {
+   "word": "be as silent as the grave",
+   "definition": "to not say a word"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1410,6 +1818,10 @@
   "id": "hogt-spel",
   "text": "högt spel",
   "meaning": "en situation med stora risker",
+  "english": {
+   "word": "high stakes",
+   "definition": "a situation with big risks"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1422,6 +1834,10 @@
   "id": "hasard",
   "text": "spela hasard",
   "meaning": "ta stora risker, chansa",
+  "english": {
+   "word": "gamble",
+   "definition": "to take big risks, chance it"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1434,6 +1850,10 @@
   "id": "forsta-stenen",
   "text": "kasta första stenen",
   "meaning": "vara först med att anklaga någon",
+  "english": {
+   "word": "cast the first stone",
+   "definition": "to be the first to accuse someone"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1446,6 +1866,10 @@
   "id": "glashus",
   "text": "kasta sten i glashus",
   "meaning": "kritisera andra för något man själv gör",
+  "english": {
+   "word": "people in glass houses shouldn't throw stones",
+   "definition": "to criticise others for what one does oneself"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1458,6 +1882,10 @@
   "id": "ordning",
   "text": "ordning och reda",
   "meaning": "välorganiserat och korrekt",
+  "english": {
+   "word": "law and order, shipshape",
+   "definition": "well organised and correct"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1470,6 +1898,10 @@
   "id": "pricken",
   "text": "sätta pricken över i",
   "meaning": "göra det sista som gör något fullständigt",
+  "english": {
+   "word": "dot the i's",
+   "definition": "to do the last thing that makes something complete"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1482,6 +1914,10 @@
   "id": "som-man-lar",
   "text": "leva som man lär",
   "meaning": "göra som man själv säger att andra ska göra",
+  "english": {
+   "word": "practise what one preaches",
+   "definition": "to do what one tells others to do"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1494,6 +1930,10 @@
   "id": "snack-verkstad",
   "text": "mycket snack och lite verkstad",
   "meaning": "mycket prat men lite handling",
+  "english": {
+   "word": "all talk and no action",
+   "definition": "lots of talk but little action"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1506,6 +1946,10 @@
   "id": "hardhandskarna",
   "text": "ta i med hårdhandskarna",
   "meaning": "ta hårdare tag, vara strängare",
+  "english": {
+   "word": "take the gloves off",
+   "definition": "to get tougher, be stricter"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1518,6 +1962,10 @@
   "id": "storslaggan",
   "text": "ta till storsläggan",
   "meaning": "använda alltför kraftfulla medel",
+  "english": {
+   "word": "use a sledgehammer",
+   "definition": "to use excessively forceful means"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1530,6 +1978,10 @@
   "id": "tapeten",
   "text": "vara på tapeten",
   "meaning": "vara aktuell och diskuteras",
+  "english": {
+   "word": "be on the agenda",
+   "definition": "to be topical and discussed"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1542,6 +1994,10 @@
   "id": "terrangen",
   "text": "sondera terrängen",
   "meaning": "försiktigt undersöka läget",
+  "english": {
+   "word": "test the waters",
+   "definition": "to carefully explore the situation"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1554,6 +2010,10 @@
   "id": "rals",
   "text": "gå som på räls",
   "meaning": "gå mycket smidigt",
+  "english": {
+   "word": "run like clockwork",
+   "definition": "to go very smoothly"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1566,6 +2026,10 @@
   "id": "gilla-laget",
   "text": "gilla läget",
   "meaning": "acceptera situationen som den är",
+  "english": {
+   "word": "make the best of it",
+   "definition": "to accept the situation as it is"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1578,6 +2042,10 @@
   "id": "pipa",
   "text": "dansa efter någons pipa",
   "meaning": "lyda någon annan utan protester",
+  "english": {
+   "word": "dance to someone's tune",
+   "definition": "to obey someone without protest"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1590,6 +2058,10 @@
   "id": "berget",
   "text": "sitta som berget",
   "meaning": "sitta fast, inte rubbas",
+  "english": {
+   "word": "be firmly entrenched",
+   "definition": "to be stuck fast, immovable"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1602,6 +2074,10 @@
   "id": "stormen",
   "text": "lugnet före stormen",
   "meaning": "en lugn period innan något dramatiskt händer",
+  "english": {
+   "word": "the calm before the storm",
+   "definition": "a quiet period before something dramatic"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1614,6 +2090,10 @@
   "id": "flakt",
   "text": "frisk fläkt",
   "meaning": "något nytt och uppfriskande",
+  "english": {
+   "word": "a breath of fresh air",
+   "definition": "something new and refreshing"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1626,6 +2106,10 @@
   "id": "mynt",
   "text": "två sidor av samma mynt",
   "meaning": "två saker som hänger ihop och inte kan skiljas åt",
+  "english": {
+   "word": "two sides of the same coin",
+   "definition": "two things that belong together and cannot be separated"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1638,6 +2122,10 @@
   "id": "appel-paron",
   "text": "äpplen och päron",
   "meaning": "saker som inte går att jämföra",
+  "english": {
+   "word": "apples and oranges",
+   "definition": "things that cannot be compared"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1650,6 +2138,10 @@
   "id": "skylla",
   "text": "få skylla sig själv",
   "meaning": "ha sig själv att skylla",
+  "english": {
+   "word": "have only oneself to blame",
+   "definition": "to be responsible for one's own trouble"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1662,6 +2154,10 @@
   "id": "kast",
   "text": "stå sitt kast",
   "meaning": "ta konsekvenserna av sitt handlande",
+  "english": {
+   "word": "face the music",
+   "definition": "to take the consequences of one's actions"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1674,6 +2170,10 @@
   "id": "lyckans-ost",
   "text": "lyckans ost",
   "meaning": "stor tur",
+  "english": {
+   "word": "a stroke of luck",
+   "definition": "great luck"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1686,6 +2186,10 @@
   "id": "priset",
   "text": "ta priset",
   "meaning": "vara det mest anmärkningsvärda",
+  "english": {
+   "word": "take the cake",
+   "definition": "to be the most remarkable"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1698,6 +2202,10 @@
   "id": "sommarna",
   "text": "syna i sömmarna",
   "meaning": "granska noggrant",
+  "english": {
+   "word": "go over with a fine-tooth comb",
+   "definition": "to examine closely"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1710,6 +2218,10 @@
   "id": "stav",
   "text": "stick i stäv",
   "meaning": "rakt emot, i motsats till",
+  "english": {
+   "word": "run counter to",
+   "definition": "directly against, contrary to"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1722,6 +2234,10 @@
   "id": "orden",
   "text": "ta någon på orden",
   "meaning": "hålla någon ansvarig för det den har sagt",
+  "english": {
+   "word": "take someone at their word",
+   "definition": "to hold someone to what they said"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1734,6 +2250,10 @@
   "id": "fraga",
   "text": "inte komma på fråga",
   "meaning": "vara helt uteslutet",
+  "english": {
+   "word": "be out of the question",
+   "definition": "to be completely ruled out"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1746,6 +2266,10 @@
   "id": "pass",
   "text": "komma väl till pass",
   "meaning": "vara mycket användbart när det behövs",
+  "english": {
+   "word": "come in handy",
+   "definition": "to be very useful when needed"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1758,6 +2282,10 @@
   "id": "guldkant",
   "text": "guldkant",
   "meaning": "något extra som gör livet trevligare",
+  "english": {
+   "word": "icing on the cake",
+   "definition": "a little extra that makes life nicer"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1770,6 +2298,10 @@
   "id": "leva-in",
   "text": "leva sig in",
   "meaning": "känna sig in i någon annans situation",
+  "english": {
+   "word": "put oneself in someone's shoes",
+   "definition": "to empathise with someone else's situation"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1782,6 +2314,10 @@
   "id": "idel-ora",
   "text": "vara idel öra",
   "meaning": "lyssna mycket uppmärksamt",
+  "english": {
+   "word": "be all ears",
+   "definition": "to listen very attentively"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1794,6 +2330,10 @@
   "id": "vatt-torrt",
   "text": "i vått och torrt",
   "meaning": "i både goda och dåliga tider",
+  "english": {
+   "word": "through thick and thin",
+   "definition": "in good times and bad"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1806,6 +2346,10 @@
   "id": "val-ve",
   "text": "väl och ve",
   "meaning": "välbefinnande, hur någon har det",
+  "english": {
+   "word": "weal and woe",
+   "definition": "well-being, how someone is doing"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1818,6 +2362,10 @@
   "id": "aning",
   "text": "inte ha en aning",
   "meaning": "inte veta något alls",
+  "english": {
+   "word": "not have a clue",
+   "definition": "to know nothing at all"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1830,6 +2378,10 @@
   "id": "ta-ton",
   "text": "ta ton",
   "meaning": "börja uppträda högdraget eller krävande",
+  "english": {
+   "word": "throw one's weight around",
+   "definition": "to start acting haughty or demanding"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1842,6 +2394,10 @@
   "id": "staende-fot",
   "text": "på stående fot",
   "meaning": "omedelbart, utan förberedelse",
+  "english": {
+   "word": "off the cuff",
+   "definition": "immediately, without preparation"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1854,6 +2410,10 @@
   "id": "rak-arm",
   "text": "på rak arm",
   "meaning": "utan att behöva tänka efter eller kolla",
+  "english": {
+   "word": "off the top of one's head",
+   "definition": "without having to think or check"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1866,6 +2426,10 @@
   "id": "kniven",
   "text": "under kniven",
   "meaning": "under en operation",
+  "english": {
+   "word": "under the knife",
+   "definition": "undergoing surgery"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1878,6 +2442,10 @@
   "id": "battring",
   "text": "på bättringsvägen",
   "meaning": "på väg att bli bättre",
+  "english": {
+   "word": "on the mend",
+   "definition": "getting better"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1890,6 +2458,10 @@
   "id": "agnarna",
   "text": "skilja agnarna från vetet",
   "meaning": "sortera ut det värdefulla från det värdelösa",
+  "english": {
+   "word": "separate the wheat from the chaff",
+   "definition": "to sort out the valuable from the worthless"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1902,6 +2474,10 @@
   "id": "pa-plats",
   "text": "sätta någon på plats",
   "meaning": "tillrättavisa någon som har gått för långt",
+  "english": {
+   "word": "put someone in their place",
+   "definition": "to rebuke someone who has gone too far"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1914,6 +2490,10 @@
   "id": "gallfeber",
   "text": "reta gallfeber på",
   "meaning": "göra någon mycket irriterad",
+  "english": {
+   "word": "drive someone up the wall",
+   "definition": "to make someone very irritated"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1926,6 +2506,10 @@
   "id": "halsen",
   "text": "sätta i halsen",
   "meaning": "bli så förvånad att man nästan sätter i halsen",
+  "english": {
+   "word": "nearly choke",
+   "definition": "to be so surprised one almost chokes"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1938,6 +2522,10 @@
   "id": "graven-vanda",
   "text": "vända sig i graven",
   "meaning": "om en död person: skulle bli mycket upprörd",
+  "english": {
+   "word": "turn in one's grave",
+   "definition": "of a dead person: would be very upset"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1950,6 +2538,10 @@
   "id": "tidens-tand",
   "text": "tidens tand",
   "meaning": "slitaget som tiden orsakar",
+  "english": {
+   "word": "the ravages of time",
+   "definition": "the wear that time causes"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1962,6 +2554,10 @@
   "id": "koloss",
   "text": "en koloss på lerfötter",
   "meaning": "något stort och mäktigt med svag grund",
+  "english": {
+   "word": "a colossus with feet of clay",
+   "definition": "something big and mighty on a weak foundation"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1974,6 +2570,10 @@
   "id": "sparlaga",
   "text": "på sparlåga",
   "meaning": "med lägsta möjliga aktivitet",
+  "english": {
+   "word": "on the back burner",
+   "definition": "at the lowest possible level of activity"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1986,6 +2586,10 @@
   "id": "rag",
   "text": "ha råg i ryggen",
   "meaning": "vara modig och stå på sig",
+  "english": {
+   "word": "have backbone",
+   "definition": "to be brave and stand one's ground"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -1998,6 +2602,10 @@
   "id": "framfotterna",
   "text": "visa framfötterna",
   "meaning": "visa vad man går för",
+  "english": {
+   "word": "show what one is made of",
+   "definition": "to show what one can do"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -2010,6 +2618,10 @@
   "id": "millimetrarna",
   "text": "ha millimetrarna på sin sida",
   "meaning": "vinna med minsta möjliga marginal",
+  "english": {
+   "word": "win by a hair's breadth",
+   "definition": "to win by the smallest possible margin"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -2022,6 +2634,10 @@
   "id": "hack-hal",
   "text": "hack i häl",
   "meaning": "tätt efter",
+  "english": {
+   "word": "hot on someone's heels",
+   "definition": "close behind"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -2034,6 +2650,10 @@
   "id": "vind-vag",
   "text": "vind för våg",
   "meaning": "utan tillsyn, åt sitt öde",
+  "english": {
+   "word": "left to fend for itself",
+   "definition": "unattended, left to its fate"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",
@@ -2046,6 +2666,10 @@
   "id": "tjocka-slakten",
   "text": "tjocka släkten",
   "meaning": "stor släkt, även avlägsna släktingar",
+  "english": {
+   "word": "the extended family",
+   "definition": "a large family, including distant relatives"
+  },
   "level": "C1",
   "source": {
    "name": "Wiktionary",

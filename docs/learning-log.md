@@ -19,3 +19,9 @@ One entry per increment: what we tried, what we learned, what's next. Newest fir
 - Tried: a vision, nine design principles, a persona and four mock-ups (quiz tiles, warm serif, content flow, Japanese minimal).
 - Learned: the learner is advanced, so the gap is idioms and nuance, not basics. Quiz tiles read as Duolingo; warm serif read as "ancient". Japanese minimalism accepted.
 - Next: build 0.1.
+
+## 2026-12-17 · Question screens
+
+- Tried: three layouts for the question screens (quiet list, centred like home, think then reveal).
+- Learned: the product owner loved *think, then reveal*: the multiple-choice options were easy to rule out at C1, so they tested elimination more than recall. Wants the English alongside, but quiet.
+- Next: playtest 0.3 for a week; watch whether reveal-first keeps sessions short.

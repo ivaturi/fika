@@ -5,6 +5,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett barn som växer i livmodern, före födseln",
+  "english": {
+   "word": "fetus",
+   "definition": "an unborn offspring developing in the womb"
+  },
   "example": "Läkaren kunde se att [[fostret]] utvecklades normalt.",
   "level": "C1",
   "source": {
@@ -18,6 +22,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "något som händer av en slump",
+  "english": {
+   "word": "coincidence",
+   "definition": "something that happens by chance"
+  },
   "example": "Det var ingen [[tillfällighet]] att utredningen släpptes dagen före valet.",
   "level": "C1",
   "source": {
@@ -31,6 +39,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "helt utan motstycke, ovanligt bra",
+  "english": {
+   "word": "outstanding",
+   "definition": "exceptionally good; without equal"
+  },
   "example": "Forskargruppen fick beröm för en [[enastående]] insats.",
   "level": "C1",
   "source": {
@@ -44,6 +56,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "vanan att röka tobak",
+  "english": {
+   "word": "smoking",
+   "definition": "the habit of smoking tobacco"
+  },
   "example": "[[Rökning]] på uteserveringar är förbjuden sedan 2019.",
   "level": "C1",
   "source": {
@@ -57,6 +73,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "envis vägran att lyda eller ge med sig",
+  "english": {
+   "word": "defiance",
+   "definition": "stubborn refusal to obey or give in"
+  },
   "example": "Hans [[trots]] mot ledningen kostade honom jobbet.",
   "level": "C1",
   "source": {
@@ -70,6 +90,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "pengar eller gåvor för att påverka någon olagligt",
+  "english": {
+   "word": "bribe",
+   "definition": "money or gifts given to influence someone illegally"
+  },
   "example": "Tjänstemannen åtalades för att ha tagit emot [[mutor]].",
   "level": "C1",
   "source": {
@@ -83,6 +107,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "något som går en emot, ett bakslag",
+  "english": {
+   "word": "setback",
+   "definition": "something that goes against you; a reverse"
+  },
   "example": "Partiet har haft flera [[motgångar]] i opinionen i år.",
   "level": "C1",
   "source": {
@@ -96,6 +124,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ens grundsyn på vad en människa är och är värd",
+  "english": {
+   "word": "view of humanity",
+   "definition": "one's basic view of what a human being is and is worth"
+  },
   "example": "Debatten handlar i grunden om två olika [[människosyner]].",
   "level": "C1",
   "source": {
@@ -109,6 +141,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "få någon att byta tro eller åsikt",
+  "english": {
+   "word": "convert",
+   "definition": "to make someone change their faith or opinion"
+  },
   "example": "Hon försökte inte [[omvända]] någon, hon ville bara bli förstådd.",
   "level": "C1",
   "source": {
@@ -122,6 +158,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett plötsligt totalt misslyckande eller kollaps",
+  "english": {
+   "word": "breakdown",
+   "definition": "a sudden total failure or collapse"
+  },
   "example": "Förhandlingarnas [[sammanbrott]] kom som en överraskning.",
   "level": "C1",
   "source": {
@@ -135,6 +175,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som kräver lydnad och inte tål motstånd",
+  "english": {
+   "word": "authoritarian",
+   "definition": "demanding obedience and intolerant of opposition"
+  },
   "example": "Landet har fått en allt mer [[auktoritär]] regering.",
   "level": "C1",
   "source": {
@@ -148,6 +192,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett litet barn, spädbarn",
+  "english": {
+   "word": "baby",
+   "definition": "a very young child, an infant"
+  },
   "example": "Föräldraledigheten gäller tills [[bebisen]] fyller ett år.",
   "level": "C1",
   "source": {
@@ -161,6 +209,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "en flat skål eller tallrik att servera på",
+  "english": {
+   "word": "dish, platter",
+   "definition": "a flat bowl or plate for serving"
+  },
   "example": "Hon ställde fram ett [[fat]] med kanelbullar.",
   "level": "C1",
   "source": {
@@ -174,6 +226,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "stark känsla av att behöva äta; brist på mat",
+  "english": {
+   "word": "hunger",
+   "definition": "a strong need to eat; a lack of food"
+  },
   "example": "FN varnar för att [[hunger]] sprider sig i regionen.",
   "level": "C1",
   "source": {
@@ -187,6 +243,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett bildligt uttryck som beskriver något genom något annat",
+  "english": {
+   "word": "metaphor",
+   "definition": "a figure of speech describing one thing through another"
+  },
   "example": "Ministern använde en [[metafor]] från fotbollen för att förklara budgeten.",
   "level": "C1",
   "source": {
@@ -200,6 +260,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "stödja, hjälpa, ofta ekonomiskt eller politiskt",
+  "english": {
+   "word": "support, subsidize",
+   "definition": "to back or help, often financially or politically"
+  },
   "example": "Förslaget [[understöds]] av en bred majoritet i riksdagen.",
   "level": "C1",
   "source": {
@@ -213,6 +277,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "ta till sig och börja använda en idé eller metod",
+  "english": {
+   "word": "adopt, embrace",
+   "definition": "to take up and start using an idea or method"
+  },
   "example": "Många skolor har [[anammat]] den nya läroplanen snabbt.",
   "level": "C1",
   "source": {
@@ -226,6 +294,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "gripa och hålla någon fängslad",
+  "english": {
+   "word": "arrest",
+   "definition": "to seize and hold someone in custody"
+  },
   "example": "Två personer [[arresterades]] efter demonstrationen.",
   "level": "C1",
   "source": {
@@ -239,6 +311,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett hinder som skiljer eller stänger ute",
+  "english": {
+   "word": "barrier",
+   "definition": "an obstacle that separates or shuts out"
+  },
   "example": "Språket är fortfarande den största [[barriären]] på arbetsmarknaden.",
   "level": "C1",
   "source": {
@@ -252,6 +328,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett vilt, farligt djur; en brutal människa",
+  "english": {
+   "word": "beast",
+   "definition": "a wild, dangerous animal; a brutal person"
+  },
   "example": "I sagan bodde ett [[best]] i skogen bakom byn.",
   "level": "C1",
   "source": {
@@ -265,6 +345,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en befäst byggnad för försvar",
+  "english": {
+   "word": "fortress",
+   "definition": "a fortified building for defence"
+  },
   "example": "Europa beskrivs ibland som en [[fästning]] mot omvärlden.",
   "level": "C1",
   "source": {
@@ -278,6 +362,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som inte är fysisk, t.ex. idéer och rättigheter",
+  "english": {
+   "word": "intangible",
+   "definition": "not physical, such as ideas and rights"
+  },
   "example": "Bolagets värde ligger mest i [[immateriella]] tillgångar som patent.",
   "level": "C1",
   "source": {
@@ -291,6 +379,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "galenskap; något helt orimligt",
+  "english": {
+   "word": "madness",
+   "definition": "insanity; something utterly unreasonable"
+  },
   "example": "Att lägga ner kliniken nu vore rena [[vansinnet]], säger läkarna.",
   "level": "C1",
   "source": {
@@ -304,6 +396,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "dra in någon eller något i en sak",
+  "english": {
+   "word": "involve",
+   "definition": "to draw someone or something into a matter"
+  },
   "example": "Fler aktörer borde [[involveras]] i planeringen tidigt.",
   "level": "C1",
   "source": {
@@ -317,6 +413,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "utan hopp; omöjlig att lösa",
+  "english": {
+   "word": "hopeless",
+   "definition": "without hope; impossible to solve"
+  },
   "example": "Läget kändes [[hopplöst]] efter den tredje förlusten i rad.",
   "level": "C1",
   "source": {
@@ -330,6 +430,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "göra något till en del av en helhet",
+  "english": {
+   "word": "incorporate",
+   "definition": "to make something part of a whole"
+  },
   "example": "Direktivet ska [[införlivas]] i svensk lag före sommaren.",
   "level": "C1",
   "source": {
@@ -343,6 +447,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "känslan av att vara tacksam",
+  "english": {
+   "word": "gratitude",
+   "definition": "the feeling of being thankful"
+  },
   "example": "Hon uttryckte sin [[tacksamhet]] mot vårdpersonalen.",
   "level": "C1",
   "source": {
@@ -356,6 +464,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "dra tillbaka något som getts eller beslutats",
+  "english": {
+   "word": "revoke, recall",
+   "definition": "to withdraw something given or decided"
+  },
   "example": "Myndigheten [[återkallade]] tillståndet efter granskningen.",
   "level": "C1",
   "source": {
@@ -369,6 +481,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "utan rest vid delning; också: alltid, ständigt",
+  "english": {
+   "word": "evenly; constantly",
+   "definition": "with nothing left over when divided; also: always"
+  },
   "example": "Tolv går [[jämnt]] upp i tre.",
   "level": "C1",
   "source": {
@@ -382,6 +498,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person med extrema politiska eller religiösa åsikter",
+  "english": {
+   "word": "extremist",
+   "definition": "a person with extreme political or religious views"
+  },
   "example": "Säpo bedömer att hotet från våldsbejakande [[extremister]] ökar.",
   "level": "C1",
   "source": {
@@ -395,6 +515,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "de människor i ett land som inte är soldater",
+  "english": {
+   "word": "civilian population",
+   "definition": "the people of a country who are not soldiers"
+  },
   "example": "[[Civilbefolkningen]] drabbas hårdast när städerna bombas.",
   "level": "C1",
   "source": {
@@ -408,6 +532,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "djup hopplöshet och ångest",
+  "english": {
+   "word": "despair",
+   "definition": "deep hopelessness and anguish"
+  },
   "example": "I hans röst hördes en ren [[förtvivlan]].",
   "level": "C1",
   "source": {
@@ -421,6 +549,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person som arbetar för lön åt någon annan",
+  "english": {
+   "word": "wage earner",
+   "definition": "a person who works for pay for someone else"
+  },
   "example": "Skattesänkningen gynnar främst [[löntagare]] med låga inkomster.",
   "level": "C1",
   "source": {
@@ -434,6 +566,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "en lång tid, flera år",
+  "english": {
+   "word": "years and years",
+   "definition": "a long time, many years"
+  },
   "example": "Frågan har utretts i [[åratal]] utan att något har hänt.",
   "level": "C1",
   "source": {
@@ -447,6 +583,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "vara bättre eller större än",
+  "english": {
+   "word": "surpass",
+   "definition": "to be better or greater than"
+  },
   "example": "Försäljningen [[överträffade]] alla prognoser.",
   "level": "C1",
   "source": {
@@ -460,6 +600,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som arbetar mycket och noggrant",
+  "english": {
+   "word": "diligent",
+   "definition": "working hard and carefully"
+  },
   "example": "Hon är en [[flitig]] skribent på kultursidan.",
   "level": "C1",
   "source": {
@@ -473,6 +617,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "visa var något kommer ifrån",
+  "english": {
+   "word": "derive",
+   "definition": "to show where something comes from"
+  },
   "example": "Smittan kunde [[härledas]] till en enda restaurang.",
   "level": "C1",
   "source": {
@@ -486,6 +634,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en adlig titel, under hertig",
+  "english": {
+   "word": "count, earl",
+   "definition": "a title of nobility, below duke"
+  },
   "example": "Slottet ägdes länge av en [[greve]] från Skåne.",
   "level": "C1",
   "source": {
@@ -499,6 +651,10 @@
   "marker": "",
   "pos": "adverb",
   "meaning": "inom en organisation, inte utåt",
+  "english": {
+   "word": "internally",
+   "definition": "within an organisation, not outwardly"
+  },
   "example": "Kritiken har hittills hanterats [[internt]].",
   "level": "C1",
   "source": {
@@ -512,6 +668,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "flytande maträtt; bildligt: en rörig situation",
+  "english": {
+   "word": "soup",
+   "definition": "a liquid dish; figuratively: a messy situation"
+  },
   "example": "Hela upphandlingen har blivit en enda [[soppa]].",
   "level": "C1",
   "source": {
@@ -525,6 +685,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som man har skäl att misstro",
+  "english": {
+   "word": "dubious",
+   "definition": "giving reason for distrust"
+  },
   "example": "Bolaget har använt [[tvivelaktiga]] metoder för att värva kunder.",
   "level": "C1",
   "source": {
@@ -538,6 +702,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som fungerar väl för sitt syfte",
+  "english": {
+   "word": "fit for purpose",
+   "definition": "working well for its intended aim"
+  },
   "example": "Lokalerna är inte längre [[ändamålsenliga]] för verksamheten.",
   "level": "C1",
   "source": {
@@ -551,6 +719,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en tjänsteman, ofta med en ton av stelhet",
+  "english": {
+   "word": "bureaucrat",
+   "definition": "an official, often with a hint of rigidity"
+  },
   "example": "Beslutet fattades av [[byråkrater]] långt från verkligheten.",
   "level": "C1",
   "source": {
@@ -564,6 +736,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som stiftar lagar",
+  "english": {
+   "word": "legislative",
+   "definition": "making laws"
+  },
   "example": "Riksdagen är Sveriges [[lagstiftande]] församling.",
   "level": "C1",
   "source": {
@@ -577,6 +753,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "kultiverad och hyfsad; utvecklad som samhälle",
+  "english": {
+   "word": "civilized",
+   "definition": "cultured and well-mannered; developed as a society"
+  },
   "example": "Debatten var förvånansvärt [[civiliserad]].",
   "level": "C1",
   "source": {
@@ -590,6 +770,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "högt berg ovanför trädgränsen",
+  "english": {
+   "word": "fell, mountain",
+   "definition": "a high mountain above the tree line"
+  },
   "example": "Varje vinter söker sig tusentals turister till [[fjällen]].",
   "level": "C1",
   "source": {
@@ -603,6 +787,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "bryta itu; lösa något svårt; ta knäcken på",
+  "english": {
+   "word": "crack",
+   "definition": "to break apart; to solve something hard; to wear out"
+  },
   "example": "Forskarna lyckades till slut [[knäcka]] koden.",
   "level": "C1",
   "source": {
@@ -616,6 +804,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "utan intresse eller känslor för något",
+  "english": {
+   "word": "indifferent",
+   "definition": "without interest in or feeling for something"
+  },
   "example": "Väljarna verkar [[likgiltiga]] inför frågan.",
   "level": "C1",
   "source": {
@@ -629,6 +821,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person som sätter den egna nationen främst",
+  "english": {
+   "word": "nationalist",
+   "definition": "a person who puts their own nation first"
+  },
   "example": "Partiet beskriver sig inte som [[nationalister]].",
   "level": "C1",
   "source": {
@@ -642,6 +838,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "anfallande, som tar initiativet",
+  "english": {
+   "word": "offensive",
+   "definition": "attacking, taking the initiative"
+  },
   "example": "Regeringen väljer nu en mer [[offensiv]] linje.",
   "level": "C1",
   "source": {
@@ -655,6 +855,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "ekonomiskt stöd från kommunen, numera försörjningsstöd",
+  "english": {
+   "word": "welfare benefit",
+   "definition": "financial support from the municipality"
+  },
   "example": "Antalet hushåll med [[socialbidrag]] har minskat.",
   "level": "C1",
   "source": {
@@ -668,6 +872,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "göra fastare och starkare",
+  "english": {
+   "word": "consolidate",
+   "definition": "to make firmer and stronger"
+  },
   "example": "Valet [[befäste]] partiets ställning i norr.",
   "level": "C1",
   "source": {
@@ -681,6 +889,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en kvinnlig vän",
+  "english": {
+   "word": "female friend",
+   "definition": "a woman friend"
+  },
   "example": "Hon reste till Rom med en gammal [[väninna]].",
   "level": "C1",
   "source": {
@@ -694,6 +906,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ljusglimt vid åska; något mycket snabbt",
+  "english": {
+   "word": "lightning, flash",
+   "definition": "a flash of light in a storm; something very fast"
+  },
   "example": "Beslutet kom som en [[blixt]] från klar himmel.",
   "level": "C1",
   "source": {
@@ -707,6 +923,10 @@
   "marker": "",
   "pos": "adverb",
   "meaning": "så att det kan bevisas",
+  "english": {
+   "word": "demonstrably",
+   "definition": "in a way that can be proven"
+  },
   "example": "Metoden har [[bevisligen]] fungerat i andra länder.",
   "level": "C1",
   "source": {
@@ -720,6 +940,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "ny, ren och oförbrukad",
+  "english": {
+   "word": "fresh",
+   "definition": "new, clean and unused"
+  },
   "example": "Kommunen vill ge torget en [[fräsch]] ny look.",
   "level": "C1",
   "source": {
@@ -733,6 +957,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som gärna och snabbt vill något",
+  "english": {
+   "word": "eager",
+   "definition": "keen to do something, and quickly"
+  },
   "example": "Investerarna är [[ivriga]] att komma in i bolaget.",
   "level": "C1",
   "source": {
@@ -746,6 +974,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "litet gnagardjur; datorns styrdon",
+  "english": {
+   "word": "mouse",
+   "definition": "a small rodent; a computer pointing device"
+  },
   "example": "Mobilen har nästan ersatt datorns [[mus]].",
   "level": "C1",
   "source": {
@@ -759,6 +991,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett officiellt meddelande",
+  "english": {
+   "word": "announcement",
+   "definition": "an official message"
+  },
   "example": "Bolagets [[tillkännagivande]] fick aktien att rusa.",
   "level": "C1",
   "source": {
@@ -772,6 +1008,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "trogen mot någon eller något",
+  "english": {
+   "word": "loyal",
+   "definition": "faithful to someone or something"
+  },
   "example": "Hon har varit [[lojal]] mot partiledningen i alla år.",
   "level": "C1",
   "source": {
@@ -785,6 +1025,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett företag med få anställda",
+  "english": {
+   "word": "small business",
+   "definition": "a company with few employees"
+  },
   "example": "Många [[småföretag]] kämpar med höga räntor.",
   "level": "C1",
   "source": {
@@ -798,6 +1042,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "behandling, ofta genom samtal",
+  "english": {
+   "word": "therapy",
+   "definition": "treatment, often through talking"
+  },
   "example": "Väntetiden för [[terapi]] är över ett halvår.",
   "level": "C1",
   "source": {
@@ -811,6 +1059,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "låta bli att räkna med eller tillämpa på",
+  "english": {
+   "word": "exempt",
+   "definition": "to leave out of a count or a rule"
+  },
   "example": "Små kommuner [[undantas]] från det nya kravet.",
   "level": "C1",
   "source": {
@@ -824,6 +1076,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "hur ofta något sker; svängningstal",
+  "english": {
+   "word": "frequency",
+   "definition": "how often something happens; rate of oscillation"
+  },
   "example": "Bussarnas [[frekvens]] halveras efter klockan nio.",
   "level": "C1",
   "source": {
@@ -837,6 +1093,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som ger något värdefullt",
+  "english": {
+   "word": "rewarding",
+   "definition": "giving something of value"
+  },
   "example": "Det var ett [[givande]] samtal, trots oenigheten.",
   "level": "C1",
   "source": {
@@ -850,6 +1110,10 @@
   "marker": "",
   "pos": "preposition",
   "meaning": "med tanke på, med hänsyn till",
+  "english": {
+   "word": "in light of",
+   "definition": "considering, taking into account"
+  },
   "example": "[[I ljuset av]] de nya siffrorna måste prognosen ändras.",
   "level": "C1",
   "source": {
@@ -863,6 +1127,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "rolig, som får en att skratta",
+  "english": {
+   "word": "comic",
+   "definition": "funny, making you laugh"
+  },
   "example": "Situationen hade varit [[komisk]] om den inte vore så allvarlig.",
   "level": "C1",
   "source": {
@@ -876,6 +1144,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "utan kostnad, gratis",
+  "english": {
+   "word": "free of charge",
+   "definition": "without cost"
+  },
   "example": "Rådgivningen är [[kostnadsfri]] för alla medlemmar.",
   "level": "C1",
   "source": {
@@ -889,6 +1161,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "enhetlig klädsel för en yrkesgrupp",
+  "english": {
+   "word": "uniform",
+   "definition": "standard clothing for a profession"
+  },
   "example": "Polisen bar inte [[uniform]] under insatsen.",
   "level": "C1",
   "source": {
@@ -902,6 +1178,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett tillfälle då någon förhörs eller får svara på frågor",
+  "english": {
+   "word": "hearing, questioning",
+   "definition": "an occasion where someone is examined or answers questions"
+  },
   "example": "Ministern kallades till [[utfrågning]] i konstitutionsutskottet.",
   "level": "C1",
   "source": {
@@ -915,6 +1195,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "vänlighet och vilja att göra gott",
+  "english": {
+   "word": "goodness",
+   "definition": "kindness and the will to do good"
+  },
   "example": "Hon talade om de anhörigas [[godhet]].",
   "level": "C1",
   "source": {
@@ -928,6 +1212,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "få någon att sluta tala",
+  "english": {
+   "word": "silence",
+   "definition": "to make someone stop talking"
+  },
   "example": "Regimen försöker [[tysta]] kritiska journalister.",
   "level": "C1",
   "source": {
@@ -941,6 +1229,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "anfall med bomber",
+  "english": {
+   "word": "bombing",
+   "definition": "an attack with bombs"
+  },
   "example": "[[Bombningarna]] av staden fortsatte hela natten.",
   "level": "C1",
   "source": {
@@ -954,6 +1246,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som talar eller är skriven på engelska",
+  "english": {
+   "word": "English-speaking",
+   "definition": "speaking or written in English"
+  },
   "example": "Allt fler [[engelskspråkiga]] utbildningar startas.",
   "level": "C1",
   "source": {
@@ -967,6 +1263,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "något som myndigheter tar i förvar",
+  "english": {
+   "word": "seizure",
+   "definition": "something the authorities take into custody"
+  },
   "example": "Tullen gjorde ett rekordstort [[beslag]] av kokain.",
   "level": "C1",
   "source": {
@@ -980,6 +1280,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett tillfälligt uppehåll i striderna",
+  "english": {
+   "word": "ceasefire",
+   "definition": "a temporary pause in fighting"
+  },
   "example": "Parterna enades om en [[vapenvila]] över helgen.",
   "level": "C1",
   "source": {
@@ -993,6 +1297,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "störande ljud",
+  "english": {
+   "word": "noise",
+   "definition": "disturbing sound"
+  },
   "example": "Grannarna klagar på [[bullret]] från motorvägen.",
   "level": "C1",
   "source": {
@@ -1006,6 +1314,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett ingripande, ofta militärt",
+  "english": {
+   "word": "intervention",
+   "definition": "an intervening, often military"
+  },
   "example": "En militär [[intervention]] utesluts inte.",
   "level": "C1",
   "source": {
@@ -1019,6 +1331,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "att spara något för senare",
+  "english": {
+   "word": "storage",
+   "definition": "keeping something for later"
+  },
   "example": "[[Lagring]] av el är energiomställningens flaskhals.",
   "level": "C1",
   "source": {
@@ -1032,6 +1348,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "ge och ta emot ömsesidigt",
+  "english": {
+   "word": "exchange",
+   "definition": "to give and receive mutually"
+  },
   "example": "Länderna ska [[utbyta]] information om terrorhot.",
   "level": "C1",
   "source": {
@@ -1045,6 +1365,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en grundsats eller lära, ofta politisk",
+  "english": {
+   "word": "doctrine",
+   "definition": "a principle or teaching, often political"
+  },
   "example": "Landets militära [[doktrin]] har skrivits om.",
   "level": "C1",
   "source": {
@@ -1058,6 +1382,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en liten sluten grupp; ett ljud; en liten klump",
+  "english": {
+   "word": "clique; click; dollop",
+   "definition": "a small closed group; a sound; a small lump"
+  },
   "example": "En [[klick]] av rådgivare styr i praktiken partiet.",
   "level": "C1",
   "source": {
@@ -1071,6 +1399,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "sätta en stämpel; peka ut negativt",
+  "english": {
+   "word": "stamp; brand",
+   "definition": "to put a stamp on; to label negatively"
+  },
   "example": "Hon vägrar låta sig [[stämplas]] som extremist.",
   "level": "C1",
   "source": {
@@ -1084,6 +1416,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "hur barn fostras och uppfostras",
+  "english": {
+   "word": "upbringing",
+   "definition": "how children are raised"
+  },
   "example": "Föräldrarna diskuterade barnens [[uppfostran]].",
   "level": "C1",
   "source": {
@@ -1097,6 +1433,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "mellan två parter",
+  "english": {
+   "word": "bilateral",
+   "definition": "between two parties"
+  },
   "example": "Länderna har tecknat ett [[bilateralt]] avtal.",
   "level": "C1",
   "source": {
@@ -1110,6 +1450,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "rätt att bo i en lägenhet som ägs av en förening",
+  "english": {
+   "word": "co-op flat",
+   "definition": "the right to live in a flat owned by an association"
+  },
   "example": "Priset på [[bostadsrätter]] har sjunkit i Stockholm.",
   "level": "C1",
   "source": {
@@ -1123,6 +1467,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "något man har lagt märke till",
+  "english": {
+   "word": "observation",
+   "definition": "something you have noticed"
+  },
   "example": "Rapporten bygger på forskarnas egna [[iakttagelser]].",
   "level": "C1",
   "source": {
@@ -1136,6 +1484,10 @@
   "marker": "",
   "pos": "adverb",
   "meaning": "under den senaste tiden",
+  "english": {
+   "word": "lately",
+   "definition": "in recent times"
+  },
   "example": "[[På sistone]] har tonen i debatten hårdnat.",
   "level": "C1",
   "source": {
@@ -1149,6 +1501,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "få något att gå fortare",
+  "english": {
+   "word": "speed up",
+   "definition": "to make something go faster"
+  },
   "example": "Regeringen vill [[påskynda]] utbyggnaden av elnätet.",
   "level": "C1",
   "source": {
@@ -1162,6 +1518,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "ge ekonomiskt stöd i utbyte mot reklam",
+  "english": {
+   "word": "sponsor",
+   "definition": "to give financial support in return for publicity"
+  },
   "example": "Spelbolagen får inte längre [[sponsra]] klubbarna.",
   "level": "C1",
   "source": {
@@ -1175,6 +1535,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett uppehåll; något som bryter av",
+  "english": {
+   "word": "interruption",
+   "definition": "a pause; something that breaks off"
+  },
   "example": "Ett [[avbrott]] i elförsörjningen lamslog sjukhuset.",
   "level": "C1",
   "source": {
@@ -1188,6 +1552,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "en samling av något, t.ex. djur eller hus",
+  "english": {
+   "word": "stock, population",
+   "definition": "a collection of something, such as animals or houses"
+  },
   "example": "Vargens [[bestånd]] ska halveras enligt förslaget.",
   "level": "C1",
   "source": {
@@ -1201,6 +1569,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person med ett praktiskt yrke, t.ex. snickare",
+  "english": {
+   "word": "tradesperson",
+   "definition": "a person in a practical trade, such as a carpenter"
+  },
   "example": "Det är brist på [[hantverkare]] i hela landet.",
   "level": "C1",
   "source": {
@@ -1214,6 +1586,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "ledighet från arbetet på grund av sjukdom",
+  "english": {
+   "word": "sick leave",
+   "definition": "time off work due to illness"
+  },
   "example": "Antalet [[sjukskrivningar]] för stress ökar.",
   "level": "C1",
   "source": {
@@ -1227,6 +1603,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "döda djur för köttets skull; bildligt: såga",
+  "english": {
+   "word": "slaughter",
+   "definition": "to kill animals for meat; figuratively: to pan"
+  },
   "example": "Kritikerna [[slaktade]] den nya filmen.",
   "level": "C1",
   "source": {
@@ -1240,6 +1620,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "göra någon arg eller chockad",
+  "english": {
+   "word": "outrage",
+   "definition": "to make someone angry or shocked"
+  },
   "example": "Beslutet [[upprör]] många föräldrar.",
   "level": "C1",
   "source": {
@@ -1253,6 +1637,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "det att äga eller ha något",
+  "english": {
+   "word": "possession",
+   "definition": "owning or having something"
+  },
   "example": "Han dömdes för [[besittning]] av narkotika.",
   "level": "C1",
   "source": {
@@ -1266,6 +1654,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "stark skräck; också: ett skede",
+  "english": {
+   "word": "horror; phase",
+   "definition": "intense fear; also: a stage"
+  },
   "example": "Bilderna från lägret väcker [[fasa]] i hela världen.",
   "level": "C1",
   "source": {
@@ -1279,6 +1671,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en öppen och hård sammandrabbning",
+  "english": {
+   "word": "confrontation",
+   "definition": "an open and fierce clash"
+  },
   "example": "Partierna undvek en öppen [[konfrontation]].",
   "level": "C1",
   "source": {
@@ -1292,6 +1688,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "utan sladd",
+  "english": {
+   "word": "wireless",
+   "definition": "without a cable"
+  },
   "example": "Nästan alla tåg har numera [[trådlöst]] nätverk.",
   "level": "C1",
   "source": {
@@ -1305,6 +1705,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en oönskad effekt av ett läkemedel",
+  "english": {
+   "word": "side effect",
+   "definition": "an unwanted effect of a medicine"
+  },
   "example": "Vaccinet har få allvarliga [[biverkningar]].",
   "level": "C1",
   "source": {
@@ -1318,6 +1722,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en genomgång; ett lotteri; en lockelse",
+  "english": {
+   "word": "briefing; draw; pull",
+   "definition": "a run-through; a lottery draw; an attraction"
+  },
   "example": "Kommunchefen höll en [[dragning]] för politikerna.",
   "level": "C1",
   "source": {
@@ -1331,6 +1739,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en kriminalroman",
+  "english": {
+   "word": "detective story",
+   "definition": "a crime novel"
+  },
   "example": "Svenska [[deckare]] säljer bra i Tyskland.",
   "level": "C1",
   "source": {
@@ -1344,6 +1756,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "en förfluten tid",
+  "english": {
+   "word": "past",
+   "definition": "a time gone by"
+  },
   "example": "[[Dåtidens]] seder känns främmande i dag.",
   "level": "C1",
   "source": {
@@ -1357,6 +1773,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som tror det sämsta om andras motiv",
+  "english": {
+   "word": "cynical",
+   "definition": "believing the worst about others' motives"
+  },
   "example": "Väljarna har blivit allt mer [[cyniska]] mot politiker.",
   "level": "C1",
   "source": {
@@ -1370,6 +1790,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som påminner om poesi",
+  "english": {
+   "word": "poetic",
+   "definition": "reminiscent of poetry"
+  },
   "example": "Talet var ovanligt [[poetiskt]] för en finansminister.",
   "level": "C1",
   "source": {
@@ -1383,6 +1807,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som kostar mycket",
+  "english": {
+   "word": "costly",
+   "definition": "expensive"
+  },
   "example": "Förseningen blir [[kostsam]] för skattebetalarna.",
   "level": "C1",
   "source": {
@@ -1396,6 +1824,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som har misslyckats",
+  "english": {
+   "word": "failed",
+   "definition": "that has failed"
+  },
   "example": "Reformen beskrivs som [[misslyckad]] av granskarna.",
   "level": "C1",
   "source": {
@@ -1409,6 +1841,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "något som går före annat",
+  "english": {
+   "word": "priority",
+   "definition": "something that comes before other things"
+  },
   "example": "Skolan är regeringens högsta [[prioritet]].",
   "level": "C1",
   "source": {
@@ -1422,6 +1858,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "något som lockar en att göra fel",
+  "english": {
+   "word": "temptation",
+   "definition": "something that lures you to do wrong"
+  },
   "example": "[[Frestelsen]] att sänka skatten före valet är stor.",
   "level": "C1",
   "source": {
@@ -1435,6 +1875,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "lindra någons sorg",
+  "english": {
+   "word": "comfort, console",
+   "definition": "to ease someone's grief"
+  },
   "example": "Det är svårt att [[trösta]] de anhöriga.",
   "level": "C1",
   "source": {
@@ -1448,6 +1892,10 @@
   "marker": "",
   "pos": "adverb",
   "meaning": "ärligt och utan förställning",
+  "english": {
+   "word": "sincerely",
+   "definition": "honestly, without pretence"
+  },
   "example": "Hon sa [[uppriktigt]] att hon inte visste.",
   "level": "C1",
   "source": {
@@ -1461,6 +1909,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "hela världens ekonomi som helhet",
+  "english": {
+   "word": "world economy",
+   "definition": "the economy of the whole world"
+  },
   "example": "Tullarna hotar [[världsekonomin]].",
   "level": "C1",
   "source": {
@@ -1474,6 +1926,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "lägga ihop; sammanfatta",
+  "english": {
+   "word": "sum up",
+   "definition": "to add up; to summarise"
+  },
   "example": "Låt mig [[summera]] vad vi har kommit fram till.",
   "level": "C1",
   "source": {
@@ -1487,6 +1943,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett straff i form av fängelse",
+  "english": {
+   "word": "prison sentence",
+   "definition": "a punishment served in prison"
+  },
   "example": "Han dömdes till ett långt [[fängelsestraff]].",
   "level": "C1",
   "source": {
@@ -1500,6 +1960,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en ceremoni när något öppnas",
+  "english": {
+   "word": "inauguration",
+   "definition": "a ceremony when something opens"
+  },
   "example": "Kungen deltog vid [[invigningen]] av bron.",
   "level": "C1",
   "source": {
@@ -1513,6 +1977,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person som granskar räkenskaper",
+  "english": {
+   "word": "auditor",
+   "definition": "a person who examines accounts"
+  },
   "example": "Bolagets [[revisor]] slog larm om bokföringen.",
   "level": "C1",
   "source": {
@@ -1526,6 +1994,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "långsamt försvaga eller undergräva",
+  "english": {
+   "word": "undermine",
+   "definition": "to slowly weaken or erode"
+  },
   "example": "Läckorna [[underminerar]] förtroendet för regeringen.",
   "level": "C1",
   "source": {
@@ -1539,6 +2011,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett erkännande; ett tillstånd",
+  "english": {
+   "word": "admission; consent",
+   "definition": "an acknowledgement; a permission"
+  },
   "example": "Det var ett ovanligt [[medgivande]] från ministern.",
   "level": "C1",
   "source": {
@@ -1552,6 +2028,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en ledare för en delstat eller en centralbank",
+  "english": {
+   "word": "governor",
+   "definition": "a leader of a state or a central bank"
+  },
   "example": "Riksbankens [[guvernör]] varnade för inflationen.",
   "level": "C1",
   "source": {
@@ -1565,6 +2045,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "lämplig och tillräcklig",
+  "english": {
+   "word": "adequate",
+   "definition": "suitable and sufficient"
+  },
   "example": "Patienterna fick inte [[adekvat]] vård.",
   "level": "C1",
   "source": {
@@ -1578,6 +2062,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "kämpa med; slåss genom att hålla fast",
+  "english": {
+   "word": "wrestle",
+   "definition": "to struggle with; to fight by holding"
+  },
   "example": "Kommunen [[brottas]] med ett stort underskott.",
   "level": "C1",
   "source": {
@@ -1591,6 +2079,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "praktiskt arbete med händerna; skicklighet",
+  "english": {
+   "word": "craft, handicraft",
+   "definition": "practical work by hand; skill"
+  },
   "example": "Att skriva ett bra tal är ett [[hantverk]].",
   "level": "C1",
   "source": {
@@ -1604,6 +2096,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "göra färdigt",
+  "english": {
+   "word": "complete",
+   "definition": "to finish"
+  },
   "example": "Bygget ska [[fullbordas]] före 2030.",
   "level": "C1",
   "source": {
@@ -1617,6 +2113,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "göra stabil",
+  "english": {
+   "word": "stabilize",
+   "definition": "to make stable"
+  },
   "example": "Räntehöjningen ska [[stabilisera]] kronan.",
   "level": "C1",
   "source": {
@@ -1630,6 +2130,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "mängd, antal",
+  "english": {
+   "word": "quantity",
+   "definition": "amount, number"
+  },
   "example": "Det handlar om kvalitet, inte [[kvantitet]].",
   "level": "C1",
   "source": {
@@ -1643,6 +2147,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "den viktigaste rollen",
+  "english": {
+   "word": "leading role",
+   "definition": "the most important part"
+  },
   "example": "Vätgasen spelar [[huvudrollen]] i planerna.",
   "level": "C1",
   "source": {
@@ -1656,6 +2164,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "svår och invecklad",
+  "english": {
+   "word": "tricky",
+   "definition": "hard and complicated"
+  },
   "example": "Frågan om ansvaret är [[knepig]].",
   "level": "C1",
   "source": {
@@ -1669,6 +2181,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en helhetsbild",
+  "english": {
+   "word": "overview",
+   "definition": "the big picture"
+  },
   "example": "Ingen har [[överblick]] över alla avtal.",
   "level": "C1",
   "source": {
@@ -1682,6 +2198,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "säga något gott om",
+  "english": {
+   "word": "praise",
+   "definition": "to say something good about"
+  },
   "example": "Rapporten [[berömmer]] skolans arbete med läsning.",
   "level": "C1",
   "source": {
@@ -1695,6 +2215,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "hur långt något når",
+  "english": {
+   "word": "reach, range",
+   "definition": "how far something extends"
+  },
   "example": "Elbilarnas [[räckvidd]] har ökat kraftigt.",
   "level": "C1",
   "source": {
@@ -1708,6 +2232,10 @@
   "marker": "",
   "pos": "adverb",
   "meaning": "från utsidan; med utgångspunkt i",
+  "english": {
+   "word": "from outside; based on",
+   "definition": "from the outside; taking as a starting point"
+  },
   "example": "Varje fall bedöms [[utifrån]] sina egna förutsättningar.",
   "level": "C1",
   "source": {
@@ -1721,6 +2249,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som hör till väst",
+  "english": {
+   "word": "western",
+   "definition": "belonging to the West"
+  },
   "example": "[[Västliga]] länder har infört nya sanktioner.",
   "level": "C1",
   "source": {
@@ -1734,6 +2266,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "stor förmåga, färdighet",
+  "english": {
+   "word": "skill",
+   "definition": "great ability, proficiency"
+  },
   "example": "Kirurgens [[skicklighet]] räddade patientens liv.",
   "level": "C1",
   "source": {
@@ -1747,6 +2283,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "ge någon ett straff",
+  "english": {
+   "word": "punish",
+   "definition": "to give someone a penalty"
+  },
   "example": "Bolaget [[bestraffades]] med höga böter.",
   "level": "C1",
   "source": {
@@ -1760,6 +2300,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en metallstift man slår i trä",
+  "english": {
+   "word": "nail",
+   "definition": "a metal pin you hammer into wood"
+  },
   "example": "Rapporten blev den sista [[spiken]] i kistan för projektet.",
   "level": "C1",
   "source": {
@@ -1773,6 +2317,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person med universitetsutbildning",
+  "english": {
+   "word": "academic, graduate",
+   "definition": "a person with a university education"
+  },
   "example": "Allt fler [[akademiker]] har svårt att hitta jobb.",
   "level": "C1",
   "source": {
@@ -1786,6 +2334,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "en författares samlade verk",
+  "english": {
+   "word": "body of work",
+   "definition": "an author's collected works"
+  },
   "example": "Hennes [[författarskap]] kretsar kring arbetarklassen.",
   "level": "C1",
   "source": {
@@ -1799,6 +2351,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "vara med vid ett tillfälle",
+  "english": {
+   "word": "attend",
+   "definition": "to be present at an occasion"
+  },
   "example": "Statsministern kommer att [[närvara]] vid mötet.",
   "level": "C1",
   "source": {
@@ -1812,6 +2368,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "ligga i solen",
+  "english": {
+   "word": "sunbathe",
+   "definition": "to lie in the sun"
+  },
   "example": "Ingen hinner [[sola]] när det regnar hela juli.",
   "level": "C1",
   "source": {
@@ -1825,6 +2385,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en förening; en tankeförbindelse",
+  "english": {
+   "word": "association",
+   "definition": "a society; a link between ideas"
+  },
   "example": "Ordet väcker [[associationer]] till kalla kriget.",
   "level": "C1",
   "source": {
@@ -1838,6 +2402,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "ett liv utanför hemlandet, ofta påtvingat",
+  "english": {
+   "word": "exile",
+   "definition": "life outside one's homeland, often forced"
+  },
   "example": "Oppositionsledaren lever sedan länge i [[exil]].",
   "level": "C1",
   "source": {
@@ -1851,6 +2419,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett villkor eller en reservation",
+  "english": {
+   "word": "reservation, proviso",
+   "definition": "a condition or qualification"
+  },
   "example": "Partiet stödjer förslaget med vissa [[förbehåll]].",
   "level": "C1",
   "source": {
@@ -1864,6 +2436,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "hindra eller bromsa",
+  "english": {
+   "word": "inhibit",
+   "definition": "to hinder or slow down"
+  },
   "example": "Höga räntor [[hämmar]] byggandet.",
   "level": "C1",
   "source": {
@@ -1877,6 +2453,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "föreslå någon till en post eller ett pris",
+  "english": {
+   "word": "nominate",
+   "definition": "to propose someone for a post or prize"
+  },
   "example": "Hon har [[nominerats]] till Augustpriset.",
   "level": "C1",
   "source": {
@@ -1890,6 +2470,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "tala mycket tyst",
+  "english": {
+   "word": "whisper",
+   "definition": "to speak very quietly"
+  },
   "example": "Det [[viskas]] i korridorerna om en ny partiledare.",
   "level": "C1",
   "source": {
@@ -1903,6 +2487,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett samarbete mellan flera partier",
+  "english": {
+   "word": "coalition",
+   "definition": "cooperation between several parties"
+  },
   "example": "[[Koalitionen]] har en knapp majoritet.",
   "level": "C1",
   "source": {
@@ -1916,6 +2504,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "mycket uppseendeväckande",
+  "english": {
+   "word": "spectacular",
+   "definition": "very striking"
+  },
   "example": "Polisen gjorde ett [[spektakulärt]] tillslag i natt.",
   "level": "C1",
   "source": {
@@ -1929,6 +2521,10 @@
   "marker": "",
   "pos": "adverb",
   "meaning": "i teorin, inte nödvändigtvis i praktiken",
+  "english": {
+   "word": "theoretically",
+   "definition": "in theory, not necessarily in practice"
+  },
   "example": "[[Teoretiskt]] kan alla söka, men få blir antagna.",
   "level": "C1",
   "source": {
@@ -1942,6 +2538,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett litet antal",
+  "english": {
+   "word": "handful",
+   "definition": "a small number"
+  },
   "example": "Bara en [[handfull]] länder har klarat målen.",
   "level": "C1",
   "source": {
@@ -1955,6 +2555,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en uppvärmd kammare för bakning eller industri",
+  "english": {
+   "word": "oven, furnace",
+   "definition": "a heated chamber for baking or industry"
+  },
   "example": "Stålverkets nya [[ugn]] drivs med vätgas.",
   "level": "C1",
   "source": {
@@ -1968,6 +2572,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "läran om jordens yta; läget av något",
+  "english": {
+   "word": "geography",
+   "definition": "the study of the earth's surface; where something lies"
+  },
   "example": "Sveriges [[geografi]] gör tågtrafiken dyr.",
   "level": "C1",
   "source": {
@@ -1981,6 +2589,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "övning i stillhet och koncentration",
+  "english": {
+   "word": "meditation",
+   "definition": "a practice of stillness and focus"
+  },
   "example": "Allt fler arbetsplatser erbjuder [[meditation]].",
   "level": "C1",
   "source": {
@@ -1994,6 +2606,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "tonvikt; det man lägger särskild vikt vid",
+  "english": {
+   "word": "emphasis",
+   "definition": "stress; what is given special weight"
+  },
   "example": "Den nya läroplanen har stark [[betoning]] på läsning.",
   "level": "C1",
   "source": {
@@ -2007,6 +2623,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "ha tillgång till och rätt att använda",
+  "english": {
+   "word": "have at one's disposal",
+   "definition": "to have access to and the right to use"
+  },
   "example": "Kommunen [[förfogar]] över stora markarealer.",
   "level": "C1",
   "source": {
@@ -2020,6 +2640,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "ropa för att uppmuntra",
+  "english": {
+   "word": "cheer",
+   "definition": "to shout encouragement"
+  },
   "example": "Hela staden [[hejade]] på laget i finalen.",
   "level": "C1",
   "source": {
@@ -2033,6 +2657,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som säger motsatsen till det man menar",
+  "english": {
+   "word": "ironic",
+   "definition": "saying the opposite of what one means"
+  },
   "example": "Hans [[ironiska]] kommentar missförstods av många.",
   "level": "C1",
   "source": {
@@ -2046,6 +2674,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en maskin som skriver ut papper",
+  "english": {
+   "word": "printer",
+   "definition": "a machine that prints on paper"
+  },
   "example": "Kontorets [[skrivare]] har varit trasig i veckor.",
   "level": "C1",
   "source": {
@@ -2059,6 +2691,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "andelen som röstar i ett val",
+  "english": {
+   "word": "voter turnout",
+   "definition": "the share of people who vote in an election"
+  },
   "example": "[[Valdeltagandet]] var lägre än förra gången.",
   "level": "C1",
   "source": {
@@ -2072,6 +2708,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett ungt får",
+  "english": {
+   "word": "lamb",
+   "definition": "a young sheep"
+  },
   "example": "Påskens [[lamm]] kommer ofta från Nya Zeeland.",
   "level": "C1",
   "source": {
@@ -2085,6 +2725,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "göra rikare",
+  "english": {
+   "word": "enrich",
+   "definition": "to make richer"
+  },
   "example": "Invandringen har [[berikat]] det svenska köket.",
   "level": "C1",
   "source": {
@@ -2098,6 +2742,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en accent; ett avbrott; utvinning av malm",
+  "english": {
+   "word": "accent; break; mining",
+   "definition": "a foreign accent; a rupture; extraction of ore"
+  },
   "example": "Han talar svenska med lätt [[brytning]].",
   "level": "C1",
   "source": {
@@ -2111,6 +2759,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "politiken kring mottagandet av flyktingar",
+  "english": {
+   "word": "refugee policy",
+   "definition": "policy on receiving refugees"
+  },
   "example": "[[Flyktingpolitiken]] delar regeringen.",
   "level": "C1",
   "source": {
@@ -2124,6 +2776,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "strömma rikligt",
+  "english": {
+   "word": "flow",
+   "definition": "to stream abundantly"
+  },
   "example": "Pengarna [[flödar]] till AI-bolagen.",
   "level": "C1",
   "source": {
@@ -2137,6 +2793,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett uppror",
+  "english": {
+   "word": "revolt",
+   "definition": "an uprising"
+  },
   "example": "Partiets ungdomsförbund står på randen till [[revolt]].",
   "level": "C1",
   "source": {
@@ -2150,6 +2810,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "samspelet mellan levande varelser och deras miljö",
+  "english": {
+   "word": "ecosystem",
+   "definition": "the interplay of living things and their environment"
+  },
   "example": "Östersjöns [[ekosystem]] är hårt belastat.",
   "level": "C1",
   "source": {
@@ -2163,6 +2827,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en lodrät spalt; en återkommande krönika",
+  "english": {
+   "word": "column",
+   "definition": "a vertical column; a regular opinion piece"
+  },
   "example": "Hon skriver en [[kolumn]] i lördagstidningen.",
   "level": "C1",
   "source": {
@@ -2176,6 +2844,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person som lyssnar, t.ex. på radio",
+  "english": {
+   "word": "listener",
+   "definition": "a person who listens, e.g. to the radio"
+  },
   "example": "Programmet har förlorat många [[lyssnare]].",
   "level": "C1",
   "source": {
@@ -2189,6 +2861,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "inte komma eller inte inträffa",
+  "english": {
+   "word": "fail to appear",
+   "definition": "to not come or not happen"
+  },
   "example": "Den väntade räntesänkningen [[uteblev]].",
   "level": "C1",
   "source": {
@@ -2202,6 +2878,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "låta sig styras av; utsätta för",
+  "english": {
+   "word": "subject, submit",
+   "definition": "to be governed by; to expose to"
+  },
   "example": "Alla förslag ska [[underkastas]] en noggrann granskning.",
   "level": "C1",
   "source": {
@@ -2215,6 +2895,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "ett elegant rum; en publiksal",
+  "english": {
+   "word": "salon; auditorium",
+   "definition": "an elegant room; a hall for an audience"
+  },
   "example": "Filmen gick för fulla [[salonger]].",
   "level": "C1",
   "source": {
@@ -2228,6 +2912,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "transport på havet",
+  "english": {
+   "word": "shipping",
+   "definition": "transport by sea"
+  },
   "example": "[[Sjöfarten]] står för en stor del av utsläppen.",
   "level": "C1",
   "source": {
@@ -2241,6 +2929,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "papper som klär väggar",
+  "english": {
+   "word": "wallpaper",
+   "definition": "paper that covers walls"
+  },
   "example": "Frågan om skolan är åter på [[tapeten]].",
   "level": "C1",
   "source": {
@@ -2254,6 +2946,10 @@
   "marker": "",
   "pos": "adverb",
   "meaning": "det är ont om tid",
+  "english": {
+   "word": "in a hurry",
+   "definition": "short of time"
+  },
   "example": "Det är [[bråttom]] att minska utsläppen.",
   "level": "C1",
   "source": {
@@ -2267,6 +2963,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "en anläggning som producerar el",
+  "english": {
+   "word": "power station",
+   "definition": "a plant that produces electricity"
+  },
   "example": "Det gamla [[kraftverket]] ska läggas ner.",
   "level": "C1",
   "source": {
@@ -2280,6 +2980,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "spruta ut saliv",
+  "english": {
+   "word": "spit",
+   "definition": "to eject saliva"
+  },
   "example": "Han [[spottade]] ut snuset på gatan.",
   "level": "C1",
   "source": {
@@ -2293,6 +2997,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "tvätta sig under en dusch",
+  "english": {
+   "word": "shower",
+   "definition": "to wash under a shower"
+  },
   "example": "Hotellgästerna ombeds [[duscha]] kortare.",
   "level": "C1",
   "source": {
@@ -2306,6 +3014,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "locka till sig",
+  "english": {
+   "word": "attract",
+   "definition": "to draw in"
+  },
   "example": "Staden vill [[attrahera]] fler forskare.",
   "level": "C1",
   "source": {
@@ -2319,6 +3031,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som nämnts ovan",
+  "english": {
+   "word": "above-mentioned",
+   "definition": "mentioned earlier"
+  },
   "example": "De [[ovannämnda]] reglerna gäller från januari.",
   "level": "C1",
   "source": {
@@ -2332,6 +3048,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person som tänker djupt, en filosof",
+  "english": {
+   "word": "thinker",
+   "definition": "a person who thinks deeply, a philosopher"
+  },
   "example": "Han räknas som en av sin tids stora [[tänkare]].",
   "level": "C1",
   "source": {
@@ -2345,6 +3065,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en grönsak; en belöning som lockar",
+  "english": {
+   "word": "carrot",
+   "definition": "a vegetable; a tempting reward"
+  },
   "example": "Bidraget är en [[morot]] för att få fler att renovera.",
   "level": "C1",
   "source": {
@@ -2358,6 +3082,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "stryka eller förbjuda innehåll",
+  "english": {
+   "word": "censor",
+   "definition": "to cut or ban content"
+  },
   "example": "Regimen [[censurerar]] alla utländska medier.",
   "level": "C1",
   "source": {
@@ -2371,6 +3099,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "texten i en lag",
+  "english": {
+   "word": "statutory text",
+   "definition": "the wording of a law"
+  },
   "example": "[[Lagtexten]] är otydlig på flera punkter.",
   "level": "C1",
   "source": {
@@ -2384,6 +3116,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "minska smärta eller lidande",
+  "english": {
+   "word": "relieve, ease",
+   "definition": "to lessen pain or suffering"
+  },
   "example": "Bidraget ska [[lindra]] effekterna av de höga elpriserna.",
   "level": "C1",
   "source": {
@@ -2397,6 +3133,10 @@
   "marker": "",
   "pos": "adverb",
   "meaning": "utan att hitta vägen",
+  "english": {
+   "word": "lost",
+   "definition": "unable to find the way"
+  },
   "example": "Många äldre går [[vilse]] i de digitala tjänsterna.",
   "level": "C1",
   "source": {
@@ -2410,6 +3150,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "det att göra något enklare",
+  "english": {
+   "word": "simplification",
+   "definition": "making something simpler"
+  },
   "example": "Artikeln är en grov [[förenkling]] av forskningen.",
   "level": "C1",
   "source": {
@@ -2423,6 +3167,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "stå ut med, tåla",
+  "english": {
+   "word": "tolerate",
+   "definition": "to put up with, bear"
+  },
   "example": "Skolan [[tolererar]] inga kränkningar.",
   "level": "C1",
   "source": {
@@ -2436,6 +3184,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "onödig, mer än som behövs",
+  "english": {
+   "word": "superfluous",
+   "definition": "unnecessary, more than needed"
+  },
   "example": "Många tjänster blev [[överflödiga]] efter digitaliseringen.",
   "level": "C1",
   "source": {
@@ -2449,6 +3201,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "nämna, tala om",
+  "english": {
+   "word": "mention",
+   "definition": "to refer to, speak of"
+  },
   "example": "Hon [[omnämns]] som en möjlig efterträdare.",
   "level": "C1",
   "source": {
@@ -2462,6 +3218,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "brittisk valuta; gammal viktenhet",
+  "english": {
+   "word": "pound",
+   "definition": "British currency; old unit of weight"
+  },
   "example": "[[Pundet]] föll efter beskedet från Londons centralbank.",
   "level": "C1",
   "source": {
@@ -2475,6 +3235,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "onödig förbrukning",
+  "english": {
+   "word": "waste",
+   "definition": "needless consumption"
+  },
   "example": "Kritikerna kallar projektet ett [[slöseri]] med skattepengar.",
   "level": "C1",
   "source": {
@@ -2488,6 +3252,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en regel uttryckt i symboler; ett recept",
+  "english": {
+   "word": "formula",
+   "definition": "a rule in symbols; a recipe"
+  },
   "example": "Det finns ingen enkel [[formel]] för framgång.",
   "level": "C1",
   "source": {
@@ -2501,6 +3269,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "det man väntar sig, hopp",
+  "english": {
+   "word": "expectation",
+   "definition": "what you expect, hope"
+  },
   "example": "[[Förväntningarna]] på den nya regeringen är höga.",
   "level": "C1",
   "source": {
@@ -2514,6 +3286,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "andningsorgan",
+  "english": {
+   "word": "lung",
+   "definition": "a breathing organ"
+  },
   "example": "Luftföroreningar skadar barns [[lungor]].",
   "level": "C1",
   "source": {
@@ -2527,6 +3303,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en mottagning för primärvård",
+  "english": {
+   "word": "health centre",
+   "definition": "a primary care clinic"
+  },
   "example": "Kön till [[vårdcentralen]] är flera veckor.",
   "level": "C1",
   "source": {
@@ -2540,6 +3320,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "det att inte framhäva sig själv",
+  "english": {
+   "word": "humility",
+   "definition": "not putting oneself forward"
+  },
   "example": "Hon tog emot priset med stor [[ödmjukhet]].",
   "level": "C1",
   "source": {
@@ -2553,6 +3337,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "det att säga mer än det är",
+  "english": {
+   "word": "exaggeration",
+   "definition": "saying more than is so"
+  },
   "example": "Det är ingen [[överdrift]] att kalla läget akut.",
   "level": "C1",
   "source": {
@@ -2566,6 +3354,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "mycket förvånande",
+  "english": {
+   "word": "astonishing",
+   "definition": "very surprising"
+  },
   "example": "Resultaten var [[häpnadsväckande]] goda.",
   "level": "C1",
   "source": {
@@ -2579,6 +3371,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "se eller uppfatta skillnad",
+  "english": {
+   "word": "discern",
+   "definition": "to see or perceive a difference"
+  },
   "example": "Det är svårt att [[urskilja]] något mönster i siffrorna.",
   "level": "C1",
   "source": {
@@ -2592,6 +3388,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "befrielse från beroende eller förtryck",
+  "english": {
+   "word": "emancipation",
+   "definition": "liberation from dependence or oppression"
+  },
   "example": "Boken skildrar en kvinnas [[frigörelse]] från sin familj.",
   "level": "C1",
   "source": {
@@ -2605,6 +3405,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som rör pengar och valuta",
+  "english": {
+   "word": "monetary",
+   "definition": "relating to money and currency"
+  },
   "example": "Riksbanken ansvarar för den [[monetära]] politiken.",
   "level": "C1",
   "source": {
@@ -2618,6 +3422,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "blad som röks eller snusas",
+  "english": {
+   "word": "tobacco",
+   "definition": "leaves that are smoked or taken as snus"
+  },
   "example": "Skatten på [[tobak]] höjs igen.",
   "level": "C1",
   "source": {
@@ -2631,6 +3439,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "utse någon till en tjänst",
+  "english": {
+   "word": "appoint",
+   "definition": "to assign someone to a post"
+  },
   "example": "Hon har [[förordnats]] som ny landshövding.",
   "level": "C1",
   "source": {
@@ -2644,6 +3456,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "hur länge något lever eller håller",
+  "english": {
+   "word": "lifespan",
+   "definition": "how long something lives or lasts"
+  },
   "example": "Batteriets [[livslängd]] är avgörande för elbilen.",
   "level": "C1",
   "source": {
@@ -2657,6 +3473,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "lite kall, behaglig",
+  "english": {
+   "word": "cool",
+   "definition": "slightly cold, pleasant"
+  },
   "example": "Sommaren var [[sval]] och regnig i norr.",
   "level": "C1",
   "source": {
@@ -2670,6 +3490,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person som analyserar, t.ex. marknaden",
+  "english": {
+   "word": "analyst",
+   "definition": "a person who analyses, e.g. markets"
+  },
   "example": "Flera [[analytiker]] räknar med en räntesänkning.",
   "level": "C1",
   "source": {
@@ -2683,6 +3507,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "visa, återspegla",
+  "english": {
+   "word": "reflect",
+   "definition": "to show, mirror"
+  },
   "example": "Siffrorna [[avspeglar]] en djupare kris.",
   "level": "C1",
   "source": {
@@ -2696,6 +3524,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som rör psykiatrin",
+  "english": {
+   "word": "psychiatric",
+   "definition": "relating to psychiatry"
+  },
   "example": "Köerna till [[psykiatrisk]] vård är långa.",
   "level": "C1",
   "source": {
@@ -2709,6 +3541,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en upprorsmakare",
+  "english": {
+   "word": "rebel",
+   "definition": "an insurgent"
+  },
   "example": "[[Rebellerna]] har tagit kontroll över huvudstaden.",
   "level": "C1",
   "source": {
@@ -2722,6 +3558,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "falla i droppar; bildligt: lämna efter hand",
+  "english": {
+   "word": "drip; drop off",
+   "definition": "to fall in drops; figuratively: to leave one by one"
+  },
   "example": "Väljarna [[droppar]] av från partiet.",
   "level": "C1",
   "source": {
@@ -2735,6 +3575,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "mala sönder med tänderna",
+  "english": {
+   "word": "chew",
+   "definition": "to grind with the teeth"
+  },
   "example": "Regeringen har mycket att [[tugga]] på efter valet.",
   "level": "C1",
   "source": {
@@ -2748,6 +3592,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "plåga; också en kvalmatch",
+  "english": {
+   "word": "torment; qualifier",
+   "definition": "agony; also a qualifying match"
+  },
   "example": "Beslutet var förenat med stora [[kval]].",
   "level": "C1",
   "source": {
@@ -2761,6 +3609,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en plan för vad skolan ska lära ut",
+  "english": {
+   "word": "curriculum",
+   "definition": "a plan for what school should teach"
+  },
   "example": "Den nya [[läroplanen]] gäller från hösten.",
   "level": "C1",
   "source": {
@@ -2774,6 +3626,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en religiös sång",
+  "english": {
+   "word": "hymn",
+   "definition": "a religious song"
+  },
   "example": "Kören sjöng en [[psalm]] vid minnesstunden.",
   "level": "C1",
   "source": {
@@ -2787,6 +3643,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "lätt att skada",
+  "english": {
+   "word": "vulnerable",
+   "definition": "easily harmed"
+  },
   "example": "Elnätet är [[sårbart]] för cyberattacker.",
   "level": "C1",
   "source": {
@@ -2800,6 +3660,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en grupp med gemensamt yrke eller uppdrag",
+  "english": {
+   "word": "corps",
+   "definition": "a group sharing a profession or mission"
+  },
   "example": "Hela [[kåren]] av journalister protesterade.",
   "level": "C1",
   "source": {
@@ -2813,6 +3677,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som hör till Luthers lära",
+  "english": {
+   "word": "Lutheran",
+   "definition": "belonging to Luther's teaching"
+  },
   "example": "Sverige har en lång [[luthersk]] tradition.",
   "level": "C1",
   "source": {
@@ -2826,6 +3694,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som inte böjer sig lätt; stelbent",
+  "english": {
+   "word": "stiff, rigid",
+   "definition": "not bending easily"
+  },
   "example": "Reglerna är för [[stela]] för små företag.",
   "level": "C1",
   "source": {
@@ -2839,6 +3711,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "göra tydligare",
+  "english": {
+   "word": "clarify",
+   "definition": "to make clearer"
+  },
   "example": "Lagen ska [[tydliggöra]] vem som bär ansvaret.",
   "level": "C1",
   "source": {
@@ -2852,6 +3728,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som passar ett barn; omogen",
+  "english": {
+   "word": "childish",
+   "definition": "befitting a child; immature"
+  },
   "example": "Debatten blev pinsamt [[barnslig]].",
   "level": "C1",
   "source": {
@@ -2865,6 +3745,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en eftertänksam iakttagelse eller text",
+  "english": {
+   "word": "reflection, meditation",
+   "definition": "a thoughtful observation or text"
+  },
   "example": "Krönikan är en stillsam [[betraktelse]] över vintern.",
   "level": "C1",
   "source": {
@@ -2878,6 +3762,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "fortsätta",
+  "english": {
+   "word": "continue, go on",
+   "definition": "to carry on"
+  },
   "example": "Förhandlingarna [[fortgår]] under helgen.",
   "level": "C1",
   "source": {
@@ -2891,6 +3779,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som tror att det ska gå bra",
+  "english": {
+   "word": "optimistic",
+   "definition": "believing things will turn out well"
+  },
   "example": "Ministern är [[optimistisk]] inför förhandlingarna.",
   "level": "C1",
   "source": {
@@ -2904,6 +3796,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "känslan av att vara nöjd",
+  "english": {
+   "word": "satisfaction",
+   "definition": "the feeling of being content"
+  },
   "example": "Hon talade om [[tillfredsställelsen]] i att bygga något själv.",
   "level": "C1",
   "source": {
@@ -2917,6 +3813,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "det att må bra",
+  "english": {
+   "word": "well-being",
+   "definition": "feeling good"
+  },
   "example": "Arbetsgivaren satsar på personalens [[välmående]].",
   "level": "C1",
   "source": {
@@ -2930,6 +3830,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "tillämpa; stryka på",
+  "english": {
+   "word": "apply",
+   "definition": "to put into practice; to spread on"
+  },
   "example": "Modellen går inte att [[applicera]] på svenska förhållanden.",
   "level": "C1",
   "source": {
@@ -2943,6 +3847,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en kortare form av ett ord",
+  "english": {
+   "word": "abbreviation",
+   "definition": "a shortened form of a word"
+  },
   "example": "EU är en [[förkortning]] av Europeiska unionen.",
   "level": "C1",
   "source": {
@@ -2956,6 +3864,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "behandla som likvärdig",
+  "english": {
+   "word": "treat as equal",
+   "definition": "to regard as equivalent"
+  },
   "example": "Distansarbete ska [[jämställas]] med arbete på kontoret.",
   "level": "C1",
   "source": {
@@ -2969,6 +3881,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "be om Guds nåd över; bildligt: gynna",
+  "english": {
+   "word": "bless",
+   "definition": "to invoke God's grace on; figuratively: to favour"
+  },
   "example": "Regionen är [[välsignad]] med billig vattenkraft.",
   "level": "C1",
   "source": {
@@ -2982,6 +3898,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en gåva, ofta till en organisation",
+  "english": {
+   "word": "donation",
+   "definition": "a gift, often to an organisation"
+  },
   "example": "Universitetet fick en [[donation]] på hundra miljoner.",
   "level": "C1",
   "source": {
@@ -2995,6 +3915,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "full av spänning eller känslor; med laddning",
+  "english": {
+   "word": "charged, loaded",
+   "definition": "full of tension or emotion; electrically charged"
+  },
   "example": "Frågan är politiskt [[laddad]].",
   "level": "C1",
   "source": {
@@ -3008,6 +3932,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett minnesmärke",
+  "english": {
+   "word": "monument",
+   "definition": "a memorial"
+  },
   "example": "Ett [[monument]] över offren ska resas i parken.",
   "level": "C1",
   "source": {
@@ -3021,6 +3949,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en part som berörs av något",
+  "english": {
+   "word": "stakeholder",
+   "definition": "a party affected by something"
+  },
   "example": "Alla [[intressenter]] ska höras innan beslutet.",
   "level": "C1",
   "source": {
@@ -3034,6 +3966,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en faktor som påverkar ett resultat",
+  "english": {
+   "word": "parameter",
+   "definition": "a factor that affects a result"
+  },
   "example": "Priset beror på flera [[parametrar]].",
   "level": "C1",
   "source": {
@@ -3047,6 +3983,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "rensa med en sopkvast",
+  "english": {
+   "word": "sweep",
+   "definition": "to clean with a broom"
+  },
   "example": "Kommunen hinner inte [[sopa]] bort gruset förrän i maj.",
   "level": "C1",
   "source": {
@@ -3060,6 +4000,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en helgonbild; en symbol; en bild på skärmen",
+  "english": {
+   "word": "icon",
+   "definition": "a holy image; a symbol; a picture on a screen"
+  },
   "example": "Hon har blivit en [[ikon]] för klimatrörelsen.",
   "level": "C1",
   "source": {
@@ -3073,6 +4017,10 @@
   "marker": "ett",
   "pos": "substantiv",
   "meaning": "ett bolag som ägs av ett annat bolag",
+  "english": {
+   "word": "subsidiary",
+   "definition": "a company owned by another company"
+  },
   "example": "Vinsten flyttades till ett [[dotterbolag]] på Cypern.",
   "level": "C1",
   "source": {
@@ -3086,6 +4034,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "det att något blir senare än planerat",
+  "english": {
+   "word": "delay",
+   "definition": "something happening later than planned"
+  },
   "example": "[[Förseningarna]] i tågtrafiken fortsätter.",
   "level": "C1",
   "source": {
@@ -3099,6 +4051,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "som man kan förstå",
+  "english": {
+   "word": "understandable",
+   "definition": "that can be understood"
+  },
   "example": "Oron är fullt [[förståelig]].",
   "level": "C1",
   "source": {
@@ -3112,6 +4068,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "beställa något som kommer regelbundet",
+  "english": {
+   "word": "subscribe",
+   "definition": "to order something that arrives regularly"
+  },
   "example": "Allt färre [[prenumererar]] på en papperstidning.",
   "level": "C1",
   "source": {
@@ -3125,6 +4085,10 @@
   "marker": "",
   "pos": "adjektiv",
   "meaning": "mycket konstig",
+  "english": {
+   "word": "bizarre",
+   "definition": "very strange"
+  },
   "example": "Hela situationen är närmast [[bisarr]].",
   "level": "C1",
   "source": {
@@ -3138,6 +4102,10 @@
   "marker": "",
   "pos": "adverb",
   "meaning": "i princip, av principskäl",
+  "english": {
+   "word": "in principle",
+   "definition": "as a matter of principle"
+  },
   "example": "[[Principiellt]] är frågan mycket viktig.",
   "level": "C1",
   "source": {
@@ -3151,6 +4119,10 @@
   "marker": "",
   "pos": "substantiv",
   "meaning": "enighet och ömsesidig förståelse",
+  "english": {
+   "word": "mutual understanding",
+   "definition": "agreement and shared understanding"
+  },
   "example": "Beslutet fattades i [[samförstånd]] med facket.",
   "level": "C1",
   "source": {
@@ -3164,6 +4136,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "förbättra till en nyare version",
+  "english": {
+   "word": "upgrade",
+   "definition": "to improve to a newer version"
+  },
   "example": "Telefonen måste [[uppgraderas]] för att fungera.",
   "level": "C1",
   "source": {
@@ -3177,6 +4153,10 @@
   "marker": "en",
   "pos": "substantiv",
   "meaning": "en person som förmedlar köp och försäljning",
+  "english": {
+   "word": "broker, estate agent",
+   "definition": "a person who brokers buying and selling"
+  },
   "example": "[[Mäklaren]] räknar med att priserna stiger i vår.",
   "level": "C1",
   "source": {
@@ -3190,6 +4170,10 @@
   "marker": "att",
   "pos": "verb",
   "meaning": "göra legitim; visa id",
+  "english": {
+   "word": "legitimize; show ID",
+   "definition": "to make legitimate; to prove one's identity"
+  },
   "example": "Valet ska [[legitimera]] den nya regimen.",
   "level": "C1",
   "source": {
