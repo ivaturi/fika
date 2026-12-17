@@ -150,8 +150,8 @@
     app.querySelector("#settings").onclick = () => showSettings();
   }
 
-  // ---- Notebook: an A–Ö index, like a phone's contact list (chosen 2026-12-17) ----
-  // Idioms in ink, words in grey. The letter rail on the right jumps to a letter; drag along it to scrub.
+  // ---- Notebook: an A–Ö list, like a phone's contact list (chosen 2026-12-17) ----
+  // One plain list, no letter headings. Idioms in ink, words in grey. The letter rail on the right jumps to a letter; drag along it to scrub.
   const ALPHABET = "abcdefghijklmnopqrstuvwxyzåäö".split("");
   const collator = new Intl.Collator("sv", { sensitivity: "base" });
   let notebookScroll = 0;
@@ -171,7 +171,6 @@
     }
     const sections = [...groups].map(([letter, xs]) => `
       <section class="index-group" id="letter-${letter}">
-        <p class="index-letter">${letter}</p>
         <ul class="index-list">${xs.map(x => `<li><button class="${x.idiom ? "idiom" : "ord"}" data-id="${x.id}">${x.text}</button></li>`).join("")}</ul>
       </section>`).join("");
     const rail = entries.length ? `<nav class="rail" aria-label="Bokstäver">${ALPHABET.map(l =>
@@ -453,7 +452,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.3.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.4.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
