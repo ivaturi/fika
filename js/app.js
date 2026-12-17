@@ -440,13 +440,18 @@
     }
     return list;
   }
+  function shortDate(iso) {
+    const d = asDate(iso);
+    const mo = new Intl.DateTimeFormat("sv-SE", { month: "short", timeZone: "UTC" }).format(d).replace(".", "");
+    return `${d.getUTCDate()} ${mo} ${d.getUTCFullYear()}`;
+  }
   function showVersions() {
     render(`
       <header class="top"><span>Versioner</span><button id="close">Stäng</button></header>
       <div class="versions">${versions.map(v => {
         const news = (v.parts[0] || { items: [] }).items;
         return `<section class="version">
-          <h2><span class="v-number">${v.number}</span>${inline(v.name)}</h2>
+          <h2><span class="v-number">${v.number}</span>${inline(v.name)}${v.date ? `<span class="v-date">${shortDate(v.date)}</span>` : ""}</h2>
           <ul>${news.map(i => `<li>${inline(i)}</li>`).join("")}</ul>
         </section>`; }).join("")}
       </div>`, "versions");

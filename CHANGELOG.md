@@ -2,7 +2,7 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
-## 0.5.0 · Versioner (unreleased)
+## 0.5.0 · Versioner (2026-12-17)
 
 **What's new for you**
 
