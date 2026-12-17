@@ -2,6 +2,26 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.10.0 · English or Swedish (2026-12-17)
+
+**What's new for you**
+
+- Fika speaks English or Swedish. Pick it under *Language* at the top of Settings. New devices start in English; a device that already had Fika keeps Swedish until you switch.
+- Only the app's own words change. In English the two daily tasks are *Phrases* and *Words*. The pieces, idioms, words and meanings stay Swedish.
+- Home has a quiet line under the date: *A little Swedish with your coffee* (*Lite svenska till kaffet* in Swedish).
+- Everything is lowercase now: no more all-caps labels. Headers, buttons, levels and settings rows are lowercase; sentences and the Swedish content keep their capitals.
+- The English under a meaning is now a quiet footnote just above *Next*, after you reveal, so the Swedish stands alone.
+
+**What we're testing**
+
+- Does an English interface make Fika easier to start with, without pulling attention away from the Swedish?
+- Does the footnote keep the English out of the way while still there when you want it?
+
+**Known gaps**
+
+- The language is set per device and does not sync to the gist.
+- Version history in Settings is in English in both languages.
+
 ## 0.9.0 · Anonyma besök (2026-12-17)
 
 **What's new for you**

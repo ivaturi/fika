@@ -1,5 +1,6 @@
 (function () {
   const app = document.getElementById("app");
+  const t = (...a) => FikaI18n.t(...a);
   let pieces = [], expressions = {}, words = [], wordsById = {}, versions = [];
 
   // ---- Dates (the device's local day; ?d=YYYY-MM-DD overrides for testing) ----
@@ -15,8 +16,8 @@
 
   function headerDate(iso) {
     const d = asDate(iso);
-    const wd = new Intl.DateTimeFormat("sv-SE", { weekday: "short", timeZone: "UTC" }).format(d).replace(".", "");
-    const mo = new Intl.DateTimeFormat("sv-SE", { month: "short", timeZone: "UTC" }).format(d).replace(".", "");
+    const wd = new Intl.DateTimeFormat(t("locale"), { weekday: "short", timeZone: "UTC" }).format(d).replace(".", "");
+    const mo = new Intl.DateTimeFormat(t("locale"), { month: "short", timeZone: "UTC" }).format(d).replace(".", "");
     return `${wd} ${d.getUTCDate()} ${mo}`;
   }
 
@@ -24,10 +25,8 @@
   function hash(s) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; }
   const stableShuffle = (list, seed) => [...list].sort((a, b) => hash(seed + JSON.stringify(a)) - hash(seed + JSON.stringify(b)));
 
-  const LEVELS = [
-    ["A1", "Nybörjare"], ["A2", "Grundläggande"], ["B1", "Mellannivå"],
-    ["B2", "Övre mellannivå"], ["C1", "Avancerad"], ["C2", "Mycket avancerad"]
-  ];
+  const LEVEL_CODES = ["A1", "A2", "B1", "B2", "C1", "C2"];
+  const levels = () => LEVEL_CODES.map(l => [l, t("levels")[l]]);
 
   // ---- Read aloud with the phone's Swedish voice ----
   const canSpeak = "speechSynthesis" in window;
@@ -54,23 +53,25 @@
     app.innerHTML = `<div class="fade" style="display:contents">${html}</div>`;
     window.scrollTo(0, 0);
   }
-  const playButton = canSpeak ? `<button class="play" id="play" aria-label="Lyssna">▷</button>` : "";
+  const playButton = () => canSpeak ? `<button class="play" id="play" aria-label="${t("listen")}">▷</button>` : "";
 
   // Think, then reveal (chosen 2026-12-17): no choices. The learner recalls the answer, then taps
   // Visa (or the prompt) to see it. The English sits faint under the Swedish (chosen 2026-12-17).
-  const english = en => en ? `<span class="en"><span class="en-word">${en.word}</span><span class="en-def">${en.definition}</span></span>` : "";
+  // The English is a footnote just above the bottom nav (chosen 2026-12-17), shown with the reveal.
+  const english = (en, shown) => en ? `<p class="en${shown ? " shown" : ""}" lang="en"><span class="en-word">${en.word}</span> · <span class="en-def">${en.definition}</span></p>` : "";
   function reveal(prompt, answer, shown) {
     return `<div class="reveal${shown ? " shown" : ""}" id="reveal" role="button" tabindex="0" aria-live="polite">
-        <span class="prompt">${prompt}<br>tryck sedan för att se.</span>
+        <span class="prompt">${prompt}<br>${t("thenTap")}</span>
         <span class="meaning">${answer}</span>
       </div>`;
   }
-  const revealNav = (label, shown) => `<nav class="bottom reveal-nav${shown ? " shown" : ""}"><button class="centre" id="show">Visa</button><button class="right" id="next">${label} &nbsp;→</button></nav>`;
+  const revealNav = (label, shown) => `<nav class="bottom reveal-nav${shown ? " shown" : ""}"><button class="centre" id="show">${t("show")}</button><button class="right" id="next">${label} &nbsp;→</button></nav>`;
   function bindReveal(onShow) {
     const box = app.querySelector("#reveal"), nav = app.querySelector(".reveal-nav");
     const show = () => {
       if (box.classList.contains("shown")) return;
       box.classList.add("shown"); nav.classList.add("shown");
+      app.querySelectorAll(".en").forEach(x => x.classList.add("shown"));
       if (onShow) onShow();
     };
     box.addEventListener("click", show);
@@ -113,9 +114,9 @@
   function showLevelPicker() {
     render(`
       <header class="top ruled"><span>Fika</span><span>${headerDate(today)}</span></header>
-      <h2 class="phrase">Vilken nivå vill du läsa på?</h2>
-      <p class="lead">Nivån styr vilka texter och ord du får varje dag. Du kan ändra den när du vill i inställningarna.</p>
-      <ul class="rows levels">${LEVELS.map(([l, name]) => `<li><button data-level="${l}"><span class="lv">${l}</span><span>${name}</span></button></li>`).join("")}</ul>
+      <h2 class="phrase">${t("levelQuestion")}</h2>
+      <p class="lead">${t("levelLead")}</p>
+      <ul class="rows levels">${levels().map(([l, name]) => `<li><button data-level="${l}"><span class="lv">${l}</span><span>${name}</span></button></li>`).join("")}</ul>
       <div class="grow"></div>`, "level");
     app.querySelectorAll("[data-level]").forEach(b => b.addEventListener("click", () => {
       FikaStore.setLevel(b.dataset.level);
@@ -136,23 +137,24 @@
     const progress = FikaStore.load();
     if (!progress.level) return showLevelPicker();
     const piece = pickPiece(progress);
-    const fras = isSunday && weekItems(progress, "fras").length ? "Veckans uttryck" : piece.title;
+    const fras = isSunday && weekItems(progress, "fras").length ? t("weekFras") : piece.title;
     const todays = pickWords(progress);
-    const ord = isSunday && weekItems(progress, "ord").length ? "Veckans ord"
-      : todays.length ? todays.length === 3 ? `Tre nya ord · ${progress.level}` : `${todays.length} nya ord · ${progress.level}`
-      : `Inga fler ord på ${progress.level} än`;
+    const ord = isSunday && weekItems(progress, "ord").length ? t("weekOrd")
+      : todays.length ? t("newWords", todays.length, progress.level)
+      : t("noMoreWords", progress.level);
     const row = (kind, name, sub) => {
       const done = doneToday(progress, kind);
-      return `<button class="home-task${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? ", klar" : ""}">${name}</button>`;
+      return `<button class="home-task${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? t("doneSuffix") : ""}">${name}</button>`;
     };
     const n = chainLength(progress.days);
     const both = doneToday(progress, "fras") && doneToday(progress, "ord");
     // One thing in focus: the two tasks. The chain is a quiet number near the bottom.
     render(`
       <header class="top"><span>${headerDate(today)}</span></header>
-      <div class="home-tasks">${row("fras", "Fras", fras)}${row("ord", "Ord", ord)}</div>
-      <div class="streak"><span class="streak-n">${n}</span><span class="streak-label">${n === 1 ? "dag i rad" : "dagar i rad"}</span></div>
-      <nav class="bottom quiet"><button id="notebook">Anteckningsbok</button><button class="right" id="settings">Inställningar</button></nav>`, "home");
+      <p class="tagline">${t("tagline")}</p>
+      <div class="home-tasks">${row("fras", t("fras"), fras)}${row("ord", t("ord"), ord)}</div>
+      <div class="streak"><span class="streak-n">${n}</span><span class="streak-label">${t("days", n)}</span></div>
+      <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button><button class="right" id="settings">${t("settings")}</button></nav>`, "home");
     app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = showNotebook;
     app.querySelector("#settings").onclick = () => showSettings();
@@ -181,11 +183,11 @@
       <section class="index-group" id="letter-${letter}">
         <ul class="index-list">${xs.map(x => `<li><button class="${x.idiom ? "idiom" : "ord"}" data-id="${x.id}">${x.text}</button></li>`).join("")}</ul>
       </section>`).join("");
-    const rail = entries.length ? `<nav class="rail" aria-label="Bokstäver">${ALPHABET.map(l =>
+    const rail = entries.length ? `<nav class="rail" aria-label="${t("letters")}">${ALPHABET.map(l =>
       `<span data-letter="${l}" class="${groups.has(l) ? "" : "off"}">${l}</span>`).join("")}</nav>` : "";
     render(`
-      <header class="top"><span>Anteckningsbok</span><button id="close">Stäng</button></header>
-      ${entries.length ? `<div class="index">${sections}</div><p class="index-key">Uttryck i svart, ord i grått</p>` : `<p class="empty">Inget än.</p>`}
+      <header class="top"><span>${t("notebook")}</span><button id="close">${t("close")}</button></header>
+      ${entries.length ? `<div class="index" lang="sv">${sections}</div><p class="index-key">${t("notebookKey")}</p>` : `<p class="empty">${t("nothingYet")}</p>`}
       ${rail}
       <div class="grow"></div>`, "notebook");
     if (keepScroll) window.scrollTo(0, notebookScroll);
@@ -241,13 +243,13 @@
     const marked = text => text.replace(MARK, (_, id, t) => `<span class="mark" data-expr="${id}" role="button" tabindex="0">${t}</span>`);
     render(`
       <header class="top ruled"><button id="home">Fika</button><span>${piece.minutes} min</span></header>
-      <p class="kicker">${piece.topic}</p>
-      <h1>${piece.title}</h1>
-      <div class="body">${piece.body.map(p => `<p>${marked(p)}</p>`).join("")}</div>
+      <p class="kicker" lang="sv">${piece.topic}</p>
+      <h1 lang="sv">${piece.title}</h1>
+      <div class="body" lang="sv">${piece.body.map(p => `<p>${marked(p)}</p>`).join("")}</div>
       <div class="grow"></div>
       <nav class="bottom">
-        ${canSpeak ? `<button id="listen">▷&nbsp; Lyssna</button>` : ""}
-        <button class="right" id="next">Gå på djupet &nbsp;→</button>
+        ${canSpeak ? `<button id="listen">▷&nbsp; ${t("listen")}</button>` : ""}
+        <button class="right" id="next">${t("goDeeper")} &nbsp;→</button>
       </nav>`, "piece");
     app.querySelectorAll(".mark").forEach(m => m.addEventListener("click", () => showExpression(piece, piece.expressions.indexOf(m.dataset.expr))));
     if (canSpeak) app.querySelector("#listen").onclick = () => speak(piece.title + ". " + piece.body.map(plain).join(" "));
@@ -271,17 +273,18 @@
     const context = contextFor(e);
     const src = e.source && e.source.name === "Wiktionary" ? ` <a class="src" href="${e.source.url}" target="_blank" rel="noopener">Wiktionary</a>` : "";
     render(`
-      <header class="top"><span>${review ? "Anteckningsbok" : `Uttryck ${index + 1} / ${total}`}</span>${playButton}</header>
-      <div class="card">
+      <header class="top"><span>${review ? t("notebook") : t("expressionN", index + 1, total)}</span>${playButton()}</header>
+      <div class="card" lang="sv">
         <h2 class="word long">${e.text}</h2>
         <p class="register">${e.register || ""}</p>
         ${context ? `<p class="example centred">${context}</p>` : ""}
         <div class="grow"></div>
-        ${reveal("Vad betyder det? Tänk efter,", `${e.meaning}${e.note ? `<span class="sv-note">${e.note}</span>` : ""}${english(e.english)}`, !!review)}
+        ${reveal(t("meaningPrompt"), `${e.meaning}${e.note ? `<span class="sv-note">${e.note}</span>` : ""}`, !!review)}
         ${src ? `<p class="src-line">${src}</p>` : ""}
         <div class="grow"></div>
+        ${english(e.english, !!review)}
       </div>
-      ${revealNav(review ? "Tillbaka" : "Nästa", !!review)}`, review ? "note" : "expr");
+      ${revealNav(review ? t("back") : t("next"), !!review)}`, review ? "note" : "expr");
     const srcLine = app.querySelector(".src-line");
     bindReveal(() => srcLine && srcLine.classList.add("shown"));
     if (review && srcLine) srcLine.classList.add("shown");
@@ -308,17 +311,18 @@
     return { sentence, fill };
   }
 
-  function gapScreen({ name, label, index, total, sentence, fill, prompt, answer, onNext }) {
+  function gapScreen({ name, label, index, total, sentence, fill, prompt, answer, en, onNext }) {
     const [before, after] = sentence.split("___");
     render(`
       <header class="top"><span>${label} · ${index + 1} / ${total}</span><span>${headerDate(today)}</span></header>
-      <div class="card">
+      <div class="card" lang="sv">
         <p class="gap-sentence">${before}<span class="gap">&nbsp;</span>${after}</p>
         <div class="grow"></div>
         ${reveal(prompt, answer)}
         <div class="grow"></div>
+        ${english(en)}
       </div>
-      ${revealNav("Nästa")}`, name);
+      ${revealNav(t("next"))}`, name);
     bindReveal(() => {
       const gap = app.querySelector(".gap");
       gap.textContent = fill;
@@ -331,9 +335,9 @@
     const e = items[index];
     const r = recallFor(e);
     gapScreen({
-      name: "recall-fras", label: "Veckans uttryck", index, total: items.length, ...r,
-      prompt: "Vilket uttryck saknas? Tänk efter,",
-      answer: `${e.text}<span class="sv-note">${e.meaning}</span>${english(e.english)}`,
+      name: "recall-fras", label: t("weekFras"), index, total: items.length, ...r,
+      prompt: t("missingExpr"),
+      answer: `${e.text}<span class="sv-note">${e.meaning}</span>`, en: e.english,
       onNext: () => {
         if (index + 1 < items.length) return showRecall(items, index + 1);
         FikaStore.finish(today, "fras", []);
@@ -359,10 +363,10 @@
   function showNoWords(level) {
     render(`
       <header class="top"><button id="home">Fika</button></header>
-      <h2 class="phrase">Inga fler ord på ${level} just nu</h2>
-      <p class="lead">Fler ord på den här nivån kommer i nästa version. Du kan byta nivå i inställningarna.</p>
+      <h2 class="phrase">${t("noWordsTitle", level)}</h2>
+      <p class="lead">${t("noWordsLead")}</p>
       <div class="grow"></div>
-      <nav class="bottom"><button class="right" id="settings">Inställningar &nbsp;→</button></nav>`, "noword");
+      <nav class="bottom"><button class="right" id="settings">${t("settings")} &nbsp;→</button></nav>`, "noword");
     app.querySelector("#home").onclick = showHome;
     app.querySelector("#settings").onclick = () => showSettings();
   }
@@ -372,16 +376,17 @@
     const example = w.example.replace(WORD_MARK, `<span class="mark plain">$1</span>`);
     const meta = [w.marker, w.pos].filter(Boolean).join(" · ");
     render(`
-      <header class="top"><span>${review ? "Anteckningsbok" : `Ord ${index + 1} / ${list.length}`}</span>${playButton}</header>
-      <div class="card">
+      <header class="top"><span>${review ? t("notebook") : t("wordN", index + 1, list.length)}</span>${playButton()}</header>
+      <div class="card" lang="sv">
         <h2 class="word">${w.text}</h2>
         <p class="register">${meta}</p>
         <p class="example centred">${example}</p>
         <div class="grow"></div>
-        ${reveal("Vad betyder det? Tänk efter,", `${w.meaning}${english(w.english)}`, review)}
+        ${reveal(t("meaningPrompt"), w.meaning, review)}
         <div class="grow"></div>
+        ${english(w.english, review)}
       </div>
-      ${revealNav(review ? "Tillbaka" : "Nästa", review)}`, review ? "note" : "word");
+      ${revealNav(review ? t("back") : t("next"), review)}`, review ? "note" : "word");
     bindReveal();
     if (canSpeak) app.querySelector("#play").onclick = () => speak(`${w.text}. ${plain(w.example)}`);
     app.querySelector("#next").onclick = () => {
@@ -398,9 +403,9 @@
     let fill = "";
     const sentence = w.example.replace(WORD_MARK, (_, t) => (fill = t, "___"));
     gapScreen({
-      name: "recall-ord", label: "Veckans ord", index, total: items.length, sentence, fill,
-      prompt: "Vilket ord saknas? Tänk efter,",
-      answer: `${w.text}<span class="sv-note">${w.meaning}</span>${english(w.english)}`,
+      name: "recall-ord", label: t("weekOrd"), index, total: items.length, sentence, fill,
+      prompt: t("missingWord"),
+      answer: `${w.text}<span class="sv-note">${w.meaning}</span>`, en: w.english,
       onNext: () => {
         if (index + 1 < items.length) return showWordRecall(items, index + 1);
         FikaStore.finish(today, "ord", []);
@@ -413,8 +418,8 @@
   // Quiet note on anonymous counting (GoatCounter, chosen 2026-12-17). Shown only when counting is set up.
   function statsNote() {
     const S = window.FikaStats, gc = `<a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>`;
-    if (S && S.enabled) return `<p class="hint stats-note">Fika räknar anonyma besök med ${gc}: vilka skärmar som öppnas, aldrig vad du läser eller sparar. Inga kakor.</p>`;
-    if (S && S.optedOut) return `<p class="hint stats-note">Din webbläsare ber att inte spåras, så Fika räknar inga besök härifrån.</p>`;
+    if (S && S.enabled) return `<p class="hint stats-note">${t("statsOn", gc)}</p>`;
+    if (S && S.optedOut) return `<p class="hint stats-note">${t("statsOff")}</p>`;
     return "";
   }
 
@@ -422,26 +427,30 @@
   function showSettings() {
     const progress = FikaStore.load(), tracks = FikaStore.tracks();
     render(`
-      <header class="top"><span>Inställningar</span><button id="close">Stäng</button></header>
-      <p class="section">Nivå</p>
-      <ul class="rows levels compact">${LEVELS.map(([l, name]) => {
+      <header class="top"><span>${t("settings")}</span><button id="close">${t("close")}</button></header>
+      <p class="section">${t("language")}</p>
+      <div class="lang-switch">${[["en", "English"], ["sv", "Svenska"]].map(([l, name]) =>
+        `<button data-lang="${l}" lang="${l}" class="${l === FikaI18n.lang ? "current" : ""}" aria-pressed="${l === FikaI18n.lang}">${name}</button>`).join("")}</div>
+      <p class="section">${t("level")}</p>
+      <ul class="rows levels compact">${levels().map(([l, name]) => {
         const n = tracks[l] ? chainLength(tracks[l].days) : 0;
         return `<li><button data-level="${l}" class="${l === progress.level ? "current" : ""}"><span class="lv">${l}</span><span>${name}</span>${n ? `<span class="track-days">${n}</span>` : ""}</button></li>`; }).join("")}</ul>
-      <p class="hint">Varje nivå har en egen kedja och anteckningsbok. Byt fritt, inget försvinner.</p>
-      <p class="section">Synk</p>
-      <ul class="rows compact"><li><button id="sync"><span>Privat gist på GitHub</span><span class="right-note">${FikaStore.hasToken() ? "på" : "av"} &nbsp;→</span></button></li></ul>
-      ${versions.length ? `<p class="section">Version</p>
-      <ul class="rows compact"><li><button id="versions"><span>Fika ${versions[0].number}</span><span class="right-note">historik &nbsp;→</span></button></li></ul>` : ""}
-      <p class="section">Källor</p>
+      <p class="hint">${t("levelHint")}</p>
+      <p class="section">${t("sync")}</p>
+      <ul class="rows compact"><li><button id="sync"><span>${t("gist")}</span><span class="right-note">${FikaStore.hasToken() ? t("on") : t("off")} &nbsp;→</span></button></li></ul>
+      ${versions.length ? `<p class="section">${t("version")}</p>
+      <ul class="rows compact"><li><button id="versions"><span>Fika ${versions[0].number}</span><span class="right-note">${t("history")} &nbsp;→</span></button></li></ul>` : ""}
+      <p class="section">${t("sources")}</p>
       <div class="credits">
-        <p>Idiomen kommer från Wiktionarys lista över <a href="https://en.wiktionary.org/wiki/Category:Swedish_idioms" target="_blank" rel="noopener">svenska idiom</a> (CC BY-SA 4.0).</p>
-        <p>Orden och nivåerna kommer från <a href="https://spraakbanken.gu.se/en/resources/kelly" target="_blank" rel="noopener">Kelly-listan</a> av Elena Volodina och Sofie Johansson Kokkinakis, Språkbanken, Göteborgs universitet.</p>
-        <p>Texter, betydelser och exempel är skrivna för Fika.</p>
+        <p>${t("creditIdioms", text => `<a href="https://en.wiktionary.org/wiki/Category:Swedish_idioms" target="_blank" rel="noopener">${text}</a>`)}</p>
+        <p>${t("creditWords", text => `<a href="https://spraakbanken.gu.se/en/resources/kelly" target="_blank" rel="noopener">${text}</a>`)}</p>
+        <p>${t("creditOwn")}</p>
       </div>${statsNote()}
       <div class="grow"></div>
-      <div class="reset-link"><button id="reset">Börja om från början</button></div>`, "settings");
+      <div class="reset-link"><button id="reset">${t("startOver")}</button></div>`, "settings");
     app.querySelector("#close").onclick = showHome;
     app.querySelector("#reset").onclick = showReset;
+    app.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => { FikaI18n.set(b.dataset.lang); showSettings(); }));
     app.querySelectorAll("[data-level]").forEach(b => b.addEventListener("click", () => { FikaStore.setLevel(b.dataset.level); showSettings(); }));
     app.querySelector("#sync").onclick = () => showSync();
     if (versions.length) app.querySelector("#versions").onclick = showVersions;
@@ -451,15 +460,15 @@
   function showReset() {
     const started = Object.values(FikaStore.tracks()).filter(t => t.days.length || t.notebook.length).length;
     render(`
-      <header class="top"><span>Börja om</span><button id="close">Stäng</button></header>
-      <h2 class="phrase">Radera allt och börja om?</h2>
-      <p class="lead">${started > 1 ? `Alla ${started} nivåer, med sina kedjor och anteckningsböcker,` : "Kedjan, anteckningsboken och nivån"} försvinner${FikaStore.hasToken() ? ", här och i din gist" : ""}, och du väljer nivå igen. Det går inte att ångra.</p>
+      <header class="top"><span>${t("resetTitle")}</span><button id="close">${t("close")}</button></header>
+      <h2 class="phrase">${t("resetQuestion")}</h2>
+      <p class="lead">${t("resetLead", started, FikaStore.hasToken())}</p>
       <div class="grow"></div>
-      <div class="swipe" role="slider" tabindex="0" aria-label="Dra åt höger för att radera allt" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-        <span class="swipe-text">Dra för att radera allt</span>
+      <div class="swipe" role="slider" tabindex="0" aria-label="${t("swipeLabel")}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="swipe-text">${t("swipeText")}</span>
         <span class="swipe-fill"></span><span class="swipe-knob">→</span>
       </div>
-      <nav class="bottom"><button id="cancel">Avbryt</button></nav>`, "reset");
+      <nav class="bottom"><button id="cancel">${t("cancel")}</button></nav>`, "reset");
     app.querySelector("#close").onclick = app.querySelector("#cancel").onclick = () => showSettings();
     const track = app.querySelector(".swipe"), knob = track.querySelector(".swipe-knob"), fill = track.querySelector(".swipe-fill"), text = track.querySelector(".swipe-text");
     let x0 = null, done = false;
@@ -476,7 +485,7 @@
     const confirm = () => {
       done = true;
       set(max(), true);
-      text.textContent = "Raderar…"; text.style.opacity = 1;
+      text.textContent = t("deleting"); text.style.opacity = 1;
       FikaStore.reset().then(() => showHome());
     };
     track.addEventListener("pointerdown", e => { if (done) return; x0 = e.clientX; track.setPointerCapture(e.pointerId); });
@@ -515,12 +524,12 @@
   }
   function shortDate(iso) {
     const d = asDate(iso);
-    const mo = new Intl.DateTimeFormat("sv-SE", { month: "short", timeZone: "UTC" }).format(d).replace(".", "");
+    const mo = new Intl.DateTimeFormat(t("locale"), { month: "short", timeZone: "UTC" }).format(d).replace(".", "");
     return `${d.getUTCDate()} ${mo} ${d.getUTCFullYear()}`;
   }
   function showVersions() {
     render(`
-      <header class="top"><span>Versioner</span><button id="close">Stäng</button></header>
+      <header class="top"><span>${t("versions")}</span><button id="close">${t("close")}</button></header>
       <div class="versions">${versions.map(v => {
         const news = (v.parts[0] || { items: [] }).items;
         return `<section class="version">
@@ -534,46 +543,46 @@
   function showSync(message) {
     const on = FikaStore.hasToken();
     render(`
-      <header class="top"><span>Synk</span><button id="close">Stäng</button></header>
-      <h2 class="phrase">${on ? "Synkas med din gist" : "Spara i en privat gist"}</h2>
+      <header class="top"><span>${t("sync")}</span><button id="close">${t("close")}</button></header>
+      <h2 class="phrase">${on ? t("syncedTitle") : t("syncTitle")}</h2>
       <div class="body small">
         ${on
-          ? `<p>Kedjan, nivån och anteckningsboken sparas i en privat gist på ditt GitHub-konto och hämtas på varje enhet där du har kopplat in samma nyckel.</p>`
-          : `<p>Skapa en <em>fine-grained</em> nyckel på GitHub med endast behörigheten <em>Gists: read and write</em>, och klistra in den här. Den sparas bara på den här enheten.</p>
-             <p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Skapa nyckel på GitHub</a></p>
-             <input id="token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub-nyckel">`}
+          ? `<p>${t("syncOnText")}</p>`
+          : `<p>${t("syncOffText")}</p>
+             <p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">${t("createToken")}</a></p>
+             <input id="token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" aria-label="${t("tokenLabel")}">`}
         ${message ? `<p class="status">${message}</p>` : ""}
       </div>
       <div class="grow"></div>
-      <nav class="bottom">${on ? `<button id="off">Koppla från</button><button class="right" id="now">Synka nu</button>` : `<button class="right" id="save">Spara &nbsp;→</button>`}</nav>`, "sync");
+      <nav class="bottom">${on ? `<button id="off">${t("disconnect")}</button><button class="right" id="now">${t("syncNow")}</button>` : `<button class="right" id="save">${t("save")} &nbsp;→</button>`}</nav>`, "sync");
     app.querySelector("#close").onclick = () => showSettings();
     const busy = text => { app.querySelector(".bottom").innerHTML = `<span class="right status">${text}</span>`; };
     if (on) {
-      app.querySelector("#off").onclick = () => { FikaStore.disconnect(); showSync("Frånkopplad. Allt finns kvar på den här enheten."); };
-      app.querySelector("#now").onclick = () => { busy("Synkar…"); FikaStore.sync().then(() => showSync("Synkat.")).catch(() => showSync("Kunde inte nå GitHub. Allt finns kvar på den här enheten.")); };
+      app.querySelector("#off").onclick = () => { FikaStore.disconnect(); showSync(t("disconnected")); };
+      app.querySelector("#now").onclick = () => { busy(t("syncing")); FikaStore.sync().then(() => showSync(t("synced"))).catch(() => showSync(t("unreachable"))); };
     } else {
       app.querySelector("#save").onclick = () => {
         const t = app.querySelector("#token").value.trim();
         if (!t) return;
-        busy("Kopplar…");
-        FikaStore.connect(t).then(() => showSync("Klart. Framstegen ligger nu i din gist."))
-          .catch(() => showSync("Nyckeln fungerade inte. Kontrollera att den har behörighet till gists."));
+        busy(t("connecting"));
+        FikaStore.connect(t).then(() => showSync(t("connected")))
+          .catch(() => showSync(t("badToken")));
       };
     }
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.9.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.10.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.9.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.10.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
-    render(`<h2 class="phrase">Fika kunde inte laddas</h2><p class="lead">Kontrollera nätet och försök igen.</p>`, "error");
+    render(`<h2 class="phrase">${t("loadFailed")}</h2><p class="lead">${t("loadFailedLead")}</p>`, "error");
   });
 })();
