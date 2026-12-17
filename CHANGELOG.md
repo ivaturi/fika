@@ -2,6 +2,23 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.8.0 · Fras på din nivå (2026-12-17)
+
+**What's new for you**
+
+- *Fras* now follows your level, in three bands. A1–A2 gets short everyday pieces with common expressions (*ta det lugnt*, *ha koll på*, *lagom är bäst*). B1–B2 gets short news pieces with idioms you meet in the papers (*sätta ribban högt*, *dra åt svångremmen*, *gå i bräschen*). C1–C2 keeps the pieces you know.
+- Each band has 13 weeks: 78 pieces and 156 idioms, all with a Swedish meaning, a register note and the English faint underneath.
+
+**What we're testing**
+
+- Do the A1–A2 and B1–B2 pieces feel right for those levels: readable, but still something new each day?
+- Are the idioms graded sensibly? There is no official level list for idioms, so the grading is our judgement.
+
+**Known gaps**
+
+- A1 and A2 share pieces, and so do B1 and B2.
+- The A and B pieces are written for Fika and have no Wiktionary link yet.
+
 ## 0.7.0 · Spår och Börja om (2026-12-17)
 
 **What's new for you**
