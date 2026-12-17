@@ -190,22 +190,31 @@
     }));
     const railEl = app.querySelector(".rail");
     if (railEl) {
-      // Jump to the letter under the finger, or the nearest earlier letter that has entries.
-      const jump = (x, y) => {
-        const t = document.elementFromPoint(x, y);
-        if (!t || !t.dataset || !t.dataset.letter) return;
+      // Like a phone's contact list: the letter is worked out from the finger's height on the rail, so
+      // the whole strip is a target. Only a change of letter scrolls, instantly, with a light tick where supported.
+      let current = null;
+      const letterAt = y => {
+        const spans = railEl.children;
+        const top = spans[0].getBoundingClientRect().top, bottom = spans[spans.length - 1].getBoundingClientRect().bottom;
+        const i = Math.floor((y - top) / (bottom - top) * ALPHABET.length);
+        return ALPHABET[Math.max(0, Math.min(ALPHABET.length - 1, i))];
+      };
+      const jump = y => {
+        const letter = letterAt(y);
+        if (letter === current) return;
+        current = letter;
         railEl.querySelectorAll(".active").forEach(x => x.classList.remove("active"));
-        t.classList.add("active");
-        const i = ALPHABET.indexOf(t.dataset.letter);
-        for (let j = i; j >= 0; j--) {
+        railEl.querySelector(`[data-letter="${letter}"]`).classList.add("active");
+        if (navigator.vibrate) navigator.vibrate(5);
+        for (let j = ALPHABET.indexOf(letter); j >= 0; j--) {
           const sec = document.getElementById("letter-" + ALPHABET[j]);
-          if (sec) { sec.scrollIntoView({ block: "start" }); return; }
+          if (sec) { sec.scrollIntoView({ block: "start", behavior: "instant" }); return; }
         }
         window.scrollTo(0, 0);
       };
-      railEl.addEventListener("pointerdown", ev => { railEl.setPointerCapture(ev.pointerId); jump(ev.clientX, ev.clientY); });
-      railEl.addEventListener("pointermove", ev => { if (ev.buttons) jump(ev.clientX, ev.clientY); });
-      const release = () => railEl.querySelectorAll(".active").forEach(x => x.classList.remove("active"));
+      const release = () => { current = null; railEl.classList.remove("touching"); railEl.querySelectorAll(".active").forEach(x => x.classList.remove("active")); };
+      railEl.addEventListener("pointerdown", ev => { railEl.setPointerCapture(ev.pointerId); railEl.classList.add("touching"); jump(ev.clientY); });
+      railEl.addEventListener("pointermove", ev => { if (railEl.classList.contains("touching")) jump(ev.clientY); });
       railEl.addEventListener("pointerup", release);
       railEl.addEventListener("pointercancel", release);
     }
