@@ -45,9 +45,11 @@
   const plain = html => html.replace(MARK, "$2").replace(WORD_MARK, "$1").replace(/<[^>]+>/g, "");
 
   // ---- Rendering ----
-  let view = null;
+  let view = null, screenListeners = null;
   function render(html, name) {
     view = name;
+    if (screenListeners) screenListeners.abort();   // listeners on #app last only one screen
+    screenListeners = new AbortController();
     if (window.FikaStats) FikaStats.screen(name);
     if (canSpeak) speechSynthesis.cancel();
     app.innerHTML = `<div class="fade" style="display:contents">${html}</div>`;
@@ -74,7 +76,8 @@
       app.querySelectorAll(".en").forEach(x => x.classList.add("shown"));
       if (onShow) onShow();
     };
-    box.addEventListener("click", show);
+    // Tap anywhere to reveal (chosen 2026-12-17), except on a real button or link.
+    app.addEventListener("click", ev => { if (!ev.target.closest("button, a")) show(); }, { signal: screenListeners.signal });
     box.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); show(); } });
     app.querySelector("#show").onclick = show;
   }
@@ -572,14 +575,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.10.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.10.1`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.10.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.10.1").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
