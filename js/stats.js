@@ -4,7 +4,7 @@
 // Nothing is counted when the browser asks not to be tracked (Do Not Track or Global Privacy Control),
 // on localhost, or until SITE below is set.
 (function () {
-  const SITE = "";  // GoatCounter site code, e.g. "fika" for fika.goatcounter.com
+  const SITE = "ivaturi";  // GoatCounter site code: ivaturi.goatcounter.com
 
   // One path per screen. The path is all GoatCounter sees: no ids, no text, no query string.
   const PATHS = {

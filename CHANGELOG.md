@@ -15,7 +15,6 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 
 **Known gaps**
 
-- Counting starts once the GoatCounter site code is set in `js/stats.js`.
 - Ad blockers often block GoatCounter too, so the numbers are a floor, not a total.
 
 ## 0.8.0 · Fras på din nivå (2026-12-17)
