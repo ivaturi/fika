@@ -30,7 +30,7 @@ Each rule traces to a line in the persona below. When a design choice is unclear
 | # | Rule | Why (persona line) |
 | --- | --- | --- |
 | 1 | Idioms are first-class. Every session has at least one idiom or fixed expression, shown in context, with its register and a natural example. | Starting point: doesn't speak idiomatic Swedish |
-| 2 | Nuance over translation. Swedish first: contrast near-synonyms and registers. English is a faint aside, shown only after the reveal. | Goal: richer, nuanced Swedish |
+| 2 | Nuance over translation. Swedish first: contrast near-synonyms and registers. English is a faint footnote above Next, shown only after the reveal. The interface itself can be English or Swedish; the content is always Swedish. | Goal: richer, nuanced Swedish |
 | 3 | Real, adult Swedish at the learner's level. No simplified text; English only as an aside the learner opens. | Starting point: advanced, good conversational Swedish |
 | 4 | Show first, name later. The learner meets an expression in a passage before any explanation. | Goal: sound like a Swede, not just be correct |
 | 5 | Think, then reveal. No multiple choice: the learner recalls the answer, then taps Visa. No typing. | Device: phone |

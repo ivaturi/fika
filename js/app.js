@@ -57,7 +57,8 @@
 
   // Think, then reveal (chosen 2026-12-17): no choices. The learner recalls the answer, then taps
   // Visa (or the prompt) to see it. The English sits faint under the Swedish (chosen 2026-12-17).
-  const english = en => en ? `<span class="en"><span class="en-word">${en.word}</span><span class="en-def">${en.definition}</span></span>` : "";
+  // The English is a footnote just above the bottom nav (chosen 2026-12-17), shown with the reveal.
+  const english = (en, shown) => en ? `<p class="en${shown ? " shown" : ""}" lang="en"><span class="en-word">${en.word}</span> · <span class="en-def">${en.definition}</span></p>` : "";
   function reveal(prompt, answer, shown) {
     return `<div class="reveal${shown ? " shown" : ""}" id="reveal" role="button" tabindex="0" aria-live="polite">
         <span class="prompt">${prompt}<br>${t("thenTap")}</span>
@@ -70,6 +71,7 @@
     const show = () => {
       if (box.classList.contains("shown")) return;
       box.classList.add("shown"); nav.classList.add("shown");
+      app.querySelectorAll(".en").forEach(x => x.classList.add("shown"));
       if (onShow) onShow();
     };
     box.addEventListener("click", show);
@@ -276,9 +278,10 @@
         <p class="register">${e.register || ""}</p>
         ${context ? `<p class="example centred">${context}</p>` : ""}
         <div class="grow"></div>
-        ${reveal(t("meaningPrompt"), `${e.meaning}${e.note ? `<span class="sv-note">${e.note}</span>` : ""}${english(e.english)}`, !!review)}
+        ${reveal(t("meaningPrompt"), `${e.meaning}${e.note ? `<span class="sv-note">${e.note}</span>` : ""}`, !!review)}
         ${src ? `<p class="src-line">${src}</p>` : ""}
         <div class="grow"></div>
+        ${english(e.english, !!review)}
       </div>
       ${revealNav(review ? t("back") : t("next"), !!review)}`, review ? "note" : "expr");
     const srcLine = app.querySelector(".src-line");
@@ -307,7 +310,7 @@
     return { sentence, fill };
   }
 
-  function gapScreen({ name, label, index, total, sentence, fill, prompt, answer, onNext }) {
+  function gapScreen({ name, label, index, total, sentence, fill, prompt, answer, en, onNext }) {
     const [before, after] = sentence.split("___");
     render(`
       <header class="top"><span>${label} · ${index + 1} / ${total}</span><span>${headerDate(today)}</span></header>
@@ -316,6 +319,7 @@
         <div class="grow"></div>
         ${reveal(prompt, answer)}
         <div class="grow"></div>
+        ${english(en)}
       </div>
       ${revealNav(t("next"))}`, name);
     bindReveal(() => {
@@ -332,7 +336,7 @@
     gapScreen({
       name: "recall-fras", label: t("weekFras"), index, total: items.length, ...r,
       prompt: t("missingExpr"),
-      answer: `${e.text}<span class="sv-note">${e.meaning}</span>${english(e.english)}`,
+      answer: `${e.text}<span class="sv-note">${e.meaning}</span>`, en: e.english,
       onNext: () => {
         if (index + 1 < items.length) return showRecall(items, index + 1);
         FikaStore.finish(today, "fras", []);
@@ -377,8 +381,9 @@
         <p class="register">${meta}</p>
         <p class="example centred">${example}</p>
         <div class="grow"></div>
-        ${reveal(t("meaningPrompt"), `${w.meaning}${english(w.english)}`, review)}
+        ${reveal(t("meaningPrompt"), w.meaning, review)}
         <div class="grow"></div>
+        ${english(w.english, review)}
       </div>
       ${revealNav(review ? t("back") : t("next"), review)}`, review ? "note" : "word");
     bindReveal();
@@ -399,7 +404,7 @@
     gapScreen({
       name: "recall-ord", label: t("weekOrd"), index, total: items.length, sentence, fill,
       prompt: t("missingWord"),
-      answer: `${w.text}<span class="sv-note">${w.meaning}</span>${english(w.english)}`,
+      answer: `${w.text}<span class="sv-note">${w.meaning}</span>`, en: w.english,
       onNext: () => {
         if (index + 1 < items.length) return showWordRecall(items, index + 1);
         FikaStore.finish(today, "ord", []);
@@ -566,14 +571,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.9.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.10.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.9.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.10.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {

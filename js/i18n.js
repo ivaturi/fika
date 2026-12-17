@@ -9,7 +9,7 @@
   const STR = {
     en: {
       fras: "Phrases", ord: "Words",
-      weekFras: "This week's expressions", weekOrd: "This week's words",
+      weekFras: "Weekly phrases", weekOrd: "Weekly words",
       newWords: (n, level) => n === 3 ? `Three new words · ${level}` : `${n} new ${n === 1 ? "word" : "words"} · ${level}`,
       noMoreWords: level => `No more ${level} words yet`,
       doneSuffix: ", done",
