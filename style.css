@@ -153,10 +153,10 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 /* Versions: only what's new, newest first; plain and small (0.5) */
 .versions { margin-top: 1rem; }
 .version + .version { margin-top: 2.2rem; }
-.version h2 { font-size: .9rem; font-weight: 400; line-height: 1.4; }
+.version h2 { display: flex; align-items: baseline; font-size: .9rem; font-weight: 400; line-height: 1.4; }
 .v-number { display: inline-block; width: 2.6rem; color: var(--faint); }
 .version:first-child .v-number { color: var(--red); }
-.v-date { margin-left: .7rem; font-size: .75rem; color: var(--faint); font-weight: 300; }
+.v-date { margin-left: auto; padding-left: .7rem; white-space: nowrap; font-size: .75rem; color: var(--faint); font-weight: 300; }
 .version ul { list-style: none; margin-top: .5rem; padding-left: 2.6rem; }
 .version li { font-size: .82rem; line-height: 1.6; color: var(--soft); }
 .version li + li { margin-top: .4rem; }
