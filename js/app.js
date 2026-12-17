@@ -400,12 +400,14 @@
 
   // ---- Settings: level, sync, sources ----
   function showSettings() {
-    const progress = FikaStore.load();
+    const progress = FikaStore.load(), tracks = FikaStore.tracks();
     render(`
       <header class="top"><span>Inställningar</span><button id="close">Stäng</button></header>
       <p class="section">Nivå</p>
-      <ul class="rows levels compact">${LEVELS.map(([l, name]) => `<li><button data-level="${l}" class="${l === progress.level ? "current" : ""}"><span class="lv">${l}</span><span>${name}</span></button></li>`).join("")}</ul>
-      <p class="hint">Nya ord kommer från den nivå du väljer. Dagens ord ändras inte.</p>
+      <ul class="rows levels compact">${LEVELS.map(([l, name]) => {
+        const n = tracks[l] ? chainLength(tracks[l].days) : 0;
+        return `<li><button data-level="${l}" class="${l === progress.level ? "current" : ""}"><span class="lv">${l}</span><span>${name}</span>${n ? `<span class="track-days">${n}</span>` : ""}</button></li>`; }).join("")}</ul>
+      <p class="hint">Varje nivå har en egen kedja och anteckningsbok. Byt fritt, inget försvinner.</p>
       <p class="section">Synk</p>
       <ul class="rows compact"><li><button id="sync"><span>Privat gist på GitHub</span><span class="right-note">${FikaStore.hasToken() ? "på" : "av"} &nbsp;→</span></button></li></ul>
       ${versions.length ? `<p class="section">Version</p>
@@ -416,11 +418,62 @@
         <p>Orden och nivåerna kommer från <a href="https://spraakbanken.gu.se/en/resources/kelly" target="_blank" rel="noopener">Kelly-listan</a> av Elena Volodina och Sofie Johansson Kokkinakis, Språkbanken, Göteborgs universitet.</p>
         <p>Texter, betydelser och exempel är skrivna för Fika.</p>
       </div>
-      <div class="grow"></div>`, "settings");
+      <div class="grow"></div>
+      <div class="reset-link"><button id="reset">Börja om från början</button></div>`, "settings");
     app.querySelector("#close").onclick = showHome;
+    app.querySelector("#reset").onclick = showReset;
     app.querySelectorAll("[data-level]").forEach(b => b.addEventListener("click", () => { FikaStore.setLevel(b.dataset.level); showSettings(); }));
     app.querySelector("#sync").onclick = () => showSync();
     if (versions.length) app.querySelector("#versions").onclick = showVersions;
+  }
+
+  // ---- Börja om: wipe everything, confirmed with a swipe ----
+  function showReset() {
+    const started = Object.values(FikaStore.tracks()).filter(t => t.days.length || t.notebook.length).length;
+    render(`
+      <header class="top"><span>Börja om</span><button id="close">Stäng</button></header>
+      <h2 class="phrase">Radera allt och börja om?</h2>
+      <p class="lead">${started > 1 ? `Alla ${started} nivåer, med sina kedjor och anteckningsböcker,` : "Kedjan, anteckningsboken och nivån"} försvinner${FikaStore.hasToken() ? ", här och i din gist" : ""}, och du väljer nivå igen. Det går inte att ångra.</p>
+      <div class="grow"></div>
+      <div class="swipe" role="slider" tabindex="0" aria-label="Dra åt höger för att radera allt" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="swipe-text">Dra för att radera allt</span>
+        <span class="swipe-fill"></span><span class="swipe-knob">→</span>
+      </div>
+      <nav class="bottom"><button id="cancel">Avbryt</button></nav>`, "reset");
+    app.querySelector("#close").onclick = app.querySelector("#cancel").onclick = () => showSettings();
+    const track = app.querySelector(".swipe"), knob = track.querySelector(".swipe-knob"), fill = track.querySelector(".swipe-fill"), text = track.querySelector(".swipe-text");
+    let x0 = null, done = false;
+    const max = () => track.clientWidth - knob.offsetWidth;
+    const set = (dx, animate) => {
+      dx = Math.max(0, Math.min(max(), dx));
+      track.classList.toggle("animate", !!animate);
+      knob.style.transform = `translateX(${dx}px)`;
+      fill.style.width = `${dx + knob.offsetWidth / 2}px`;
+      track.setAttribute("aria-valuenow", Math.round(100 * dx / max()));
+      text.style.opacity = Math.max(0, 1 - 2 * dx / max());
+      return dx;
+    };
+    const confirm = () => {
+      done = true;
+      set(max(), true);
+      text.textContent = "Raderar…"; text.style.opacity = 1;
+      FikaStore.reset().then(() => showHome());
+    };
+    track.addEventListener("pointerdown", e => { if (done) return; x0 = e.clientX; track.setPointerCapture(e.pointerId); });
+    track.addEventListener("pointermove", e => { if (x0 !== null) set(e.clientX - x0); });
+    const release = e => {
+      if (x0 === null) return;
+      const dx = set(e.clientX - x0); x0 = null;
+      if (dx >= max() * 0.9) confirm(); else set(0, true);
+    };
+    track.addEventListener("pointerup", release);
+    track.addEventListener("pointercancel", () => { x0 = null; set(0, true); });
+    let kx = 0;
+    track.addEventListener("keydown", e => {
+      if (done) return;
+      if (e.key === "ArrowRight") { kx = set(kx + max() / 5); if (kx >= max()) confirm(); }
+      if (e.key === "ArrowLeft" || e.key === "Escape") kx = set(0, true);
+    });
   }
 
   // ---- Versions: read straight from CHANGELOG.md, so the history is written once ----
@@ -490,14 +543,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.6.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.7.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.6.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.7.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {

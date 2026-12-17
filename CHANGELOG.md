@@ -2,6 +2,23 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.7.0 · Spår och Börja om (2026-12-17)
+
+**What's new for you**
+
+- Each level is now its own track, with its own chain, words and notebook. Switch to another level in *Inställningar* to try it; your own level stays exactly as you left it. Each started level shows its chain length beside it.
+- *Börja om från början* at the bottom of *Inställningar* wipes everything and starts fresh. Swipe to confirm. When sync is on, the gist is cleared too and other devices follow on their next sync.
+
+**What we're testing**
+
+- Does a separate track per level make it easy to try other levels without worrying about your own?
+- Does the swipe feel deliberate enough for something that can't be undone?
+
+**Known gaps**
+
+- Fras and the idioms are not levelled, so a new track starts the same pieces from the beginning.
+- Börja om wipes every level at once; there is no way yet to clear just one.
+
 ## 0.6.0 · Alla nivåer (2026-12-17)
 
 **What's new for you**

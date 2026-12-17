@@ -161,3 +161,17 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .version li { font-size: .82rem; line-height: 1.6; color: var(--soft); }
 .version li + li { margin-top: .4rem; }
 .version em { font-style: normal; color: var(--ink); }
+/* Börja om: small grey link at the bottom of settings, swipe to confirm (0.7) */
+.reset-link { margin-top: 2.6rem; text-align: center; }
+.reset-link button { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); font-weight: 400; padding: .5rem 0; }
+.swipe { position: relative; height: 3.2rem; display: flex; align-items: center; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; outline: none; }
+.swipe::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--rule); }
+.swipe-fill { position: absolute; left: 0; bottom: 0; height: 1px; width: 0; background: var(--red); z-index: 1; }
+.swipe-text { width: 100%; text-align: center; font-size: .8rem; letter-spacing: .15em; text-transform: uppercase; color: var(--faint); font-weight: 400; pointer-events: none; }
+.swipe-knob { position: absolute; left: 0; top: 0; height: 100%; width: 3rem; display: flex; align-items: center; font-size: 1.5rem; color: var(--red); pointer-events: none; }
+.swipe.animate .swipe-knob, .swipe.animate .swipe-fill { transition: transform .3s ease-out, width .3s ease-out; }
+.swipe:focus-visible .swipe-text { color: var(--soft); }
+@media (prefers-reduced-motion: reduce) { .swipe.animate .swipe-knob, .swipe.animate .swipe-fill { transition: none; } }
+/* A track per level: its chain length, faint, at the right (0.7) */
+.levels .track-days { margin-left: auto; color: var(--faint); font-size: .85rem; }
+.levels button.current:has(.track-days)::after { margin-left: .8rem; }

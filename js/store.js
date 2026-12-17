@@ -1,31 +1,54 @@
 // Progress store: localStorage always, plus a private GitHub gist when a token is set.
-// Shape: {
-//   days: ["YYYY-MM-DD"],                      days in the chain (both Fras and Ord done; 0.1 days kept)
-//   done: { "YYYY-MM-DD": { fras, ord } },     what is done each day
-//   notebook: [{ id, date }],                  expressions and words gathered
-//   read: { "YYYY-MM-DD": pieceId },           the piece read each day
-//   words: { "YYYY-MM-DD": [wordId] },         the words given each day
-//   level: "C1", levelAt: ISO time             CEFR level for new words, and when it was set
-// }
+// Each level (A1–C2) is its own track, so trying another level never touches the rest.
+// Stored shape: {
+//   level: "C1", levelAt: ISO time             the track in use, and when it was chosen
+//   resetAt: ISO time                          when everything was last wiped; a newer reset beats older data
+//   tracks: { "C1": {
+//     days: ["YYYY-MM-DD"],                    days in the chain (both Fras and Ord done)
+//     done: { "YYYY-MM-DD": { fras, ord } },   what is done each day
+//     notebook: [{ id, date }],                expressions and words gathered
+//     read: { "YYYY-MM-DD": pieceId },         the piece read each day
+//     words: { "YYYY-MM-DD": [wordId] } } }    the words given each day
+// load() hands the app the current track flattened, with level on it, as before 0.7.
 (function () {
   const KEY = "fika.progress.v1";
   const TOKEN = "fika.gist.token";
   const GIST = "fika.gist.id";
   const FILE = "fika-progress.json";
   const API = "https://api.github.com";
+  const NONE = "-";   // the track before a level is chosen
 
-  const empty = () => ({ days: [], done: {}, notebook: [], read: {}, words: {}, level: null, levelAt: "" });
-  const normal = p => Object.assign(empty(), p || {});
+  const emptyTrack = () => ({ days: [], done: {}, notebook: [], read: {}, words: {} });
+  const track = t => { const e = emptyTrack(); for (const k in e) if (t && t[k]) e[k] = t[k]; return e; };
+  const empty = () => ({ level: null, levelAt: "", resetAt: "", tracks: {} });
+  // Also reads the flat record from before 0.7: it becomes the track of the level it was on.
+  function normal(r) {
+    r = r || {};
+    const out = { level: r.level || null, levelAt: r.levelAt || "", resetAt: r.resetAt || "", tracks: {} };
+    if (r.tracks) for (const l in r.tracks) out.tracks[l] = track(r.tracks[l]);
+    else if (r.days || r.notebook) out.tracks[r.level || NONE] = track(r);
+    return out;
+  }
 
-  function load() {
+  function loadRaw() {
     try { return normal(JSON.parse(localStorage.getItem(KEY))); }
     catch (e) { return empty(); }
   }
-  function saveLocal(p) { localStorage.setItem(KEY, JSON.stringify(p)); }
+  function saveRaw(r) { localStorage.setItem(KEY, JSON.stringify(r)); }
+  function load() {
+    const r = loadRaw();
+    return Object.assign(track(r.tracks[r.level || NONE]), { level: r.level });
+  }
+  // Writes the app's flat view back into its own track.
+  function saveLocal(p) {
+    const r = loadRaw();
+    r.tracks[r.level || NONE] = track(p);
+    saveRaw(r);
+  }
 
-  // Union of two progress records, so two devices never wipe each other. The later level wins.
-  function merge(a, b) {
-    a = normal(a); b = normal(b);
+  // Union of two tracks, so two devices never wipe each other.
+  function mergeTrack(a, b) {
+    a = track(a); b = track(b);
     const days = [...new Set([...a.days, ...b.days])].sort();
     const notes = new Map();
     for (const n of [...a.notebook, ...b.notebook]) {
@@ -38,9 +61,16 @@
       const x = a.done[d] || {}, y = b.done[d] || {};
       done[d] = { fras: !!(x.fras || y.fras), ord: !!(x.ord || y.ord) };
     }
-    const lv = (b.levelAt || "") > (a.levelAt || "") ? b : a;
-    return { days, done, notebook, read: Object.assign({}, b.read, a.read), words: Object.assign({}, b.words, a.words),
-      level: lv.level || a.level || b.level, levelAt: lv.levelAt };
+    return { days, done, notebook, read: Object.assign({}, b.read, a.read), words: Object.assign({}, b.words, a.words) };
+  }
+  // Every track merged; the later level choice wins; after a reset, older data never comes back.
+  function merge(a, b) {
+    a = normal(a); b = normal(b);
+    if (a.resetAt !== b.resetAt) return a.resetAt > b.resetAt ? a : b;
+    const tracks = {};
+    for (const l of new Set([...Object.keys(a.tracks), ...Object.keys(b.tracks)])) tracks[l] = mergeTrack(a.tracks[l], b.tracks[l]);
+    const lv = b.levelAt > a.levelAt ? b : a;
+    return { level: lv.level || a.level || b.level, levelAt: lv.levelAt, resetAt: a.resetAt, tracks };
   }
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
@@ -82,11 +112,11 @@
   // Pull, merge, push. Resolves to the merged progress; offline or errors leave local intact.
   async function sync() {
     if (!token()) return load();
-    const local = load();
+    const local = loadRaw();
     const id = await findOrCreateGist(local);
     const remote = await readGist(id);
     const merged = merge(local, remote);
-    saveLocal(merged);
+    saveRaw(merged);
     if (!same(merged, remote)) await writeGist(id, merged);
     return merged;
   }
@@ -104,7 +134,23 @@
     },
     disconnect() { localStorage.removeItem(TOKEN); localStorage.removeItem(GIST); },
     update(fn) { const p = load(); fn(p); saveLocal(p); sync().catch(() => {}); return p; },
-    setLevel(level) { return this.update(p => { p.level = level; p.levelAt = new Date().toISOString(); }); },
+    // Wipes all progress here and, when synced, in the gist; other devices follow on their next sync.
+    reset() {
+      saveRaw(Object.assign(empty(), { resetAt: new Date().toISOString() }));
+      return sync().catch(() => load());
+    },
+    // Switches track. A level used before picks up where it was left.
+    setLevel(level) {
+      const r = loadRaw();
+      // The very first choice takes over anything done before a level existed.
+      if (!r.level && r.tracks[NONE] && !r.tracks[level]) r.tracks[level] = r.tracks[NONE];
+      delete r.tracks[NONE];
+      r.level = level; r.levelAt = new Date().toISOString();
+      saveRaw(r); sync().catch(() => {});
+      return load();
+    },
+    // Chain length is worked out by the app; this gives each track's days for the settings list.
+    tracks() { return loadRaw().tracks; },
     // Marks Fras or Ord done for a day and gathers its items. The day joins the chain once both are done.
     finish(date, kind, ids) {
       return this.update(p => {
