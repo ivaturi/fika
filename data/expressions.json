@@ -3372,5 +3372,1893 @@
    "name": "Fika"
   },
   "register": "Neutralt"
+ },
+ {
+  "id": "a-ta-en-fika",
+  "text": "ta en fika",
+  "meaning": "dricka kaffe och äta något gott, ofta med andra",
+  "english": {
+   "word": "have a fika",
+   "definition": "to have coffee and something sweet, usually together"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Fika</em> är både ett verb och ett substantiv: <em>Ska vi fika?</em>"
+ },
+ {
+  "id": "a-kanna-sig-hemma",
+  "text": "känna sig hemma",
+  "meaning": "trivas och känna sig trygg på ett ställe",
+  "english": {
+   "word": "feel at home",
+   "definition": "to feel comfortable and safe somewhere"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ta-studenten",
+  "text": "ta studenten",
+  "meaning": "gå ut gymnasiet",
+  "english": {
+   "word": "graduate from upper secondary school",
+   "definition": "to finish upper secondary school"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "En svensk tradition med vit mössa, sång och fest."
+ },
+ {
+  "id": "a-se-fram-emot",
+  "text": "se fram emot",
+  "meaning": "glädja sig åt något som ska hända",
+  "english": {
+   "word": "look forward to",
+   "definition": "to be happy about something that will happen"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-kall-som-is",
+  "text": "kall som is",
+  "meaning": "mycket kall",
+  "english": {
+   "word": "ice cold",
+   "definition": "very cold"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Kan också betyda att en person inte visar några känslor."
+ },
+ {
+  "id": "a-halla-sig-varm",
+  "text": "hålla sig varm",
+  "meaning": "se till att man inte fryser",
+  "english": {
+   "word": "keep warm",
+   "definition": "to make sure you are not cold"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ga-vilse",
+  "text": "gå vilse",
+  "meaning": "inte hitta vägen",
+  "english": {
+   "word": "get lost",
+   "definition": "to not find your way"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-fa-syn-pa",
+  "text": "få syn på",
+  "meaning": "plötsligt se något",
+  "english": {
+   "word": "catch sight of",
+   "definition": "to suddenly see something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ha-hemlangtan",
+  "text": "ha hemlängtan",
+  "meaning": "längta hem",
+  "english": {
+   "word": "be homesick",
+   "definition": "to miss your home"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-lara-kanna",
+  "text": "lära känna",
+  "meaning": "börja känna en person",
+  "english": {
+   "word": "get to know",
+   "definition": "to start knowing a person"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ha-svart-for",
+  "text": "ha svårt för",
+  "meaning": "tycka att något är svårt",
+  "english": {
+   "word": "find it hard to",
+   "definition": "to find something difficult"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Motsatsen är <em>ha lätt för</em>."
+ },
+ {
+  "id": "a-ta-reda-pa",
+  "text": "ta reda på",
+  "meaning": "söka och få veta något",
+  "english": {
+   "word": "find out",
+   "definition": "to look for and learn something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-bli-av-med",
+  "text": "bli av med",
+  "meaning": "förlora något eller bli fri från något",
+  "english": {
+   "word": "lose; get rid of",
+   "definition": "to lose something, or be free of it"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Jag blev av med plånboken.</em> <em>Jag blev av med förkylningen.</em>"
+ },
+ {
+  "id": "a-pa-allvar",
+  "text": "på allvar",
+  "meaning": "inte som ett skämt, verkligen",
+  "english": {
+   "word": "seriously",
+   "definition": "for real; not as a joke"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Ta något på allvar</em>: tycka att det är viktigt."
+ },
+ {
+  "id": "a-gora-ett-fynd",
+  "text": "göra ett fynd",
+  "meaning": "köpa något bra till ett lågt pris",
+  "english": {
+   "word": "find a bargain",
+   "definition": "to buy something good for a low price"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-pa-kopet",
+  "text": "på köpet",
+  "meaning": "dessutom, som en extra sak",
+  "english": {
+   "word": "into the bargain",
+   "definition": "as an extra; as well"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-fa-panik",
+  "text": "få panik",
+  "meaning": "plötsligt bli mycket rädd eller stressad",
+  "english": {
+   "word": "panic",
+   "definition": "to suddenly become very scared or stressed"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ta-ett-djupt-andetag",
+  "text": "ta ett djupt andetag",
+  "meaning": "andas in långsamt för att bli lugn",
+  "english": {
+   "word": "take a deep breath",
+   "definition": "to breathe in slowly to calm down"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-stalla-in",
+  "text": "ställa in",
+  "meaning": "bestämma att något inte blir av",
+  "english": {
+   "word": "call off",
+   "definition": "to cancel something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Också: justera. <em>Ställa in klockan.</em>"
+ },
+ {
+  "id": "a-i-alla-fall",
+  "text": "i alla fall",
+  "meaning": "ändå, trots det",
+  "english": {
+   "word": "anyway",
+   "definition": "still; even so"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "I tal ofta kort: <em>iaf</em>."
+ },
+ {
+  "id": "a-ga-i-pension",
+  "text": "gå i pension",
+  "meaning": "sluta arbeta på grund av ålder",
+  "english": {
+   "word": "retire",
+   "definition": "to stop working because of age"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-halsa-pa",
+  "text": "hälsa på",
+  "meaning": "besöka någon",
+  "english": {
+   "word": "visit",
+   "definition": "to go and see someone"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Hälsa på</em> någon är att besöka. <em>Hälsa</em> utan <em>på</em> är att säga hej."
+ },
+ {
+  "id": "a-ma-daligt",
+  "text": "må dåligt",
+  "meaning": "känna sig sjuk eller ledsen",
+  "english": {
+   "word": "feel bad",
+   "definition": "to feel ill or unhappy"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-sova-som-en-stock",
+  "text": "sova som en stock",
+  "meaning": "sova mycket djupt",
+  "english": {
+   "word": "sleep like a log",
+   "definition": "to sleep very deeply"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-sla-pa-stort",
+  "text": "slå på stort",
+  "meaning": "göra något stort och kosta på",
+  "english": {
+   "word": "go all out",
+   "definition": "to do something big and generous"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-vara-sugen-pa",
+  "text": "vara sugen på",
+  "meaning": "ha lust att göra eller äta något",
+  "english": {
+   "word": "feel like",
+   "definition": "to want to do or eat something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Jag är sugen på glass.</em>"
+ },
+ {
+  "id": "a-tycka-om",
+  "text": "tycka om",
+  "meaning": "gilla",
+  "english": {
+   "word": "like",
+   "definition": "to like"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Betoningen ligger på <em>om</em>."
+ },
+ {
+  "id": "a-ta-slut",
+  "text": "ta slut",
+  "meaning": "inte finnas kvar",
+  "english": {
+   "word": "run out",
+   "definition": "to be used up"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Partikeln kan stå skild: <em>glassen tog slut</em>."
+ },
+ {
+  "id": "a-halla-pa-med",
+  "text": "hålla på med",
+  "meaning": "göra något just nu eller ofta",
+  "english": {
+   "word": "be busy with",
+   "definition": "to be doing something, or do it often"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Vad håller du på med?</em> = Vad gör du?"
+ },
+ {
+  "id": "a-kanna-igen-sig",
+  "text": "känna igen sig",
+  "meaning": "se att något liknar ens eget liv",
+  "english": {
+   "word": "recognise yourself",
+   "definition": "to see your own life in something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ta-over",
+  "text": "ta över",
+  "meaning": "bli störst eller ta kontrollen",
+  "english": {
+   "word": "take over",
+   "definition": "to become the biggest or take control"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-tanka-pa",
+  "text": "tänka på",
+  "meaning": "komma ihåg och ta hänsyn till",
+  "english": {
+   "word": "keep in mind",
+   "definition": "to remember and consider"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-langta-efter",
+  "text": "längta efter",
+  "meaning": "vilja ha något mycket",
+  "english": {
+   "word": "long for",
+   "definition": "to want something very much"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-kosta-skjortan",
+  "text": "kosta skjortan",
+  "meaning": "vara mycket dyrt",
+  "english": {
+   "word": "cost an arm and a leg",
+   "definition": "to be very expensive"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-skjuta-upp",
+  "text": "skjuta upp",
+  "meaning": "göra något senare",
+  "english": {
+   "word": "put off",
+   "definition": "to do something later"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-i-tid",
+  "text": "i tid",
+  "meaning": "inte för sent",
+  "english": {
+   "word": "in time; on time",
+   "definition": "not too late"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-sta-i-ko",
+  "text": "stå i kö",
+  "meaning": "vänta på sin tur",
+  "english": {
+   "word": "queue",
+   "definition": "to wait in line for your turn"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Svenskar tar ofta en nummerlapp."
+ },
+ {
+  "id": "a-ha-roligt",
+  "text": "ha roligt",
+  "meaning": "ha en trevlig tid",
+  "english": {
+   "word": "have fun",
+   "definition": "to have a good time"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "I tal ofta <em>ha kul</em>."
+ },
+ {
+  "id": "a-vara-trott-pa",
+  "text": "vara trött på",
+  "meaning": "inte orka med något längre",
+  "english": {
+   "word": "be tired of",
+   "definition": "to be fed up with something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-hur-som-helst",
+  "text": "hur som helst",
+  "meaning": "i vilket fall, ändå",
+  "english": {
+   "word": "anyway",
+   "definition": "in any case"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Används ofta för att byta ämne."
+ },
+ {
+  "id": "a-gora-skillnad",
+  "text": "göra skillnad",
+  "meaning": "påverka så att det blir bättre",
+  "english": {
+   "word": "make a difference",
+   "definition": "to change things for the better"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ge-tillbaka",
+  "text": "ge tillbaka",
+  "meaning": "hjälpa andra efter att man själv fått hjälp",
+  "english": {
+   "word": "give back",
+   "definition": "to help others after being helped"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-pa-en-gang",
+  "text": "på en gång",
+  "meaning": "genast, direkt",
+  "english": {
+   "word": "at once",
+   "definition": "right away"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Också: samtidigt. <em>Allt hände på en gång.</em>"
+ },
+ {
+  "id": "a-steg-for-steg",
+  "text": "steg för steg",
+  "meaning": "lite i taget",
+  "english": {
+   "word": "step by step",
+   "definition": "a little at a time"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-koppla-av",
+  "text": "koppla av",
+  "meaning": "vila och slappna av",
+  "english": {
+   "word": "unwind",
+   "definition": "to rest and relax"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-till-slut",
+  "text": "till slut",
+  "meaning": "efter en lång tid",
+  "english": {
+   "word": "in the end",
+   "definition": "finally; after a long time"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-spara-en-slant",
+  "text": "spara en slant",
+  "meaning": "spara lite pengar",
+  "english": {
+   "word": "save a bit of money",
+   "definition": "to put some money aside"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Slant</em> är ett gammalt ord för mynt."
+ },
+ {
+  "id": "a-ga-ihop",
+  "text": "gå ihop",
+  "meaning": "räcka, fungera (ofta om pengar)",
+  "english": {
+   "word": "add up; make ends meet",
+   "definition": "to work out, often about money"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta nekat: <em>det går inte ihop</em>."
+ },
+ {
+  "id": "a-bjuda-pa",
+  "text": "bjuda på",
+  "meaning": "ge något gratis, betala för andra",
+  "english": {
+   "word": "treat to",
+   "definition": "to give something for free; to pay for others"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Jag bjuder!</em> = Jag betalar."
+ },
+ {
+  "id": "a-med-oppna-armar",
+  "text": "med öppna armar",
+  "meaning": "mycket varmt och vänligt",
+  "english": {
+   "word": "with open arms",
+   "definition": "very warmly"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ga-over",
+  "text": "gå över",
+  "meaning": "ta slut, försvinna",
+  "english": {
+   "word": "pass",
+   "definition": "to go away; to end"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Huvudvärken gick över.</em>"
+ },
+ {
+  "id": "a-lyssna-pa-kroppen",
+  "text": "lyssna på kroppen",
+  "meaning": "märka vad kroppen behöver",
+  "english": {
+   "word": "listen to your body",
+   "definition": "to notice what your body needs"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-satta-granser",
+  "text": "sätta gränser",
+  "meaning": "säga vad som är okej och inte",
+  "english": {
+   "word": "set limits",
+   "definition": "to say what is and is not allowed"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-glomma-tiden",
+  "text": "glömma tiden",
+  "meaning": "inte märka hur mycket tid som går",
+  "english": {
+   "word": "lose track of time",
+   "definition": "to not notice how much time passes"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-fylla-ar",
+  "text": "fylla år",
+  "meaning": "ha födelsedag",
+  "english": {
+   "word": "have a birthday",
+   "definition": "to have a birthday"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Hon fyller hundra år.</em>"
+ },
+ {
+  "id": "a-lagom-ar-bast",
+  "text": "lagom är bäst",
+  "meaning": "inte för mycket, inte för lite",
+  "english": {
+   "word": "everything in moderation",
+   "definition": "not too much, not too little"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Lagom</em> är ett mycket svenskt ord."
+ },
+ {
+  "id": "a-vara-rad-om",
+  "text": "vara rädd om",
+  "meaning": "vara försiktig med något",
+  "english": {
+   "word": "take care of",
+   "definition": "to be careful with something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Inte samma som <em>vara rädd för</em>."
+ },
+ {
+  "id": "a-lata-bli",
+  "text": "låta bli",
+  "meaning": "inte göra något",
+  "english": {
+   "word": "refrain from",
+   "definition": "to not do something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Låt bli!</em> = Sluta!"
+ },
+ {
+  "id": "a-halla-fast-vid",
+  "text": "hålla fast vid",
+  "meaning": "inte vilja ändra något",
+  "english": {
+   "word": "stick to",
+   "definition": "to keep something and not change"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-sitta-i",
+  "text": "sitta i",
+  "meaning": "vara svårt att ändra (om vanor)",
+  "english": {
+   "word": "be ingrained",
+   "definition": "to be hard to change (about habits)"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ha-otur",
+  "text": "ha otur",
+  "meaning": "något dåligt händer av en slump",
+  "english": {
+   "word": "be unlucky",
+   "definition": "to have something bad happen by chance"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ha-tur-i-oturen",
+  "text": "ha tur i oturen",
+  "meaning": "något bra händer mitt i något dåligt",
+  "english": {
+   "word": "a blessing in disguise",
+   "definition": "something good happens in the middle of bad luck"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-latt-som-en-platt",
+  "text": "lätt som en plätt",
+  "meaning": "mycket lätt",
+  "english": {
+   "word": "easy as pie",
+   "definition": "very easy"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Plättar</em> är små pannkakor."
+ },
+ {
+  "id": "a-hungrig-som-en-varg",
+  "text": "hungrig som en varg",
+  "meaning": "mycket hungrig",
+  "english": {
+   "word": "hungry as a wolf",
+   "definition": "very hungry"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-hitta-pa",
+  "text": "hitta på",
+  "meaning": "tänka ut något som inte är sant, eller något att göra",
+  "english": {
+   "word": "make up",
+   "definition": "to invent something untrue, or something to do"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Vad ska vi hitta på i helgen?</em>"
+ },
+ {
+  "id": "a-inte-ha-en-aning",
+  "text": "inte ha en aning",
+  "meaning": "inte veta något alls",
+  "english": {
+   "word": "have no idea",
+   "definition": "to not know at all"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ha-is-i-magen",
+  "text": "ha is i magen",
+  "meaning": "vara lugn när det är svårt",
+  "english": {
+   "word": "keep your cool",
+   "definition": "to stay calm under pressure"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-nu-eller-aldrig",
+  "text": "nu eller aldrig",
+  "meaning": "detta är den sista chansen",
+  "english": {
+   "word": "now or never",
+   "definition": "this is the last chance"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ga-i-taket",
+  "text": "gå i taket",
+  "meaning": "bli mycket arg",
+  "english": {
+   "word": "hit the roof",
+   "definition": "to get very angry"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-kasta-pengarna-i-sjon",
+  "text": "kasta pengarna i sjön",
+  "meaning": "använda pengar på något som inte är värt det",
+  "english": {
+   "word": "throw money down the drain",
+   "definition": "to waste money"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-halla-ut",
+  "text": "hålla ut",
+  "meaning": "orka fortsätta när det är svårt",
+  "english": {
+   "word": "hold out",
+   "definition": "to keep going when it is hard"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-i-grevens-tid",
+  "text": "i grevens tid",
+  "meaning": "precis innan det är för sent",
+  "english": {
+   "word": "in the nick of time",
+   "definition": "just before it is too late"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ha-fullt-upp",
+  "text": "ha fullt upp",
+  "meaning": "ha mycket att göra",
+  "english": {
+   "word": "be busy",
+   "definition": "to have a lot to do"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ta-en-tupplur",
+  "text": "ta en tupplur",
+  "meaning": "sova en kort stund på dagen",
+  "english": {
+   "word": "take a nap",
+   "definition": "to sleep for a short time during the day"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ha-lust",
+  "text": "ha lust",
+  "meaning": "vilja göra något",
+  "english": {
+   "word": "feel like",
+   "definition": "to want to do something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Har du lust att följa med?</em>"
+ },
+ {
+  "id": "a-ta-chansen",
+  "text": "ta chansen",
+  "meaning": "använda ett bra tillfälle",
+  "english": {
+   "word": "seize the chance",
+   "definition": "to make use of a good opportunity"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-halla-ett-oga-pa",
+  "text": "hålla ett öga på",
+  "meaning": "titta till något då och då",
+  "english": {
+   "word": "keep an eye on",
+   "definition": "to watch over something now and then"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-tack-vare",
+  "text": "tack vare",
+  "meaning": "på grund av något bra",
+  "english": {
+   "word": "thanks to",
+   "definition": "because of something good"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Används om något positivt. Om något negativt: <em>på grund av</em>."
+ },
+ {
+  "id": "a-ha-gott-om-tid",
+  "text": "ha gott om tid",
+  "meaning": "ha mycket tid",
+  "english": {
+   "word": "have plenty of time",
+   "definition": "to have a lot of time"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Motsatsen är <em>ha ont om tid</em>."
+ },
+ {
+  "id": "a-ta-det-som-det-kommer",
+  "text": "ta det som det kommer",
+  "meaning": "inte planera, utan se vad som händer",
+  "english": {
+   "word": "take things as they come",
+   "definition": "to not plan, but see what happens"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-gora-slut",
+  "text": "göra slut",
+  "meaning": "avsluta ett kärleksförhållande",
+  "english": {
+   "word": "break up",
+   "definition": "to end a relationship"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ha-daligt-samvete",
+  "text": "ha dåligt samvete",
+  "meaning": "känna att man har gjort fel",
+  "english": {
+   "word": "feel guilty",
+   "definition": "to feel you have done something wrong"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-halla-kontakten",
+  "text": "hålla kontakten",
+  "meaning": "fortsätta höras och ses",
+  "english": {
+   "word": "keep in touch",
+   "definition": "to keep talking and meeting"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-hora-av-sig",
+  "text": "höra av sig",
+  "meaning": "ringa eller skriva till någon",
+  "english": {
+   "word": "get in touch",
+   "definition": "to call or write to someone"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Hör av dig!</em>"
+ },
+ {
+  "id": "a-i-ett-nafs",
+  "text": "i ett nafs",
+  "meaning": "mycket snabbt",
+  "english": {
+   "word": "in a flash",
+   "definition": "very quickly"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-snabb-som-blixten",
+  "text": "snabb som blixten",
+  "meaning": "mycket snabb",
+  "english": {
+   "word": "quick as lightning",
+   "definition": "very fast"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ta-plats",
+  "text": "ta plats",
+  "meaning": "behöva utrymme",
+  "english": {
+   "word": "take up space",
+   "definition": "to need room"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Också: synas och höras. <em>Hon tar plats i gruppen.</em>"
+ },
+ {
+  "id": "a-ha-det-mysigt",
+  "text": "ha det mysigt",
+  "meaning": "ha det varmt, lugnt och skönt",
+  "english": {
+   "word": "be cosy",
+   "definition": "to be warm, calm and comfortable"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-vara-pa-gott-humor",
+  "text": "vara på gott humör",
+  "meaning": "vara glad",
+  "english": {
+   "word": "be in a good mood",
+   "definition": "to be happy"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Motsatsen är <em>på dåligt humör</em>."
+ },
+ {
+  "id": "a-halla-i-sig",
+  "text": "hålla i sig",
+  "meaning": "fortsätta, inte ta slut",
+  "english": {
+   "word": "last; continue",
+   "definition": "to go on; to not stop"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-halla-ord",
+  "text": "hålla ord",
+  "meaning": "göra det man har lovat",
+  "english": {
+   "word": "keep your word",
+   "definition": "to do what you promised"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-pa-riktigt",
+  "text": "på riktigt",
+  "meaning": "inte på låtsas",
+  "english": {
+   "word": "for real",
+   "definition": "really; not pretend"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-satta-igang",
+  "text": "sätta igång",
+  "meaning": "börja",
+  "english": {
+   "word": "get going",
+   "definition": "to start"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ingen-fara",
+  "text": "ingen fara",
+  "meaning": "det är inget problem",
+  "english": {
+   "word": "no problem",
+   "definition": "it is fine; nothing to worry about"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-gora-av-med",
+  "text": "göra av med",
+  "meaning": "använda pengar",
+  "english": {
+   "word": "spend",
+   "definition": "to use up money"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-fa-ihop",
+  "text": "få ihop",
+  "meaning": "få något att fungera",
+  "english": {
+   "word": "make it work",
+   "definition": "to make things fit together"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Få ihop livspusslet</em>: få jobb och familj att fungera."
+ },
+ {
+  "id": "a-ga-sonder",
+  "text": "gå sönder",
+  "meaning": "sluta fungera, bli trasig",
+  "english": {
+   "word": "break",
+   "definition": "to stop working; to get broken"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-tappa-bort",
+  "text": "tappa bort",
+  "meaning": "inte veta var man har lagt något",
+  "english": {
+   "word": "lose",
+   "definition": "to not know where you put something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-se-ut",
+  "text": "se ut",
+  "meaning": "ha ett visst utseende",
+  "english": {
+   "word": "look like",
+   "definition": "to have a certain appearance"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Hur ser han ut?</em>"
+ },
+ {
+  "id": "a-komma-pa",
+  "text": "komma på",
+  "meaning": "plötsligt tänka på en idé",
+  "english": {
+   "word": "come up with",
+   "definition": "to think of an idea"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-bry-sig-om",
+  "text": "bry sig om",
+  "meaning": "tycka att något är viktigt",
+  "english": {
+   "word": "care about",
+   "definition": "to think something matters"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ta-upp",
+  "text": "ta upp",
+  "meaning": "börja prata om något",
+  "english": {
+   "word": "bring up",
+   "definition": "to start talking about something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-fa-for-sig",
+  "text": "få för sig",
+  "meaning": "tro något utan bra skäl",
+  "english": {
+   "word": "get it into your head",
+   "definition": "to believe something without a good reason"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-sova-pa-saken",
+  "text": "sova på saken",
+  "meaning": "vänta till nästa dag innan man bestämmer sig",
+  "english": {
+   "word": "sleep on it",
+   "definition": "to wait a day before deciding"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-ga-med-i",
+  "text": "gå med i",
+  "meaning": "bli medlem i",
+  "english": {
+   "word": "join",
+   "definition": "to become a member of"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-vara-med-om",
+  "text": "vara med om",
+  "meaning": "uppleva",
+  "english": {
+   "word": "experience",
+   "definition": "to go through something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-tacka-nej",
+  "text": "tacka nej",
+  "meaning": "säga nej till ett erbjudande",
+  "english": {
+   "word": "turn down",
+   "definition": "to say no to an offer"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Motsatsen är <em>tacka ja</em>."
+ },
+ {
+  "id": "a-saga-upp-sig",
+  "text": "säga upp sig",
+  "meaning": "sluta på sitt jobb",
+  "english": {
+   "word": "quit your job",
+   "definition": "to leave your job"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ta-ledigt",
+  "text": "ta ledigt",
+  "meaning": "vara borta från jobbet en tid",
+  "english": {
+   "word": "take time off",
+   "definition": "to be away from work for a while"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ta-igen-sig",
+  "text": "ta igen sig",
+  "meaning": "vila efter något jobbigt",
+  "english": {
+   "word": "recover",
+   "definition": "to rest after something tiring"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Jag tar igen <em>mig</em>, vi tar igen <em>oss</em>."
+ },
+ {
+  "id": "a-ha-flyt",
+  "text": "ha flyt",
+  "meaning": "allt går bra just nu",
+  "english": {
+   "word": "be on a roll",
+   "definition": "everything is going well right now"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-bli-kar",
+  "text": "bli kär",
+  "meaning": "börja älska någon",
+  "english": {
+   "word": "fall in love",
+   "definition": "to start loving someone"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-gora-bort-sig",
+  "text": "göra bort sig",
+  "meaning": "göra något pinsamt",
+  "english": {
+   "word": "embarrass yourself",
+   "definition": "to do something embarrassing"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-satta-ord-pa",
+  "text": "sätta ord på",
+  "meaning": "säga hur något är",
+  "english": {
+   "word": "put into words",
+   "definition": "to say what something is like"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ha-latt-for",
+  "text": "ha lätt för",
+  "meaning": "tycka att något är lätt",
+  "english": {
+   "word": "have a knack for",
+   "definition": "to find something easy"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Motsatsen är <em>ha svårt för</em>."
+ },
+ {
+  "id": "a-hanga-i",
+  "text": "hänga i",
+  "meaning": "fortsätta jobba hårt",
+  "english": {
+   "word": "keep at it",
+   "definition": "to keep working hard"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-borta-bra",
+  "text": "borta bra men hemma bäst",
+  "meaning": "det är skönt att resa, men bäst att komma hem",
+  "english": {
+   "word": "there's no place like home",
+   "definition": "travel is nice, but home is best"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Ordspråk"
+ },
+ {
+  "id": "a-fran-topp-till-ta",
+  "text": "från topp till tå",
+  "meaning": "över hela kroppen",
+  "english": {
+   "word": "from head to toe",
+   "definition": "all over the body"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-fem-i-tolv",
+  "text": "fem i tolv",
+  "meaning": "nästan för sent",
+  "english": {
+   "word": "the eleventh hour",
+   "definition": "almost too late"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-battre-sent",
+  "text": "bättre sent än aldrig",
+  "meaning": "det är bra att något händer, även om det är sent",
+  "english": {
+   "word": "better late than never",
+   "definition": "it is good that it happens, even if late"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Ordspråk"
+ },
+ {
+  "id": "a-halla-tyst",
+  "text": "hålla tyst",
+  "meaning": "inte prata",
+  "english": {
+   "word": "keep quiet",
+   "definition": "to not talk"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ingen-ko-pa-isen",
+  "text": "ingen ko på isen",
+  "meaning": "ingen fara, inget att oroa sig för",
+  "english": {
+   "word": "no worries",
+   "definition": "nothing to worry about"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Hela uttrycket är <em>ingen ko på isen så länge rumpan är på land</em>."
+ },
+ {
+  "id": "a-racka-upp-handen",
+  "text": "räcka upp handen",
+  "meaning": "lyfta handen för att få prata",
+  "english": {
+   "word": "put your hand up",
+   "definition": "to raise your hand to speak"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-ta-hansyn-till",
+  "text": "ta hänsyn till",
+  "meaning": "tänka på andra och deras behov",
+  "english": {
+   "word": "be considerate of",
+   "definition": "to think of others and their needs"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-sla-ihjal-tiden",
+  "text": "slå ihjäl tiden",
+  "meaning": "göra något medan man väntar",
+  "english": {
+   "word": "kill time",
+   "definition": "to do something while waiting"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-vara-i-farten",
+  "text": "vara i farten",
+  "meaning": "vara aktiv och röra sig mycket",
+  "english": {
+   "word": "be on the go",
+   "definition": "to be active and busy"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-dra-sig-for",
+  "text": "dra sig för",
+  "meaning": "inte vilja göra något",
+  "english": {
+   "word": "be reluctant to",
+   "definition": "to not want to do something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-vara-vart-det",
+  "text": "vara värt det",
+  "meaning": "det man får är bättre än det det kostar",
+  "english": {
+   "word": "be worth it",
+   "definition": "what you get is better than the cost"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
+ },
+ {
+  "id": "a-lagga-sig-i",
+  "text": "lägga sig i",
+  "meaning": "blanda sig i andras saker",
+  "english": {
+   "word": "interfere",
+   "definition": "to get involved in other people's business"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-tala-om",
+  "text": "tala om",
+  "meaning": "berätta",
+  "english": {
+   "word": "tell",
+   "definition": "to tell; to let someone know"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "<em>Tala om för mig vad du vill.</em>"
+ },
+ {
+  "id": "a-kasta-ett-oga-pa",
+  "text": "kasta ett öga på",
+  "meaning": "titta snabbt på något",
+  "english": {
+   "word": "take a look at",
+   "definition": "to look quickly at something"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt"
+ },
+ {
+  "id": "a-klara-sig",
+  "text": "klara sig",
+  "meaning": "gå bra, inte få problem",
+  "english": {
+   "word": "make it; get by",
+   "definition": "to manage; to come through"
+  },
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt"
  }
 ]

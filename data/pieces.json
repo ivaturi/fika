@@ -1834,5 +1834,1193 @@
    "b-ga-i-braschen",
    "b-ta-efter"
   ]
+ },
+ {
+  "id": "a-fika",
+  "topic": "Vardag · Arbetsliv",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Dags för fika",
+  "body": [
+   "På många svenska arbetsplatser är det viktigt att [[a-ta-en-fika|ta en fika]] med kollegorna. Man dricker kaffe och pratar om allt möjligt.",
+   "Forskare säger att fikat är bra för gruppen. Nya kollegor [[a-kanna-sig-hemma|känner sig hemma]] snabbare när de får fika med de andra."
+  ],
+  "expressions": [
+   "a-ta-en-fika",
+   "a-kanna-sig-hemma"
+  ]
+ },
+ {
+  "id": "a-studenten",
+  "topic": "Samhälle · Skola",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Studenten i juni",
+  "body": [
+   "Tusentals unga [[a-ta-studenten|tar studenten]] i juni. De har vita mössor och sjunger på skolgården.",
+   "– Jag har [[a-se-fram-emot|sett fram emot]] den här dagen i tre år, säger Ella, 19."
+  ],
+  "expressions": [
+   "a-ta-studenten",
+   "a-se-fram-emot"
+  ]
+ },
+ {
+  "id": "a-kyla",
+  "topic": "Vardag · Väder",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Kallt i hela landet",
+  "body": [
+   "Det är minus tjugo grader i norra Sverige i dag. Vinden är [[a-kall-som-is|kall som is]].",
+   "Läkare ger råd om hur man [[a-halla-sig-varm|håller sig varm]]: mössa, vantar och flera lager kläder."
+  ],
+  "expressions": [
+   "a-kall-som-is",
+   "a-halla-sig-varm"
+  ]
+ },
+ {
+  "id": "a-hunden",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Hunden som kom hem",
+  "body": [
+   "En liten hund [[a-ga-vilse|går vilse]] i skogen utanför Luleå. Familjen letar i tre dagar.",
+   "En jägare [[a-fa-syn-pa|får syn på]] hunden vid en sjö. Nu är den hemma igen."
+  ],
+  "expressions": [
+   "a-ga-vilse",
+   "a-fa-syn-pa"
+  ]
+ },
+ {
+  "id": "a-flytten",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Ny stad, nytt liv",
+  "body": [
+   "Maria flyttar från Spanien till Göteborg för ett nytt jobb. Hon [[a-ha-hemlangtan|har hemlängtan]] ibland, särskilt på vintern.",
+   "Men hon börjar [[a-lara-kanna|lära känna]] nya människor i en kör. – Det hjälper mycket, säger hon."
+  ],
+  "expressions": [
+   "a-ha-hemlangtan",
+   "a-lara-kanna"
+  ]
+ },
+ {
+  "id": "a-losenord",
+  "topic": "Teknik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Har du glömt lösenordet?",
+  "body": [
+   "Många [[a-ha-svart-for|har svårt för]] att komma ihåg alla sina lösenord. De skriver dem på lappar eller använder samma överallt.",
+   "Ett bra tips: [[a-ta-reda-pa|ta reda på]] om din telefon kan spara lösenorden åt dig."
+  ],
+  "expressions": [
+   "a-ha-svart-for",
+   "a-ta-reda-pa"
+  ]
+ },
+ {
+  "id": "a-cykeln",
+  "topic": "Vardag · Brott",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Cykeln är borta",
+  "body": [
+   "Tusentals svenskar [[a-bli-av-med|blir av med]] sin cykel varje år. Många glömmer att låsa den.",
+   "Polisen säger att de tar stölderna [[a-pa-allvar|på allvar]], men det är svårt att hitta cyklarna."
+  ],
+  "expressions": [
+   "a-bli-av-med",
+   "a-pa-allvar"
+  ]
+ },
+ {
+  "id": "a-loppis",
+  "topic": "Vardag · Miljö",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Loppis på torget",
+  "body": [
+   "Varje lördag är det loppis på torget. Många kommer tidigt för att [[a-gora-ett-fynd|göra ett fynd]].",
+   "Det är billigt att köpa begagnat, och man hjälper miljön [[a-pa-kopet|på köpet]]."
+  ],
+  "expressions": [
+   "a-gora-ett-fynd",
+   "a-pa-kopet"
+  ]
+ },
+ {
+  "id": "a-tandlakaren",
+  "topic": "Hälsa",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Rädd för tandläkaren",
+  "body": [
+   "Var femte svensk är rädd för tandläkaren. Vissa [[a-fa-panik|får panik]] redan i väntrummet.",
+   "En tandläkare ger ett råd: [[a-ta-ett-djupt-andetag|ta ett djupt andetag]] och berätta för personalen att du är rädd."
+  ],
+  "expressions": [
+   "a-fa-panik",
+   "a-ta-ett-djupt-andetag"
+  ]
+ },
+ {
+  "id": "a-midsommar",
+  "topic": "Kultur",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Regn på midsommar",
+  "body": [
+   "Det regnar på midsommarafton i stora delar av landet. Flera kommuner [[a-stalla-in|ställer in]] dansen runt midsommarstången.",
+   "Men många firar [[a-i-alla-fall|i alla fall]], med sill och jordgubbar under ett tak."
+  ],
+  "expressions": [
+   "a-stalla-in",
+   "a-i-alla-fall"
+  ]
+ },
+ {
+  "id": "a-pension",
+  "topic": "Arbetsliv",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Sista dagen på jobbet",
+  "body": [
+   "Bengt [[a-ga-i-pension|går i pension]] efter fyrtio år som busschaufför.",
+   "– Jag kommer att sakna resenärerna. Men nu ska jag [[a-halsa-pa|hälsa på]] barnbarnen oftare, säger han."
+  ],
+  "expressions": [
+   "a-ga-i-pension",
+   "a-halsa-pa"
+  ]
+ },
+ {
+  "id": "a-somn",
+  "topic": "Hälsa",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Sov gott",
+  "body": [
+   "Många unga sover för lite. De tittar på mobilen långt in på natten och [[a-ma-daligt|mår dåligt]] dagen efter.",
+   "Den som lägger bort skärmen en timme innan [[a-sova-som-en-stock|sover som en stock]], säger en sömnforskare."
+  ],
+  "expressions": [
+   "a-ma-daligt",
+   "a-sova-som-en-stock"
+  ]
+ },
+ {
+  "id": "a-bussen",
+  "topic": "Samhälle · Resor",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Gratis buss för äldre",
+  "body": [
+   "Från januari är bussen gratis för pensionärer i en kommun i Värmland. Politikerna [[a-sla-pa-stort|slår på stort]].",
+   "Många äldre [[a-vara-sugen-pa|är sugna på]] att resa mer nu. – Jag ska åka till stan varje vecka, säger Inger."
+  ],
+  "expressions": [
+   "a-sla-pa-stort",
+   "a-vara-sugen-pa"
+  ]
+ },
+ {
+  "id": "a-glass",
+  "topic": "Mat",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Glass mitt i vintern",
+  "body": [
+   "Svenskarna äter glass även i december. Många [[a-tycka-om|tycker om]] glass året runt.",
+   "I en glassbutik i Lund är chokladglassen populärast. Den [[a-ta-slut|tar slut]] redan på lördagen."
+  ],
+  "expressions": [
+   "a-tycka-om",
+   "a-ta-slut"
+  ]
+ },
+ {
+  "id": "a-bokserier",
+  "topic": "Kultur",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Barnen läser igen",
+  "body": [
+   "Fler barn läser böcker igen, visar en ny undersökning. Många [[a-halla-pa-med|håller på med]] långa bokserier.",
+   "Barnen [[a-kanna-igen-sig|känner igen sig]] i böckerna, säger en bibliotekarie. Det gör att de vill läsa mer."
+  ],
+  "expressions": [
+   "a-halla-pa-med",
+   "a-kanna-igen-sig"
+  ]
+ },
+ {
+  "id": "a-elbilar",
+  "topic": "Teknik · Miljö",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Fler kör elbil",
+  "body": [
+   "Elbilarna [[a-ta-over|tar över]] på vägarna. Nästan varannan ny bil är en elbil.",
+   "Men på landet är det långt mellan laddstolparna. Där måste man [[a-tanka-pa|tänka på]] var man kan ladda."
+  ],
+  "expressions": [
+   "a-ta-over",
+   "a-tanka-pa"
+  ]
+ },
+ {
+  "id": "a-fjallen",
+  "topic": "Sport · Fritid",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Snö i fjällen",
+  "body": [
+   "Nu öppnar skidbackarna i fjällen. Många har [[a-langta-efter|längtat efter]] snön hela hösten.",
+   "Men det är dyrt att åka skidor. En vecka i fjällen kan [[a-kosta-skjortan|kosta skjortan]]."
+  ],
+  "expressions": [
+   "a-langta-efter",
+   "a-kosta-skjortan"
+  ]
+ },
+ {
+  "id": "a-julklappar",
+  "topic": "Ekonomi",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Julklappar på nätet",
+  "body": [
+   "Många [[a-skjuta-upp|skjuter upp]] julhandeln till sista veckan. Då blir det stress.",
+   "Posten varnar: den som vill få paketen före jul måste beställa [[a-i-tid|i tid]]."
+  ],
+  "expressions": [
+   "a-skjuta-upp",
+   "a-i-tid"
+  ]
+ },
+ {
+  "id": "a-badhuset",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Badhuset öppnar igen",
+  "body": [
+   "Hundratals personer [[a-sta-i-ko|står i kö]] när badhuset öppnar efter två år.",
+   "Det finns en ny vattenrutschbana, och barnen [[a-ha-roligt|har roligt]] hela dagen."
+  ],
+  "expressions": [
+   "a-sta-i-ko",
+   "a-ha-roligt"
+  ]
+ },
+ {
+  "id": "a-vintertid",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Vi ställer om klockan",
+  "body": [
+   "I natt ställer vi om klockan till vintertid. Vi får sova en timme längre.",
+   "Många [[a-vara-trott-pa|är trötta på]] att byta tid två gånger om året. [[a-hur-som-helst|Hur som helst]] blir det mörkt tidigt nu."
+  ],
+  "expressions": [
+   "a-vara-trott-pa",
+   "a-hur-som-helst"
+  ]
+ },
+ {
+  "id": "a-soppkoket",
+  "topic": "Samhälle",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Söndagsmat i kyrkan",
+  "body": [
+   "Varje söndag lagar volontärer mat till hemlösa i en kyrka. – Alla kan [[a-gora-skillnad|göra skillnad]], säger Anna.",
+   "Hon har själv haft det svårt. – Nu vill jag [[a-ge-tillbaka|ge tillbaka]] något, säger hon."
+  ],
+  "expressions": [
+   "a-gora-skillnad",
+   "a-ge-tillbaka"
+  ]
+ },
+ {
+  "id": "a-trafikljus",
+  "topic": "Teknik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Trafikljus som ser bussen",
+  "body": [
+   "Nya trafikljus i en svensk stad ser när en buss kommer. Då slår ljuset om till grönt [[a-pa-en-gang|på en gång]].",
+   "Bussarna kommer fram snabbare. Kommunen vill byta ut alla trafikljus [[a-steg-for-steg|steg för steg]]."
+  ],
+  "expressions": [
+   "a-pa-en-gang",
+   "a-steg-for-steg"
+  ]
+ },
+ {
+  "id": "a-kanot",
+  "topic": "Fritid · Natur",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Med kanot i skärgården",
+  "body": [
+   "Allt fler upptäcker skärgården från en kanot. Det är tyst och vackert. – Det är det bästa sättet att [[a-koppla-av|koppla av]], säger Lisa.",
+   "Hon paddlar hela dagen. [[a-till-slut|Till slut]] hittar hon en liten ö och sätter upp tältet där."
+  ],
+  "expressions": [
+   "a-koppla-av",
+   "a-till-slut"
+  ]
+ },
+ {
+  "id": "a-matlada",
+  "topic": "Ekonomi · Mat",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Matlåda till jobbet",
+  "body": [
+   "Fler vill [[a-spara-en-slant|spara en slant]] och tar med matlåda till jobbet. Lunch på restaurang kostar ofta över 130 kronor.",
+   "– Min ekonomi [[a-ga-ihop|går inte ihop]] annars, säger Kim."
+  ],
+  "expressions": [
+   "a-spara-en-slant",
+   "a-ga-ihop"
+  ]
+ },
+ {
+  "id": "a-julbord",
+  "topic": "Samhälle",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Julbord för alla",
+  "body": [
+   "En restaurang i Örebro [[a-bjuda-pa|bjuder på]] julbord för den som inte vill vara ensam på julen.",
+   "– Alla tas emot [[a-med-oppna-armar|med öppna armar]], säger kocken."
+  ],
+  "expressions": [
+   "a-bjuda-pa",
+   "a-med-oppna-armar"
+  ]
+ },
+ {
+  "id": "a-forkylning",
+  "topic": "Hälsa",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Förkyld igen",
+  "body": [
+   "Många är förkylda just nu. Läkare säger att en förkylning oftast [[a-ga-over|går över]] på en vecka.",
+   "– Stanna hemma om du är sjuk. [[a-lyssna-pa-kroppen|Lyssna på kroppen]] och vila, säger en läkare."
+  ],
+  "expressions": [
+   "a-ga-over",
+   "a-lyssna-pa-kroppen"
+  ]
+ },
+ {
+  "id": "a-dataspel",
+  "topic": "Teknik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Barn och dataspel",
+  "body": [
+   "Många barn spelar dataspel flera timmar om dagen. Många föräldrar försöker [[a-satta-granser|sätta gränser]].",
+   "– När man spelar är det lätt att [[a-glomma-tiden|glömma tiden]], säger Leo, 12."
+  ],
+  "expressions": [
+   "a-satta-granser",
+   "a-glomma-tiden"
+  ]
+ },
+ {
+  "id": "a-hundra-ar",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Greta fyller hundra",
+  "body": [
+   "Greta [[a-fylla-ar|fyller hundra år]] i dag. Hela byn kommer på kalaset.",
+   "– Hemligheten? [[a-lagom-ar-bast|Lagom är bäst]], säger hon och skrattar."
+  ],
+  "expressions": [
+   "a-fylla-ar",
+   "a-lagom-ar-bast"
+  ]
+ },
+ {
+  "id": "a-vattnet",
+  "topic": "Miljö",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Spara på vattnet",
+  "body": [
+   "Brunnarna börjar bli tomma på Gotland. Kommunen ber alla att [[a-vara-rad-om|vara rädda om]] vattnet.",
+   "– Duscha kort och [[a-lata-bli|låt bli]] att tvätta bilen, säger kommunen."
+  ],
+  "expressions": [
+   "a-vara-rad-om",
+   "a-lata-bli"
+  ]
+ },
+ {
+  "id": "a-tidningen",
+  "topic": "Kultur",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Tidningen på papper",
+  "body": [
+   "Färre läser tidningen på papper. Men många äldre [[a-halla-fast-vid|håller fast vid]] papperstidningen.",
+   "– Jag läser den vid frukosten. Det är en gammal vana, och den [[a-sitta-i|sitter i]], säger Karl."
+  ],
+  "expressions": [
+   "a-halla-fast-vid",
+   "a-sitta-i"
+  ]
+ },
+ {
+  "id": "a-halkan",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Otur på isen",
+  "body": [
+   "Erik [[a-ha-otur|har otur]] på väg till jobbet. Han halkar på isen och bryter armen.",
+   "Men han [[a-ha-tur-i-oturen|har tur i oturen]]: en läkare går förbi och hjälper honom direkt."
+  ],
+  "expressions": [
+   "a-ha-otur",
+   "a-ha-tur-i-oturen"
+  ]
+ },
+ {
+  "id": "a-kanelbullar",
+  "topic": "Mat",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Kanelbullens dag",
+  "body": [
+   "Den 4 oktober är det kanelbullens dag. Många bakar själva. – Det är [[a-latt-som-en-platt|lätt som en plätt]], säger en bagare.",
+   "Efter skolan kommer barnen hem [[a-hungrig-som-en-varg|hungriga som vargar]] och äter upp allt."
+  ],
+  "expressions": [
+   "a-latt-som-en-platt",
+   "a-hungrig-som-en-varg"
+  ]
+ },
+ {
+  "id": "a-ai-svar",
+  "topic": "Teknik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "När datorn gissar",
+  "body": [
+   "AI-tjänster svarar på nästan allt. Men tjänsterna kan [[a-hitta-pa|hitta på]] svar som inte stämmer.",
+   "– Datorn låter säker även när den [[a-inte-ha-en-aning|inte har en aning]], säger en forskare."
+  ],
+  "expressions": [
+   "a-hitta-pa",
+   "a-inte-ha-en-aning"
+  ]
+ },
+ {
+  "id": "a-korkortet",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Uppkörning i dag",
+  "body": [
+   "Nora kör upp för körkortet i dag. Hon är nervös men försöker [[a-ha-is-i-magen|ha is i magen]].",
+   "Hon har redan misslyckats två gånger. – Det är [[a-nu-eller-aldrig|nu eller aldrig]], tänker hon."
+  ],
+  "expressions": [
+   "a-ha-is-i-magen",
+   "a-nu-eller-aldrig"
+  ]
+ },
+ {
+  "id": "a-parkering",
+  "topic": "Samhälle · Trafik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Dyrare att parkera",
+  "body": [
+   "Parkeringen i centrum blir dyrare från januari. Många bilister [[a-ga-i-taket|går i taket]].",
+   "– Att betala femtio kronor i timmen är att [[a-kasta-pengarna-i-sjon|kasta pengarna i sjön]], säger en man."
+  ],
+  "expressions": [
+   "a-ga-i-taket",
+   "a-kasta-pengarna-i-sjon"
+  ]
+ },
+ {
+  "id": "a-snostorm",
+  "topic": "Vardag · Väder",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Två dygn utan el",
+  "body": [
+   "Snöstormen pågår i två dygn. Folk i byn måste [[a-halla-ut|hålla ut]] utan el.",
+   "Snöplogen kommer [[a-i-grevens-tid|i grevens tid]], precis innan maten tar slut."
+  ],
+  "expressions": [
+   "a-halla-ut",
+   "a-i-grevens-tid"
+  ]
+ },
+ {
+  "id": "a-forskolan",
+  "topic": "Samhälle · Skola",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "En dag på förskolan",
+  "body": [
+   "Personalen på förskolan [[a-ha-fullt-upp|har fullt upp]] från morgon till kväll.",
+   "De minsta barnen [[a-ta-en-tupplur|tar en tupplur]] efter lunch. Då blir det lite lugnare."
+  ],
+  "expressions": [
+   "a-ha-fullt-upp",
+   "a-ta-en-tupplur"
+  ]
+ },
+ {
+  "id": "a-gymmet",
+  "topic": "Hälsa",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Träna i januari",
+  "body": [
+   "Många [[a-ha-lust|har lust]] att börja träna i januari. Det är ett vanligt nyårslöfte.",
+   "Gymmen ger rabatt hela månaden, och fler och fler [[a-ta-chansen|tar chansen]]."
+  ],
+  "expressions": [
+   "a-ha-lust",
+   "a-ta-chansen"
+  ]
+ },
+ {
+  "id": "a-grannsamverkan",
+  "topic": "Samhälle",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Grannar håller koll",
+  "body": [
+   "Grannarna [[a-halla-ett-oga-pa|håller ett öga på]] varandras hus när någon är bortrest.",
+   "[[a-tack-vare|Tack vare]] det blir det färre inbrott i området, säger polisen."
+  ],
+  "expressions": [
+   "a-halla-ett-oga-pa",
+   "a-tack-vare"
+  ]
+ },
+ {
+  "id": "a-tagresan",
+  "topic": "Resor",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Med tåg till Europa",
+  "body": [
+   "Fler väljer tåget i stället för flyget till Europa. Resan tar längre tid, men det gör inget. – Vi [[a-ha-gott-om-tid|har gott om tid]], säger Sofia.",
+   "– Vi [[a-ta-det-som-det-kommer|tar det som det kommer]] och stannar där vi vill."
+  ],
+  "expressions": [
+   "a-ha-gott-om-tid",
+   "a-ta-det-som-det-kommer"
+  ]
+ },
+ {
+  "id": "a-sms",
+  "topic": "Samhälle",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Göra slut med ett sms",
+  "body": [
+   "Var tredje ung person har någon gång [[a-gora-slut|gjort slut]] med en partner via sms, visar en undersökning.",
+   "Många [[a-ha-daligt-samvete|har dåligt samvete]] efteråt."
+  ],
+  "expressions": [
+   "a-gora-slut",
+   "a-ha-daligt-samvete"
+  ]
+ },
+ {
+  "id": "a-videosamtal",
+  "topic": "Teknik · Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Mormor ringer video",
+  "body": [
+   "Lena är 85 år och ringer videosamtal varje dag. Hon [[a-halla-kontakten|håller kontakten]] med barnbarnen i Australien på det sättet.",
+   "– De [[a-hora-av-sig|hör av sig]] nästan varje kväll, säger hon."
+  ],
+  "expressions": [
+   "a-halla-kontakten",
+   "a-hora-av-sig"
+  ]
+ },
+ {
+  "id": "a-matbud",
+  "topic": "Teknik · Mat",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Maten kommer på tio minuter",
+  "body": [
+   "Med en ny app kommer maten hem [[a-i-ett-nafs|i ett nafs]].",
+   "Budet är [[a-snabb-som-blixten|snabbt som blixten]] på sin elcykel. Men många bud säger att jobbet är stressigt."
+  ],
+  "expressions": [
+   "a-i-ett-nafs",
+   "a-snabb-som-blixten"
+  ]
+ },
+ {
+  "id": "a-balkongen",
+  "topic": "Vardag · Natur",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Odla på balkongen",
+  "body": [
+   "Fler odlar tomater och kryddor på balkongen. En liten pallkrage [[a-ta-plats|tar liten plats]].",
+   "På kvällen sitter Ahmed bland sina tomater och [[a-ha-det-mysigt|har det mysigt]]."
+  ],
+  "expressions": [
+   "a-ta-plats",
+   "a-ha-det-mysigt"
+  ]
+ },
+ {
+  "id": "a-solen",
+  "topic": "Vardag · Väder",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Solen är tillbaka",
+  "body": [
+   "Efter en grå vinter syns solen igen. Folk i stan [[a-vara-pa-gott-humor|är på gott humör]].",
+   "Prognosen säger att värmen ska [[a-halla-i-sig|hålla i sig]] hela veckan."
+  ],
+  "expressions": [
+   "a-vara-pa-gott-humor",
+   "a-halla-i-sig"
+  ]
+ },
+ {
+  "id": "a-cykelbanan",
+  "topic": "Samhälle · Politik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Ett löfte som hölls",
+  "body": [
+   "Politikern lovade fler cykelbanor. Nu visar det sig att hon [[a-halla-ord|håller ord]]: tio nya kilometer öppnar i maj.",
+   "– Jag menade det [[a-pa-riktigt|på riktigt]], säger hon."
+  ],
+  "expressions": [
+   "a-halla-ord",
+   "a-pa-riktigt"
+  ]
+ },
+ {
+  "id": "a-skridskor",
+  "topic": "Fritid",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Skridskor på sjön",
+  "body": [
+   "Isen på sjöarna har blivit tjock, och skridskosäsongen [[a-satta-igang|sätter igång]].",
+   "– [[a-ingen-fara|Ingen fara]] att åka här, isen är femton centimeter, säger räddningstjänsten. Men ta alltid med isdubbar."
+  ],
+  "expressions": [
+   "a-satta-igang",
+   "a-ingen-fara"
+  ]
+ },
+ {
+  "id": "a-budget",
+  "topic": "Ekonomi",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Vart tar pengarna vägen?",
+  "body": [
+   "Många unga [[a-gora-av-med|gör av med]] mer pengar än de tror.",
+   "En budgetapp hjälper dem att [[a-fa-ihop|få ihop]] ekonomin."
+  ],
+  "expressions": [
+   "a-gora-av-med",
+   "a-fa-ihop"
+  ]
+ },
+ {
+  "id": "a-trasig-mobil",
+  "topic": "Teknik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Mobilen som går sönder",
+  "body": [
+   "Många mobiler [[a-ga-sonder|går sönder]] efter två eller tre år.",
+   "Och många [[a-tappa-bort|tappar bort]] sin mobil på bussen eller i taxin."
+  ],
+  "expressions": [
+   "a-ga-sonder",
+   "a-tappa-bort"
+  ]
+ },
+ {
+  "id": "a-loggan",
+  "topic": "Samhälle",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Kommunens nya logga",
+  "body": [
+   "Kommunen har en ny logga. Den [[a-se-ut|ser ut]] som en fisk.",
+   "– Vem [[a-komma-pa|kom på]] det här? undrar många på nätet."
+  ],
+  "expressions": [
+   "a-se-ut",
+   "a-komma-pa"
+  ]
+ },
+ {
+  "id": "a-klimatet-skolan",
+  "topic": "Samhälle · Skola",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Unga och klimatet",
+  "body": [
+   "Många unga [[a-bry-sig-om|bryr sig om]] klimatet.",
+   "I skolan vill de att lärarna [[a-ta-upp|tar upp]] frågan oftare."
+  ],
+  "expressions": [
+   "a-bry-sig-om",
+   "a-ta-upp"
+  ]
+ },
+ {
+  "id": "a-husdrommen",
+  "topic": "Ekonomi · Boende",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Köpa hus före trettio?",
+  "body": [
+   "Många [[a-fa-for-sig|får för sig]] att de måste köpa hus innan de fyller trettio.",
+   "En ekonom ger ett råd: [[a-sova-pa-saken|sov på saken]] innan du skriver på."
+  ],
+  "expressions": [
+   "a-fa-for-sig",
+   "a-sova-pa-saken"
+  ]
+ },
+ {
+  "id": "a-foreningen",
+  "topic": "Samhälle",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Pensionärer i förening",
+  "body": [
+   "Fler pensionärer [[a-ga-med-i|går med i]] en förening. De dansar, sjunger och reser tillsammans.",
+   "– Jag har [[a-vara-med-om|varit med om]] så mycket roligt sedan dess, säger Birgitta."
+  ],
+  "expressions": [
+   "a-ga-med-i",
+   "a-vara-med-om"
+  ]
+ },
+ {
+  "id": "a-oslo",
+  "topic": "Arbetsliv",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Jobb i Norge?",
+  "body": [
+   "Jonas får ett jobb i Oslo med högre lön, men han [[a-tacka-nej|tackar nej]]. Han vill stanna nära familjen.",
+   "Hans kollega [[a-saga-upp-sig|säger upp sig]] och flyttar dit i stället."
+  ],
+  "expressions": [
+   "a-tacka-nej",
+   "a-saga-upp-sig"
+  ]
+ },
+ {
+  "id": "a-sportlovet",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Sportlov hemma",
+  "body": [
+   "Många föräldrar [[a-ta-ledigt|tar ledigt]] från jobbet under sportlovet.",
+   "– Vi åker ingenstans. Vi ska bara [[a-ta-igen-sig|ta igen oss]], säger en mamma."
+  ],
+  "expressions": [
+   "a-ta-ledigt",
+   "a-ta-igen-sig"
+  ]
+ },
+ {
+  "id": "a-sangerskan",
+  "topic": "Kultur · Musik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Låten alla sjunger",
+  "body": [
+   "En ung sångerska från Borlänge [[a-ha-flyt|har flyt]] just nu. Hennes nya låt spelas överallt.",
+   "Låten handlar om att [[a-bli-kar|bli kär]] på en buss."
+  ],
+  "expressions": [
+   "a-ha-flyt",
+   "a-bli-kar"
+  ]
+ },
+ {
+  "id": "a-tala",
+  "topic": "Arbetsliv",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Rädd att tala inför andra",
+  "body": [
+   "Många är rädda för att [[a-gora-bort-sig|göra bort sig]] när de pratar inför en grupp.",
+   "En kurs hjälper dem att [[a-satta-ord-pa|sätta ord på]] sina tankar."
+  ],
+  "expressions": [
+   "a-gora-bort-sig",
+   "a-satta-ord-pa"
+  ]
+ },
+ {
+  "id": "a-sfi",
+  "topic": "Samhälle · Skola",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Att lära sig svenska",
+  "body": [
+   "Vissa [[a-ha-latt-for|har lätt för]] språk. Andra behöver mer tid.",
+   "– Det viktiga är att [[a-hanga-i|hänga i]] och öva lite varje dag, säger en lärare på sfi."
+  ],
+  "expressions": [
+   "a-ha-latt-for",
+   "a-hanga-i"
+  ]
+ },
+ {
+  "id": "a-hemma-igen",
+  "topic": "Resor",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Hemma efter semestern",
+  "body": [
+   "Efter tre veckor i Thailand är familjen hemma igen. – [[a-borta-bra|Borta bra men hemma bäst]], säger pappan.",
+   "Barnen är bruna [[a-fran-topp-till-ta|från topp till tå]]."
+  ],
+  "expressions": [
+   "a-borta-bra",
+   "a-fran-topp-till-ta"
+  ]
+ },
+ {
+  "id": "a-klimatmotet",
+  "topic": "Miljö",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Sista chansen för klimatet",
+  "body": [
+   "Forskarna säger att det är [[a-fem-i-tolv|fem i tolv]] för klimatet.",
+   "Nu lovar länderna att minska utsläppen. – [[a-battre-sent|Bättre sent än aldrig]], säger en ung aktivist."
+  ],
+  "expressions": [
+   "a-fem-i-tolv",
+   "a-battre-sent"
+  ]
+ },
+ {
+  "id": "a-tysta-rummet",
+  "topic": "Kultur",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Ett tyst rum",
+  "body": [
+   "I det nya rummet på biblioteket ska alla [[a-halla-tyst|hålla tyst]].",
+   "Vad händer om mobilen ringer? – Det är [[a-ingen-ko-pa-isen|ingen ko på isen]], säger bibliotekarien. Stäng bara av den."
+  ],
+  "expressions": [
+   "a-halla-tyst",
+   "a-ingen-ko-pa-isen"
+  ]
+ },
+ {
+  "id": "a-klassrummet",
+  "topic": "Samhälle · Skola",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Ordning i klassrummet",
+  "body": [
+   "I många skolor måste eleverna [[a-racka-upp-handen|räcka upp handen]] innan de pratar.",
+   "– Det handlar om att [[a-ta-hansyn-till|ta hänsyn till]] varandra, säger en lärare."
+  ],
+  "expressions": [
+   "a-racka-upp-handen",
+   "a-ta-hansyn-till"
+  ]
+ },
+ {
+  "id": "a-flygplatsen",
+  "topic": "Resor",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Väntan på flygplatsen",
+  "body": [
+   "Flyget är tre timmar sent. Resenärerna försöker [[a-sla-ihjal-tiden|slå ihjäl tiden]] med kaffe och mobilspel.",
+   "Sven, 80 år, [[a-vara-i-farten|är i farten]] hela tiden. Han går fram och tillbaka i terminalen."
+  ],
+  "expressions": [
+   "a-sla-ihjal-tiden",
+   "a-vara-i-farten"
+  ]
+ },
+ {
+  "id": "a-lakaren",
+  "topic": "Hälsa",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Gå till läkaren",
+  "body": [
+   "Många män [[a-dra-sig-for|drar sig för]] att gå till läkaren.",
+   "– Gå hellre en gång för mycket. Det [[a-vara-vart-det|är värt det]], säger en läkare."
+  ],
+  "expressions": [
+   "a-dra-sig-for",
+   "a-vara-vart-det"
+  ]
+ },
+ {
+  "id": "a-tradet",
+  "topic": "Vardag",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Grannarna och trädet",
+  "body": [
+   "Ett stort träd växer över två tomter, och grannarna bråkar. Kommunen vill inte [[a-lagga-sig-i|lägga sig i]].",
+   "– De måste [[a-tala-om|tala om]] för varandra vad de vill, säger en jurist."
+  ],
+  "expressions": [
+   "a-lagga-sig-i",
+   "a-tala-om"
+  ]
+ },
+ {
+  "id": "a-besiktningen",
+  "topic": "Vardag · Trafik",
+  "minutes": 2,
+  "level": "A2",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Gammal bil, ny besiktning",
+  "body": [
+   "En gång om året går bilen till besiktningen. En mekaniker [[a-kasta-ett-oga-pa|kastar ett öga på]] bromsarna och ljusen.",
+   "Pelles gamla Volvo är trettio år, men den [[a-klara-sig|klarar sig]] igen."
+  ],
+  "expressions": [
+   "a-kasta-ett-oga-pa",
+   "a-klara-sig"
+  ]
  }
 ]
