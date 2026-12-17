@@ -49,6 +49,7 @@
   let view = null;
   function render(html, name) {
     view = name;
+    if (window.FikaStats) FikaStats.screen(name);
     if (canSpeak) speechSynthesis.cancel();
     app.innerHTML = `<div class="fade" style="display:contents">${html}</div>`;
     window.scrollTo(0, 0);
@@ -280,7 +281,7 @@
         ${src ? `<p class="src-line">${src}</p>` : ""}
         <div class="grow"></div>
       </div>
-      ${revealNav(review ? "Tillbaka" : "Nästa", !!review)}`, "expr");
+      ${revealNav(review ? "Tillbaka" : "Nästa", !!review)}`, review ? "note" : "expr");
     const srcLine = app.querySelector(".src-line");
     bindReveal(() => srcLine && srcLine.classList.add("shown"));
     if (review && srcLine) srcLine.classList.add("shown");
@@ -290,6 +291,7 @@
       if (index + 1 < total) return showExpression(piece, index + 1);
       FikaStore.update(p => { p.read[today] = piece.id; });
       FikaStore.finish(today, "fras", piece.expressions);
+      if (window.FikaStats) FikaStats.event("fras-klar");
       showHome();
     };
   }
@@ -306,7 +308,7 @@
     return { sentence, fill };
   }
 
-  function gapScreen({ label, index, total, sentence, fill, prompt, answer, onNext }) {
+  function gapScreen({ name, label, index, total, sentence, fill, prompt, answer, onNext }) {
     const [before, after] = sentence.split("___");
     render(`
       <header class="top"><span>${label} · ${index + 1} / ${total}</span><span>${headerDate(today)}</span></header>
@@ -316,7 +318,7 @@
         ${reveal(prompt, answer)}
         <div class="grow"></div>
       </div>
-      ${revealNav("Nästa")}`, "recall");
+      ${revealNav("Nästa")}`, name);
     bindReveal(() => {
       const gap = app.querySelector(".gap");
       gap.textContent = fill;
@@ -329,12 +331,13 @@
     const e = items[index];
     const r = recallFor(e);
     gapScreen({
-      label: "Veckans uttryck", index, total: items.length, ...r,
+      name: "recall-fras", label: "Veckans uttryck", index, total: items.length, ...r,
       prompt: "Vilket uttryck saknas? Tänk efter,",
       answer: `${e.text}<span class="sv-note">${e.meaning}</span>${english(e.english)}`,
       onNext: () => {
         if (index + 1 < items.length) return showRecall(items, index + 1);
         FikaStore.finish(today, "fras", []);
+        if (window.FikaStats) FikaStats.event("veckans-fras-klar");
         showHome();
       }
     });
@@ -378,13 +381,14 @@
         ${reveal("Vad betyder det? Tänk efter,", `${w.meaning}${english(w.english)}`, review)}
         <div class="grow"></div>
       </div>
-      ${revealNav(review ? "Tillbaka" : "Nästa", review)}`, "word");
+      ${revealNav(review ? "Tillbaka" : "Nästa", review)}`, review ? "note" : "word");
     bindReveal();
     if (canSpeak) app.querySelector("#play").onclick = () => speak(`${w.text}. ${plain(w.example)}`);
     app.querySelector("#next").onclick = () => {
       if (review) return showNotebook(true);
       if (index + 1 < list.length) return showWord(list, index + 1);
       FikaStore.finish(today, "ord", list.map(x => x.id));
+      if (window.FikaStats) FikaStats.event("ord-klar");
       showHome();
     };
   }
@@ -394,15 +398,24 @@
     let fill = "";
     const sentence = w.example.replace(WORD_MARK, (_, t) => (fill = t, "___"));
     gapScreen({
-      label: "Veckans ord", index, total: items.length, sentence, fill,
+      name: "recall-ord", label: "Veckans ord", index, total: items.length, sentence, fill,
       prompt: "Vilket ord saknas? Tänk efter,",
       answer: `${w.text}<span class="sv-note">${w.meaning}</span>${english(w.english)}`,
       onNext: () => {
         if (index + 1 < items.length) return showWordRecall(items, index + 1);
         FikaStore.finish(today, "ord", []);
+        if (window.FikaStats) FikaStats.event("veckans-ord-klar");
         showHome();
       }
     });
+  }
+
+  // Quiet note on anonymous counting (GoatCounter, chosen 2026-12-17). Shown only when counting is set up.
+  function statsNote() {
+    const S = window.FikaStats, gc = `<a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>`;
+    if (S && S.enabled) return `<p class="hint stats-note">Fika räknar anonyma besök med ${gc}: vilka skärmar som öppnas, aldrig vad du läser eller sparar. Inga kakor.</p>`;
+    if (S && S.optedOut) return `<p class="hint stats-note">Din webbläsare ber att inte spåras, så Fika räknar inga besök härifrån.</p>`;
+    return "";
   }
 
   // ---- Settings: level, sync, sources ----
@@ -424,7 +437,7 @@
         <p>Idiomen kommer från Wiktionarys lista över <a href="https://en.wiktionary.org/wiki/Category:Swedish_idioms" target="_blank" rel="noopener">svenska idiom</a> (CC BY-SA 4.0).</p>
         <p>Orden och nivåerna kommer från <a href="https://spraakbanken.gu.se/en/resources/kelly" target="_blank" rel="noopener">Kelly-listan</a> av Elena Volodina och Sofie Johansson Kokkinakis, Språkbanken, Göteborgs universitet.</p>
         <p>Texter, betydelser och exempel är skrivna för Fika.</p>
-      </div>
+      </div>${statsNote()}
       <div class="grow"></div>
       <div class="reset-link"><button id="reset">Börja om från början</button></div>`, "settings");
     app.querySelector("#close").onclick = showHome;
@@ -550,14 +563,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.8.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.9.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.8.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.9.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
