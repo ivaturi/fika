@@ -2,6 +2,21 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.6.0 · Alla nivåer (2026-12-17)
+
+**What's new for you**
+
+- *Ord* now has words at every level, A1 to C2, about 13 weeks of three words a day at each. Change your level in *Inställningar* whenever C1 starts to feel easy.
+- At A1 the daily words skip the little words (och, i, numbers, place names) and start with everyday verbs, nouns and adjectives.
+
+**What we're testing**
+
+- Does C2 feel like a real step up from C1, or do some words feel too easy for their level?
+
+**Known gaps**
+
+- Levels follow the Kelly list, which ranks words by how often they appear, not by how hard they are, so a few words will feel easy or hard for their level.
+
 ## 0.5.0 · Versioner (2026-12-17)
 
 **What's new for you**

@@ -59,6 +59,7 @@ for (const w of words) {
 }
 
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-const days = Math.min(pieces.length, Math.floor(words.filter(w => w.level === "C1").length / 3));
-console.log(`OK: ${pieces.length} pieces, ${expressions.length} expressions, ${words.length} words. ` +
-  `About ${Math.floor(days / 6)} weeks of Mon–Sat content at C1.`);
+// Mon–Sat give three words a day; Sunday is the weekly review.
+const weeks = LEVELS.map(l => `${l} ${Math.floor(words.filter(w => w.level === l).length / 3 / 6)}`).join(", ");
+console.log(`OK: ${pieces.length} pieces (about ${Math.floor(pieces.length / 6)} weeks), ${expressions.length} expressions, ` +
+  `${words.length} words. Weeks of words per level: ${weeks}.`);
