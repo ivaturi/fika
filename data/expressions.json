@@ -1,0 +1,353 @@
+[
+ {
+  "id": "sopa-under-mattan",
+  "text": "sopa något under mattan",
+  "meaning": "gömma ett problem i stället för att ta itu med det",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt · Debatt",
+  "note": "Jämför <em>lägga locket på</em>: mer aktivt, man tystar ner något som redan är på väg ut.",
+  "question": "Vad menar kritikerna?",
+  "choices": [
+   "De har städat upp efter sig.",
+   "De har gömt problemen i stället för att lösa dem.",
+   "De har skjutit upp beslutet."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Utredningen visade att ledningen hade ___ i flera år.",
+   "choices": [
+    "sopat problemen under mattan",
+    "lagt korten på bordet",
+    "dragit sitt strå till stacken"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ligga-steget-fore",
+  "text": "ligga steget före",
+  "meaning": "vara längre fram än andra, hinna före",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ligga i framkant</em>: om teknik och forskning, utan känslan av ett lopp mot någon.",
+  "question": "Vad betyder det att bolagen ligger steget före?",
+  "choices": [
+   "De följer reglerna noga.",
+   "De har tappat mark.",
+   "De är redan längre fram än lagstiftarna."
+  ],
+  "answer": 2,
+  "recall": {
+   "sentence": "Konkurrenterna har redan släppt sin nya modell, så de ___.",
+   "choices": [
+    "hankar sig fram",
+    "ligger steget före",
+    "håller god min"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "hanka-sig-fram",
+  "text": "hanka sig fram",
+  "meaning": "klara sig knappt och provisoriskt",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>klara sig</em>: neutralt. <em>Hanka sig fram</em> betonar att det går trögt och bara för stunden.",
+  "question": "Hur har de unga vuxna det?",
+  "choices": [
+   "De har det bekvämt.",
+   "De klarar sig, men knappt och provisoriskt.",
+   "De flyttar ofta utomlands."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Efter konkursen fick han ___ på timjobb i ett halvår.",
+   "choices": [
+    "ligga steget före",
+    "dra öronen åt sig",
+    "hanka sig fram"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "dra-sitt-stra",
+  "text": "dra sitt strå till stacken",
+  "meaning": "bidra med sin del till något gemensamt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dra_sitt_str%C3%A5_till_stacken"
+  },
+  "register": "Neutralt · Lite högtidligt",
+  "note": "Jämför <em>hjälpa till</em>: vardagligt och konkret. <em>Dra sitt strå till stacken</em> betonar ett litet bidrag till något gemensamt.",
+  "question": "Vad vill kommunalråden?",
+  "choices": [
+   "Att alla bidrar med sin del.",
+   "Att någon annan tar ansvaret.",
+   "Att man väntar och ser."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "Alla i föreningen ___ när taket skulle läggas om.",
+   "choices": [
+    "drog sitt strå till stacken",
+    "gick som katten kring het gröt",
+    "sopade det under mattan"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "ga-pa-tomgang",
+  "text": "gå på tomgång",
+  "meaning": "vara igång utan att leda någonstans",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>stå still</em>: helt stopp. På tomgång går motorn, men ingenting rör sig framåt.",
+  "question": "Vad menar ledningen?",
+  "choices": [
+   "Samarbetet har stannat helt.",
+   "Samarbetet har blivit för intensivt.",
+   "Samarbetet rullar på utan att leda någonstans."
+  ],
+  "answer": 2,
+  "recall": {
+   "sentence": "Utan en tydlig ledare har projektet ___ sedan i våras.",
+   "choices": [
+    "lagt alla ägg i samma korg",
+    "gått på tomgång",
+    "legat steget före"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "halla-god-min",
+  "text": "hålla god min",
+  "meaning": "dölja sitt missnöje och se nöjd ut",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Hela uttrycket är <em>hålla god min i elakt spel</em>. Jämför <em>bita ihop</em>: att uthärda något jobbigt, inte nödvändigtvis att dölja det.",
+  "question": "Hur reagerar de anställda?",
+  "choices": [
+   "De döljer sitt missnöje.",
+   "De protesterar öppet.",
+   "De håller med ledningen."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "Hon blev inte vald, men hon ___ och gratulerade sin kollega.",
+   "choices": [
+    "drog öronen åt sig",
+    "gick över ån efter vatten",
+    "höll god min"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "lagga-korten",
+  "text": "lägga korten på bordet",
+  "meaning": "redovisa allt öppet",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt · Politik",
+  "note": "Jämför <em>visa sina kort</em>: nästan samma, men oftare om att avslöja sina avsikter i en förhandling.",
+  "question": "Vad kräver oppositionen?",
+  "choices": [
+   "Att ministern redovisar allt öppet.",
+   "Att ministern avgår.",
+   "Att ministern skjuter upp stödet."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "Till slut fick vd:n ___ och berätta hur illa det stod till.",
+   "choices": [
+    "lägga korten på bordet",
+    "hanka sig fram",
+    "gå på tomgång"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "katten-grot",
+  "text": "gå som katten kring het gröt",
+  "meaning": "undvika att komma till saken",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_som_katten_kring_het_gr%C3%B6t"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>slingra sig</em>: mer negativt. Den som slingrar sig försöker aktivt komma undan en fråga.",
+  "question": "Hur förklarar elbolagen prisskillnaden?",
+  "choices": [
+   "Rakt och tydligt.",
+   "De undviker att komma till saken.",
+   "De vägrar svara."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Han ___ i en kvart innan han kom till saken.",
+   "choices": [
+    "låg steget före",
+    "gick som katten kring het gröt",
+    "drog sitt strå till stacken"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "nypa-salt",
+  "text": "ta något med en nypa salt",
+  "meaning": "vara lite skeptisk till något",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_med_en_nypa_salt"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ifrågasätta</em>: starkare och mer formellt. En nypa salt är en mild reservation.",
+  "question": "Vad säger forskarna om studierna?",
+  "choices": [
+   "Att de är helt felaktiga.",
+   "Att man ska vara lite skeptisk till dem.",
+   "Att de bevisar att förbudet fungerar."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Sådana enkäter ska man ___; urvalet är litet.",
+   "choices": [
+    "hålla god min i",
+    "gå på tomgång med",
+    "ta med en nypa salt"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": "dra-oronen",
+  "text": "dra öronen åt sig",
+  "meaning": "bli försiktig och tveksam",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>bli misstänksam</em>: mer direkt. Den som drar öronen åt sig har fått en varningssignal och håller igen.",
+  "question": "Hur reagerar kommunerna?",
+  "choices": [
+   "De blir försiktiga och tveksamma.",
+   "De jublar.",
+   "De slutar lyssna."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "När säljaren lovade dubbel avkastning ___.",
+   "choices": [
+    "drog vi öronen åt oss",
+    "lade vi korten på bordet",
+    "hankade vi oss fram"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "agg-korg",
+  "text": "lägga alla ägg i samma korg",
+  "meaning": "satsa allt på en enda sak",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>satsa allt på ett kort</em>: motsatsen, och sägs ofta med en viss beundran för modet.",
+  "question": "Vad menar grundarna?",
+  "choices": [
+   "Att man ska sprida riskerna.",
+   "Att man ska välja en enda investerare.",
+   "Att man ska spara pengarna."
+  ],
+  "answer": 0,
+  "recall": {
+   "sentence": "Sprid sparandet på flera fonder, så att du inte ___.",
+   "choices": [
+    "går som katten kring het gröt",
+    "lägger alla ägg i samma korg",
+    "sopar något under mattan"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": "over-an",
+  "text": "gå över ån efter vatten",
+  "meaning": "leta långt bort efter något som finns nära",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>krångla till det</em>: mer allmänt. Över ån efter vatten handlar om att söka långt bort det som finns nära.",
+  "question": "Vad tycker riskkapitalisterna?",
+  "choices": [
+   "Att bolagen är modiga.",
+   "Att bolagen letar långt bort efter det som finns nära.",
+   "Att bolagen borde flytta till USA."
+  ],
+  "answer": 1,
+  "recall": {
+   "sentence": "Varför anlita en konsult från London när experten sitter i rummet bredvid? Det är att ___.",
+   "choices": [
+    "gå över ån efter vatten",
+    "hålla god min",
+    "ligga steget före"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": "satta-kappar",
+  "text": "sätta käppar i hjulen",
+  "meaning": "försvåra eller hindra något som andra försöker genomföra",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_k%C3%A4ppar_i_hjulen#Swedish"
+  },
+  "register": "Neutralt · Debatt",
+  "note": "Jämför <em>lägga hinder i vägen</em>: mer formellt. <em>Sätta käppar i hjulen</em> antyder ofta att hindret är medvetet."
+ },
+ {
+  "id": "ta-tjuren",
+  "text": "ta tjuren vid hornen",
+  "meaning": "ta itu med ett svårt problem direkt och modigt",
+  "level": "C1",
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_tjuren_vid_hornen#Swedish"
+  },
+  "register": "Neutralt",
+  "note": "Jämför <em>ta itu med</em>: neutralt och sakligt. <em>Ta tjuren vid hornen</em> betonar mod inför något obekvämt."
+ }
+]

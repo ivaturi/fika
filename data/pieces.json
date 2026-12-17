@@ -1,0 +1,128 @@
+[
+ {
+  "id": "elnatet",
+  "topic": "Samhälle · Energi",
+  "minutes": 4,
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "title": "Elnätet byggs ut, men tillstånden dröjer",
+  "body": [
+   "Regeringen vill att elnätet ska byggas ut i rekordfart. Men på kommunerna låter det annorlunda: där har man [[satta-kappar|satt käppar i hjulen]] för flera ledningar, av hänsyn till natur och boende.",
+   "Branschen menar att politikerna nu måste [[ta-tjuren|ta tjuren vid hornen]] och korta handläggningstiderna. Annars, säger de, blir industrisatsningarna i norr bara vackra ord."
+  ],
+  "expressions": [
+   "satta-kappar",
+   "ta-tjuren"
+  ]
+ },
+ {
+  "id": "ai-regler",
+  "topic": "Samhälle · Teknik",
+  "minutes": 4,
+  "title": "EU:s nya AI-regler: techbolagen får inte längre fritt fram",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter långa förhandlingar är reglerna äntligen på plats. Kritikerna menar ändå att politikerna har [[sopa-under-mattan|sopat de svåra frågorna under mattan]], och att bolagen redan [[ligga-steget-fore|ligger steget före]].",
+   "Vem som bär ansvaret när en algoritm fattar fel beslut lämnas i praktiken till domstolarna att reda ut."
+  ],
+  "expressions": [
+   "sopa-under-mattan",
+   "ligga-steget-fore"
+  ]
+ },
+ {
+  "id": "bostadskon",
+  "topic": "Samhälle",
+  "minutes": 4,
+  "title": "Bostadskön växer, och ingen vill gå först",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I Stockholm står allt fler i bostadskö i över tio år. Kommunerna pekar på byggbolagen, och byggbolagen pekar på räntan. Under tiden får unga vuxna [[hanka-sig-fram|hanka sig fram]] med korta andrahandskontrakt.",
+   "Flera kommunalråd säger nu att alla måste [[dra-sitt-stra|dra sitt strå till stacken]], men ingen vill vara först med att lova något konkret."
+  ],
+  "expressions": [
+   "hanka-sig-fram",
+   "dra-sitt-stra"
+  ]
+ },
+ {
+  "id": "tillbaka-till-kontoret",
+  "topic": "Teknik · Arbetsliv",
+  "minutes": 4,
+  "title": "Tillbaka till kontoret, men på vems villkor?",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Flera stora techbolag kräver nu att de anställda kommer in tre dagar i veckan. Ledningen menar att samarbetet har [[ga-pa-tomgang|gått på tomgång]] sedan pandemin.",
+   "Många anställda [[halla-god-min|håller god min]], men i fikarummet låter det annorlunda: pendlingen äter upp tiden som distansarbetet gav dem."
+  ],
+  "expressions": [
+   "ga-pa-tomgang",
+   "halla-god-min"
+  ]
+ },
+ {
+  "id": "elpriset",
+  "topic": "Samhälle · Energi",
+  "minutes": 4,
+  "title": "Elpriset rusar i söder, och svaren dröjer",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "När kylan kom steg elpriset i södra Sverige till nivåer som få hade räknat med. Regeringen lovar stöd till hushållen, men oppositionen kräver att ministern [[lagga-korten|lägger korten på bordet]]: vad kostar stödet, och vem betalar?",
+   "Elbolagen [[katten-grot|går som katten kring het gröt]] när de ska förklara varför priset skiljer sig så mycket mellan norr och söder."
+  ],
+  "expressions": [
+   "lagga-korten",
+   "katten-grot"
+  ]
+ },
+ {
+  "id": "mobilforbud",
+  "topic": "Samhälle · Skola",
+  "minutes": 4,
+  "title": "Mobilförbud i skolan: enkelt i teorin",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Regeringen vill förbjuda mobiler under hela skoldagen. Många lärare välkomnar beskedet, men forskarna manar till försiktighet: studierna som ofta citeras bör [[nypa-salt|tas med en nypa salt]].",
+   "Kommunerna [[dra-oronen|drar öronen åt sig]] av en annan anledning. Någon måste betala för skåpen."
+  ],
+  "expressions": [
+   "nypa-salt",
+   "dra-oronen"
+  ]
+ },
+ {
+  "id": "riskkapital",
+  "topic": "Teknik · Ekonomi",
+  "minutes": 4,
+  "title": "Svenska startups hämtar pengar i USA",
+  "level": "C1",
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Allt fler svenska techbolag tar in kapital från amerikanska investerare. Grundarna menar att man inte ska [[agg-korg|lägga alla ägg i samma korg]].",
+   "En del svenska riskkapitalister tycker ändå att bolagen [[over-an|går över ån efter vatten]]. Pengarna finns här hemma, om man bara letar."
+  ],
+  "expressions": [
+   "agg-korg",
+   "over-an"
+  ]
+ }
+]

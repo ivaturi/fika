@@ -1,0 +1,392 @@
+[
+ {
+  "id": "kelly-5617",
+  "text": "foster",
+  "marker": "ett",
+  "pos": "substantiv",
+  "meaning": "ett barn som växer i livmodern, före födseln",
+  "example": "Läkaren kunde se att [[fostret]] utvecklades normalt.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5617
+  }
+ },
+ {
+  "id": "kelly-5618",
+  "text": "tillfällighet",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "något som händer av en slump",
+  "example": "Det var ingen [[tillfällighet]] att utredningen släpptes dagen före valet.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5618
+  }
+ },
+ {
+  "id": "kelly-5619",
+  "text": "enastående",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "helt utan motstycke, ovanligt bra",
+  "example": "Forskargruppen fick beröm för en [[enastående]] insats.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5619
+  }
+ },
+ {
+  "id": "kelly-5620",
+  "text": "rökning",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "vanan att röka tobak",
+  "example": "[[Rökning]] på uteserveringar är förbjuden sedan 2019.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5620
+  }
+ },
+ {
+  "id": "kelly-5621",
+  "text": "trots",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "envis vägran att lyda eller ge med sig",
+  "example": "Hans [[trots]] mot ledningen kostade honom jobbet.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5621
+  }
+ },
+ {
+  "id": "kelly-5622",
+  "text": "muta",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "pengar eller gåvor för att påverka någon olagligt",
+  "example": "Tjänstemannen åtalades för att ha tagit emot [[mutor]].",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5622
+  }
+ },
+ {
+  "id": "kelly-5623",
+  "text": "motgång",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "något som går en emot, ett bakslag",
+  "example": "Partiet har haft flera [[motgångar]] i opinionen i år.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5623
+  }
+ },
+ {
+  "id": "kelly-5624",
+  "text": "människosyn",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "ens grundsyn på vad en människa är och är värd",
+  "example": "Debatten handlar i grunden om två olika [[människosyner]].",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5624
+  }
+ },
+ {
+  "id": "kelly-5625",
+  "text": "omvända",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "få någon att byta tro eller åsikt",
+  "example": "Hon försökte inte [[omvända]] någon, hon ville bara bli förstådd.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5625
+  }
+ },
+ {
+  "id": "kelly-5626",
+  "text": "sammanbrott",
+  "marker": "ett",
+  "pos": "substantiv",
+  "meaning": "ett plötsligt totalt misslyckande eller kollaps",
+  "example": "Förhandlingarnas [[sammanbrott]] kom som en överraskning.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5626
+  }
+ },
+ {
+  "id": "kelly-5627",
+  "text": "auktoritär",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "som kräver lydnad och inte tål motstånd",
+  "example": "Landet har fått en allt mer [[auktoritär]] regering.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5627
+  }
+ },
+ {
+  "id": "kelly-5628",
+  "text": "bebis",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "ett litet barn, spädbarn",
+  "example": "Föräldraledigheten gäller tills [[bebisen]] fyller ett år.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5628
+  }
+ },
+ {
+  "id": "kelly-5629",
+  "text": "fat",
+  "marker": "ett",
+  "pos": "substantiv",
+  "meaning": "en flat skål eller tallrik att servera på",
+  "example": "Hon ställde fram ett [[fat]] med kanelbullar.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5629
+  }
+ },
+ {
+  "id": "kelly-5630",
+  "text": "hunger",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "stark känsla av att behöva äta; brist på mat",
+  "example": "FN varnar för att [[hunger]] sprider sig i regionen.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5630
+  }
+ },
+ {
+  "id": "kelly-5631",
+  "text": "metafor",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "ett bildligt uttryck som beskriver något genom något annat",
+  "example": "Ministern använde en [[metafor]] från fotbollen för att förklara budgeten.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5631
+  }
+ },
+ {
+  "id": "kelly-5632",
+  "text": "understödja",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "stödja, hjälpa, ofta ekonomiskt eller politiskt",
+  "example": "Förslaget [[understöds]] av en bred majoritet i riksdagen.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5632
+  }
+ },
+ {
+  "id": "kelly-5633",
+  "text": "anamma",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "ta till sig och börja använda en idé eller metod",
+  "example": "Många skolor har [[anammat]] den nya läroplanen snabbt.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5633
+  }
+ },
+ {
+  "id": "kelly-5634",
+  "text": "arrestera",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "gripa och hålla någon fängslad",
+  "example": "Två personer [[arresterades]] efter demonstrationen.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5634
+  }
+ },
+ {
+  "id": "kelly-5635",
+  "text": "barriär",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "ett hinder som skiljer eller stänger ute",
+  "example": "Språket är fortfarande den största [[barriären]] på arbetsmarknaden.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5635
+  }
+ },
+ {
+  "id": "kelly-5636",
+  "text": "best",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "ett vilt, farligt djur; en brutal människa",
+  "example": "I sagan bodde ett [[best]] i skogen bakom byn.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5636
+  }
+ },
+ {
+  "id": "kelly-5637",
+  "text": "fästning",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "en befäst byggnad för försvar",
+  "example": "Europa beskrivs ibland som en [[fästning]] mot omvärlden.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5637
+  }
+ },
+ {
+  "id": "kelly-5638",
+  "text": "immateriell",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "som inte är fysisk, t.ex. idéer och rättigheter",
+  "example": "Bolagets värde ligger mest i [[immateriella]] tillgångar som patent.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5638
+  }
+ },
+ {
+  "id": "kelly-5639",
+  "text": "vansinne",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "galenskap; något helt orimligt",
+  "example": "Att lägga ner kliniken nu vore rena [[vansinnet]], säger läkarna.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5639
+  }
+ },
+ {
+  "id": "kelly-5640",
+  "text": "involvera",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "dra in någon eller något i en sak",
+  "example": "Fler aktörer borde [[involveras]] i planeringen tidigt.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5640
+  }
+ },
+ {
+  "id": "kelly-5641",
+  "text": "hopplös",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "utan hopp; omöjlig att lösa",
+  "example": "Läget kändes [[hopplöst]] efter den tredje förlusten i rad.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5641
+  }
+ },
+ {
+  "id": "kelly-5642",
+  "text": "införliva",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "göra något till en del av en helhet",
+  "example": "Direktivet ska [[införlivas]] i svensk lag före sommaren.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5642
+  }
+ },
+ {
+  "id": "kelly-5643",
+  "text": "tacksamhet",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "känslan av att vara tacksam",
+  "example": "Hon uttryckte sin [[tacksamhet]] mot vårdpersonalen.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5643
+  }
+ },
+ {
+  "id": "kelly-5644",
+  "text": "återkalla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "dra tillbaka något som getts eller beslutats",
+  "example": "Myndigheten [[återkallade]] tillståndet efter granskningen.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5644
+  }
+ },
+ {
+  "id": "kelly-5645",
+  "text": "jämnt",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "utan rest vid delning; också: alltid, ständigt",
+  "example": "Tolv går [[jämnt]] upp i tre.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5645
+  }
+ },
+ {
+  "id": "kelly-5646",
+  "text": "extremist",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "en person med extrema politiska eller religiösa åsikter",
+  "example": "Säpo bedömer att hotet från våldsbejakande [[extremister]] ökar.",
+  "level": "C1",
+  "source": {
+   "name": "Kelly",
+   "rank": 5646
+  }
+ }
+]
