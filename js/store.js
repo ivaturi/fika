@@ -11,18 +11,17 @@
 //     words: { "YYYY-MM-DD": [wordId] } } }    the words given each day
 // load() hands the app the current track flattened, with level on it, as before 0.7.
 //
-// Test mode: opening the app with ?test (or with ?d=, the date override) uses a separate record,
-// kept under its own localStorage keys and synced to its own gist file. Real progress is never read or written.
-// Test mode reads the real gist token (same account), but connecting or disconnecting there only changes its own.
+// Dev data: the dev site (served under /dev/) and any visit with ?d= (the date override) use a separate record,
+// kept under its own localStorage keys and synced to its own gist file. Live progress is never read or written.
+// Dev reads the live gist token (same account), but connecting or disconnecting there only changes its own.
 (function () {
-  const q = new URLSearchParams(location.search);
-  const TEST = q.has("test") || q.has("d");
-  const NS = TEST ? "fika.test." : "fika.";
+  const TEST = /\/dev\//.test(location.pathname) || new URLSearchParams(location.search).has("d");
+  const NS = TEST ? "fika.dev." : "fika.";
   const KEY = NS + "progress.v1";
   const TOKEN = NS + "gist.token";
   const LIVE_TOKEN = "fika.gist.token";
   const GIST = NS + "gist.id";
-  const FILE = TEST ? "fika-test-progress.json" : "fika-progress.json";
+  const FILE = TEST ? "fika-dev-progress.json" : "fika-progress.json";
   const API = "https://api.github.com";
   const NONE = "-";   // the track before a level is chosen
 
@@ -83,7 +82,7 @@
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
   // ---- Gist ----
-  // In test mode, an empty test token means "off"; no test token at all falls back to the real one.
+  // On dev, an empty dev token means "off"; no dev token at all falls back to the live one.
   const token = () => {
     const own = localStorage.getItem(TOKEN);
     return TEST && own === null ? localStorage.getItem(LIVE_TOKEN) : own;
@@ -106,7 +105,7 @@
     }
     if (!id) {
       const g = await gh("/gists", { method: "POST", body: JSON.stringify({
-        description: TEST ? "Fika test progress" : "Fika progress", public: false, files: { [FILE]: { content: JSON.stringify(seed) } } }) });
+        description: TEST ? "Fika dev progress" : "Fika progress", public: false, files: { [FILE]: { content: JSON.stringify(seed) } } }) });
       id = g.id;
     }
     localStorage.setItem(GIST, id);

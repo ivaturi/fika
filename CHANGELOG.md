@@ -2,23 +2,23 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
-## 0.11.0 · Test without touching your progress (2026-12-17)
+## 0.11.0 · A dev site with its own data (2026-12-17)
 
 **What's new for you**
 
-- Test mode: open Fika at its test address, `ivaturi.github.io/fika/?test`, to try things out. It keeps its own days, notebook and levels, and syncs to its own gist file, so your real progress is never read or changed. Save it as a second home-screen icon; your usual icon stays your real progress.
-- In test mode every screen shows a small red *test* before the header.
-- The date override (`?d=YYYY-MM-DD`) now always runs in test mode, so trying another day never lands in your real chain.
-- *Start over* in test mode wipes only the test data.
-- Test mode is never counted in the anonymous visit counts.
+- A dev site at `ivaturi.github.io/fika/dev/` for trying new builds before they go live. It keeps its own days, notebook and levels, and syncs to its own gist file, so your live progress is never read or changed. The live site at `ivaturi.github.io/fika/` stays your real progress.
+- On the dev site every screen shows a small red *dev* before the header.
+- The date override (`?d=YYYY-MM-DD`) now always uses dev data, even on the live site, so trying another day never lands in your real chain.
+- *Start over* on the dev site wipes only dev data.
+- The dev site is never counted in the anonymous visit counts.
 
 **What we're testing**
 
-- Can you test new builds and other levels freely, with your real chain and notebook exactly as you left them?
+- Can you try new builds and other levels freely on dev, with your live chain and notebook exactly as you left them?
 
 **Known gaps**
 
-- Test mode is the live site with separate data, not a preview of unreleased builds.
+- Dev and live share one browser, so both need the same sync token once; dev uses the live token unless you give it its own.
 
 ## 0.10.1 · Tap anywhere (2026-12-17)
 

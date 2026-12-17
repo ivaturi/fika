@@ -1,0 +1,52 @@
+# Publishes two sites from one Pages deploy:
+#   main -> https://ivaturi.github.io/fika/       (live)
+#   dev  -> https://ivaturi.github.io/fika/dev/   (dev: new builds to try; its own progress data)
+# The app keeps dev data apart by path (see js/store.js), so trying a build on dev never touches live progress.
+name: pages
+
+on:
+  push:
+    branches: [main, dev]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Live site from main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
+      - name: Is there a dev branch?
+        id: dev
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}" dev >/dev/null; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Dev site from dev
+        if: steps.dev.outputs.exists == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: dev
+          path: site/dev
+      - name: Leave out git files
+        run: rm -rf site/.git site/.github site/dev/.git site/dev/.github
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
