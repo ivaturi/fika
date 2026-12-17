@@ -143,18 +143,13 @@
     }).join("");
     const n = chainLength(progress.days);
     const both = doneToday(progress, "fras") && doneToday(progress, "ord");
+    // One thing in focus: the two tasks. The chain shows only once both are done.
     render(`
-      <header class="top ruled"><span>${headerDate(today)}</span><span>${progress.level}</span></header>
+      <header class="top ruled"><span>${headerDate(today)}</span><span>${n === 1 ? "1 dag i rad" : n + " dagar i rad"}</span></header>
       <ul class="rows tasks">${row("fras", "Fras", fras)}${row("ord", "Ord", ord)}</ul>
-      <div class="chain">
-        <p><span class="count-small">${n}</span> ${n === 1 ? "dag i rad" : "dagar i rad"}</p>
-        <div class="dots">${dots}</div>
-        <p class="hint">${both ? "Båda klara i dag." : "En dag räknas när både fras och ord är klara."}</p>
-      </div>
-      <ul class="rows compact links"><li><button id="notebook"><span>Anteckningsbok</span><span class="right-note">${progress.notebook.length} &nbsp;→</span></button></li>
-        <li><button id="settings"><span>Inställningar</span><span class="right-note">→</span></button></li></ul>
+      ${both ? `<div class="chain"><div class="dots">${dots}</div><p class="hint">Vi ses i morgon.</p></div>` : ""}
       <div class="grow"></div>
-      ${both ? `<nav class="bottom"><span class="right">Vi ses i morgon</span></nav>` : ""}`, "home");
+      <nav class="bottom quiet"><button id="notebook">Anteckningsbok</button><button class="right" id="settings">Inställningar</button></nav>`, "home");
     app.querySelectorAll(".task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = showNotebook;
     app.querySelector("#settings").onclick = () => showSettings();
