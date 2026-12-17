@@ -47,6 +47,7 @@ for (const r of rows) {
     marker: r["Marker"] || "",
     pos: POS[r["POS"]] || r["POS"],
     meaning: m.meaning,
+    english: m.english,
     example: m.example,
     level: r["CEFR Level"],
     source: { name: "Kelly", rank: Number(r["ID"]) }

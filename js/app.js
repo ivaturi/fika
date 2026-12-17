@@ -323,7 +323,7 @@
         <div class="grow"></div>
         <button class="reveal${review ? " shown" : ""}" id="reveal" aria-live="polite">
           <span class="prompt">Vad betyder det? Tänk efter,<br>tryck sedan för att se.</span>
-          <span class="meaning">${w.meaning}</span>
+          <span class="meaning">${w.meaning}${w.english ? `<span class="en"><span class="en-word">${w.english.word}</span><span class="en-def">${w.english.definition}</span></span>` : ""}</span>
         </button>
         <div class="grow"></div>
       </div>

@@ -3,7 +3,7 @@
 // Format (see data/README.md):
 //   pieces.json       [{ id, topic, minutes, title, level, source, body: [paragraph], expressions: [expressionId] }]
 //   expressions.json  [{ id, text, meaning, level, source, register?, note?, question?, choices?, answer?, recall? }]
-//   words.json        [{ id, text, marker, pos, meaning, example, level, source }]
+//   words.json        [{ id, text, marker, pos, meaning, english: { word, definition }, example, level, source }]
 import { readFileSync } from "node:fs";
 
 const load = f => JSON.parse(readFileSync(`data/${f}.json`, "utf8"));
@@ -54,6 +54,7 @@ for (const e of expressions) {
 for (const w of words) {
   entry(w, `word ${w.id}`);
   if ((w.example.match(/\[\[/g) || []).length !== 1) fail(`word ${w.id}`, "example needs exactly one [[mark]]");
+  if (!w.english || !w.english.word || !w.english.definition) fail(`word ${w.id}`, "missing english word or definition");
 }
 
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
