@@ -309,23 +309,30 @@
     return stableShuffle(pool, w.id).slice(0, 2);
   }
 
+  // Think, then reveal (chosen 2026-12-17): no choices; the learner recalls the meaning, then taps to see it.
   function showWord(list, index, review) {
     const w = list[index];
-    const choices = stableShuffle([w.meaning, ...wordChoices(w).map(x => x.meaning)], w.id + "q");
-    const tap = quiz(choices, choices.indexOf(w.meaning));
     const example = w.example.replace(WORD_MARK, `<span class="mark plain">$1</span>`);
+    const meta = [w.marker, w.pos].filter(Boolean).join(" · ");
     render(`
       <header class="top"><span>${review ? "Anteckningsbok" : `Ord ${index + 1} / ${list.length}`}</span>${playButton}</header>
-      <h2 class="phrase">${w.marker ? `<span class="marker">${w.marker}</span> ` : ""}${w.text}</h2>
-      <p class="register">${w.pos} · ${w.level}</p>
-      <p class="example">${example}</p>
-      <div class="quiz">
-        <p class="question">Vad betyder det?</p>
-        ${tap.html}
+      <div class="card">
+        <h2 class="word">${w.text}</h2>
+        <p class="register">${meta}</p>
+        <p class="example centred">${example}</p>
+        <div class="grow"></div>
+        <button class="reveal${review ? " shown" : ""}" id="reveal" aria-live="polite">
+          <span class="prompt">Vad betyder det? Tänk efter,<br>tryck sedan för att se.</span>
+          <span class="meaning">${w.meaning}</span>
+        </button>
+        <div class="grow"></div>
       </div>
-      <div class="grow"></div>
-      <nav class="bottom"><button class="right" id="next">${review ? "Tillbaka" : "Nästa"} &nbsp;→</button></nav>`, "word");
-    tap.bind();
+      <nav class="bottom reveal-nav"><button class="centre" id="show">Visa</button><button class="right" id="next">${review ? "Tillbaka" : "Nästa"} &nbsp;→</button></nav>`, "word");
+    const nav = app.querySelector(".bottom");
+    const show = () => { app.querySelector("#reveal").classList.add("shown"); nav.classList.add("shown"); };
+    if (review) nav.classList.add("shown");
+    app.querySelector("#reveal").onclick = show;
+    app.querySelector("#show").onclick = show;
     if (canSpeak) app.querySelector("#play").onclick = () => speak(`${w.text}. ${plain(w.example)}`);
     app.querySelector("#next").onclick = () => {
       if (review) return showNotebook();

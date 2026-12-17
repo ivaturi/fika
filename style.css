@@ -124,3 +124,20 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .home-task.done { color: var(--faint); text-decoration: line-through; text-decoration-thickness: 1px; text-decoration-color: var(--faint); }
 .streak { justify-content: center; }
 .streak { flex-direction: column; align-items: center; gap: .3rem; }
+/* Think, then reveal (chosen 2026-12-17) */
+.card { flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.word { margin-top: 3.5rem; font-size: 3rem; font-weight: 300; line-height: 1.05; letter-spacing: -.01em; }
+.card .register { margin-top: .8rem; }
+.example.centred { margin-top: 1.8rem; max-width: 19rem; font-size: 1.02rem; color: var(--soft); }
+.reveal { display: grid; width: 100%; padding: 1.5rem 0; text-align: center; }
+.reveal > span { grid-area: 1 / 1; align-self: center; transition: opacity .35s; }
+.reveal .prompt { color: var(--faint); font-size: 1.05rem; line-height: 1.5; }
+.reveal .meaning { opacity: 0; font-size: 1.3rem; line-height: 1.5; font-weight: 400; }
+.reveal.shown { cursor: default; }
+.reveal.shown .prompt { opacity: 0; }
+.reveal.shown .meaning { opacity: 1; }
+.reveal-nav .centre { margin: 0 auto; font-size: .85rem; letter-spacing: .15em; text-transform: uppercase; }
+.reveal-nav #next { display: none; }
+.reveal-nav.shown .centre { display: none; }
+.reveal-nav.shown #next { display: block; }
+@media (prefers-reduced-motion: reduce) { .reveal > span { transition: none; } }
