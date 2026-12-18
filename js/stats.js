@@ -2,7 +2,7 @@
 // Counts only which screen was opened and when a Fras or Ord session is finished.
 // Never sends learning content, notebook entries, words, levels or anything typed.
 // Nothing is counted when the browser asks not to be tracked (Do Not Track or Global Privacy Control),
-// on localhost, or until SITE below is set.
+// on the dev site or with ?d=, on localhost, or until SITE below is set.
 (function () {
   const SITE = "ivaturi";  // GoatCounter site code: ivaturi.goatcounter.com
 
@@ -27,7 +27,9 @@
   const EVENTS = ["fras-klar", "ord-klar", "veckans-fras-klar", "veckans-ord-klar"];
 
   const optedOut = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
-  const on = !!SITE && !optedOut;
+  // The dev site (/dev/) and visits with ?d= are never counted.
+  const testing = /\/dev\//.test(location.pathname) || new URLSearchParams(location.search).has("d");
+  const on = !!SITE && !optedOut && !testing;
   const queue = [];
   let last = null, first = true;
 

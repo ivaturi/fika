@@ -53,6 +53,9 @@
     if (window.FikaStats) FikaStats.screen(name);
     if (canSpeak) speechSynthesis.cancel();
     app.innerHTML = `<div class="fade" style="display:contents">${html}</div>`;
+    // Dev data: a small vermilion word before the header on every screen, so dev is never mistaken for live.
+    const head = FikaStore.test && app.querySelector(".top > :first-child");
+    if (head) head.insertAdjacentHTML("afterbegin", `<span class="test-mark">${t("testMark")}</span><span class="test-sep">·</span>`);
     window.scrollTo(0, 0);
   }
   const playButton = () => canSpeak ? `<button class="play" id="play" aria-label="${t("listen")}">▷</button>` : "";
