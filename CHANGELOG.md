@@ -11,6 +11,8 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 - Street content carries a faint *street speak* label (*slang* in Swedish), above the piece title, above each idiom and word, and beside it in the notebook.
 - The Sunday review covers both registers. A day counts for the chain once both parts are done. Home is unchanged.
 - A1 and A2 stay as before, formal only.
+- Home has a new look. *fika* sits beside a smaller tagline. Phrases and words line up under it, each with a short warm line about what's inside. The day count is now a sentence in the same column: *12 days in a row, one cup at a time*.
+- The code is now MIT licensed. The content stays CC BY-SA 4.0, and Settings credits the street speak source.
 
 **What we're testing**
 
