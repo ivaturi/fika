@@ -163,18 +163,25 @@
     const ord = isSunday && weekItems(progress, "ord").length ? t("weekOrd")
       : todays.length ? t("newWords", todays.length, progress.level)
       : t("noMoreWords", progress.level);
+    const street = streetOn(progress);
+    const desc = {
+      fras: isSunday && weekItems(progress, "fras").length ? t("descWeekFras") : t("descFras", street),
+      ord: isSunday && weekItems(progress, "ord").length ? t("descWeekOrd") : t("descOrd", street && todays.length > 3)
+    };
     const row = (kind, name, sub) => {
       const done = doneToday(progress, kind);
-      return `<button class="home-task${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? t("doneSuffix") : ""}">${name}</button>`;
+      return `<button class="home-task${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? t("doneSuffix") : ""}">${name}<span class="home-desc">${desc[kind]}</span></button>`;
     };
     const n = chainLength(progress.days);
-    const both = doneToday(progress, "fras") && doneToday(progress, "ord");
-    // One thing in focus: the two tasks. The chain is a quiet number near the bottom.
+    // 0.12 home (chosen 2026-12-19): "fika" beside a smaller tagline, centred; the tasks, their warm lines and
+    // the chain sentence share the left edge of that line.
     render(`
       <header class="top"><span>${headerDate(today)}</span></header>
-      <p class="tagline">${t("tagline")}</p>
-      <div class="home-tasks">${row("fras", t("fras"), fras)}${row("ord", t("ord"), ord)}</div>
-      <div class="streak"><span class="streak-n">${n}</span><span class="streak-label">${t("days", n)}</span></div>
+      <div class="home-col">
+        <p class="tagline"><span class="app-name">Fika</span>${t("tagline")}</p>
+        <div class="home-tasks">${row("fras", t("fras"), fras)}${row("ord", t("ord"), ord)}</div>
+        <p class="chain-line">${t("chain", n)}</p>
+      </div>
       <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button><button class="right" id="settings">${t("settings")}</button></nav>`, "home");
     app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = showNotebook;
