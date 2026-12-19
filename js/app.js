@@ -90,8 +90,21 @@
   // Pieces come in three bands: A1–A2, B1–B2 and C1–C2 each read their own (band = the letter).
   const band = level => (level || "C1")[0];
   function bandPieces(progress) {
-    const list = pieces.filter(p => band(p.level) === band(progress.level));
-    return list.length ? list : pieces.filter(p => band(p.level) === "C");
+    const list = pieces.filter(p => !p.street && band(p.level) === band(progress.level));
+    return list.length ? list : pieces.filter(p => !p.street && band(p.level) === "C");
+  }
+  // Street speak (0.12): from B1 up, each task runs its formal part first, then a street part.
+  // Street content is one unlevelled track. In progress it is keyed "s:" + date in read and words.
+  const STREET_FROM = ["B1", "B2", "C1", "C2"];
+  const streetOn = progress => STREET_FROM.includes(progress.level) && pieces.some(p => p.street);
+  const S = iso => "s:" + iso;
+  const streetTag = x => x && x.street ? `<p class="street-tag">${t("streetSpeak")}</p>` : "";
+  function pickStreetPiece(progress) {
+    const list = pieces.filter(p => p.street);
+    const byId = id => list.find(p => p.id === id);
+    if (byId(progress.read[S(today)])) return byId(progress.read[S(today)]);
+    const seen = new Set(Object.values(progress.read));
+    return list.find(p => !seen.has(p.id)) || list[((dayNumber(today) % list.length) + list.length) % list.length];
   }
   function pickPiece(progress) {
     const list = bandPieces(progress);
@@ -104,15 +117,17 @@
   function pickWords(progress) {
     if (progress.words[today]) return progress.words[today].map(id => wordsById[id]).filter(Boolean);
     const seen = new Set(Object.values(progress.words).flat());
-    return words.filter(w => w.level === progress.level && !seen.has(w.id)).slice(0, 3);
+    const formal = words.filter(w => !w.street && w.level === progress.level && !seen.has(w.id)).slice(0, 3);
+    const street = streetOn(progress) ? words.filter(w => w.street && !seen.has(w.id)).slice(0, 2) : [];
+    return formal.length ? [...formal, ...street] : [];
   }
   // Weekly review: what was gathered in the six days before today.
   function weekItems(progress, kind) {
     const since = addDays(today, -7);
     const recent = progress.notebook.filter(n => n.date > since && n.date < today);
-    if (kind === "fras") return recent.map(n => expressions[n.id]).filter(Boolean).slice(-6);
+    if (kind === "fras") return recent.map(n => expressions[n.id]).filter(Boolean).slice(-8);
     const ws = recent.map(n => wordsById[n.id]).filter(Boolean);
-    return stableShuffle(ws, today).slice(0, 6);
+    return stableShuffle(ws, today).slice(0, 8);
   }
   const doneToday = (progress, kind) => !!(progress.done[today] && progress.done[today][kind]);
 
@@ -148,18 +163,25 @@
     const ord = isSunday && weekItems(progress, "ord").length ? t("weekOrd")
       : todays.length ? t("newWords", todays.length, progress.level)
       : t("noMoreWords", progress.level);
+    const street = streetOn(progress);
+    const desc = {
+      fras: isSunday && weekItems(progress, "fras").length ? t("descWeekFras") : t("descFras", street),
+      ord: isSunday && weekItems(progress, "ord").length ? t("descWeekOrd") : t("descOrd", street && todays.length > 3)
+    };
     const row = (kind, name, sub) => {
       const done = doneToday(progress, kind);
-      return `<button class="home-task${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? t("doneSuffix") : ""}">${name}</button>`;
+      return `<button class="home-task${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? t("doneSuffix") : ""}">${name}<span class="home-desc">${desc[kind]}</span></button>`;
     };
     const n = chainLength(progress.days);
-    const both = doneToday(progress, "fras") && doneToday(progress, "ord");
-    // One thing in focus: the two tasks. The chain is a quiet number near the bottom.
+    // 0.12 home (chosen 2026-12-19): "fika" beside a smaller tagline, centred; the tasks, their warm lines and
+    // the chain sentence share the left edge of that line.
     render(`
       <header class="top"><span>${headerDate(today)}</span></header>
-      <p class="tagline">${t("tagline")}</p>
-      <div class="home-tasks">${row("fras", t("fras"), fras)}${row("ord", t("ord"), ord)}</div>
-      <div class="streak"><span class="streak-n">${n}</span><span class="streak-label">${t("days", n)}</span></div>
+      <div class="home-col">
+        <p class="tagline"><span class="app-name">Fika</span>${t("tagline")}</p>
+        <div class="home-tasks">${row("fras", t("fras"), fras)}${row("ord", t("ord"), ord)}</div>
+        <p class="chain-line">${t("chain", n)}</p>
+      </div>
       <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button><button class="right" id="settings">${t("settings")}</button></nav>`, "home");
     app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = showNotebook;
@@ -176,7 +198,7 @@
     const entries = progress.notebook.map(x => {
       const e = expressions[x.id], w = wordsById[x.id];
       if (!e && !w) return null;
-      return { id: x.id, idiom: !!e, text: e ? e.text.replace(" något", "") : w.text };
+      return { id: x.id, idiom: !!e, street: !!(e || w).street, text: e ? e.text.replace(" något", "") : w.text };
     }).filter(Boolean).sort((a, b) => collator.compare(a.text, b.text));
     const groups = new Map();
     for (const x of entries) {
@@ -187,7 +209,7 @@
     }
     const sections = [...groups].map(([letter, xs]) => `
       <section class="index-group" id="letter-${letter}">
-        <ul class="index-list">${xs.map(x => `<li><button class="${x.idiom ? "idiom" : "ord"}" data-id="${x.id}">${x.text}</button></li>`).join("")}</ul>
+        <ul class="index-list">${xs.map(x => `<li><button class="${x.idiom ? "idiom" : "ord"}" data-id="${x.id}">${x.text}${x.street ? ` <span class="street-mark" lang="en">${t("streetSpeak")}</span>` : ""}</button></li>`).join("")}</ul>
       </section>`).join("");
     const rail = entries.length ? `<nav class="rail" aria-label="${t("letters")}">${ALPHABET.map(l =>
       `<span data-letter="${l}" class="${groups.has(l) ? "" : "off"}">${l}</span>`).join("")}</nav>` : "";
@@ -242,6 +264,7 @@
       const items = weekItems(progress, "fras");
       if (items.length) return showRecall(items, 0);
     }
+    if (!doneToday(progress, "fras") && progress.read[today] && streetOn(progress)) return showPiece(pickStreetPiece(progress));
     showPiece(pickPiece(progress));
   }
 
@@ -249,7 +272,7 @@
     const marked = text => text.replace(MARK, (_, id, t) => `<span class="mark" data-expr="${id}" role="button" tabindex="0">${t}</span>`);
     render(`
       <header class="top ruled"><button id="home">Fika</button><span>${piece.minutes} min</span></header>
-      <p class="kicker" lang="sv">${piece.topic}</p>
+      <p class="kicker" lang="sv">${piece.street ? `<span lang="en">${t("streetSpeak")}</span> · ` : ""}${piece.topic}</p>
       <h1 lang="sv">${piece.title}</h1>
       <div class="body" lang="sv">${piece.body.map(p => `<p>${marked(p)}</p>`).join("")}</div>
       <div class="grow"></div>
@@ -281,6 +304,7 @@
     render(`
       <header class="top"><span>${review ? t("notebook") : t("expressionN", index + 1, total)}</span>${playButton()}</header>
       <div class="card" lang="sv">
+        ${streetTag(e)}
         <h2 class="word long">${e.text}</h2>
         <p class="register">${e.register || ""}</p>
         ${context ? `<p class="example centred">${context}</p>` : ""}
@@ -298,7 +322,15 @@
     app.querySelector("#next").onclick = () => {
       if (review) return showNotebook(true);
       if (index + 1 < total) return showExpression(piece, index + 1);
-      FikaStore.update(p => { p.read[today] = piece.id; });
+      if (!piece.street && streetOn(FikaStore.load())) {
+        // Formal part done: note its idioms, then go on to the street piece. The task is done after that.
+        FikaStore.update(p => {
+          p.read[today] = piece.id;
+          for (const id of piece.expressions) if (!p.notebook.some(n => n.id === id)) p.notebook.push({ id, date: today });
+        });
+        return showPiece(pickStreetPiece(FikaStore.load()));
+      }
+      FikaStore.update(p => { p.read[piece.street ? S(today) : today] = piece.id; });
       FikaStore.finish(today, "fras", piece.expressions);
       if (window.FikaStats) FikaStats.event("fras-klar");
       showHome();
@@ -384,6 +416,7 @@
     render(`
       <header class="top"><span>${review ? t("notebook") : t("wordN", index + 1, list.length)}</span>${playButton()}</header>
       <div class="card" lang="sv">
+        ${streetTag(w)}
         <h2 class="word">${w.text}</h2>
         <p class="register">${meta}</p>
         <p class="example centred">${example}</p>
@@ -449,6 +482,7 @@
       <p class="section">${t("sources")}</p>
       <div class="credits">
         <p>${t("creditIdioms", text => `<a href="https://en.wiktionary.org/wiki/Category:Swedish_idioms" target="_blank" rel="noopener">${text}</a>`)}</p>
+        <p>${t("creditStreet", text => `<a href="https://en.wiktionary.org/wiki/Category:Swedish_terms_by_usage" target="_blank" rel="noopener">${text}</a>`)}</p>
         <p>${t("creditWords", text => `<a href="https://spraakbanken.gu.se/en/resources/kelly" target="_blank" rel="noopener">${text}</a>`)}</p>
         <p>${t("creditOwn")}</p>
       </div>${statsNote()}
@@ -578,14 +612,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.10.1`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.12.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.10.1").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.12.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {

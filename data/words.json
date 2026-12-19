@@ -25532,5 +25532,2813 @@
    "name": "Kelly",
    "rank": 7292
   }
+ },
+ {
+  "id": "s-käka",
+  "text": "käka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "äta",
+  "english": {
+   "word": "to eat",
+   "definition": "to eat, informally"
+  },
+  "example": "Ska vi [[käka]] lunch ihop i morgon?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%A4ka"
+  }
+ },
+ {
+  "id": "s-snacka",
+  "text": "snacka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "prata",
+  "english": {
+   "word": "to talk",
+   "definition": "to chat, to talk"
+  },
+  "example": "Vi [[snackade]] i två timmar om ingenting.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/snacka"
+  }
+ },
+ {
+  "id": "s-fett",
+  "text": "fett",
+  "marker": "",
+  "pos": "adverb",
+  "meaning": "väldigt, jättemycket",
+  "english": {
+   "word": "really",
+   "definition": "very, extremely (slang)"
+  },
+  "example": "Den nya serien är [[fett]] bra.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fett"
+  }
+ },
+ {
+  "id": "s-keff",
+  "text": "keff",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "dålig, tråkig",
+  "english": {
+   "word": "lame",
+   "definition": "bad, boring"
+  },
+  "example": "Vädret var [[keff]] hela helgen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/keff"
+  }
+ },
+ {
+  "id": "s-para",
+  "text": "para",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "pengar",
+  "english": {
+   "word": "dosh",
+   "definition": "money (slang)"
+  },
+  "example": "Jag har ingen [[para]] kvar den här månaden.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/para"
+  }
+ },
+ {
+  "id": "s-aina",
+  "text": "aina",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "polisen",
+  "english": {
+   "word": "the cops",
+   "definition": "the police (slang)"
+  },
+  "example": "Grannarna ringde [[aina]] när festen blev för högljudd.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/aina"
+  }
+ },
+ {
+  "id": "s-tjacka",
+  "text": "tjacka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "köpa",
+  "english": {
+   "word": "to buy",
+   "definition": "to buy (slang)"
+  },
+  "example": "Var [[tjackade]] du den jackan?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tjacka"
+  }
+ },
+ {
+  "id": "s-guss",
+  "text": "guss",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "tjej",
+  "english": {
+   "word": "girl",
+   "definition": "a girl, a young woman (slang)"
+  },
+  "example": "Hon är en schysst [[guss]] från Göteborg.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/guss"
+  }
+ },
+ {
+  "id": "s-ball",
+  "text": "ball",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "cool, häftig",
+  "english": {
+   "word": "cool",
+   "definition": "cool, great"
+  },
+  "example": "Vilken [[ball]] cykel du har!",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ball"
+  }
+ },
+ {
+  "id": "s-dissa",
+  "text": "dissa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "nonchalera eller kritisera någon",
+  "english": {
+   "word": "to diss",
+   "definition": "to snub or put someone down"
+  },
+  "example": "Han [[dissade]] mig helt på festen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dissa"
+  }
+ },
+ {
+  "id": "s-schysst",
+  "text": "schysst",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "snäll, juste, bra",
+  "english": {
+   "word": "decent",
+   "definition": "nice, fair, good"
+  },
+  "example": "Det var [[schysst]] av dig att hjälpa till.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/schysst"
+  }
+ },
+ {
+  "id": "s-chilla",
+  "text": "chilla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "ta det lugnt, slappna av",
+  "english": {
+   "word": "to chill",
+   "definition": "to relax"
+  },
+  "example": "I helgen ska jag bara [[chilla]] hemma.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/chilla"
+  }
+ },
+ {
+  "id": "s-typ",
+  "text": "typ",
+  "marker": "",
+  "pos": "adverb",
+  "meaning": "ungefär, liksom",
+  "english": {
+   "word": "like",
+   "definition": "roughly; a filler word"
+  },
+  "example": "Det var [[typ]] hundra personer där.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/typ"
+  }
+ },
+ {
+  "id": "s-asså",
+  "text": "asså",
+  "marker": "",
+  "pos": "interjektion",
+  "meaning": "alltså, utfyllnadsord",
+  "english": {
+   "word": "I mean",
+   "definition": "a filler word, like \"so\""
+  },
+  "example": "[[Asså]], jag vet inte riktigt.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ass%C3%A5"
+  }
+ },
+ {
+  "id": "s-liksom",
+  "text": "liksom",
+  "marker": "",
+  "pos": "adverb",
+  "meaning": "utfyllnadsord i talspråk",
+  "english": {
+   "word": "like",
+   "definition": "a filler word in speech"
+  },
+  "example": "Jag blev [[liksom]] helt ställd.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/liksom"
+  }
+ },
+ {
+  "id": "s-ba",
+  "text": "ba",
+  "marker": "",
+  "pos": "adverb",
+  "meaning": "bara; används när man återger vad någon sa",
+  "english": {
+   "word": "like",
+   "definition": "just; introduces what someone said"
+  },
+  "example": "Och hon [[ba]]: nej, det gör jag inte.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ba"
+  }
+ },
+ {
+  "id": "s-jalla",
+  "text": "jalla",
+  "marker": "",
+  "pos": "interjektion",
+  "meaning": "skynda dig, kom igen",
+  "english": {
+   "word": "come on",
+   "definition": "hurry up, let's go"
+  },
+  "example": "[[Jalla]], bussen går om två minuter.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/jalla"
+  }
+ },
+ {
+  "id": "s-wallah",
+  "text": "wallah",
+  "marker": "",
+  "pos": "interjektion",
+  "meaning": "jag lovar, jag svär",
+  "english": {
+   "word": "I swear",
+   "definition": "I promise, honestly"
+  },
+  "example": "[[Wallah]], jag har inte ätit din glass.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/wallah"
+  }
+ },
+ {
+  "id": "s-len",
+  "text": "len",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "kompis, bror (tilltal)",
+  "english": {
+   "word": "bro",
+   "definition": "mate, used to address a friend"
+  },
+  "example": "Tjena [[len]], läget?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/len"
+  }
+ },
+ {
+  "id": "s-bre",
+  "text": "bre",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "kompis, bror (tilltal)",
+  "english": {
+   "word": "bro",
+   "definition": "mate, used to address someone"
+  },
+  "example": "Lugna dig, [[bre]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/bre"
+  }
+ },
+ {
+  "id": "s-polare",
+  "text": "polare",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "kompis",
+  "english": {
+   "word": "mate",
+   "definition": "a friend"
+  },
+  "example": "Han är en gammal [[polare]] från gymnasiet.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/polare"
+  }
+ },
+ {
+  "id": "s-brorsan",
+  "text": "brorsan",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "min bror",
+  "english": {
+   "word": "my brother",
+   "definition": "brother, informally"
+  },
+  "example": "[[Brorsan]] har köpt en ny bil.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/brorsan"
+  }
+ },
+ {
+  "id": "s-syrran",
+  "text": "syrran",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "min syster",
+  "english": {
+   "word": "my sister",
+   "definition": "sister, informally"
+  },
+  "example": "[[Syrran]] bor i Umeå nu.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/syrran"
+  }
+ },
+ {
+  "id": "s-morsan",
+  "text": "morsan",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "min mamma",
+  "english": {
+   "word": "my mum",
+   "definition": "mother, informally"
+  },
+  "example": "[[Morsan]] ringer varje söndag.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/morsan"
+  }
+ },
+ {
+  "id": "s-farsan",
+  "text": "farsan",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "min pappa",
+  "english": {
+   "word": "my dad",
+   "definition": "father, informally"
+  },
+  "example": "[[Farsan]] lagar alltid maten på julafton.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/farsan"
+  }
+ },
+ {
+  "id": "s-kåk",
+  "text": "kåk",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "hus",
+  "english": {
+   "word": "pad",
+   "definition": "a house"
+  },
+  "example": "De har köpt en stor [[kåk]] i Skåne.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%A5k"
+  }
+ },
+ {
+  "id": "s-lya",
+  "text": "lya",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "lägenhet, bostad",
+  "english": {
+   "word": "pad",
+   "definition": "a flat, a place to live"
+  },
+  "example": "Jag har äntligen fått en egen [[lya]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lya"
+  }
+ },
+ {
+  "id": "s-bärs",
+  "text": "bärs",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "öl",
+  "english": {
+   "word": "brew",
+   "definition": "a beer"
+  },
+  "example": "Ska vi ta en [[bärs]] efter jobbet?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/b%C3%A4rs"
+  }
+ },
+ {
+  "id": "s-käk",
+  "text": "käk",
+  "marker": "ett",
+  "pos": "substantiv",
+  "meaning": "mat",
+  "english": {
+   "word": "grub",
+   "definition": "food"
+  },
+  "example": "Finns det något [[käk]] hemma?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%A4k"
+  }
+ },
+ {
+  "id": "s-lattjo",
+  "text": "lattjo",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "rolig, kul",
+  "english": {
+   "word": "fun",
+   "definition": "amusing, a bit old-fashioned"
+  },
+  "example": "Det var en [[lattjo]] kväll.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lattjo"
+  }
+ },
+ {
+  "id": "s-grym",
+  "text": "grym",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "jättebra",
+  "english": {
+   "word": "awesome",
+   "definition": "extremely good"
+  },
+  "example": "Konserten var helt [[grym]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/grym"
+  }
+ },
+ {
+  "id": "s-sjuk",
+  "text": "sjuk",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "otrolig, galen",
+  "english": {
+   "word": "insane",
+   "definition": "unbelievable, crazy (often positive)"
+  },
+  "example": "Det var en [[sjuk]] match.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sjuk"
+  }
+ },
+ {
+  "id": "s-kass",
+  "text": "kass",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "dålig",
+  "english": {
+   "word": "rubbish",
+   "definition": "bad, poor"
+  },
+  "example": "Wifi:t här är helt [[kass]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kass"
+  }
+ },
+ {
+  "id": "s-töntig",
+  "text": "töntig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "larvig, löjlig",
+  "english": {
+   "word": "dorky",
+   "definition": "silly, uncool"
+  },
+  "example": "Jag tycker matchande tröjor är lite [[töntiga]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/t%C3%B6ntig"
+  }
+ },
+ {
+  "id": "s-tönt",
+  "text": "tönt",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "larvig person",
+  "english": {
+   "word": "dork",
+   "definition": "an uncool, silly person"
+  },
+  "example": "Sluta vara en sån [[tönt]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/t%C3%B6nt"
+  }
+ },
+ {
+  "id": "s-pucko",
+  "text": "pucko",
+  "marker": "ett",
+  "pos": "substantiv",
+  "meaning": "dumbom",
+  "english": {
+   "word": "idiot",
+   "definition": "a fool"
+  },
+  "example": "Vilket [[pucko]] som parkerat här.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/pucko"
+  }
+ },
+ {
+  "id": "s-knasig",
+  "text": "knasig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "konstig, tokig",
+  "english": {
+   "word": "wacky",
+   "definition": "odd, a bit crazy"
+  },
+  "example": "Han har många [[knasiga]] idéer.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/knasig"
+  }
+ },
+ {
+  "id": "s-knäpp",
+  "text": "knäpp",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "konstig, galen",
+  "english": {
+   "word": "nuts",
+   "definition": "weird, crazy"
+  },
+  "example": "Är du helt [[knäpp]]?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kn%C3%A4pp"
+  }
+ },
+ {
+  "id": "s-haja",
+  "text": "haja",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "förstå",
+  "english": {
+   "word": "get it",
+   "definition": "to understand"
+  },
+  "example": "[[Hajar]] du vad jag menar?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/haja"
+  }
+ },
+ {
+  "id": "s-fatta",
+  "text": "fatta",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "förstå",
+  "english": {
+   "word": "get",
+   "definition": "to understand"
+  },
+  "example": "Jag [[fattar]] inte hur appen funkar.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fatta"
+  }
+ },
+ {
+  "id": "s-kolla",
+  "text": "kolla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "titta, kontrollera",
+  "english": {
+   "word": "check",
+   "definition": "to look, to check"
+  },
+  "example": "[[Kolla]] på den här videon.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kolla"
+  }
+ },
+ {
+  "id": "s-lira",
+  "text": "lira",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "spela",
+  "english": {
+   "word": "play",
+   "definition": "to play (music, football)"
+  },
+  "example": "Vi brukar [[lira]] fotboll på tisdagar.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lira"
+  }
+ },
+ {
+  "id": "s-plugga",
+  "text": "plugga",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "studera",
+  "english": {
+   "word": "study",
+   "definition": "to study"
+  },
+  "example": "Hon [[pluggar]] juridik i Lund.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/plugga"
+  }
+ },
+ {
+  "id": "s-knega",
+  "text": "knega",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "arbeta",
+  "english": {
+   "word": "graft",
+   "definition": "to work (slang)"
+  },
+  "example": "Jag [[knegar]] på ett lager i Jordbro.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/knega"
+  }
+ },
+ {
+  "id": "s-pröjsa",
+  "text": "pröjsa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "betala",
+  "english": {
+   "word": "pay",
+   "definition": "to pay"
+  },
+  "example": "Vem ska [[pröjsa]] för taxin?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/pr%C3%B6jsa"
+  }
+ },
+ {
+  "id": "s-stålar",
+  "text": "stålar",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "pengar",
+  "english": {
+   "word": "cash",
+   "definition": "money"
+  },
+  "example": "Han har gott om [[stålar]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/st%C3%A5lar"
+  }
+ },
+ {
+  "id": "s-deg",
+  "text": "deg",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "pengar",
+  "english": {
+   "word": "dough",
+   "definition": "money"
+  },
+  "example": "Det kostar en jäkla [[deg]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/deg"
+  }
+ },
+ {
+  "id": "s-kosing",
+  "text": "kosing",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "pengar",
+  "english": {
+   "word": "dosh",
+   "definition": "money"
+  },
+  "example": "Har du någon [[kosing]] på dig?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kosing"
+  }
+ },
+ {
+  "id": "s-spänn",
+  "text": "spänn",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "kronor",
+  "english": {
+   "word": "quid",
+   "definition": "Swedish crowns"
+  },
+  "example": "Det kostade femtio [[spänn]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sp%C3%A4nn"
+  }
+ },
+ {
+  "id": "s-lax",
+  "text": "lax",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "tusenlapp",
+  "english": {
+   "word": "grand",
+   "definition": "a thousand-crown note"
+  },
+  "example": "Han betalade en [[lax]] för biljetten.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lax"
+  }
+ },
+ {
+  "id": "s-ocker",
+  "text": "ocker",
+  "marker": "ett",
+  "pos": "substantiv",
+  "meaning": "orimligt högt pris",
+  "english": {
+   "word": "rip-off",
+   "definition": "an outrageous price"
+  },
+  "example": "Fyrtio kronor för en kaffe är rena [[ockret]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ocker"
+  }
+ },
+ {
+  "id": "s-fuska",
+  "text": "fuska",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "göra fel med flit för att vinna, lura",
+  "english": {
+   "word": "cheat",
+   "definition": "to cheat"
+  },
+  "example": "Han [[fuskade]] på provet.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fuska"
+  }
+ },
+ {
+  "id": "s-sno",
+  "text": "sno",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "stjäla",
+  "english": {
+   "word": "nick",
+   "definition": "to steal"
+  },
+  "example": "Någon har [[snott]] min cykel.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sno"
+  }
+ },
+ {
+  "id": "s-palla",
+  "text": "palla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "orka; stjäla frukt",
+  "english": {
+   "word": "can be bothered",
+   "definition": "to manage, to have the energy"
+  },
+  "example": "Jag [[pallar]] inte gå till gymmet i dag.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/palla"
+  }
+ },
+ {
+  "id": "s-orka",
+  "text": "orka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "ha kraft eller lust",
+  "english": {
+   "word": "can be bothered",
+   "definition": "to have the energy"
+  },
+  "example": "Jag [[orkar]] inte laga mat i kväll.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/orka"
+  }
+ },
+ {
+  "id": "s-gitta",
+  "text": "gitta",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "orka, bry sig om",
+  "english": {
+   "word": "bother",
+   "definition": "to be bothered"
+  },
+  "example": "Jag [[gittar]] inte svara på det mejlet.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/gitta"
+  }
+ },
+ {
+  "id": "s-strula",
+  "text": "strula",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "krångla; hångla",
+  "english": {
+   "word": "mess up",
+   "definition": "to mess about; to make out"
+  },
+  "example": "Datorn [[strular]] igen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/strula"
+  }
+ },
+ {
+  "id": "s-hångla",
+  "text": "hångla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "kyssas länge",
+  "english": {
+   "word": "snog",
+   "definition": "to kiss passionately"
+  },
+  "example": "De [[hånglade]] i hela filmen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A5ngla"
+  }
+ },
+ {
+  "id": "s-ragga",
+  "text": "ragga",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "försöka få kontakt med någon man är intresserad av",
+  "english": {
+   "word": "chat up",
+   "definition": "to try to pick someone up"
+  },
+  "example": "Han försökte [[ragga]] i baren.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ragga"
+  }
+ },
+ {
+  "id": "s-dumpa",
+  "text": "dumpa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "göra slut med någon",
+  "english": {
+   "word": "dump",
+   "definition": "to break up with someone"
+  },
+  "example": "Hon [[dumpade]] honom över sms.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dumpa"
+  }
+ },
+ {
+  "id": "s-snygging",
+  "text": "snygging",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "snygg person",
+  "english": {
+   "word": "hottie",
+   "definition": "a good-looking person"
+  },
+  "example": "Vem är [[snyggingen]] på bilden?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/snygging"
+  }
+ },
+ {
+  "id": "s-fräsch",
+  "text": "fräsch",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "ren och fin, ny",
+  "english": {
+   "word": "fresh",
+   "definition": "clean, neat"
+  },
+  "example": "Lägenheten var väldigt [[fräsch]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fr%C3%A4sch"
+  }
+ },
+ {
+  "id": "s-sunkig",
+  "text": "sunkig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "sjabbig, smutsig",
+  "english": {
+   "word": "grotty",
+   "definition": "shabby, dirty"
+  },
+  "example": "Vi bodde på ett [[sunkigt]] hotell.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sunkig"
+  }
+ },
+ {
+  "id": "s-risig",
+  "text": "risig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "i dåligt skick",
+  "english": {
+   "word": "ropey",
+   "definition": "in bad shape"
+  },
+  "example": "Jag känner mig lite [[risig]] i dag.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/risig"
+  }
+ },
+ {
+  "id": "s-najs",
+  "text": "najs",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "trevlig, bra",
+  "english": {
+   "word": "nice",
+   "definition": "nice, good"
+  },
+  "example": "Vilken [[najs]] jacka.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/najs"
+  }
+ },
+ {
+  "id": "s-deppig",
+  "text": "deppig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "nedstämd",
+  "english": {
+   "word": "down",
+   "definition": "depressed, low"
+  },
+  "example": "Jag blir alltid [[deppig]] i november.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/deppig"
+  }
+ },
+ {
+  "id": "s-deppa",
+  "text": "deppa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "vara nedstämd",
+  "english": {
+   "word": "mope",
+   "definition": "to feel down"
+  },
+  "example": "Sluta [[deppa]], vi går ut.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/deppa"
+  }
+ },
+ {
+  "id": "s-tjura",
+  "text": "tjura",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "vara sur och tyst",
+  "english": {
+   "word": "sulk",
+   "definition": "to sulk"
+  },
+  "example": "Han satt och [[tjurade]] hela middagen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tjura"
+  }
+ },
+ {
+  "id": "s-lipa",
+  "text": "lipa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "gråta",
+  "english": {
+   "word": "blub",
+   "definition": "to cry"
+  },
+  "example": "Sluta [[lipa]], det är bara ett skrubbsår.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lipa"
+  }
+ },
+ {
+  "id": "s-böla",
+  "text": "böla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "gråta högt",
+  "english": {
+   "word": "bawl",
+   "definition": "to cry loudly"
+  },
+  "example": "Jag [[bölade]] när filmen tog slut.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/b%C3%B6la"
+  }
+ },
+ {
+  "id": "s-gnälla",
+  "text": "gnälla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "klaga",
+  "english": {
+   "word": "moan",
+   "definition": "to complain"
+  },
+  "example": "Han [[gnäller]] alltid över vädret.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/gn%C3%A4lla"
+  }
+ },
+ {
+  "id": "s-tjata",
+  "text": "tjata",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "säga samma sak om och om igen",
+  "english": {
+   "word": "nag",
+   "definition": "to go on and on"
+  },
+  "example": "Mamma [[tjatar]] om att jag ska städa.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tjata"
+  }
+ },
+ {
+  "id": "s-babbla",
+  "text": "babbla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "prata mycket och snabbt",
+  "english": {
+   "word": "babble",
+   "definition": "to chatter"
+  },
+  "example": "Hon [[babblade]] hela vägen till Göteborg.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/babbla"
+  }
+ },
+ {
+  "id": "s-tjöta",
+  "text": "tjöta",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "prata, snacka (göteborgska)",
+  "english": {
+   "word": "natter",
+   "definition": "to chat, Gothenburg slang"
+  },
+  "example": "Vi satt och [[tjötade]] till midnatt.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tj%C3%B6ta"
+  }
+ },
+ {
+  "id": "s-käfta",
+  "text": "käfta",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "säga emot, gräla",
+  "english": {
+   "word": "talk back",
+   "definition": "to argue, to answer back"
+  },
+  "example": "Sluta [[käfta]] med din mamma.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%A4fta"
+  }
+ },
+ {
+  "id": "s-klanta",
+  "text": "klanta",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "göra bort sig, göra fel",
+  "english": {
+   "word": "mess up",
+   "definition": "to blunder"
+  },
+  "example": "Jag [[klantade]] till det på mötet.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/klanta"
+  }
+ },
+ {
+  "id": "s-tabbe",
+  "text": "tabbe",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "misstag",
+  "english": {
+   "word": "blunder",
+   "definition": "a mistake"
+  },
+  "example": "Det var en riktig [[tabbe]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tabbe"
+  }
+ },
+ {
+  "id": "s-grej",
+  "text": "grej",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "sak",
+  "english": {
+   "word": "thing",
+   "definition": "a thing"
+  },
+  "example": "Vad är det för [[grej]]?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/grej"
+  }
+ },
+ {
+  "id": "s-pryl",
+  "text": "pryl",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "sak, apparat",
+  "english": {
+   "word": "gadget",
+   "definition": "a thing, a gadget"
+  },
+  "example": "Han älskar nya [[prylar]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/pryl"
+  }
+ },
+ {
+  "id": "s-mojäng",
+  "text": "mojäng",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "sak, manick",
+  "english": {
+   "word": "gizmo",
+   "definition": "a contraption"
+  },
+  "example": "Vad är det här för [[mojäng]]?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/moj%C3%A4ng"
+  }
+ },
+ {
+  "id": "s-manick",
+  "text": "manick",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "apparat",
+  "english": {
+   "word": "gadget",
+   "definition": "a device"
+  },
+  "example": "Den här [[manicken]] gör kaffe och te.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/manick"
+  }
+ },
+ {
+  "id": "s-lur",
+  "text": "lur",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "telefon",
+  "english": {
+   "word": "phone",
+   "definition": "a phone"
+  },
+  "example": "Jag ringer dig, ha [[luren]] på.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lur"
+  }
+ },
+ {
+  "id": "s-googla",
+  "text": "googla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "söka på nätet",
+  "english": {
+   "word": "google",
+   "definition": "to search online"
+  },
+  "example": "Jag [[googlade]] honom innan dejten.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/googla"
+  }
+ },
+ {
+  "id": "s-swisha",
+  "text": "swisha",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "betala med Swish",
+  "english": {
+   "word": "send money",
+   "definition": "to pay with the Swish app"
+  },
+  "example": "Jag [[swishar]] dig för pizzan.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/swisha"
+  }
+ },
+ {
+  "id": "s-messa",
+  "text": "messa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "skicka sms eller meddelande",
+  "english": {
+   "word": "text",
+   "definition": "to send a text"
+  },
+  "example": "[[Messa]] mig när du är framme.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/messa"
+  }
+ },
+ {
+  "id": "s-hetsglo",
+  "text": "hetsglo",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "titta på många avsnitt i rad",
+  "english": {
+   "word": "binge-watch",
+   "definition": "to watch many episodes in a row"
+  },
+  "example": "Vi [[hetsglodde]] hela säsongen i helgen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/hetsglo"
+  }
+ },
+ {
+  "id": "s-snubbe",
+  "text": "snubbe",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "kille, man",
+  "english": {
+   "word": "dude",
+   "definition": "a guy"
+  },
+  "example": "En [[snubbe]] frågade efter dig.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/snubbe"
+  }
+ },
+ {
+  "id": "s-gubbe",
+  "text": "gubbe",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "äldre man",
+  "english": {
+   "word": "old geezer",
+   "definition": "an old man"
+  },
+  "example": "Den gamle [[gubben]] matar fåglarna varje dag.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/gubbe"
+  }
+ },
+ {
+  "id": "s-tant",
+  "text": "tant",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "äldre kvinna",
+  "english": {
+   "word": "old lady",
+   "definition": "an older woman"
+  },
+  "example": "En [[tant]] i kassan hjälpte mig.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tant"
+  }
+ },
+ {
+  "id": "s-unge",
+  "text": "unge",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "barn",
+  "english": {
+   "word": "kid",
+   "definition": "a child"
+  },
+  "example": "[[Ungen]] har sovit hela natten.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/unge"
+  }
+ },
+ {
+  "id": "s-skolka",
+  "text": "skolka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "stanna borta från skolan utan lov",
+  "english": {
+   "word": "skive",
+   "definition": "to skip school"
+  },
+  "example": "Han [[skolkade]] från matten igen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/skolka"
+  }
+ },
+ {
+  "id": "s-plugget",
+  "text": "plugget",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "skolan",
+  "english": {
+   "word": "school",
+   "definition": "school, informally"
+  },
+  "example": "Vi ses efter [[plugget]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/plugget"
+  }
+ },
+ {
+  "id": "s-krypin",
+  "text": "krypin",
+  "marker": "ett",
+  "pos": "substantiv",
+  "meaning": "litet mysigt rum eller boende",
+  "english": {
+   "word": "nook",
+   "definition": "a small cosy place"
+  },
+  "example": "Hennes lilla [[krypin]] ligger på vinden.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/krypin"
+  }
+ },
+ {
+  "id": "s-hak",
+  "text": "hak",
+  "marker": "ett",
+  "pos": "substantiv",
+  "meaning": "enkel bar eller restaurang",
+  "english": {
+   "word": "joint",
+   "definition": "a simple bar or restaurant"
+  },
+  "example": "Vi hittade ett mysigt [[hak]] vid hamnen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/hak"
+  }
+ },
+ {
+  "id": "s-sylta",
+  "text": "sylta",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "sjabbig krog",
+  "english": {
+   "word": "dive",
+   "definition": "a shabby bar"
+  },
+  "example": "Det är en [[sylta]], men ölen är billig.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sylta"
+  }
+ },
+ {
+  "id": "s-hänga",
+  "text": "hänga",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "umgås, vara",
+  "english": {
+   "word": "hang out",
+   "definition": "to spend time together"
+  },
+  "example": "Vi brukar [[hänga]] i parken.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A4nga"
+  }
+ },
+ {
+  "id": "s-softa",
+  "text": "softa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "slappna av",
+  "english": {
+   "word": "chill",
+   "definition": "to relax"
+  },
+  "example": "I dag ska jag bara [[softa]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/softa"
+  }
+ },
+ {
+  "id": "s-slappa",
+  "text": "slappa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "vila, inte göra något",
+  "english": {
+   "word": "laze about",
+   "definition": "to lounge, to do nothing"
+  },
+  "example": "Vi [[slappade]] på stranden hela dagen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/slappa"
+  }
+ },
+ {
+  "id": "s-sega",
+  "text": "sega",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "vara långsam, dra ut på något",
+  "english": {
+   "word": "dawdle",
+   "definition": "to be slow"
+  },
+  "example": "Sluta [[sega]], vi kommer för sent.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sega"
+  }
+ },
+ {
+  "id": "s-seg",
+  "text": "seg",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "långsam, trög",
+  "english": {
+   "word": "sluggish",
+   "definition": "slow, tired"
+  },
+  "example": "Jag är så [[seg]] på morgonen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/seg"
+  }
+ },
+ {
+  "id": "s-kanon",
+  "text": "kanon",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "jättebra",
+  "english": {
+   "word": "brilliant",
+   "definition": "excellent"
+  },
+  "example": "Det låter [[kanon]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kanon"
+  }
+ },
+ {
+  "id": "s-klockren",
+  "text": "klockren",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "helt perfekt, exakt rätt",
+  "english": {
+   "word": "spot on",
+   "definition": "absolutely right"
+  },
+  "example": "Hennes analys var [[klockren]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/klockren"
+  }
+ },
+ {
+  "id": "s-asbra",
+  "text": "asbra",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "väldigt bra",
+  "english": {
+   "word": "wicked",
+   "definition": "really good"
+  },
+  "example": "Maten var [[asbra]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/asbra"
+  }
+ },
+ {
+  "id": "s-skitbra",
+  "text": "skitbra",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "väldigt bra",
+  "english": {
+   "word": "bloody good",
+   "definition": "really good"
+  },
+  "example": "Filmen var [[skitbra]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/skitbra"
+  }
+ },
+ {
+  "id": "s-gött",
+  "text": "gött",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "skönt, bra",
+  "english": {
+   "word": "sweet",
+   "definition": "nice, good"
+  },
+  "example": "Vad [[gött]] med semester.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%B6tt"
+  }
+ },
+ {
+  "id": "s-snorkig",
+  "text": "snorkig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "högfärdig, översittaraktig",
+  "english": {
+   "word": "snooty",
+   "definition": "arrogant, stuck-up"
+  },
+  "example": "Personalen var lite [[snorkig]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/snorkig"
+  }
+ },
+ {
+  "id": "s-kaxig",
+  "text": "kaxig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "självsäker, uppkäftig",
+  "english": {
+   "word": "cocky",
+   "definition": "arrogant, cheeky"
+  },
+  "example": "Han är väldigt [[kaxig]] för sin ålder.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kaxig"
+  }
+ },
+ {
+  "id": "s-fejk",
+  "text": "fejk",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "falsk",
+  "english": {
+   "word": "fake",
+   "definition": "not real"
+  },
+  "example": "Väskan var helt [[fejk]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fejk"
+  }
+ },
+ {
+  "id": "s-fejka",
+  "text": "fejka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "låtsas",
+  "english": {
+   "word": "fake",
+   "definition": "to pretend"
+  },
+  "example": "Hon [[fejkade]] att hon var sjuk.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fejka"
+  }
+ },
+ {
+  "id": "s-tjafsa",
+  "text": "tjafsa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "bråka om småsaker",
+  "english": {
+   "word": "bicker",
+   "definition": "to squabble"
+  },
+  "example": "Sluta [[tjafsa]] om vem som ska diska.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tjafsa"
+  }
+ },
+ {
+  "id": "s-flumma",
+  "text": "flumma",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "prata eller tänka luddigt",
+  "english": {
+   "word": "waffle",
+   "definition": "to be vague and woolly"
+  },
+  "example": "Föreläsaren [[flummade]] i en timme.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/flumma"
+  }
+ },
+ {
+  "id": "s-flummig",
+  "text": "flummig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "luddig, konstig",
+  "english": {
+   "word": "spacey",
+   "definition": "vague, woolly"
+  },
+  "example": "Det var en väldigt [[flummig]] film.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/flummig"
+  }
+ },
+ {
+  "id": "s-grabb",
+  "text": "grabb",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "pojke, kille",
+  "english": {
+   "word": "lad",
+   "definition": "a boy, a young man"
+  },
+  "example": "Han är en schysst [[grabb]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/grabb"
+  }
+ },
+ {
+  "id": "s-gäng",
+  "text": "gäng",
+  "marker": "ett",
+  "pos": "substantiv",
+  "meaning": "grupp av vänner",
+  "english": {
+   "word": "crew",
+   "definition": "a group of friends"
+  },
+  "example": "Hela [[gänget]] kom på festen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A4ng"
+  }
+ },
+ {
+  "id": "s-nojja",
+  "text": "nojja",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "oroa sig i onödan",
+  "english": {
+   "word": "stress out",
+   "definition": "to worry needlessly"
+  },
+  "example": "Sluta [[nojja]], det går bra.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/nojja"
+  }
+ },
+ {
+  "id": "s-noja",
+  "text": "noja",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "onödig oro",
+  "english": {
+   "word": "hang-up",
+   "definition": "a worry, a fixation"
+  },
+  "example": "Hon har [[noja]] för bakterier.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/noja"
+  }
+ },
+ {
+  "id": "s-flamsa",
+  "text": "flamsa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "bete sig fnittrigt och larvigt",
+  "english": {
+   "word": "fool around",
+   "definition": "to act silly"
+  },
+  "example": "Sluta [[flamsa]], vi har ett möte.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/flamsa"
+  }
+ },
+ {
+  "id": "s-mecka",
+  "text": "mecka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "fixa, meka, ordna",
+  "english": {
+   "word": "tinker",
+   "definition": "to fix, to sort out"
+  },
+  "example": "Han står och [[meckar]] med bilen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/mecka"
+  }
+ },
+ {
+  "id": "s-paja",
+  "text": "paja",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "ha sönder",
+  "english": {
+   "word": "break",
+   "definition": "to break"
+  },
+  "example": "Jag [[pajade]] telefonen i går.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/paja"
+  }
+ },
+ {
+  "id": "s-pajad",
+  "text": "pajad",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "trasig",
+  "english": {
+   "word": "busted",
+   "definition": "broken"
+  },
+  "example": "Skärmen är helt [[pajad]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/pajad"
+  }
+ },
+ {
+  "id": "s-funka",
+  "text": "funka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "fungera",
+  "english": {
+   "word": "work",
+   "definition": "to work, to function"
+  },
+  "example": "Appen [[funkar]] inte på min telefon.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/funka"
+  }
+ },
+ {
+  "id": "s-fixa",
+  "text": "fixa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "ordna, laga",
+  "english": {
+   "word": "sort",
+   "definition": "to fix, to arrange"
+  },
+  "example": "Jag [[fixar]] biljetterna.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fixa"
+  }
+ },
+ {
+  "id": "s-trixa",
+  "text": "trixa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "fiffla, mixtra",
+  "english": {
+   "word": "fiddle",
+   "definition": "to tinker, to scheme"
+  },
+  "example": "Han [[trixade]] med deklarationen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/trixa"
+  }
+ },
+ {
+  "id": "s-schabbla",
+  "text": "schabbla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "slarva, göra fel",
+  "english": {
+   "word": "botch",
+   "definition": "to bungle"
+  },
+  "example": "Hantverkaren [[schabblade]] bort hela jobbet.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/schabbla"
+  }
+ },
+ {
+  "id": "s-sabba",
+  "text": "sabba",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "förstöra",
+  "english": {
+   "word": "wreck",
+   "definition": "to ruin"
+  },
+  "example": "Regnet [[sabbade]] grillfesten.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sabba"
+  }
+ },
+ {
+  "id": "s-kröka",
+  "text": "kröka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "dricka alkohol",
+  "english": {
+   "word": "booze",
+   "definition": "to drink alcohol"
+  },
+  "example": "De [[krökade]] i parken hela kvällen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kr%C3%B6ka"
+  }
+ },
+ {
+  "id": "s-packad",
+  "text": "packad",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "mycket berusad",
+  "english": {
+   "word": "hammered",
+   "definition": "very drunk"
+  },
+  "example": "Han var helt [[packad]] på festen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/packad"
+  }
+ },
+ {
+  "id": "s-bakis",
+  "text": "bakis",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "bakfull",
+  "english": {
+   "word": "hungover",
+   "definition": "suffering after drinking"
+  },
+  "example": "Jag är för [[bakis]] för att jobba.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/bakis"
+  }
+ },
+ {
+  "id": "s-festa",
+  "text": "festa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "gå på fest, festa loss",
+  "english": {
+   "word": "party",
+   "definition": "to party"
+  },
+  "example": "Vi [[festade]] hela helgen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/festa"
+  }
+ },
+ {
+  "id": "s-röja",
+  "text": "röja",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "festa vilt; städa undan",
+  "english": {
+   "word": "go wild",
+   "definition": "to party wildly; to clear up"
+  },
+  "example": "Vi [[röjde]] på dansgolvet till stängning.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/r%C3%B6ja"
+  }
+ },
+ {
+  "id": "s-dra",
+  "text": "dra",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "gå, åka iväg",
+  "english": {
+   "word": "head off",
+   "definition": "to leave"
+  },
+  "example": "Jag måste [[dra]] nu.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dra"
+  }
+ },
+ {
+  "id": "s-sticka",
+  "text": "sticka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "gå, ge sig av",
+  "english": {
+   "word": "split",
+   "definition": "to leave"
+  },
+  "example": "Vi [[sticker]] om fem minuter.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sticka"
+  }
+ },
+ {
+  "id": "s-mysa",
+  "text": "mysa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "ha det mysigt",
+  "english": {
+   "word": "get cosy",
+   "definition": "to have a cosy time"
+  },
+  "example": "Vi [[myser]] med film och tända ljus.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/mysa"
+  }
+ },
+ {
+  "id": "s-gosa",
+  "text": "gosa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "kela, kramas",
+  "english": {
+   "word": "cuddle",
+   "definition": "to cuddle"
+  },
+  "example": "Katten vill bara [[gosa]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/gosa"
+  }
+ },
+ {
+  "id": "s-skojig",
+  "text": "skojig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "rolig",
+  "english": {
+   "word": "funny",
+   "definition": "amusing"
+  },
+  "example": "Det var en [[skojig]] idé.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/skojig"
+  }
+ },
+ {
+  "id": "s-glassig",
+  "text": "glassig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "lyxig, flott",
+  "english": {
+   "word": "posh",
+   "definition": "fancy, glamorous"
+  },
+  "example": "Vi åt på ett [[glassigt]] ställe.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/glassig"
+  }
+ },
+ {
+  "id": "s-fjantig",
+  "text": "fjantig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "larvig",
+  "english": {
+   "word": "silly",
+   "definition": "silly, childish"
+  },
+  "example": "Sluta vara så [[fjantig]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fjantig"
+  }
+ },
+ {
+  "id": "s-cringe",
+  "text": "cringe",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "pinsam",
+  "english": {
+   "word": "cringe",
+   "definition": "embarrassing"
+  },
+  "example": "Hans tal var så [[cringe]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/cringe"
+  }
+ },
+ {
+  "id": "s-dejta",
+  "text": "dejta",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "gå på dejt med",
+  "english": {
+   "word": "date",
+   "definition": "to date"
+  },
+  "example": "De har [[dejtat]] i två månader.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dejta"
+  }
+ },
+ {
+  "id": "s-flörta",
+  "text": "flörta",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "visa intresse på ett lekfullt sätt",
+  "english": {
+   "word": "flirt",
+   "definition": "to flirt"
+  },
+  "example": "Hon [[flörtar]] med alla.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fl%C3%B6rta"
+  }
+ },
+ {
+  "id": "s-deal",
+  "text": "deal",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "överenskommelse, bra affär",
+  "english": {
+   "word": "deal",
+   "definition": "an agreement, a bargain"
+  },
+  "example": "Okej, [[deal]]: du lagar maten, jag diskar.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/deal"
+  }
+ },
+ {
+  "id": "s-grisig",
+  "text": "grisig",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "smutsig, stökig",
+  "english": {
+   "word": "grubby",
+   "definition": "dirty, messy"
+  },
+  "example": "Köket är helt [[grisigt]].",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/grisig"
+  }
+ },
+ {
+  "id": "s-lugnt",
+  "text": "lugnt",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "ingen fara, okej",
+  "english": {
+   "word": "no worries",
+   "definition": "fine, no problem"
+  },
+  "example": "Det är [[lugnt]], jag fixar det.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lugnt"
+  }
+ },
+ {
+  "id": "s-tjena",
+  "text": "tjena",
+  "marker": "",
+  "pos": "interjektion",
+  "meaning": "hej",
+  "english": {
+   "word": "hi",
+   "definition": "hello, informal"
+  },
+  "example": "[[Tjena]], hur är det?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tjena"
+  }
+ },
+ {
+  "id": "s-läget",
+  "text": "läget",
+  "marker": "",
+  "pos": "interjektion",
+  "meaning": "hur är det?",
+  "english": {
+   "word": "what's up",
+   "definition": "how are you?"
+  },
+  "example": "[[Läget]]? Allt bra?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/l%C3%A4get"
+  }
+ },
+ {
+  "id": "s-fan",
+  "text": "fan",
+  "marker": "",
+  "pos": "interjektion",
+  "meaning": "svordom, förstärkning",
+  "english": {
+   "word": "damn",
+   "definition": "a swear word, for emphasis"
+  },
+  "example": "[[Fan]], jag glömde nycklarna.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fan"
+  }
+ },
+ {
+  "id": "s-jäkla",
+  "text": "jäkla",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "förstärkning, mild svordom",
+  "english": {
+   "word": "bloody",
+   "definition": "damn, for emphasis"
+  },
+  "example": "Vilket [[jäkla]] väder.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/j%C3%A4kla"
+  }
+ },
+ {
+  "id": "s-sjukt",
+  "text": "sjukt",
+  "marker": "",
+  "pos": "adverb",
+  "meaning": "väldigt",
+  "english": {
+   "word": "insanely",
+   "definition": "very, extremely"
+  },
+  "example": "Det var [[sjukt]] gott.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sjukt"
+  }
+ },
+ {
+  "id": "s-skönt",
+  "text": "skönt",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "behagligt, bra",
+  "english": {
+   "word": "nice",
+   "definition": "pleasant, a relief"
+  },
+  "example": "Vad [[skönt]] att det är fredag.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sk%C3%B6nt"
+  }
+ },
+ {
+  "id": "s-nörd",
+  "text": "nörd",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "person som är mycket intresserad av ett smalt ämne",
+  "english": {
+   "word": "nerd",
+   "definition": "an enthusiast of a niche subject"
+  },
+  "example": "Han är en riktig [[nörd]] när det gäller datorer.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/n%C3%B6rd"
+  }
+ },
+ {
+  "id": "s-plugghäst",
+  "text": "plugghäst",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "person som pluggar mycket",
+  "english": {
+   "word": "swot",
+   "definition": "someone who studies a lot"
+  },
+  "example": "Hon var en [[plugghäst]] i skolan.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/pluggh%C3%A4st"
+  }
+ },
+ {
+  "id": "s-pantad",
+  "text": "pantad",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "dum",
+  "english": {
+   "word": "dim",
+   "definition": "stupid"
+  },
+  "example": "Är du helt [[pantad]]?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/pantad"
+  }
+ },
+ {
+  "id": "s-tagga",
+  "text": "tagga",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "bli peppad, se fram emot",
+  "english": {
+   "word": "be hyped",
+   "definition": "to get excited"
+  },
+  "example": "Jag [[taggar]] inför konserten.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tagga"
+  }
+ },
+ {
+  "id": "s-peppa",
+  "text": "peppa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "uppmuntra, göra någon taggad",
+  "english": {
+   "word": "psych up",
+   "definition": "to encourage"
+  },
+  "example": "Tränaren [[peppade]] laget i pausen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/peppa"
+  }
+ },
+ {
+  "id": "s-hojta",
+  "text": "hojta",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "ropa, skrika",
+  "english": {
+   "word": "holler",
+   "definition": "to shout"
+  },
+  "example": "Han [[hojtade]] från andra sidan gatan.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/hojta"
+  }
+ },
+ {
+  "id": "s-lajka",
+  "text": "lajka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "gilla i sociala medier",
+  "english": {
+   "word": "like",
+   "definition": "to like a post"
+  },
+  "example": "Hon [[lajkade]] alla mina bilder.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/lajka"
+  }
  }
 ]

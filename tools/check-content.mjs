@@ -4,6 +4,7 @@
 //   pieces.json       [{ id, topic, minutes, title, level, source, body: [paragraph], expressions: [expressionId] }]
 //   expressions.json  [{ id, text, meaning, english: { word, definition }, level, source, register?, note?, question?, choices?, answer?, recall? }]
 //   words.json        [{ id, text, marker, pos, meaning, english: { word, definition }, example, level, source }]
+//   Any entry may carry street: true (street speak, 0.12).
 import { readFileSync } from "node:fs";
 
 const load = f => JSON.parse(readFileSync(`data/${f}.json`, "utf8"));
@@ -48,14 +49,16 @@ for (const p of pieces) {
 }
 // Pieces come in bands (A1–A2, B1–B2, C1–C2); an idiom may come back in another band under its own id,
 // but never twice in one band, and a piece's idioms sit in its own band.
+// Street speak (0.12) is its own band "S", shown from B1 up and not levelled.
 const band = l => (l || "")[0];
+const bandOf = x => x.street ? "S" : band(x.level);
 const textsInBand = new Set();
 for (const p of pieces) for (const id of p.expressions) {
   const e = exprById[id];
   if (!e) continue;
-  if (band(e.level) !== band(p.level)) fail(`piece ${p.id}`, `expression ${id} is ${e.level}, piece is ${p.level}`);
-  const key = band(p.level) + " " + e.text;
-  if (textsInBand.has(key)) fail(`piece ${p.id}`, `"${e.text}" already used in band ${band(p.level)}`);
+  if (bandOf(e) !== bandOf(p)) fail(`piece ${p.id}`, `expression ${id} is ${e.level}, piece is ${p.level}`);
+  const key = bandOf(p) + " " + e.text;
+  if (textsInBand.has(key)) fail(`piece ${p.id}`, `"${e.text}" already used in band ${bandOf(p)}`);
   textsInBand.add(key);
 }
 for (const e of expressions) {
@@ -72,7 +75,8 @@ for (const w of words) {
 
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
 // Mon–Sat give three words a day; Sunday is the weekly review.
-const weeks = LEVELS.map(l => `${l} ${Math.floor(words.filter(w => w.level === l).length / 3 / 6)}`).join(", ");
-const bands = ["A", "B", "C"].map(b => `${b}1–${b}2 ${pieces.filter(p => band(p.level) === b).length}`).join(", ");
+const weeks = LEVELS.map(l => `${l} ${Math.floor(words.filter(w => !w.street && w.level === l).length / 3 / 6)}`).join(", ");
+const bands = ["A", "B", "C"].map(b => `${b}1–${b}2 ${pieces.filter(p => bandOf(p) === b).length}`).join(", ") +
+  `, street ${pieces.filter(p => p.street).length}`;
 console.log(`OK: ${pieces.length} pieces (${bands}), ${expressions.length} expressions, ` +
-  `${words.length} words. Weeks of words per level: ${weeks}.`);
+  `${words.length} words (${words.filter(w => w.street).length} street). Weeks of words per level: ${weeks}.`);

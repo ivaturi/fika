@@ -2,6 +2,27 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.12.0 · Two registers (2026-12-19)
+
+**What's new for you**
+
+- From B1 up, each day has two registers (13 weeks: 78 street pieces, 156 street idioms and 156 street words): the formal Swedish you already read, and street speak, how people actually talk.
+- *Phrases* runs your usual piece first, then a short street piece with two spoken idioms. *Words* gives your three level words, then two street words.
+- Street content carries a faint *street speak* label (*slang* in Swedish), above the piece title, above each idiom and word, and beside it in the notebook.
+- The Sunday review covers both registers. A day counts for the chain once both parts are done.
+- A1 and A2 stay as before, formal only.
+- Home has a new look. *fika* sits beside a smaller tagline. Phrases and words line up under it, each with a short warm line about what's inside. The day count is now a sentence in the same column: *12 days in a row, one cup at a time*.
+- The code is now MIT licensed. The content stays CC BY-SA 4.0, and Settings credits the street speak source.
+
+**What we're testing**
+
+- Does reading street Swedish next to formal Swedish give you idioms you actually start using?
+
+**Known gaps**
+
+- Street idioms and words link to their Wiktionary entries, but the links haven't all been checked yet. A few may lead to an empty page.
+- Street content isn't levelled: slang has no CEFR levels.
+
 ## 0.10.1 · Tap anywhere (2026-12-17)
 
 **What's new for you**
