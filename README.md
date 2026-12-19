@@ -13,3 +13,5 @@ Run locally: serve the folder (e.g. `python3 -m http.server`) and open it in a b
 Visit counts: anonymous screen counts go to GoatCounter (site code `SITE` in `js/stats.js`); nothing is counted on localhost or when the browser sends Do Not Track.
 
 Check content after any change: `node tools/check-content.mjs`.
+
+Licence: the code is [MIT](LICENSE). The content in `data/` is [CC BY-SA 4.0](data/CREDITS.md), because its sources are.
