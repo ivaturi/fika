@@ -475,6 +475,7 @@
       <p class="section">${t("sources")}</p>
       <div class="credits">
         <p>${t("creditIdioms", text => `<a href="https://en.wiktionary.org/wiki/Category:Swedish_idioms" target="_blank" rel="noopener">${text}</a>`)}</p>
+        <p>${t("creditStreet", text => `<a href="https://en.wiktionary.org/wiki/Category:Swedish_terms_by_usage" target="_blank" rel="noopener">${text}</a>`)}</p>
         <p>${t("creditWords", text => `<a href="https://spraakbanken.gu.se/en/resources/kelly" target="_blank" rel="noopener">${text}</a>`)}</p>
         <p>${t("creditOwn")}</p>
       </div>${statsNote()}
