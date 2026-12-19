@@ -6,7 +6,7 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 
 **What's new for you**
 
-- From B1 up, each day has two registers: the formal Swedish you already read, and street speak, how people actually talk.
+- From B1 up, each day has two registers (13 weeks: 78 street pieces, 156 street idioms and 156 street words): the formal Swedish you already read, and street speak, how people actually talk.
 - *Phrases* runs your usual piece first, then a short street piece with two spoken idioms. *Words* gives your three level words, then two street words.
 - Street content carries a faint *street speak* label (*slang* in Swedish), above the piece title, above each idiom and word, and beside it in the notebook.
 - The Sunday review covers both registers. A day counts for the chain once both parts are done.
@@ -20,7 +20,7 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 
 **Known gaps**
 
-- One week of street content so far (6 pieces, 12 idioms, 12 words). After that, street pieces repeat from the start and street words stop until more weeks are added (next in this release line).
+- Street idioms and words link to their Wiktionary entries, but the links haven't all been checked yet. A few may lead to an empty page.
 - Street content isn't levelled: slang has no CEFR levels.
 
 ## 0.10.1 · Tap anywhere (2026-12-17)

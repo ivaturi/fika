@@ -4324,5 +4324,1373 @@
    "s-fatta-galoppen",
    "s-rakmacka"
   ]
+ },
+ {
+  "id": "s-pudel",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Ministern gör en pudel",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Har du sett klippet? Ministern stod där i en grå kavaj och [[s-pudel|gjorde en pudel]] för hela svenska folket. Hon hade flugit privat på skattebetalarnas bekostnad.",
+   "Alla vet att hon bara ber om ursäkt för att hon [[s-aka-dit|åkte dit]]. Hade ingen journalist grävt hade hon fortfarande suttit där och flugit."
+  ],
+  "expressions": [
+   "s-pudel",
+   "s-aka-dit"
+  ]
+ },
+ {
+  "id": "s-straffen",
+  "topic": "Sport",
+  "minutes": 3,
+  "title": "Straffen i nittionde minuten",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Det var en minut kvar och domaren pekade på straffpunkten. Vår nittonåring tog bollen som om ingenting hände. Han [[s-is-i-magen|har is i magen]], den killen.",
+   "Hela laget hade [[s-ge-jarnet|gett järnet]] i nittio minuter. När bollen satt i nätet skrek folk så att grannarna säkert trodde att det brann."
+  ],
+  "expressions": [
+   "s-is-i-magen",
+   "s-ge-jarnet"
+  ]
+ },
+ {
+  "id": "s-kommentarsfaltet",
+  "topic": "Teknik",
+  "minutes": 3,
+  "title": "Kommentarsfältet brinner",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Varje gång kommunen lägger ut något på Facebook börjar folk [[s-snacka-skit|snacka skit]]. Det spelar ingen roll om det handlar om sophämtning eller cykelbanor.",
+   "Tjejen som sköter kontot sa att hon nästan [[s-tappa-sugen|tappat sugen]]. Men hon fortsätter, för någon måste ju svara på frågorna om när återvinningen är öppen."
+  ],
+  "expressions": [
+   "s-snacka-skit",
+   "s-tappa-sugen"
+  ]
+ },
+ {
+  "id": "s-tunnelbanan",
+  "topic": "Stad",
+  "minutes": 3,
+  "title": "När gröna linjen står still",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Signalfel igen. Folk stod tätt som sardiner på perrongen, och ingen i högtalarna verkade [[s-koll-pa-laget|ha koll på läget]].",
+   "En äldre man bredvid mig ryckte bara på axlarna. Det är bara att [[s-gilla-laget|gilla läget]], sa han, och började läsa sin bok."
+  ],
+  "expressions": [
+   "s-koll-pa-laget",
+   "s-gilla-laget"
+  ]
+ },
+ {
+  "id": "s-dejtingappen",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Tre månader på dejtingappen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min kollega har swajpat i tre månader. Hon har [[s-fa-nobben|fått nobben]] så många gånger att hon har slutat räkna.",
+   "Men förra veckan träffade hon en kille som också gillar svamp och gamla bilar. De [[s-samma-vaglangd|är på samma våglängd]], säger hon, och nu ska de ses igen på fredag."
+  ],
+  "expressions": [
+   "s-fa-nobben",
+   "s-samma-vaglangd"
+  ]
+ },
+ {
+  "id": "s-utbrand",
+  "topic": "Hälsa",
+  "minutes": 3,
+  "title": "När jobbet tar slut på en",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min granne [[s-ga-i-vaggen|gick i väggen]] i höstas. Hon jobbade sextio timmar i veckan och sa aldrig nej.",
+   "Hon försökte [[s-bita-ihop|bita ihop]] länge, men till slut sa kroppen stopp. Nu är hon sjukskriven och går långa promenader varje morgon."
+  ],
+  "expressions": [
+   "s-ga-i-vaggen",
+   "s-bita-ihop"
+  ]
+ },
+ {
+  "id": "s-julbordet",
+  "topic": "Fritid",
+  "minutes": 3,
+  "title": "Dagen efter julbordet",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Firmans julbord slutade sent. På lördagsmorgonen [[s-ont-i-haret|hade halva avdelningen ont i håret]] och ingen svarade i gruppchatten.",
+   "Chefen var visst [[s-pa-lyset|på lyset]] redan vid sillen. Han höll tal om budgeten och kramade alla, även praktikanten."
+  ],
+  "expressions": [
+   "s-ont-i-haret",
+   "s-pa-lyset"
+  ]
+ },
+ {
+  "id": "s-bolaget",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "Bolaget som lovade guld",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Det lilla techbolaget lovade revolution. Nu har det [[s-blasvader|hamnat i blåsväder]] efter att siffrorna visade sig vara påhittade.",
+   "Investerarna [[s-skagget-i-brevladan|står med skägget i brevlådan]]. Grundarna, däremot, har redan flyttat till Portugal."
+  ],
+  "expressions": [
+   "s-blasvader",
+   "s-skagget-i-brevladan"
+  ]
+ },
+ {
+  "id": "s-flytten",
+  "topic": "Bostad",
+  "minutes": 3,
+  "title": "Flytten som gick på en timme",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Vi var åtta kompisar och en hyrd släpvagn. Allt [[s-ga-som-smort|gick som smort]], och soffan kom till och med upp genom trapphuset.",
+   "När jag tappade en lampa sa min bror bara: [[s-ingen-fara|Det är ingen fara]], den var ful ändå."
+  ],
+  "expressions": [
+   "s-ga-som-smort",
+   "s-ingen-fara"
+  ]
+ },
+ {
+  "id": "s-grannen",
+  "topic": "Stad",
+  "minutes": 3,
+  "title": "Grannen med lövblåsen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Klockan sju på söndagsmorgonen startar grannen sin lövblås. Jag [[s-fa-spel|får spel]] varje gång.",
+   "Min sambo har [[s-tjata-hal|tjatat hål i huvudet på mig]] att jag ska prata med honom. Men vad säger man till en man som älskar löv så mycket?"
+  ],
+  "expressions": [
+   "s-fa-spel",
+   "s-tjata-hal"
+  ]
+ },
+ {
+  "id": "s-matpriserna",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "När maten blir dyrare",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Alla [[s-vanda-pa-slantarna|vänder på slantarna]] nu. Jag ser folk i kassan som lägger tillbaka smöret när summan blir för hög.",
+   "Samtidigt [[s-storkovan|tjänar matjättarna storkovan]]. Det är svårt att inte bli lite förbannad."
+  ],
+  "expressions": [
+   "s-vanda-pa-slantarna",
+   "s-storkovan"
+  ]
+ },
+ {
+  "id": "s-ikea",
+  "topic": "Fritid",
+  "minutes": 3,
+  "title": "Bokhyllan som aldrig blev klar",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Jag erkänner: jag [[s-tummen-mitt-i-handen|har tummen mitt i handen]]. Bokhyllan låg i delar på golvet i tre veckor.",
+   "Till slut [[s-trassla-till|trasslade jag till det]] så mycket att två skruvar blev över. Hyllan står fortfarande, men den lutar lite."
+  ],
+  "expressions": [
+   "s-tummen-mitt-i-handen",
+   "s-trassla-till"
+  ]
+ },
+ {
+  "id": "s-vabruari",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Vabruari är här",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Det var meningen att jag skulle presentera för styrelsen i dag. Men [[s-det-sket-sig|det sket sig]], för båda barnen vaknade med feber.",
+   "Chefen [[s-ingen-susning|hade inte en susning]] om att det var vabb-säsong. Nu vet han."
+  ],
+  "expressions": [
+   "s-det-sket-sig",
+   "s-ingen-susning"
+  ]
+ },
+ {
+  "id": "s-fisket",
+  "topic": "Fritid",
+  "minutes": 3,
+  "title": "Fisket som blev en historia",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min farbror berättade att han fick en gädda på tolv kilo. Alla vet att han [[s-dra-en-vals|drar en vals]] varje gång han varit ute med båten.",
+   "Förra året köpte han en begagnad båt på nätet. Han [[s-grisen-i-sacken|köpte grisen i säcken]], för motorn startade aldrig."
+  ],
+  "expressions": [
+   "s-dra-en-vals",
+   "s-grisen-i-sacken"
+  ]
+ },
+ {
+  "id": "s-kunden",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Kunden som alltid skriker",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "På callcentret får man [[s-ta-skit|ta skit]] hela dagarna. En kund kallade mig idiot för att hans paket var försenat.",
+   "Men i dag [[s-saga-ifran|sa jag ifrån]]. Jag sa lugnt att jag gärna hjälper till, men inte om han skriker."
+  ],
+  "expressions": [
+   "s-ta-skit",
+   "s-saga-ifran"
+  ]
+ },
+ {
+  "id": "s-studenten",
+  "topic": "Skola",
+  "minutes": 3,
+  "title": "Sista provet före studenten",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min lillasyster skriver sitt sista prov i dag. Hela familjen [[s-hall-tummarna|håller tummarna]].",
+   "Hon har [[s-ha-flyt|haft flyt]] hela året, så vi är inte så oroliga. Men hon har inte sovit på två nätter."
+  ],
+  "expressions": [
+   "s-hall-tummarna",
+   "s-ha-flyt"
+  ]
+ },
+ {
+  "id": "s-skandalen",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Partiledaren efter skandalen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter rubrikerna har partiledaren [[s-ligga-lagt|legat lågt]] i två veckor. Inga intervjuer, inga inlägg.",
+   "I riksdagen [[s-hanga-lapp|hänger hennes partikamrater läpp]]. Opinionssiffrorna är de sämsta på tio år."
+  ],
+  "expressions": [
+   "s-ligga-lagt",
+   "s-hanga-lapp"
+  ]
+ },
+ {
+  "id": "s-mobilen",
+  "topic": "Teknik",
+  "minutes": 3,
+  "title": "Uppdateringen som ingen bad om",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Telefonen uppdaterades i natt och nu ligger alla appar på fel ställe. Jag [[s-fa-fnatt|fick fnatt]] när jag inte hittade kameran.",
+   "Ärligt talat [[s-vara-less|är jag less på]] att allt ska ändras hela tiden. Varför kan inte saker bara få vara som de är?"
+  ],
+  "expressions": [
+   "s-fa-fnatt",
+   "s-vara-less"
+  ]
+ },
+ {
+  "id": "s-praktikanten",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Praktikanten som tog över mötet",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Den nya praktikanten [[s-ben-i-nasan|har verkligen ben i näsan]]. På tredje dagen höll hon i kundmötet när chefen var sjuk.",
+   "Men hon [[s-rav-bakom-orat|har en räv bakom örat]] också. Hon lät kunden tro att det var hans idé att skriva på direkt."
+  ],
+  "expressions": [
+   "s-ben-i-nasan",
+   "s-rav-bakom-orat"
+  ]
+ },
+ {
+  "id": "s-debatten",
+  "topic": "Politik",
+  "minutes": 3,
+  "title": "Debatten om skolan",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I tv-debatten [[s-sticka-ut-hakan|stack utbildningsministern ut hakan]] och lovade fler lärare inom ett år.",
+   "Oppositionen bad henne [[s-korten-pa-bordet|lägga korten på bordet]]. Varifrån ska pengarna komma, och varifrån ska lärarna komma?"
+  ],
+  "expressions": [
+   "s-sticka-ut-hakan",
+   "s-korten-pa-bordet"
+  ]
+ },
+ {
+  "id": "s-projektet",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Projektet som ingen ville ha",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Alla andra slutade i projektet en efter en. Till slut [[s-svarte-petter|satt jag med Svarte Petter]] och fick förklara förseningen för ledningen.",
+   "Jag var nära att [[s-kasta-in-handduken|kasta in handduken]]. Men en kopp kaffe och en natts sömn senare såg allt lite ljusare ut."
+  ],
+  "expressions": [
+   "s-svarte-petter",
+   "s-kasta-in-handduken"
+  ]
+ },
+ {
+  "id": "s-styrelsen",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Föreningens ordförande hoppar av",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Ordföranden i bostadsrättsföreningen [[s-hoppa-av|hoppade av]] mitt i stambytet. Ingen vill ta över.",
+   "Folk säger att förra styrelsen [[s-smita-fran-notan|smet från notan]] och lämnade en budget med stora hål. Nu får vi andra betala."
+  ],
+  "expressions": [
+   "s-hoppa-av",
+   "s-smita-fran-notan"
+  ]
+ },
+ {
+  "id": "s-kryssningen",
+  "topic": "Fritid",
+  "minutes": 3,
+  "title": "Finlandsbåten en fredag",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Tjugo kollegor på Finlandsbåten. Första kvällen [[s-leva-loppan|levde alla loppan]] i baren till tre på natten.",
+   "Även vår sura ekonomichef [[s-smilbandet|drog på smilbandet]] när kaptenen sjöng karaoke."
+  ],
+  "expressions": [
+   "s-leva-loppan",
+   "s-smilbandet"
+  ]
+ },
+ {
+  "id": "s-podden",
+  "topic": "Kultur",
+  "minutes": 3,
+  "title": "Podden alla pratar om",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min bror lyssnar på en podd med två komiker som pratar om vardagen. Jag [[s-do-av-skratt|dog av skratt]] i bilen i går.",
+   "Den ena låter elak, men han [[s-hjartat-pa-ratta-stallet|har hjärtat på rätta stället]]. Han samlar in pengar till barncancerfonden varje jul."
+  ],
+  "expressions": [
+   "s-do-av-skratt",
+   "s-hjartat-pa-ratta-stallet"
+  ]
+ },
+ {
+  "id": "s-tranaren",
+  "topic": "Sport",
+  "minutes": 3,
+  "title": "Tränaren som aldrig är nöjd",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Tränaren [[s-hacka-pa|hackar på]] målvakten efter varje match. Han gör aldrig något rätt.",
+   "Det börjar [[s-pa-nerverna|gå hela laget på nerverna]]. Några spelare har redan pratat med klubbens ordförande."
+  ],
+  "expressions": [
+   "s-hacka-pa",
+   "s-pa-nerverna"
+  ]
+ },
+ {
+  "id": "s-natten",
+  "topic": "Hälsa",
+  "minutes": 3,
+  "title": "När sömnen blir fel",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter nattskiften i sex veckor har jag [[s-vant-pa-dygnet|vänt på dygnet]] helt. Jag äter frukost klockan fyra på eftermiddagen.",
+   "Men när jag väl sover, [[s-sova-som-en-stock|sover jag som en stock]]. Grannens borrmaskin hör jag inte ens."
+  ],
+  "expressions": [
+   "s-vant-pa-dygnet",
+   "s-sova-som-en-stock"
+  ]
+ },
+ {
+  "id": "s-startupen",
+  "topic": "Teknik",
+  "minutes": 3,
+  "title": "Grundaren som lovar för mycket",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Grundaren pratar om att erövra världen. Investerarna försöker få honom att [[s-hall-dig-pa-mattan|hålla sig på mattan]].",
+   "Hans medgrundare [[s-sticka-nasan-i-blot|sticker inte gärna näsan i blöt]]. Hon säger bara att de ska fokusera på Sverige först."
+  ],
+  "expressions": [
+   "s-hall-dig-pa-mattan",
+   "s-sticka-nasan-i-blot"
+  ]
+ },
+ {
+  "id": "s-kollegan",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Kollegan som gick till chefen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Jag trodde vi var ett team. Sen fick jag höra att min kollega [[s-bakom-ryggen|gått bakom ryggen på mig]] och tagit åt sig äran för analysen.",
+   "Det kändes som att han ville [[s-satta-dit|sätta dit mig]] för förseningen också. Nu skriver jag ner allt i mejl."
+  ],
+  "expressions": [
+   "s-bakom-ryggen",
+   "s-satta-dit"
+  ]
+ },
+ {
+  "id": "s-konserten",
+  "topic": "Kultur",
+  "minutes": 3,
+  "title": "Biljetterna som kostade en förmögenhet",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Biljetterna kostade nästan två tusen. Men vi [[s-valuta-for-pengarna|fick valuta för pengarna]]: tre timmar och fyra extranummer.",
+   "De som sålde biljetterna vidare [[s-rik-pa-kuppen|blev rika på kuppen]]. Det borde vara olagligt."
+  ],
+  "expressions": [
+   "s-valuta-for-pengarna",
+   "s-rik-pa-kuppen"
+  ]
+ },
+ {
+  "id": "s-studentlivet",
+  "topic": "Skola",
+  "minutes": 3,
+  "title": "Sista veckan före CSN",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Det är sista veckan innan CSN kommer och vi [[s-ha-det-knapert|har det knapert]]. Det blir nudlar varje dag.",
+   "Hur folk får det att [[s-ga-jamnt-ut|gå jämnt ut]] i Stockholm förstår jag inte. Hyran tar nästan hela lånet."
+  ],
+  "expressions": [
+   "s-ha-det-knapert",
+   "s-ga-jamnt-ut"
+  ]
+ },
+ {
+  "id": "s-fotbollsklubben",
+  "topic": "Sport",
+  "minutes": 3,
+  "title": "Klubben som tappade allt",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "För fem år sen var klubben i allsvenskan. Sen [[s-ga-at-pipan|gick allt åt pipan]]: dåliga värvningar, skulder och tre tränare på ett år.",
+   "Nu har ekonomin [[s-ga-i-stopet|gått i stöpet]] helt. Supportrarna samlar in pengar för att rädda laget."
+  ],
+  "expressions": [
+   "s-ga-at-pipan",
+   "s-ga-i-stopet"
+  ]
+ },
+ {
+  "id": "s-myndigheten",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Ansökan som fastnade",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min ansökan om uppehållstillstånd har [[s-ga-i-baklas|gått i baklås]]. Ingen på myndigheten vet var pappren är.",
+   "Varje gång jag ringer [[s-krangla-till|krånglar de till det]] lite mer. Nu vill de ha ett intyg som inte längre finns."
+  ],
+  "expressions": [
+   "s-ga-i-baklas",
+   "s-krangla-till"
+  ]
+ },
+ {
+  "id": "s-erbjudandet",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Jobberbjudandet från Oslo",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Jag fick ett erbjudande från ett bolag i Oslo med dubbla lönen. Jag ska [[s-sova-pa-saken|sova på saken]] innan jag svarar.",
+   "Men jag [[s-ha-pa-kann|har på känn]] att min sambo inte vill flytta. Hon har precis börjat på ett nytt jobb."
+  ],
+  "expressions": [
+   "s-sova-pa-saken",
+   "s-ha-pa-kann"
+  ]
+ },
+ {
+  "id": "s-vasen",
+  "topic": "Kultur",
+  "minutes": 3,
+  "title": "Den sprickta vasen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min svärmor tappade en gammal vas på middagen. Hon [[s-hona-av-en-fjader|gjorde en höna av en fjäder]] och grät i en halvtimme.",
+   "Ärligt talat är porslin [[s-inte-min-grej|inte min grej]], så jag förstod inte riktigt problemet."
+  ],
+  "expressions": [
+   "s-hona-av-en-fjader",
+   "s-inte-min-grej"
+  ]
+ },
+ {
+  "id": "s-larm",
+  "topic": "Stad",
+  "minutes": 3,
+  "title": "Bilen som slapp böter",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Parkeringsvakten stod redan vid bilen. Jag sa att jag bara hämtat en medicin åt mamma, och han nickade: [[s-det-koper-jag|Det köper jag]].",
+   "Jag [[s-komma-undan|kom undan]] utan böter. Men jag fick en lång föreläsning om laddplatser."
+  ],
+  "expressions": [
+   "s-det-koper-jag",
+   "s-komma-undan"
+  ]
+ },
+ {
+  "id": "s-stormen",
+  "topic": "Klimat",
+  "minutes": 3,
+  "title": "Stormen som tog taket",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Stormen tog halva taket på sommarstugan. Men vi [[s-tur-i-oturen|hade tur i oturen]]: trädet föll bredvid bilen, inte på den.",
+   "Grannen [[s-stod-pall|stod pall]] hela natten med en presenning. Han är sjuttiofem år."
+  ],
+  "expressions": [
+   "s-tur-i-oturen",
+   "s-stod-pall"
+  ]
+ },
+ {
+  "id": "s-semestern",
+  "topic": "Fritid",
+  "minutes": 3,
+  "title": "Första dagen på semestern",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter ett helt år utan ledighet ska jag bara [[s-ta-igen-sig|ta igen mig]]. Ingen mejl, ingen telefon.",
+   "Men så ringde chefen redan på måndagsmorgonen. Jag [[s-tagen-pa-sangen|blev helt tagen på sängen]] och svarade av ren reflex."
+  ],
+  "expressions": [
+   "s-ta-igen-sig",
+   "s-tagen-pa-sangen"
+  ]
+ },
+ {
+  "id": "s-forhandlingen",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "Avtalsrörelsen står still",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Facket och arbetsgivarna har [[s-trampa-vatten|trampat vatten]] i tre veckor. Ingen vill ge med sig.",
+   "Medlarna säger att förhandlingarna [[s-kora-fast|har kört fast]] på frågan om pensioner."
+  ],
+  "expressions": [
+   "s-trampa-vatten",
+   "s-kora-fast"
+  ]
+ },
+ {
+  "id": "s-influencern",
+  "topic": "Teknik",
+  "minutes": 3,
+  "title": "Influencern som tror på sig själv",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min kusin har tolv tusen följare och tror att hon är kändis. Hennes mamma försöker [[s-ner-pa-jorden|ta ner henne på jorden]].",
+   "Men kusinen [[s-svava-pa-moln|svävar på moln]]. Hon har redan sagt upp sig från jobbet på kaféet."
+  ],
+  "expressions": [
+   "s-ner-pa-jorden",
+   "s-svava-pa-moln"
+  ]
+ },
+ {
+  "id": "s-intervjun",
+  "topic": "Media",
+  "minutes": 3,
+  "title": "Intervjun som gick snett",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Reportern försökte [[s-orden-i-munnen|lägga orden i munnen på]] ministern. Hon log och svarade på en helt annan fråga.",
+   "Efteråt sa ministerns presschef att hon borde [[s-linda-in|sluta linda in det]] och bara svara ja eller nej."
+  ],
+  "expressions": [
+   "s-orden-i-munnen",
+   "s-linda-in"
+  ]
+ },
+ {
+  "id": "s-forortsdebatten",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Alla i samma påse",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Varje gång något händer i förorten [[s-over-en-kam|drar politikerna alla över en kam]]. Som om alla som bor här var problemet.",
+   "Min granne [[s-ligger-i|ligger i]] med två jobb och läxhjälp på kvällarna. Ingen pratar om honom."
+  ],
+  "expressions": [
+   "s-over-en-kam",
+   "s-ligger-i"
+  ]
+ },
+ {
+  "id": "s-julhandeln",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "En dag i julhandeln",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Jag jobbar i en leksaksbutik i december och [[s-haggen-av-sig|jobbar häcken av mig]]. Kön går ut på gatan.",
+   "Vi [[s-full-rulle|har full rulle]] från tio till nio. Lunchen äter jag stående bakom kassan."
+  ],
+  "expressions": [
+   "s-haggen-av-sig",
+   "s-full-rulle"
+  ]
+ },
+ {
+  "id": "s-hemtjansten",
+  "topic": "Hälsa",
+  "minutes": 3,
+  "title": "En dag i hemtjänsten",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Undersköterskorna i hemtjänsten [[s-springa-benen-av-sig|springer benen av sig]]. Femton besök på åtta timmar.",
+   "Om någon blir sjuk [[s-efterkalken|kommer hela schemat på efterkälken]]. Då får de gamla vänta på sin lunch."
+  ],
+  "expressions": [
+   "s-springa-benen-av-sig",
+   "s-efterkalken"
+  ]
+ },
+ {
+  "id": "s-bygget",
+  "topic": "Bostad",
+  "minutes": 3,
+  "title": "Bygget som gick fort",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Först trodde ingen på det nya bostadsområdet. Men sen [[s-som-taget|gick det som tåget]]: tre hus på ett år.",
+   "Byggchefen kallade in alla för att [[s-ta-ett-snack|ta ett snack]] om säkerheten. Det går fort, men ingen får skada sig."
+  ],
+  "expressions": [
+   "s-som-taget",
+   "s-ta-ett-snack"
+  ]
+ },
+ {
+  "id": "s-midsommar",
+  "topic": "Fritid",
+  "minutes": 3,
+  "title": "Midsommar på landet",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter sillen och nubben [[s-slappa-loss|släppte alla loss]]. Till och med farfar dansade små grodorna.",
+   "Mormor sa att man ska [[s-nypa-salt|ta väderprognosen med en nypa salt]]. Den lovade regn, men solen sken hela kvällen."
+  ],
+  "expressions": [
+   "s-slappa-loss",
+   "s-nypa-salt"
+  ]
+ },
+ {
+  "id": "s-feedbacken",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Feedbacken på fredagen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Chefen sa att min rapport var lite tunn. Jag [[s-ta-illa-upp|tog illa upp]] och var sur hela helgen.",
+   "Min sambo sa att jag inte ska [[s-ta-at-sig|ta åt mig]] så mycket. Hon har rätt, men det är lättare sagt än gjort."
+  ],
+  "expressions": [
+   "s-ta-illa-upp",
+   "s-ta-at-sig"
+  ]
+ },
+ {
+  "id": "s-presentationen",
+  "topic": "Skola",
+  "minutes": 3,
+  "title": "Presentationen inför klassen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Mitt i presentationen [[s-tappa-traden|tappade jag tråden]] helt. Jag stod där och tittade på min egen bild.",
+   "Jag försökte [[s-god-min|hålla god min]] och skojade om att datorn hade glömt texten."
+  ],
+  "expressions": [
+   "s-tappa-traden",
+   "s-god-min"
+  ]
+ },
+ {
+  "id": "s-baby",
+  "topic": "Familj",
+  "minutes": 3,
+  "title": "Första gången man ser bebisen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "När min bror kom ut från förlossningen [[s-le-som-ett-fan|log han som ett fån]]. Han kunde inte sluta.",
+   "Jag gick in för att [[s-kolla-laget|kolla läget]]. Bebisen sov, och mamman åt en macka med ost."
+  ],
+  "expressions": [
+   "s-le-som-ett-fan",
+   "s-kolla-laget"
+  ]
+ },
+ {
+  "id": "s-trafiken",
+  "topic": "Stad",
+  "minutes": 3,
+  "title": "Morgonrusningen på Essingeleden",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Bilen framför stod still i tio minuter. Föraren bakom mig [[s-tappa-det|tappade det]] och tutade oavbrutet.",
+   "Till slut [[s-flippa-ur|flippade han ur]] helt, klev ut och började skrika på ingen särskild."
+  ],
+  "expressions": [
+   "s-tappa-det",
+   "s-flippa-ur"
+  ]
+ },
+ {
+  "id": "s-traningen",
+  "topic": "Hälsa",
+  "minutes": 3,
+  "title": "Nyårslöftet i februari",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "I januari gick jag till gymmet varje dag. Nu i februari måste jag [[s-ta-sig-i-kragen|ta mig i kragen]] för att ens gå en gång i veckan.",
+   "Min PT sa att jag ska [[s-skarpa-sig|skärpa mig]]. Hon har inte fel, men det är mörkt och kallt."
+  ],
+  "expressions": [
+   "s-ta-sig-i-kragen",
+   "s-skarpa-sig"
+  ]
+ },
+ {
+  "id": "s-bedragaren",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Samtalet från banken",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "En man ringde min pappa och sa att han var från banken. Pappa [[s-bli-blast|blev blåst]] på trettio tusen.",
+   "Bankens säkerhetsavdelning gav pappa [[s-fa-pa-moppe|på moppe]] för att han lämnat ut koden. Det kändes orättvist."
+  ],
+  "expressions": [
+   "s-bli-blast",
+   "s-fa-pa-moppe"
+  ]
+ },
+ {
+  "id": "s-recensionen",
+  "topic": "Kultur",
+  "minutes": 3,
+  "title": "Restaurangen som fick sågning",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Den nya restaurangen [[s-fick-en-kanga|fick en känga]] i morgontidningen. Recensenten kallade köttet läderartat.",
+   "Men kocken [[s-stod-pa-sig|står på sig]]. Han säger att recensenten inte förstår modern mat."
+  ],
+  "expressions": [
+   "s-fick-en-kanga",
+   "s-stod-pa-sig"
+  ]
+ },
+ {
+  "id": "s-kontoret",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Kärlek vid kaffemaskinen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min kollega Emil [[s-gott-oga|har ett gott öga till]] tjejen på ekonomi. Han går och hämtar kaffe sex gånger om dagen.",
+   "I fredags satt de bredvid varandra på afterworken, och det [[s-det-klickade|klickade direkt]]. Nu fikar de varje dag."
+  ],
+  "expressions": [
+   "s-gott-oga",
+   "s-det-klickade"
+  ]
+ },
+ {
+  "id": "s-datorn",
+  "topic": "Teknik",
+  "minutes": 3,
+  "title": "Datorn som dog",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min gamla laptop [[s-trilla-av-pinn|trillade av pinn]] mitt i deklarationen. Skärmen blev svart och vägrade vakna.",
+   "Teknikern sa att hårddisken [[s-kola-vippen|hade kolat vippen]] för länge sen. Datorn hade levt på lånad tid."
+  ],
+  "expressions": [
+   "s-trilla-av-pinn",
+   "s-kola-vippen"
+  ]
+ },
+ {
+  "id": "s-pensionaren",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Pensionären som springer maraton",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min granne är åttio år och [[s-pigg-som-en-mort|pigg som en mört]]. Han springer fem kilometer varje morgon, även i januari.",
+   "Han säger att man måste [[s-angan-uppe|hålla ångan uppe]] när man blir gammal. Annars rostar man, säger han."
+  ],
+  "expressions": [
+   "s-pigg-som-en-mort",
+   "s-angan-uppe"
+  ]
+ },
+ {
+  "id": "s-vardcentralen",
+  "topic": "Hälsa",
+  "minutes": 3,
+  "title": "Läkaren som inte hinner",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Distriktsläkaren har [[s-kort-slut-pa-sig|kört slut på sig]]. Hon tar fyrtio patienter om dagen och har inte haft semester på två år.",
+   "Regionen [[s-pa-hal-is|är ute på hal is]] när de skär i budgeten. Snart finns det ingen kvar som vill jobba där."
+  ],
+  "expressions": [
+   "s-kort-slut-pa-sig",
+   "s-pa-hal-is"
+  ]
+ },
+ {
+  "id": "s-hyresvarden",
+  "topic": "Bostad",
+  "minutes": 3,
+  "title": "Hyresvärden och vattenskadan",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Jag [[s-horn-i-sidan|har haft ett horn i sidan till]] min hyresvärd sen han vägrade laga duschen i fjol.",
+   "Nu när taket läcker låtsas han att han [[s-bakom-flotet|är bakom flötet]]. Han förstår inte vilket vatten jag pratar om."
+  ],
+  "expressions": [
+   "s-horn-i-sidan",
+   "s-bakom-flotet"
+  ]
+ },
+ {
+  "id": "s-polisen",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Polisen och festen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Grannarna ringde polisen när festen blev för högljudd. Polisen [[s-hardhandskarna|tog i med hårdhandskarna]] och tömde lägenheten på tio minuter.",
+   "Värden sa efteråt att [[s-inte-hela-varlden|det inte var hela världen]]. Ingen blev skadad, och nästa fest blir tystare."
+  ],
+  "expressions": [
+   "s-hardhandskarna",
+   "s-inte-hela-varlden"
+  ]
+ },
+ {
+  "id": "s-tagresan",
+  "topic": "Stad",
+  "minutes": 3,
+  "title": "Tåget som var försenat",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Tåget till Göteborg var försenat en timme. Men [[s-ingen-ko-pa-isen|det är ingen ko på isen]], sa konduktören, ni hinner till ert möte.",
+   "En man bakom mig ropade att han skulle [[s-lagga-av|lägga av]] med SJ för alltid. Alla visste att han inte skulle det."
+  ],
+  "expressions": [
+   "s-ingen-ko-pa-isen",
+   "s-lagga-av"
+  ]
+ },
+ {
+  "id": "s-rekryteraren",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Rekryteraren på LinkedIn",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "En rekryterare skickade mig samma meddelande för femte gången. Jag var nära att säga åt honom att [[s-dra-at-skogen|dra åt skogen]].",
+   "Hans chef [[s-ga-bananas|gick bananas]] när han fick veta att samma kandidat kontaktats fem gånger."
+  ],
+  "expressions": [
+   "s-dra-at-skogen",
+   "s-ga-bananas"
+  ]
+ },
+ {
+  "id": "s-artisten",
+  "topic": "Kultur",
+  "minutes": 3,
+  "title": "Den nya artisten från Malmö",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Rapparen från Malmö [[s-pa-g|är på G]]. Hennes första låt har en miljon lyssningar på Spotify.",
+   "Min lillebror säger att [[s-inte-klokt|det är inte klokt]] hur bra hon är. Han har lyssnat på låten tjugo gånger i dag."
+  ],
+  "expressions": [
+   "s-pa-g",
+   "s-inte-klokt"
+  ]
+ },
+ {
+  "id": "s-byggfirman",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "Byggfirman som försvann",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Byggfirman tog betalt i förskott och försvann. Nu får vi [[s-ta-skeden|ta skeden i vacker hand]] och renovera badrummet själva.",
+   "Firmans ägare [[s-sno-sig|snodde sig]] ur alla frågor när reportern ringde. Han visste plötsligt ingenting."
+  ],
+  "expressions": [
+   "s-ta-skeden",
+   "s-sno-sig"
+  ]
+ },
+ {
+  "id": "s-ai-kursen",
+  "topic": "Teknik",
+  "minutes": 3,
+  "title": "Kursen om AI på jobbet",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Chefen anmälde alla till en kurs om AI. Halva gänget [[s-hanga-med|hängde inte med]] efter första timmen.",
+   "Men vår nya kollega [[s-pa-hugget|var på hugget]] och ställde frågor hela dagen. Föreläsaren blev nästan trött."
+  ],
+  "expressions": [
+   "s-hanga-med",
+   "s-pa-hugget"
+  ]
+ },
+ {
+  "id": "s-ishockey",
+  "topic": "Sport",
+  "minutes": 3,
+  "title": "Derbyt i Globen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter en ful tackling skrek tränaren åt motståndarna att [[s-halla-kaften|hålla käften]]. Han fick en varning av domaren.",
+   "Till slut [[s-bita-i-graset|fick bortalaget bita i gräset]] med fem mot ett. Supportrarna sjöng hela vägen hem."
+  ],
+  "expressions": [
+   "s-halla-kaften",
+   "s-bita-i-graset"
+  ]
+ },
+ {
+  "id": "s-sommarjobbet",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Sommarjobbaren som inte gör något",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Sommarjobbaren [[s-glida-runt|glider runt]] på lagret hela dagarna med telefonen i handen.",
+   "Förmannen sa att han inte ville [[s-en-grej-av|göra en grej av det]], men att något måste hända. Annars blir det inget jobb nästa år."
+  ],
+  "expressions": [
+   "s-glida-runt",
+   "s-en-grej-av"
+  ]
+ },
+ {
+  "id": "s-reklamen",
+  "topic": "Samhälle",
+  "minutes": 3,
+  "title": "Reklamen som lovar allt",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Reklamen [[s-griller-i-huvudet|sätter griller i huvudet på]] tonåringarna. Alla tror att man blir rik på krypto.",
+   "Min kusin [[s-en-small|åkte på en smäll]] i våras och förlorade allt han sparat från sommarjobbet."
+  ],
+  "expressions": [
+   "s-griller-i-huvudet",
+   "s-en-small"
+  ]
+ },
+ {
+  "id": "s-studentfesten",
+  "topic": "Skola",
+  "minutes": 3,
+  "title": "Studentfesten i parken",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Studenterna [[s-leva-rovare|levde rövare]] i parken till klockan två. Grannarna var inte glada.",
+   "Klassens två ledare hade [[s-snacka-ihop-sig|snackat ihop sig]] om att alla skulle ha samma solglasögon. Det såg väldigt roligt ut."
+  ],
+  "expressions": [
+   "s-leva-rovare",
+   "s-snacka-ihop-sig"
+  ]
+ },
+ {
+  "id": "s-bilresan",
+  "topic": "Fritid",
+  "minutes": 3,
+  "title": "Bilresan till fjällen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Pappa tankar alltid två gånger på vägen. Han vill [[s-det-sakra|ta det säkra före det osäkra]], säger han.",
+   "I Östersund [[s-tva-flugor|slog vi två flugor i en smäll]]: vi åt lunch och köpte nya skidor i samma köpcentrum."
+  ],
+  "expressions": [
+   "s-det-sakra",
+   "s-tva-flugor"
+  ]
+ },
+ {
+  "id": "s-provet",
+  "topic": "Hälsa",
+  "minutes": 3,
+  "title": "Provsvaren från sjukhuset",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Mamma fick sina provsvar i går. Allt såg bra ut, [[s-peppar-peppar|peppar peppar ta i trä]].",
+   "Läkaren sa att hon [[s-pa-topp|är på topp]] för sin ålder. Hon firade med en kanelbulle."
+  ],
+  "expressions": [
+   "s-peppar-peppar",
+   "s-pa-topp"
+  ]
+ },
+ {
+  "id": "s-hostdepp",
+  "topic": "Hälsa",
+  "minutes": 3,
+  "title": "November i Sverige",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "De flesta jag känner [[s-ma-prima|mår inte prima]] i november. Mörkt klockan tre och regn varje dag.",
+   "Min kompis [[s-fatt-nog|har fått nog]] och har bokat en resa till Kanarieöarna. Hon åker på fredag."
+  ],
+  "expressions": [
+   "s-ma-prima",
+   "s-fatt-nog"
+  ]
+ },
+ {
+  "id": "s-foraldramotet",
+  "topic": "Skola",
+  "minutes": 3,
+  "title": "Föräldramötet i trean",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "På föräldramötet ville alla [[s-tycka-till|tycka till]] om allt, från läxor till mellanmål.",
+   "En pappa [[s-lagga-sig-i|lade sig i]] lärarens planering så mycket att mötet drog över en timme."
+  ],
+  "expressions": [
+   "s-tycka-till",
+   "s-lagga-sig-i"
+  ]
+ },
+ {
+  "id": "s-efterfesten",
+  "topic": "Fritid",
+  "minutes": 3,
+  "title": "Söndagen efter bröllopet",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Efter bröllopet sa min morbror att han behövde [[s-aterstallare|ta en återställare]]. Han beställde en öl till frukost.",
+   "Brudparet [[s-ha-kemi|har verkligen kemi]], sa alla. De dansade hela natten utan att tröttna."
+  ],
+  "expressions": [
+   "s-aterstallare",
+   "s-ha-kemi"
+  ]
  }
 ]

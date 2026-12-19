@@ -7327,5 +7327,2453 @@
   },
   "register": "Vardagligt · Lite spydigt",
   "note": "Nästan alltid kritiskt: någon har haft det för lätt."
+ },
+ {
+  "id": "s-pudel",
+  "text": "göra en pudel",
+  "meaning": "be om ursäkt offentligt och ödmjukt",
+  "english": {
+   "word": "make a public apology",
+   "definition": "to apologise publicly and humbly"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%B6ra_en_pudel"
+  },
+  "register": "Vardagligt · Politik",
+  "note": "Svensk specialitet: ordet kommer från en reklamfilm där en pudel kröp ihop. Hörs i varje politisk skandal."
+ },
+ {
+  "id": "s-aka-dit",
+  "text": "åka dit",
+  "meaning": "bli påkommen, bli fast",
+  "english": {
+   "word": "get caught",
+   "definition": "to be caught out"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%C3%A5ka_dit"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>bli påkommen</em>, som är neutralt. <em>Åka dit</em> används om allt från fortkörning till fusk."
+ },
+ {
+  "id": "s-is-i-magen",
+  "text": "ha is i magen",
+  "meaning": "vara lugn och kall i en pressad situation",
+  "english": {
+   "word": "have nerves of steel",
+   "definition": "to stay calm under pressure"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_is_i_magen"
+  },
+  "register": "Vardagligt",
+  "note": "Används ofta om idrottare och förhandlare."
+ },
+ {
+  "id": "s-ge-jarnet",
+  "text": "ge järnet",
+  "meaning": "anstränga sig till max",
+  "english": {
+   "word": "give it everything",
+   "definition": "to make a maximum effort"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ge_j%C3%A4rnet"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Järnet</em> syftar på gaspedalen. Jämför <em>köra på för fullt</em>."
+ },
+ {
+  "id": "s-snacka-skit",
+  "text": "snacka skit",
+  "meaning": "prata illa om någon eller prata strunt",
+  "english": {
+   "word": "talk trash",
+   "definition": "to badmouth people or talk nonsense"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/snacka_skit"
+  },
+  "register": "Slang · Lite grovt",
+  "note": "Två betydelser: skvallra elakt eller bara prata strunt. Sammanhanget avgör."
+ },
+ {
+  "id": "s-tappa-sugen",
+  "text": "tappa sugen",
+  "meaning": "förlora lusten eller modet",
+  "english": {
+   "word": "lose heart",
+   "definition": "to lose one's motivation or courage"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tappa_sugen"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Sugen</em> är lust. Motsatsen: <em>bli sugen på något</em>."
+ },
+ {
+  "id": "s-koll-pa-laget",
+  "text": "ha koll på läget",
+  "meaning": "veta vad som händer och ha situationen under kontroll",
+  "english": {
+   "word": "be on top of things",
+   "definition": "to know what's going on"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_koll_p%C3%A5_l%C3%A4get"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Koll</em> är kort för kontroll. <em>Har du koll?</em> betyder ungefär: vet du?"
+ },
+ {
+  "id": "s-gilla-laget",
+  "text": "gilla läget",
+  "meaning": "acceptera en situation man inte kan ändra",
+  "english": {
+   "word": "make the best of it",
+   "definition": "to accept a situation you can't change"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/gilla_l%C3%A4get"
+  },
+  "register": "Vardagligt",
+  "note": "Inte att man tycker om läget, utan att man slutar klaga."
+ },
+ {
+  "id": "s-fa-nobben",
+  "text": "få nobben",
+  "meaning": "bli avvisad",
+  "english": {
+   "word": "get the brush-off",
+   "definition": "to be turned down"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_nobben"
+  },
+  "register": "Vardagligt",
+  "note": "Man kan också <em>ge någon nobben</em>. Ofta om dejting och jobbansökningar."
+ },
+ {
+  "id": "s-samma-vaglangd",
+  "text": "vara på samma våglängd",
+  "meaning": "förstå varandra och tänka likadant",
+  "english": {
+   "word": "be on the same wavelength",
+   "definition": "to understand each other easily"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_p%C3%A5_samma_v%C3%A5gl%C3%A4ngd"
+  },
+  "register": "Vardagligt",
+  "note": "Bilden kommer från radio. Jämför <em>det klickade</em>."
+ },
+ {
+  "id": "s-ga-i-vaggen",
+  "text": "gå i väggen",
+  "meaning": "bli utbränd",
+  "english": {
+   "word": "burn out",
+   "definition": "to collapse from exhaustion and stress"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_i_v%C3%A4ggen"
+  },
+  "register": "Vardagligt · Hälsa",
+  "note": "Mycket vanligt i Sverige, där utbrändhet är ett stort samtalsämne."
+ },
+ {
+  "id": "s-bita-ihop",
+  "text": "bita ihop",
+  "meaning": "hålla ut trots smärta eller svårigheter",
+  "english": {
+   "word": "grit one's teeth",
+   "definition": "to endure without complaining"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/bita_ihop"
+  },
+  "register": "Vardagligt",
+  "note": "Positivt eller kritiskt: att bita ihop för länge kan vara farligt."
+ },
+ {
+  "id": "s-ont-i-haret",
+  "text": "ha ont i håret",
+  "meaning": "vara bakfull",
+  "english": {
+   "word": "be hungover",
+   "definition": "to feel ill after drinking"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_ont_i_h%C3%A5ret"
+  },
+  "register": "Vardagligt · Skämtsamt",
+  "note": "Jämför <em>vara bakis</em>, som är ännu mer slang."
+ },
+ {
+  "id": "s-pa-lyset",
+  "text": "vara på lyset",
+  "meaning": "vara lite berusad",
+  "english": {
+   "word": "be tipsy",
+   "definition": "to be slightly drunk"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_p%C3%A5_lyset"
+  },
+  "register": "Vardagligt",
+  "note": "Mildare än <em>full</em>. Ofta lite skämtsamt."
+ },
+ {
+  "id": "s-blasvader",
+  "text": "hamna i blåsväder",
+  "meaning": "bli kritiserad, få problem i offentligheten",
+  "english": {
+   "word": "come under fire",
+   "definition": "to face public criticism"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/hamna_i_bl%C3%A5sv%C3%A4der"
+  },
+  "register": "Vardagligt · Nyheter",
+  "note": "Vanligt i nyheter om politiker och företag."
+ },
+ {
+  "id": "s-skagget-i-brevladan",
+  "text": "stå med skägget i brevlådan",
+  "meaning": "hamna i en pinsam eller dålig situation",
+  "english": {
+   "word": "be left in the lurch",
+   "definition": "to be caught in an embarrassing or bad position"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/st%C3%A5_med_sk%C3%A4gget_i_brevl%C3%A5dan"
+  },
+  "register": "Vardagligt",
+  "note": "Bilden: någon som fastnat med skägget i brevinkastet."
+ },
+ {
+  "id": "s-ga-som-smort",
+  "text": "gå som smort",
+  "meaning": "gå mycket smidigt",
+  "english": {
+   "word": "go like clockwork",
+   "definition": "to go very smoothly"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_som_smort"
+  },
+  "register": "Vardagligt",
+  "note": "Smort betyder insmord med fett, så ingenting kärvar."
+ },
+ {
+  "id": "s-ingen-fara",
+  "text": "det är ingen fara",
+  "meaning": "det gör inget, oroa dig inte",
+  "english": {
+   "word": "no worries",
+   "definition": "it doesn't matter, don't worry"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/det_%C3%A4r_ingen_fara"
+  },
+  "register": "Vardagligt",
+  "note": "Säg det när någon ber om ursäkt. Kortare: <em>ingen fara</em>."
+ },
+ {
+  "id": "s-fa-spel",
+  "text": "få spel",
+  "meaning": "bli galen av irritation",
+  "english": {
+   "word": "go nuts",
+   "definition": "to lose one's temper"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_spel"
+  },
+  "register": "Slang",
+  "note": "Jämför <em>få fnatt</em>, som är snarlikt."
+ },
+ {
+  "id": "s-tjata-hal",
+  "text": "tjata hål i huvudet på någon",
+  "meaning": "tjata väldigt mycket",
+  "english": {
+   "word": "nag someone to death",
+   "definition": "to nag someone endlessly"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tjata_h%C3%A5l_i_huvudet_p%C3%A5"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Tjata</em> = säga samma sak om och om igen."
+ },
+ {
+  "id": "s-vanda-pa-slantarna",
+  "text": "vända på slantarna",
+  "meaning": "vara sparsam och tänka på varje krona",
+  "english": {
+   "word": "count every penny",
+   "definition": "to be careful with money"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/v%C3%A4nda_p%C3%A5_slantarna"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Slant</em> = mynt."
+ },
+ {
+  "id": "s-storkovan",
+  "text": "tjäna storkovan",
+  "meaning": "tjäna väldigt mycket pengar",
+  "english": {
+   "word": "make a killing",
+   "definition": "to earn a lot of money"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tj%C3%A4na_storkovan"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Kovan</em> är ett gammalt ord för vinst. Används ofta lite kritiskt."
+ },
+ {
+  "id": "s-tummen-mitt-i-handen",
+  "text": "ha tummen mitt i handen",
+  "meaning": "vara klumpig och dålig på praktiska saker",
+  "english": {
+   "word": "be all thumbs",
+   "definition": "to be clumsy with one's hands"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_tummen_mitt_i_handen"
+  },
+  "register": "Vardagligt",
+  "note": "Skämtsamt om sig själv eller andra."
+ },
+ {
+  "id": "s-trassla-till",
+  "text": "trassla till det",
+  "meaning": "göra något rörigt och komplicerat",
+  "english": {
+   "word": "make a mess of it",
+   "definition": "to muddle things up"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/trassla_till_det"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>krångla till det</em>, nästan samma sak."
+ },
+ {
+  "id": "s-det-sket-sig",
+  "text": "det sket sig",
+  "meaning": "det misslyckades",
+  "english": {
+   "word": "it went pear-shaped",
+   "definition": "it went wrong"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/det_sket_sig"
+  },
+  "register": "Slang · Lite grovt",
+  "note": "Mycket vanligt i talspråk. Fint alternativ: <em>det gick inte</em>."
+ },
+ {
+  "id": "s-ingen-susning",
+  "text": "inte ha en susning",
+  "meaning": "inte ha någon aning",
+  "english": {
+   "word": "not have a clue",
+   "definition": "to have no idea at all"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/inte_ha_en_susning"
+  },
+  "register": "Vardagligt",
+  "note": "Starkare än <em>inte ha en aning</em>."
+ },
+ {
+  "id": "s-dra-en-vals",
+  "text": "dra en vals",
+  "meaning": "ljuga eller överdriva för att lura någon",
+  "english": {
+   "word": "spin a yarn",
+   "definition": "to tell a tall story"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dra_en_vals"
+  },
+  "register": "Vardagligt",
+  "note": "Används ofta överseende, inte strängt."
+ },
+ {
+  "id": "s-grisen-i-sacken",
+  "text": "köpa grisen i säcken",
+  "meaning": "köpa något utan att kontrollera det först",
+  "english": {
+   "word": "buy a pig in a poke",
+   "definition": "to buy something without inspecting it"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%B6pa_grisen_i_s%C3%A4cken"
+  },
+  "register": "Vardagligt",
+  "note": "Klassiskt råd vid köp på nätet."
+ },
+ {
+  "id": "s-ta-skit",
+  "text": "ta skit",
+  "meaning": "finna sig i dålig behandling",
+  "english": {
+   "word": "take crap",
+   "definition": "to put up with being treated badly"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_skit"
+  },
+  "register": "Slang · Lite grovt",
+  "note": "Ofta i negation: <em>jag tar ingen skit</em>."
+ },
+ {
+  "id": "s-saga-ifran",
+  "text": "säga ifrån",
+  "meaning": "protestera, sätta gränser",
+  "english": {
+   "word": "speak up",
+   "definition": "to object or set a boundary"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4ga_ifr%C3%A5n"
+  },
+  "register": "Vardagligt",
+  "note": "Positivt laddat: att stå upp för sig själv."
+ },
+ {
+  "id": "s-hall-tummarna",
+  "text": "hålla tummarna",
+  "meaning": "önska någon lycka till",
+  "english": {
+   "word": "keep one's fingers crossed",
+   "definition": "to hope for someone's luck"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A5lla_tummarna"
+  },
+  "register": "Vardagligt",
+  "note": "Svenskar håller tummarna, engelsmän korsar fingrarna."
+ },
+ {
+  "id": "s-ha-flyt",
+  "text": "ha flyt",
+  "meaning": "ha tur, att allt går lätt",
+  "english": {
+   "word": "be on a roll",
+   "definition": "to have things go one's way"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_flyt"
+  },
+  "register": "Vardagligt",
+  "note": "Motsatsen: <em>ha otur</em> eller <em>ha motvind</em>."
+ },
+ {
+  "id": "s-ligga-lagt",
+  "text": "ligga lågt",
+  "meaning": "hålla sig undan och inte synas",
+  "english": {
+   "word": "lie low",
+   "definition": "to keep out of sight"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ligga_l%C3%A5gt"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>hålla låg profil</em>."
+ },
+ {
+  "id": "s-hanga-lapp",
+  "text": "hänga läpp",
+  "meaning": "vara sur och nedstämd",
+  "english": {
+   "word": "sulk",
+   "definition": "to mope, to look glum"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A4nga_l%C3%A4pp"
+  },
+  "register": "Vardagligt",
+  "note": "Bilden: underläppen som hänger ner."
+ },
+ {
+  "id": "s-fa-fnatt",
+  "text": "få fnatt",
+  "meaning": "bli galen av irritation eller stress",
+  "english": {
+   "word": "freak out",
+   "definition": "to go crazy with irritation"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_fnatt"
+  },
+  "register": "Vardagligt",
+  "note": "Mycket likt <em>få spel</em>."
+ },
+ {
+  "id": "s-vara-less",
+  "text": "vara less på något",
+  "meaning": "vara trött på något",
+  "english": {
+   "word": "be fed up with something",
+   "definition": "to be tired of something"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_less_p%C3%A5"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>ha fått nog</em>."
+ },
+ {
+  "id": "s-ben-i-nasan",
+  "text": "ha ben i näsan",
+  "meaning": "vara bestämd och tuff",
+  "english": {
+   "word": "have backbone",
+   "definition": "to be tough and determined"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_ben_i_n%C3%A4san"
+  },
+  "register": "Vardagligt",
+  "note": "Positivt: någon som inte låter sig köras över."
+ },
+ {
+  "id": "s-rav-bakom-orat",
+  "text": "ha en räv bakom örat",
+  "meaning": "vara listig",
+  "english": {
+   "word": "be a sly one",
+   "definition": "to be cunning"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_en_r%C3%A4v_bakom_%C3%B6rat"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta lite beundrande, inte bara negativt."
+ },
+ {
+  "id": "s-sticka-ut-hakan",
+  "text": "sticka ut hakan",
+  "meaning": "ta en risk genom att säga något djärvt",
+  "english": {
+   "word": "stick one's neck out",
+   "definition": "to take a risk by saying something bold"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sticka_ut_hakan"
+  },
+  "register": "Vardagligt",
+  "note": "Bilden kommer från boxning: hakan är sårbar."
+ },
+ {
+  "id": "s-korten-pa-bordet",
+  "text": "lägga korten på bordet",
+  "meaning": "vara helt öppen med fakta",
+  "english": {
+   "word": "put one's cards on the table",
+   "definition": "to be completely open"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/l%C3%A4gga_korten_p%C3%A5_bordet"
+  },
+  "register": "Vardagligt",
+  "note": "Från kortspel. Används ofta som krav i debatter."
+ },
+ {
+  "id": "s-svarte-petter",
+  "text": "sitta med Svarte Petter",
+  "meaning": "bli den som får ta ansvar för ett problem",
+  "english": {
+   "word": "be left holding the baby",
+   "definition": "to be stuck with the blame"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sitta_med_Svarte_Petter"
+  },
+  "register": "Vardagligt",
+  "note": "Från kortspelet Svarte Petter, där förloraren har det kortet kvar."
+ },
+ {
+  "id": "s-kasta-in-handduken",
+  "text": "kasta in handduken",
+  "meaning": "ge upp",
+  "english": {
+   "word": "throw in the towel",
+   "definition": "to give up"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kasta_in_handduken"
+  },
+  "register": "Vardagligt",
+  "note": "Från boxning, precis som på engelska."
+ },
+ {
+  "id": "s-hoppa-av",
+  "text": "hoppa av",
+  "meaning": "lämna ett uppdrag eller en grupp",
+  "english": {
+   "word": "drop out",
+   "definition": "to quit a role or group"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/hoppa_av"
+  },
+  "register": "Vardagligt",
+  "note": "Används om allt från utbildningar till politiska partier."
+ },
+ {
+  "id": "s-smita-fran-notan",
+  "text": "smita från notan",
+  "meaning": "undvika att betala eller ta ansvar",
+  "english": {
+   "word": "dodge the bill",
+   "definition": "to avoid paying or taking responsibility"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/smita_fr%C3%A5n_notan"
+  },
+  "register": "Vardagligt",
+  "note": "Bokstavligt på restaurang, bildligt i politik."
+ },
+ {
+  "id": "s-leva-loppan",
+  "text": "leva loppan",
+  "meaning": "festa och ha roligt",
+  "english": {
+   "word": "live it up",
+   "definition": "to party and have fun"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/leva_loppan"
+  },
+  "register": "Vardagligt",
+  "note": "Lite gammaldags men fortfarande vanligt."
+ },
+ {
+  "id": "s-smilbandet",
+  "text": "dra på smilbandet",
+  "meaning": "le lite",
+  "english": {
+   "word": "crack a smile",
+   "definition": "to smile slightly"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dra_p%C3%A5_smilbandet"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta om någon som annars är allvarlig."
+ },
+ {
+  "id": "s-do-av-skratt",
+  "text": "dö av skratt",
+  "meaning": "skratta väldigt mycket",
+  "english": {
+   "word": "die laughing",
+   "definition": "to laugh very hard"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/d%C3%B6_av_skratt"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>skratta ihjäl sig</em>."
+ },
+ {
+  "id": "s-hjartat-pa-ratta-stallet",
+  "text": "ha hjärtat på rätta stället",
+  "meaning": "vara en snäll och god person",
+  "english": {
+   "word": "have one's heart in the right place",
+   "definition": "to mean well"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_hj%C3%A4rtat_p%C3%A5_r%C3%A4tta_st%C3%A4llet"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta om någon som verkar hård utåt."
+ },
+ {
+  "id": "s-hacka-pa",
+  "text": "hacka på någon",
+  "meaning": "kritisera någon hela tiden",
+  "english": {
+   "word": "pick on someone",
+   "definition": "to keep criticising someone"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/hacka_p%C3%A5"
+  },
+  "register": "Vardagligt",
+  "note": "Bilden: en fågel som hackar."
+ },
+ {
+  "id": "s-pa-nerverna",
+  "text": "gå någon på nerverna",
+  "meaning": "irritera någon",
+  "english": {
+   "word": "get on someone's nerves",
+   "definition": "to annoy someone"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_n%C3%A5gon_p%C3%A5_nerverna"
+  },
+  "register": "Vardagligt",
+  "note": "Samma bild som på engelska."
+ },
+ {
+  "id": "s-vant-pa-dygnet",
+  "text": "vända på dygnet",
+  "meaning": "sova på dagen och vara vaken på natten",
+  "english": {
+   "word": "turn night into day",
+   "definition": "to sleep by day and stay up at night"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/v%C3%A4nda_p%C3%A5_dygnet"
+  },
+  "register": "Vardagligt",
+  "note": "Vanligt om tonåringar på sommarlovet."
+ },
+ {
+  "id": "s-sova-som-en-stock",
+  "text": "sova som en stock",
+  "meaning": "sova djupt",
+  "english": {
+   "word": "sleep like a log",
+   "definition": "to sleep very deeply"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sova_som_en_stock"
+  },
+  "register": "Vardagligt",
+  "note": "Samma bild som på engelska."
+ },
+ {
+  "id": "s-hall-dig-pa-mattan",
+  "text": "hålla sig på mattan",
+  "meaning": "inte överdriva, hålla sig lugn",
+  "english": {
+   "word": "keep one's feet on the ground",
+   "definition": "to stay grounded, not get carried away"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A5lla_sig_p%C3%A5_mattan"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta som uppmaning: <em>håll dig på mattan</em>."
+ },
+ {
+  "id": "s-sticka-nasan-i-blot",
+  "text": "sticka näsan i blöt",
+  "meaning": "ta en risk, våga säga något",
+  "english": {
+   "word": "stick one's neck out",
+   "definition": "to take a risk"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sticka_n%C3%A4san_i_bl%C3%B6t"
+  },
+  "register": "Vardagligt",
+  "note": "Kan också betyda att lägga sig i något."
+ },
+ {
+  "id": "s-bakom-ryggen",
+  "text": "gå bakom ryggen på någon",
+  "meaning": "göra något i hemlighet mot någon",
+  "english": {
+   "word": "go behind someone's back",
+   "definition": "to act secretly against someone"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_bakom_ryggen_p%C3%A5"
+  },
+  "register": "Vardagligt",
+  "note": "Samma bild som på engelska."
+ },
+ {
+  "id": "s-satta-dit",
+  "text": "sätta dit någon",
+  "meaning": "se till att någon blir skyldig eller straffad",
+  "english": {
+   "word": "frame someone",
+   "definition": "to get someone caught or blamed"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_dit"
+  },
+  "register": "Slang",
+  "note": "Används om polis och om kollegor."
+ },
+ {
+  "id": "s-valuta-for-pengarna",
+  "text": "få valuta för pengarna",
+  "meaning": "få något som är värt priset",
+  "english": {
+   "word": "get one's money's worth",
+   "definition": "to get good value"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_valuta_f%C3%B6r_pengarna"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Valuta</em> betyder här motsvarande värde."
+ },
+ {
+  "id": "s-rik-pa-kuppen",
+  "text": "bli rik på kuppen",
+  "meaning": "tjäna mycket på en viss affär",
+  "english": {
+   "word": "make a fortune out of it",
+   "definition": "to profit from a particular deal"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/bli_rik_p%C3%A5_kuppen"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta lite kritiskt eller ironiskt."
+ },
+ {
+  "id": "s-ha-det-knapert",
+  "text": "ha det knapert",
+  "meaning": "ha ont om pengar",
+  "english": {
+   "word": "be hard up",
+   "definition": "to be short of money"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_det_knapert"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Knapert</em> betyder snålt, i liten mängd."
+ },
+ {
+  "id": "s-ga-jamnt-ut",
+  "text": "gå jämnt ut",
+  "meaning": "räcka precis, varken mer eller mindre",
+  "english": {
+   "word": "break even",
+   "definition": "to just cover one's costs"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_j%C3%A4mnt_ut"
+  },
+  "register": "Vardagligt",
+  "note": "Används om pengar och om matematik."
+ },
+ {
+  "id": "s-ga-at-pipan",
+  "text": "gå åt pipan",
+  "meaning": "misslyckas helt",
+  "english": {
+   "word": "go down the drain",
+   "definition": "to go completely wrong"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_%C3%A5t_pipan"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>gå åt skogen</em>."
+ },
+ {
+  "id": "s-ga-i-stopet",
+  "text": "gå i stöpet",
+  "meaning": "misslyckas, gå om intet",
+  "english": {
+   "word": "fall through",
+   "definition": "to collapse, to come to nothing"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_i_st%C3%B6pet"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta om planer och ekonomi."
+ },
+ {
+  "id": "s-ga-i-baklas",
+  "text": "gå i baklås",
+  "meaning": "låsa sig, sluta fungera",
+  "english": {
+   "word": "grind to a halt",
+   "definition": "to get stuck"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_i_bakl%C3%A5s"
+  },
+  "register": "Vardagligt",
+  "note": "Om förhandlingar, system och processer."
+ },
+ {
+  "id": "s-krangla-till",
+  "text": "krångla till det",
+  "meaning": "göra något onödigt svårt",
+  "english": {
+   "word": "overcomplicate things",
+   "definition": "to make something needlessly difficult"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kr%C3%A5ngla_till_det"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Krångel</em> = besvär."
+ },
+ {
+  "id": "s-sova-pa-saken",
+  "text": "sova på saken",
+  "meaning": "vänta med ett beslut till nästa dag",
+  "english": {
+   "word": "sleep on it",
+   "definition": "to delay a decision until the next day"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sova_p%C3%A5_saken"
+  },
+  "register": "Vardagligt",
+  "note": "Samma uttryck som på engelska."
+ },
+ {
+  "id": "s-ha-pa-kann",
+  "text": "ha på känn",
+  "meaning": "ana något",
+  "english": {
+   "word": "have a hunch",
+   "definition": "to sense something"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_p%C3%A5_k%C3%A4nn"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>ha en känsla</em>."
+ },
+ {
+  "id": "s-hona-av-en-fjader",
+  "text": "göra en höna av en fjäder",
+  "meaning": "överdriva något litet",
+  "english": {
+   "word": "make a mountain out of a molehill",
+   "definition": "to overreact to something small"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%B6ra_en_h%C3%B6na_av_en_fj%C3%A4der"
+  },
+  "register": "Vardagligt",
+  "note": "Från en saga av H.C. Andersen."
+ },
+ {
+  "id": "s-inte-min-grej",
+  "text": "inte min grej",
+  "meaning": "något man inte gillar eller är bra på",
+  "english": {
+   "word": "not my thing",
+   "definition": "something one doesn't care for"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/inte_min_grej"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Grej</em> = sak. <em>Det är min grej</em> betyder tvärtom."
+ },
+ {
+  "id": "s-det-koper-jag",
+  "text": "det köper jag",
+  "meaning": "det tror jag på, det accepterar jag",
+  "english": {
+   "word": "I'll buy that",
+   "definition": "I accept that explanation"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/det_k%C3%B6per_jag"
+  },
+  "register": "Vardagligt",
+  "note": "Säg <em>det köper jag inte</em> när en ursäkt är för dålig."
+ },
+ {
+  "id": "s-komma-undan",
+  "text": "komma undan",
+  "meaning": "slippa straff eller problem",
+  "english": {
+   "word": "get away with it",
+   "definition": "to escape punishment"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/komma_undan"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>klara sig</em>."
+ },
+ {
+  "id": "s-tur-i-oturen",
+  "text": "ha tur i oturen",
+  "meaning": "ha lite tur trots att något dåligt händer",
+  "english": {
+   "word": "have a silver lining",
+   "definition": "to be lucky in an unlucky situation"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_tur_i_oturen"
+  },
+  "register": "Vardagligt",
+  "note": "Används när det kunde ha gått mycket värre."
+ },
+ {
+  "id": "s-stod-pall",
+  "text": "stå pall",
+  "meaning": "klara av, stå emot",
+  "english": {
+   "word": "hold one's ground",
+   "definition": "to withstand, to cope"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/st%C3%A5_pall"
+  },
+  "register": "Slang",
+  "note": "Även <em>palla</em>: <em>jag pallar inte</em> betyder jag orkar inte."
+ },
+ {
+  "id": "s-ta-igen-sig",
+  "text": "ta igen sig",
+  "meaning": "vila och återhämta sig",
+  "english": {
+   "word": "catch one's breath",
+   "definition": "to rest and recover"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_igen_sig"
+  },
+  "register": "Vardagligt",
+  "note": "Används efter stress, sjukdom eller fest."
+ },
+ {
+  "id": "s-tagen-pa-sangen",
+  "text": "bli tagen på sängen",
+  "meaning": "bli överraskad och oförberedd",
+  "english": {
+   "word": "be caught off guard",
+   "definition": "to be taken by surprise"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/bli_tagen_p%C3%A5_s%C3%A4ngen"
+  },
+  "register": "Vardagligt",
+  "note": "Bilden: någon som inte hunnit klä på sig."
+ },
+ {
+  "id": "s-trampa-vatten",
+  "text": "trampa vatten",
+  "meaning": "inte komma någonstans",
+  "english": {
+   "word": "tread water",
+   "definition": "to make no progress"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/trampa_vatten"
+  },
+  "register": "Vardagligt",
+  "note": "Samma bild som på engelska."
+ },
+ {
+  "id": "s-kora-fast",
+  "text": "köra fast",
+  "meaning": "fastna, inte komma vidare",
+  "english": {
+   "word": "get stuck",
+   "definition": "to reach a deadlock"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%B6ra_fast"
+  },
+  "register": "Vardagligt",
+  "note": "Bokstavligt med bilen i snön, bildligt i förhandlingar."
+ },
+ {
+  "id": "s-ner-pa-jorden",
+  "text": "ta ner någon på jorden",
+  "meaning": "få någon att bli realistisk",
+  "english": {
+   "word": "bring someone down to earth",
+   "definition": "to make someone realistic"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_ner_n%C3%A5gon_p%C3%A5_jorden"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta om någon som blivit för självsäker."
+ },
+ {
+  "id": "s-svava-pa-moln",
+  "text": "sväva på moln",
+  "meaning": "vara överlycklig och lite verklighetsfrånvänd",
+  "english": {
+   "word": "be on cloud nine",
+   "definition": "to be blissfully happy"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sv%C3%A4va_p%C3%A5_moln"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta om förälskelse eller framgång."
+ },
+ {
+  "id": "s-orden-i-munnen",
+  "text": "lägga orden i munnen på någon",
+  "meaning": "påstå att någon sagt något de inte sagt",
+  "english": {
+   "word": "put words in someone's mouth",
+   "definition": "to claim someone said something they didn't"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/l%C3%A4gga_orden_i_munnen_p%C3%A5"
+  },
+  "register": "Vardagligt",
+  "note": "Klassiskt i intervjuer och gräl."
+ },
+ {
+  "id": "s-linda-in",
+  "text": "linda in det",
+  "meaning": "säga något försiktigt och indirekt",
+  "english": {
+   "word": "sugarcoat it",
+   "definition": "to say something too gently"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/linda_in_det"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta nekat: <em>jag ska inte linda in det</em>."
+ },
+ {
+  "id": "s-over-en-kam",
+  "text": "dra alla över en kam",
+  "meaning": "behandla alla som likadana",
+  "english": {
+   "word": "tar everyone with the same brush",
+   "definition": "to treat everyone as the same"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dra_alla_%C3%B6ver_en_kam"
+  },
+  "register": "Vardagligt",
+  "note": "Även <em>skära alla över en kam</em>."
+ },
+ {
+  "id": "s-ligger-i",
+  "text": "ligga i",
+  "meaning": "arbeta hårt och flitigt",
+  "english": {
+   "word": "work hard",
+   "definition": "to put in the effort"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ligga_i"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta om studier: <em>du måste ligga i</em>."
+ },
+ {
+  "id": "s-haggen-av-sig",
+  "text": "jobba häcken av sig",
+  "meaning": "arbeta extremt hårt",
+  "english": {
+   "word": "work one's butt off",
+   "definition": "to work extremely hard"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/jobba_h%C3%A4cken_av_sig"
+  },
+  "register": "Slang",
+  "note": "<em>Häcken</em> = baken. Skämtsamt och vardagligt."
+ },
+ {
+  "id": "s-full-rulle",
+  "text": "ha full rulle",
+  "meaning": "ha väldigt mycket att göra",
+  "english": {
+   "word": "be run off one's feet",
+   "definition": "to be extremely busy"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_full_rulle"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Rulle</em> syftar på något som snurrar för fullt."
+ },
+ {
+  "id": "s-springa-benen-av-sig",
+  "text": "springa benen av sig",
+  "meaning": "stressa runt och ha väldigt bråttom",
+  "english": {
+   "word": "run oneself ragged",
+   "definition": "to rush around exhaustingly"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/springa_benen_av_sig"
+  },
+  "register": "Vardagligt",
+  "note": "Bokstavligt och bildligt."
+ },
+ {
+  "id": "s-efterkalken",
+  "text": "komma på efterkälken",
+  "meaning": "hamna efter",
+  "english": {
+   "word": "fall behind",
+   "definition": "to get left behind"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/komma_p%C3%A5_efterk%C3%A4lken"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Kälke</em> är en släde som drogs efter."
+ },
+ {
+  "id": "s-som-taget",
+  "text": "gå som tåget",
+  "meaning": "gå snabbt och bra",
+  "english": {
+   "word": "go like a dream",
+   "definition": "to go fast and well"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_som_t%C3%A5get"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>gå som smort</em>."
+ },
+ {
+  "id": "s-ta-ett-snack",
+  "text": "ta ett snack med någon",
+  "meaning": "prata allvarligt med någon",
+  "english": {
+   "word": "have a word with someone",
+   "definition": "to have a talk with someone"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_ett_snack_med"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta om något som måste redas ut."
+ },
+ {
+  "id": "s-slappa-loss",
+  "text": "släppa loss",
+  "meaning": "slappna av och ha roligt utan hämningar",
+  "english": {
+   "word": "let loose",
+   "definition": "to party without inhibitions"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sl%C3%A4ppa_loss"
+  },
+  "register": "Vardagligt",
+  "note": "Vanligt om fester och dans."
+ },
+ {
+  "id": "s-nypa-salt",
+  "text": "ta något med en nypa salt",
+  "meaning": "inte tro helt på något",
+  "english": {
+   "word": "take something with a pinch of salt",
+   "definition": "to be sceptical"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_n%C3%A5got_med_en_nypa_salt"
+  },
+  "register": "Vardagligt",
+  "note": "Samma bild som på engelska."
+ },
+ {
+  "id": "s-ta-illa-upp",
+  "text": "ta illa upp",
+  "meaning": "bli sårad eller förolämpad",
+  "english": {
+   "word": "take offence",
+   "definition": "to be offended"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_illa_upp"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Ta inte illa upp, men…</em> inleder ofta kritik."
+ },
+ {
+  "id": "s-ta-at-sig",
+  "text": "ta åt sig",
+  "meaning": "känna sig träffad av kritik",
+  "english": {
+   "word": "take it personally",
+   "definition": "to feel hurt by criticism"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_%C3%A5t_sig"
+  },
+  "register": "Vardagligt",
+  "note": "Kan också betyda att ta åt sig äran."
+ },
+ {
+  "id": "s-tappa-traden",
+  "text": "tappa tråden",
+  "meaning": "glömma vad man skulle säga",
+  "english": {
+   "word": "lose one's train of thought",
+   "definition": "to forget what one was saying"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tappa_tr%C3%A5den"
+  },
+  "register": "Vardagligt",
+  "note": "Mycket vanligt i möten och tal."
+ },
+ {
+  "id": "s-god-min",
+  "text": "hålla god min",
+  "meaning": "låtsas att allt är bra",
+  "english": {
+   "word": "keep a straight face",
+   "definition": "to put on a brave face"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A5lla_god_min"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta <em>hålla god min i elakt spel</em>."
+ },
+ {
+  "id": "s-le-som-ett-fan",
+  "text": "le som ett fån",
+  "meaning": "le brett och lite dumt",
+  "english": {
+   "word": "grin like an idiot",
+   "definition": "to smile foolishly wide"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/le_som_ett_f%C3%A5n"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Fån</em> = dumbom, men uttrycket är ofta kärleksfullt."
+ },
+ {
+  "id": "s-kolla-laget",
+  "text": "kolla läget",
+  "meaning": "se hur det står till",
+  "english": {
+   "word": "check how things are",
+   "definition": "to see what's going on"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kolla_l%C3%A4get"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Läget?</em> betyder hur är det?"
+ },
+ {
+  "id": "s-tappa-det",
+  "text": "tappa det",
+  "meaning": "förlora kontrollen över sig själv",
+  "english": {
+   "word": "lose it",
+   "definition": "to lose one's composure"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tappa_det"
+  },
+  "register": "Slang",
+  "note": "Kort och vanligt, särskilt bland unga."
+ },
+ {
+  "id": "s-flippa-ur",
+  "text": "flippa ur",
+  "meaning": "bli väldigt arg eller hysterisk",
+  "english": {
+   "word": "freak out",
+   "definition": "to completely lose control"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/flippa_ur"
+  },
+  "register": "Slang",
+  "note": "Från engelskans <em>flip out</em>."
+ },
+ {
+  "id": "s-ta-sig-i-kragen",
+  "text": "ta sig i kragen",
+  "meaning": "skärpa sig och ta tag i saker",
+  "english": {
+   "word": "pull oneself together",
+   "definition": "to get a grip"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_sig_i_kragen"
+  },
+  "register": "Vardagligt",
+  "note": "Bilden: att lyfta sig själv i kragen."
+ },
+ {
+  "id": "s-skarpa-sig",
+  "text": "skärpa sig",
+  "meaning": "bete sig bättre, anstränga sig",
+  "english": {
+   "word": "shape up",
+   "definition": "to get one's act together"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sk%C3%A4rpa_sig"
+  },
+  "register": "Vardagligt",
+  "note": "Som uppmaning: <em>skärp dig!</em>"
+ },
+ {
+  "id": "s-bli-blast",
+  "text": "bli blåst",
+  "meaning": "bli lurad",
+  "english": {
+   "word": "get ripped off",
+   "definition": "to be cheated"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/bli_bl%C3%A5st"
+  },
+  "register": "Slang",
+  "note": "Jämför <em>bli lurad</em>, som är neutralt."
+ },
+ {
+  "id": "s-fa-pa-moppe",
+  "text": "få på moppe",
+  "meaning": "få skäll eller stryk",
+  "english": {
+   "word": "get told off",
+   "definition": "to get a scolding"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_p%C3%A5_moppe"
+  },
+  "register": "Slang · Skämtsamt",
+  "note": "Här: <em>ge någon på moppe</em> = skälla ut någon."
+ },
+ {
+  "id": "s-fick-en-kanga",
+  "text": "få en känga",
+  "meaning": "bli kritiserad",
+  "english": {
+   "word": "get a kicking",
+   "definition": "to be criticised"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/f%C3%A5_en_k%C3%A4nga"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Ge någon en känga</em> = kritisera någon i förbifarten."
+ },
+ {
+  "id": "s-stod-pa-sig",
+  "text": "stå på sig",
+  "meaning": "hålla fast vid sin åsikt",
+  "english": {
+   "word": "stand one's ground",
+   "definition": "to stick to one's position"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/st%C3%A5_p%C3%A5_sig"
+  },
+  "register": "Vardagligt",
+  "note": "Positivt eller envist, beroende på sammanhanget."
+ },
+ {
+  "id": "s-gott-oga",
+  "text": "ha ett gott öga till någon",
+  "meaning": "vara förtjust i någon",
+  "english": {
+   "word": "have a soft spot for someone",
+   "definition": "to fancy someone"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_ett_gott_%C3%B6ga_till"
+  },
+  "register": "Vardagligt",
+  "note": "Används om förälskelse och om uppskattning."
+ },
+ {
+  "id": "s-det-klickade",
+  "text": "det klickade",
+  "meaning": "två personer passade ihop direkt",
+  "english": {
+   "word": "they hit it off",
+   "definition": "two people instantly got on"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/det_klickade"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>ha kemi</em>."
+ },
+ {
+  "id": "s-trilla-av-pinn",
+  "text": "trilla av pinn",
+  "meaning": "dö",
+  "english": {
+   "word": "kick the bucket",
+   "definition": "to die"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/trilla_av_pinn"
+  },
+  "register": "Vardagligt · Skämtsamt",
+  "note": "Används skämtsamt, ofta om saker och djur."
+ },
+ {
+  "id": "s-kola-vippen",
+  "text": "kola vippen",
+  "meaning": "dö",
+  "english": {
+   "word": "pop one's clogs",
+   "definition": "to die"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/kola_vippen"
+  },
+  "register": "Slang · Skämtsamt",
+  "note": "Mycket informellt. Används inte om någon man sörjer."
+ },
+ {
+  "id": "s-pigg-som-en-mort",
+  "text": "vara pigg som en mört",
+  "meaning": "vara mycket pigg och frisk",
+  "english": {
+   "word": "be fresh as a daisy",
+   "definition": "to be full of energy"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_pigg_som_en_m%C3%B6rt"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Mört</em> är en fisk. Uttrycket säger man ofta om äldre."
+ },
+ {
+  "id": "s-angan-uppe",
+  "text": "ha ångan uppe",
+  "meaning": "ha mycket energi och fart",
+  "english": {
+   "word": "be full of steam",
+   "definition": "to keep going at full speed"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_%C3%A5ngan_uppe"
+  },
+  "register": "Vardagligt",
+  "note": "Från ångloken. Även <em>hålla ångan uppe</em>."
+ },
+ {
+  "id": "s-kort-slut-pa-sig",
+  "text": "köra slut på sig",
+  "meaning": "trötta ut sig helt",
+  "english": {
+   "word": "run oneself into the ground",
+   "definition": "to exhaust oneself completely"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%B6ra_slut_p%C3%A5_sig"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>gå i väggen</em>, som är det som händer sen."
+ },
+ {
+  "id": "s-pa-hal-is",
+  "text": "vara ute på hal is",
+  "meaning": "göra något riskabelt",
+  "english": {
+   "word": "be on thin ice",
+   "definition": "to be in a risky position"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_ute_p%C3%A5_hal_is"
+  },
+  "register": "Vardagligt",
+  "note": "Samma bild som på engelska, fast halt i stället för tunt."
+ },
+ {
+  "id": "s-horn-i-sidan",
+  "text": "ha ett horn i sidan till någon",
+  "meaning": "vara irriterad på eller ogilla någon",
+  "english": {
+   "word": "have it in for someone",
+   "definition": "to bear a grudge against someone"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_ett_horn_i_sidan_till"
+  },
+  "register": "Vardagligt",
+  "note": "Gammal bild av ett djur som stångar."
+ },
+ {
+  "id": "s-bakom-flotet",
+  "text": "vara bakom flötet",
+  "meaning": "vara trög och inte förstå",
+  "english": {
+   "word": "be slow on the uptake",
+   "definition": "to be dim"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_bakom_fl%C3%B6tet"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Flöte</em> är en fiskeboj. Kan vara elakt."
+ },
+ {
+  "id": "s-hardhandskarna",
+  "text": "ta i med hårdhandskarna",
+  "meaning": "agera hårt och strängt",
+  "english": {
+   "word": "take the gloves off",
+   "definition": "to act harshly"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_i_med_h%C3%A5rdhandskarna"
+  },
+  "register": "Vardagligt",
+  "note": "Används ofta om myndigheter och chefer."
+ },
+ {
+  "id": "s-inte-hela-varlden",
+  "text": "det är inte hela världen",
+  "meaning": "det är inte så farligt",
+  "english": {
+   "word": "it's not the end of the world",
+   "definition": "it's not that bad"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/det_%C3%A4r_inte_hela_v%C3%A4rlden"
+  },
+  "register": "Vardagligt",
+  "note": "Används för att trösta."
+ },
+ {
+  "id": "s-ingen-ko-pa-isen",
+  "text": "ingen ko på isen",
+  "meaning": "ingen fara, inget bråttom",
+  "english": {
+   "word": "no need to panic",
+   "definition": "there's no rush, no problem"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ingen_ko_p%C3%A5_isen"
+  },
+  "register": "Vardagligt",
+  "note": "Hela uttrycket: <em>ingen ko på isen så länge rumpan är på land</em>."
+ },
+ {
+  "id": "s-lagga-av",
+  "text": "lägga av",
+  "meaning": "sluta med något",
+  "english": {
+   "word": "quit",
+   "definition": "to stop doing something"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/l%C3%A4gga_av"
+  },
+  "register": "Vardagligt",
+  "note": "Som utrop: <em>lägg av!</em> = sluta!, eller: det tror jag inte på!"
+ },
+ {
+  "id": "s-dra-at-skogen",
+  "text": "dra åt skogen",
+  "meaning": "försvinn, sluta störa",
+  "english": {
+   "word": "get lost",
+   "definition": "go away, leave me alone"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dra_%C3%A5t_skogen"
+  },
+  "register": "Vardagligt · Lite oartigt",
+  "note": "Mildare än många alternativ. <em>Gå åt skogen</em> betyder i stället att misslyckas."
+ },
+ {
+  "id": "s-ga-bananas",
+  "text": "gå bananas",
+  "meaning": "bli galen eller överlycklig",
+  "english": {
+   "word": "go bananas",
+   "definition": "to go crazy"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%A5_bananas"
+  },
+  "register": "Slang",
+  "note": "Från engelskan. Används både om ilska och glädje."
+ },
+ {
+  "id": "s-pa-g",
+  "text": "vara på G",
+  "meaning": "vara på gång, på väg upp",
+  "english": {
+   "word": "be up and coming",
+   "definition": "to be on the way up"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_p%C3%A5_G"
+  },
+  "register": "Slang",
+  "note": "<em>G</em> är kort för <em>gång</em>. Om artister, projekt och kärlek."
+ },
+ {
+  "id": "s-inte-klokt",
+  "text": "det är inte klokt",
+  "meaning": "det är otroligt",
+  "english": {
+   "word": "it's crazy",
+   "definition": "it's unbelievable"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/det_%C3%A4r_inte_klokt"
+  },
+  "register": "Vardagligt",
+  "note": "Både positivt och negativt: det är helt galet."
+ },
+ {
+  "id": "s-ta-skeden",
+  "text": "ta skeden i vacker hand",
+  "meaning": "göra något man inte vill men måste",
+  "english": {
+   "word": "bite the bullet",
+   "definition": "to resign oneself and do it"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_skeden_i_vacker_hand"
+  },
+  "register": "Vardagligt",
+  "note": "Från barnuppfostran: ät nu, utan att klaga."
+ },
+ {
+  "id": "s-sno-sig",
+  "text": "sno sig",
+  "meaning": "slingra sig, undvika att svara",
+  "english": {
+   "word": "wriggle out",
+   "definition": "to dodge, to evade"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sno_sig"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Sno dig!</em> betyder däremot skynda dig."
+ },
+ {
+  "id": "s-hanga-med",
+  "text": "hänga med",
+  "meaning": "förstå och följa med",
+  "english": {
+   "word": "keep up",
+   "definition": "to follow, to understand"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A4nga_med"
+  },
+  "register": "Vardagligt",
+  "note": "Också: <em>hänger du med?</em> = följer du med, förstår du?"
+ },
+ {
+  "id": "s-pa-hugget",
+  "text": "vara på hugget",
+  "meaning": "vara alert och ivrig",
+  "english": {
+   "word": "be on the ball",
+   "definition": "to be sharp and eager"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_p%C3%A5_hugget"
+  },
+  "register": "Vardagligt",
+  "note": "Positivt om någon som är snabb i tanken."
+ },
+ {
+  "id": "s-halla-kaften",
+  "text": "hålla käften",
+  "meaning": "vara tyst",
+  "english": {
+   "word": "shut up",
+   "definition": "to keep quiet"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/h%C3%A5lla_k%C3%A4ften"
+  },
+  "register": "Slang · Ovårdat",
+  "note": "Mycket informellt och oartigt. Artigare: <em>vara tyst</em>."
+ },
+ {
+  "id": "s-bita-i-graset",
+  "text": "bita i gräset",
+  "meaning": "förlora",
+  "english": {
+   "word": "bite the dust",
+   "definition": "to lose, to be defeated"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/bita_i_gr%C3%A4set"
+  },
+  "register": "Vardagligt",
+  "note": "Samma bild som på engelska."
+ },
+ {
+  "id": "s-glida-runt",
+  "text": "glida runt",
+  "meaning": "slappa och inte göra något nyttigt",
+  "english": {
+   "word": "slack off",
+   "definition": "to drift around doing nothing"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/glida_runt"
+  },
+  "register": "Slang",
+  "note": "<em>Glidare</em> = någon som tar det för lätt."
+ },
+ {
+  "id": "s-en-grej-av",
+  "text": "göra en grej av något",
+  "meaning": "göra en stor sak av något",
+  "english": {
+   "word": "make a big deal of something",
+   "definition": "to make a fuss about something"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/g%C3%B6ra_en_grej_av"
+  },
+  "register": "Vardagligt",
+  "note": "Från engelskan <em>make a thing of it</em>."
+ },
+ {
+  "id": "s-griller-i-huvudet",
+  "text": "sätta griller i huvudet på någon",
+  "meaning": "ge någon orealistiska idéer",
+  "english": {
+   "word": "put ideas into someone's head",
+   "definition": "to fill someone with unrealistic ideas"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/s%C3%A4tta_griller_i_huvudet_p%C3%A5"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Griller</em> = dumma idéer, fantasier."
+ },
+ {
+  "id": "s-en-small",
+  "text": "åka på en smäll",
+  "meaning": "drabbas av en förlust eller ett bakslag",
+  "english": {
+   "word": "take a hit",
+   "definition": "to suffer a setback"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/%C3%A5ka_p%C3%A5_en_sm%C3%A4ll"
+  },
+  "register": "Vardagligt",
+  "note": "Används om pengar, sport och hälsa."
+ },
+ {
+  "id": "s-leva-rovare",
+  "text": "leva rövare",
+  "meaning": "föra oväsen och ha vilt roligt",
+  "english": {
+   "word": "raise hell",
+   "definition": "to make a lot of noise having fun"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/leva_r%C3%B6vare"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta om barn och fester."
+ },
+ {
+  "id": "s-snacka-ihop-sig",
+  "text": "snacka ihop sig",
+  "meaning": "komma överens i förväg",
+  "english": {
+   "word": "get one's story straight",
+   "definition": "to agree on something in advance"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/snacka_ihop_sig"
+  },
+  "register": "Vardagligt",
+  "note": "Kan låta lite konspiratoriskt."
+ },
+ {
+  "id": "s-det-sakra",
+  "text": "ta det säkra före det osäkra",
+  "meaning": "välja det säkra alternativet",
+  "english": {
+   "word": "better safe than sorry",
+   "definition": "to play it safe"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_det_s%C3%A4kra_f%C3%B6re_det_os%C3%A4kra"
+  },
+  "register": "Vardagligt",
+  "note": "Klassiskt föräldraråd."
+ },
+ {
+  "id": "s-tva-flugor",
+  "text": "slå två flugor i en smäll",
+  "meaning": "klara två saker på en gång",
+  "english": {
+   "word": "kill two birds with one stone",
+   "definition": "to achieve two things at once"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sl%C3%A5_tv%C3%A5_flugor_i_en_sm%C3%A4ll"
+  },
+  "register": "Vardagligt",
+  "note": "Svenskarna slår flugor, engelsmännen kastar sten på fåglar."
+ },
+ {
+  "id": "s-peppar-peppar",
+  "text": "peppar peppar ta i trä",
+  "meaning": "låt det fortsätta så, vidskepligt",
+  "english": {
+   "word": "touch wood",
+   "definition": "to wish for good luck to continue"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/peppar_peppar_ta_i_tr%C3%A4"
+  },
+  "register": "Vardagligt",
+  "note": "Man knackar ofta på något av trä samtidigt."
+ },
+ {
+  "id": "s-pa-topp",
+  "text": "vara på topp",
+  "meaning": "må mycket bra",
+  "english": {
+   "word": "be in top form",
+   "definition": "to be in great shape"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/vara_p%C3%A5_topp"
+  },
+  "register": "Vardagligt",
+  "note": "Om hälsa, humör och prestation."
+ },
+ {
+  "id": "s-ma-prima",
+  "text": "må prima",
+  "meaning": "må mycket bra",
+  "english": {
+   "word": "feel great",
+   "definition": "to feel very well"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/m%C3%A5_prima"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Prima</em> = utmärkt. Lite gammaldags men vanligt."
+ },
+ {
+  "id": "s-fatt-nog",
+  "text": "ha fått nog",
+  "meaning": "inte orka mer, vara trött på något",
+  "english": {
+   "word": "have had enough",
+   "definition": "to be fed up"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_f%C3%A5tt_nog"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>vara less på</em>."
+ },
+ {
+  "id": "s-tycka-till",
+  "text": "tycka till",
+  "meaning": "säga sin åsikt",
+  "english": {
+   "word": "have one's say",
+   "definition": "to give one's opinion"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tycka_till"
+  },
+  "register": "Vardagligt",
+  "note": "Neutralt, men kan låta lite tjatigt."
+ },
+ {
+  "id": "s-lagga-sig-i",
+  "text": "lägga sig i",
+  "meaning": "blanda sig i något som inte rör en",
+  "english": {
+   "word": "meddle",
+   "definition": "to interfere"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/l%C3%A4gga_sig_i"
+  },
+  "register": "Vardagligt",
+  "note": "<em>Lägg dig inte i!</em> = det här angår inte dig."
+ },
+ {
+  "id": "s-aterstallare",
+  "text": "ta en återställare",
+  "meaning": "dricka lite alkohol mot bakfylla",
+  "english": {
+   "word": "have a hair of the dog",
+   "definition": "to drink to cure a hangover"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_en_%C3%A5terst%C3%A4llare"
+  },
+  "register": "Vardagligt · Skämtsamt",
+  "note": "Inte ett läkarråd."
+ },
+ {
+  "id": "s-ha-kemi",
+  "text": "ha kemi",
+  "meaning": "passa bra ihop",
+  "english": {
+   "word": "have chemistry",
+   "definition": "to click with each other"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ha_kemi"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>det klickade</em>."
  }
 ]
