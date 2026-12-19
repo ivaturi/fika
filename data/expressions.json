@@ -7123,5 +7123,209 @@
    "name": "Fika"
   },
   "register": "Neutralt"
+ },
+ {
+  "id": "s-skita-i",
+  "text": "skita i något",
+  "meaning": "strunta i, inte bry sig om",
+  "english": {
+   "word": "not give a damn about something",
+   "definition": "to not care at all about something"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/skita_i"
+  },
+  "register": "Slang · Lite grovt",
+  "note": "Mildare: <em>strunta i</em>. <em>Skita i</em> hörs överallt men passar inte på jobbmötet."
+ },
+ {
+  "id": "s-eget-race",
+  "text": "köra sitt eget race",
+  "meaning": "göra som man själv vill, utan att bry sig om andra",
+  "english": {
+   "word": "do one's own thing",
+   "definition": "to act as one likes, ignoring everyone else"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%B6ra_sitt_eget_race"
+  },
+  "register": "Vardagligt",
+  "note": "Ofta lite kritiskt: någon som inte samarbetar."
+ },
+ {
+  "id": "s-vara-pank",
+  "text": "vara pank",
+  "meaning": "inte ha några pengar",
+  "english": {
+   "word": "be broke",
+   "definition": "to have no money"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/pank"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>ha ont om pengar</em>, som är neutralt. <em>Pank</em> är tillfälligt och lite skämtsamt."
+ },
+ {
+  "id": "s-dra-oronen",
+  "text": "dra öronen åt sig",
+  "meaning": "bli försiktig, hålla igen",
+  "english": {
+   "word": "pull in one's horns",
+   "definition": "to become cautious, to hold back"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dra_%C3%B6ronen_%C3%A5t_sig"
+  },
+  "register": "Vardagligt · Ekonomi",
+  "note": "Sägs ofta om hushåll och företag när tiderna blir sämre."
+ },
+ {
+  "id": "s-fatta-noll",
+  "text": "fatta noll",
+  "meaning": "inte förstå någonting",
+  "english": {
+   "word": "not get it at all",
+   "definition": "to understand nothing"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fatta"
+  },
+  "register": "Slang",
+  "note": "<em>Fatta</em> = förstå i talspråk. <em>Fattar du?</em> hörs hela tiden."
+ },
+ {
+  "id": "s-snacka-goja",
+  "text": "snacka goja",
+  "meaning": "prata strunt",
+  "english": {
+   "word": "talk rubbish",
+   "definition": "to talk nonsense"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/snacka_goja"
+  },
+  "register": "Slang",
+  "note": "<em>Goja</em> betyder ungefär strunt. Jämför <em>snacka skit</em>, som är grövre."
+ },
+ {
+  "id": "s-ta-det-piano",
+  "text": "ta det piano",
+  "meaning": "ta det lugnt",
+  "english": {
+   "word": "take it easy",
+   "definition": "to calm down, to go slowly"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ta_det_piano"
+  },
+  "register": "Vardagligt",
+  "note": "Från musikens <em>piano</em>, svagt. Sägs ofta som uppmaning: <em>Ta det piano nu!</em>"
+ },
+ {
+  "id": "s-slita-som-ett-djur",
+  "text": "slita som ett djur",
+  "meaning": "arbeta väldigt hårt",
+  "english": {
+   "word": "work like a dog",
+   "definition": "to work extremely hard"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/slita_som_ett_djur"
+  },
+  "register": "Vardagligt",
+  "note": "Jämför <em>jobba häcken av sig</em>, som är ännu mer slangigt."
+ },
+ {
+  "id": "s-sitta-i-klistret",
+  "text": "sitta i klistret",
+  "meaning": "vara i en svår situation som är svår att ta sig ur",
+  "english": {
+   "word": "be in a fix",
+   "definition": "to be stuck in a difficult situation"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/sitta_i_klistret"
+  },
+  "register": "Vardagligt",
+  "note": "Bilden: man har fastnat och kommer inte loss."
+ },
+ {
+  "id": "s-det-ar-kort",
+  "text": "det är kört",
+  "meaning": "det är för sent, det går inte längre",
+  "english": {
+   "word": "it's game over",
+   "definition": "it's hopeless, it can no longer be done"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%B6rt"
+  },
+  "register": "Vardagligt",
+  "note": "Kort och uppgivet. Jämför <em>det är lugnt</em>, som betyder motsatsen: inga problem."
+ },
+ {
+  "id": "s-fatta-galoppen",
+  "text": "fatta galoppen",
+  "meaning": "förstå hur något fungerar",
+  "english": {
+   "word": "get the hang of it",
+   "definition": "to understand how something works"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fatta_galoppen"
+  },
+  "register": "Vardagligt",
+  "note": "Används när man efter ett tag lär sig något nytt."
+ },
+ {
+  "id": "s-rakmacka",
+  "text": "glida in på en räkmacka",
+  "meaning": "få något utan att anstränga sig",
+  "english": {
+   "word": "have it handed to you on a plate",
+   "definition": "to get something without any effort"
+  },
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/glida_in_p%C3%A5_en_r%C3%A4kmacka"
+  },
+  "register": "Vardagligt · Lite spydigt",
+  "note": "Nästan alltid kritiskt: någon har haft det för lätt."
  }
 ]

@@ -17,4 +17,6 @@ Every entry has `id`, `text`, `meaning`, `level` (A1–C2) and `source` (`{ name
 | `tools/import-kelly.mjs kelly.csv` | Swedish Kelly list (level, rank, word class) plus our meanings in `sources/kelly-meanings.json`. Only lemmas with a meaning are written, so leaving out Kelly's function words, numbers and names at A1 is a matter of not writing them a meaning. Dictionary notes such as "(vardagl. va)" are dropped from the word shown. | `words.json` |
 | `tools/import-wiktionary.mjs` | Wiktionary's category of Swedish idioms | `sources/wiktionary-idioms.json`, the pool pieces pick idioms from |
 
+Street speak (0.12): any entry may carry `"street": true`. Street pieces, idioms and words form one unlevelled track, shown from B1 up after the formal part of each task; their idioms and words link to Wiktionary's Swedish entries.
+
 Credits and licences: [CREDITS.md](CREDITS.md).

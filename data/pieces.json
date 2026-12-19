@@ -4210,5 +4210,119 @@
    "b-dela-pa-kakan",
    "b-dra-lardom-av"
   ]
+ },
+ {
+  "id": "s-sparkcyklar",
+  "topic": "Stad",
+  "minutes": 3,
+  "title": "Sparkcyklarna är överallt",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Asså, det är helt sjukt. Varje morgon ligger det typ tio sparkcyklar utanför porten. Folk bara drar iväg och sen [[s-skita-i|skiter de i]] var de ställer dem.",
+   "Kommunen säger att de ska ta tag i det, men alla vet att bolagen [[s-eget-race|kör sitt eget race]]. Vi får väl se, men jag håller inte andan."
+  ],
+  "expressions": [
+   "s-skita-i",
+   "s-eget-race"
+  ]
+ },
+ {
+  "id": "s-elpriset",
+  "topic": "Ekonomi",
+  "minutes": 3,
+  "title": "Elräkningen i januari",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Har du sett elräkningen? Jag höll på att trilla av stolen. Efter julen är jag redan [[s-vara-pank|pank]], och nu det här.",
+   "Alla jag känner [[s-dra-oronen|drar öronen åt sig]] just nu. Ingen åker på semester, ingen går ut och käkar. Det är mest pasta hemma."
+  ],
+  "expressions": [
+   "s-vara-pank",
+   "s-dra-oronen"
+  ]
+ },
+ {
+  "id": "s-ai-appen",
+  "topic": "Teknik",
+  "minutes": 3,
+  "title": "Morsan och AI-appen",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min morsa laddade ner en AI-app i helgen. Hon ställde frågor i två timmar och [[s-fatta-noll|fattade noll]] av svaren.",
+   "Sen ringde hon mig och sa att appen bara [[s-snacka-goja|snackar goja]]. Fast ärligt, ibland har hon rätt."
+  ],
+  "expressions": [
+   "s-fatta-noll",
+   "s-snacka-goja"
+  ]
+ },
+ {
+  "id": "s-deadline",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Fredag eftermiddag på kontoret",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Hela veckan har vi [[s-slita-som-ett-djur|slitit som djur]] för att bli klara med lanseringen. Chefen springer runt och stressar.",
+   "Till slut sa kollegan bara: [[s-ta-det-piano|Ta det piano]], det är fredag. Ingen dör om sajten kommer ut på måndag."
+  ],
+  "expressions": [
+   "s-slita-som-ett-djur",
+   "s-ta-det-piano"
+  ]
+ },
+ {
+  "id": "s-lagenhet",
+  "topic": "Bostad",
+  "minutes": 3,
+  "title": "Jakten på en lägenhet",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Min kompis har stått i bostadskö i nio år och [[s-sitta-i-klistret|sitter fortfarande i klistret]]. Hon bor i andra hand och måste flytta i mars.",
+   "Hon sa igår att [[s-det-ar-kort|det är kört]] med Söder. Nu kollar hon på Hägersten i stället, och det är faktiskt helt okej."
+  ],
+  "expressions": [
+   "s-sitta-i-klistret",
+   "s-det-ar-kort"
+  ]
+ },
+ {
+  "id": "s-nya-jobbet",
+  "topic": "Jobb",
+  "minutes": 3,
+  "title": "Första veckan på nya jobbet",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Fika"
+  },
+  "body": [
+   "Första dagarna var kaos, men nu börjar jag [[s-fatta-galoppen|fatta galoppen]]. Systemen är gamla men folk är schyssta.",
+   "En av killarna är chefens brorson. Han [[s-rakmacka|gled in på en räkmacka]], alla vet det, men ingen säger något högt."
+  ],
+  "expressions": [
+   "s-fatta-galoppen",
+   "s-rakmacka"
+  ]
  }
 ]

@@ -25532,5 +25532,221 @@
    "name": "Kelly",
    "rank": 7292
   }
+ },
+ {
+  "id": "s-käka",
+  "text": "käka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "äta",
+  "english": {
+   "word": "to eat",
+   "definition": "to eat, informally"
+  },
+  "example": "Ska vi [[käka]] lunch ihop i morgon?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/k%C3%A4ka"
+  }
+ },
+ {
+  "id": "s-snacka",
+  "text": "snacka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "prata",
+  "english": {
+   "word": "to talk",
+   "definition": "to chat, to talk"
+  },
+  "example": "Vi [[snackade]] i två timmar om ingenting.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/snacka"
+  }
+ },
+ {
+  "id": "s-fett",
+  "text": "fett",
+  "marker": "",
+  "pos": "adverb",
+  "meaning": "väldigt, jättemycket",
+  "english": {
+   "word": "really",
+   "definition": "very, extremely (slang)"
+  },
+  "example": "Den nya serien är [[fett]] bra.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/fett"
+  }
+ },
+ {
+  "id": "s-keff",
+  "text": "keff",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "dålig, tråkig",
+  "english": {
+   "word": "lame",
+   "definition": "bad, boring"
+  },
+  "example": "Vädret var [[keff]] hela helgen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/keff"
+  }
+ },
+ {
+  "id": "s-para",
+  "text": "para",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "pengar",
+  "english": {
+   "word": "dosh",
+   "definition": "money (slang)"
+  },
+  "example": "Jag har ingen [[para]] kvar den här månaden.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/para"
+  }
+ },
+ {
+  "id": "s-aina",
+  "text": "aina",
+  "marker": "",
+  "pos": "substantiv",
+  "meaning": "polisen",
+  "english": {
+   "word": "the cops",
+   "definition": "the police (slang)"
+  },
+  "example": "Grannarna ringde [[aina]] när festen blev för högljudd.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/aina"
+  }
+ },
+ {
+  "id": "s-tjacka",
+  "text": "tjacka",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "köpa",
+  "english": {
+   "word": "to buy",
+   "definition": "to buy (slang)"
+  },
+  "example": "Var [[tjackade]] du den jackan?",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/tjacka"
+  }
+ },
+ {
+  "id": "s-guss",
+  "text": "guss",
+  "marker": "en",
+  "pos": "substantiv",
+  "meaning": "tjej",
+  "english": {
+   "word": "girl",
+   "definition": "a girl, a young woman (slang)"
+  },
+  "example": "Hon är en schysst [[guss]] från Göteborg.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/guss"
+  }
+ },
+ {
+  "id": "s-ball",
+  "text": "ball",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "cool, häftig",
+  "english": {
+   "word": "cool",
+   "definition": "cool, great"
+  },
+  "example": "Vilken [[ball]] cykel du har!",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/ball"
+  }
+ },
+ {
+  "id": "s-dissa",
+  "text": "dissa",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "nonchalera eller kritisera någon",
+  "english": {
+   "word": "to diss",
+   "definition": "to snub or put someone down"
+  },
+  "example": "Han [[dissade]] mig helt på festen.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/dissa"
+  }
+ },
+ {
+  "id": "s-schysst",
+  "text": "schysst",
+  "marker": "",
+  "pos": "adjektiv",
+  "meaning": "snäll, juste, bra",
+  "english": {
+   "word": "decent",
+   "definition": "nice, fair, good"
+  },
+  "example": "Det var [[schysst]] av dig att hjälpa till.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/schysst"
+  }
+ },
+ {
+  "id": "s-chilla",
+  "text": "chilla",
+  "marker": "att",
+  "pos": "verb",
+  "meaning": "ta det lugnt, slappna av",
+  "english": {
+   "word": "to chill",
+   "definition": "to relax"
+  },
+  "example": "I helgen ska jag bara [[chilla]] hemma.",
+  "level": "B1",
+  "street": true,
+  "source": {
+   "name": "Wiktionary",
+   "url": "https://en.wiktionary.org/wiki/chilla"
+  }
  }
 ]

@@ -190,3 +190,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 /* All lowercase (chosen 2026-12-17): the app's own labels and buttons are lowercase; Swedish content keeps its capitals. */
 .home-task, .bottom button, .tagline, .lang-switch button, .rows button { text-transform: lowercase; }
 .rows .lv { text-transform: none; }
+
+/* Street speak (0.12): a faint label, never louder than the topic line */
+.street-tag { font-size: .82rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; text-align: center; margin-bottom: .4rem; }
+.street-mark { font-size: .75rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); margin-left: .4em; }
