@@ -6,18 +6,19 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 
 **What's new for you**
 
-- The Sunday review is now multiple choice. Each gap sentence offers three choices; tap the one that fits.
+- The Sunday review is now multiple choice: two choices under each gap; tap the one that fits.
+- Weekly phrases show the gap sentence together with the sentence before it from the piece (the one after, if it opens the piece), so there's context to go on.
 - A wrong pick is struck through quietly and you try again. The right one fills the gap and shows its meaning and the English.
-- The wrong choices come from what you gathered that week where possible, and are of the same kind (formal or street, and the same word class for words).
+- The wrong choice comes from what you gathered that week where possible, and is of the same kind (formal or street, and the same word class for words).
 
 **What we're testing**
 
-- Does choosing between three make the weekly review answerable and worth doing, where recalling from nothing was mostly guessing?
+- Does a second sentence and a choice of two make the weekly review answerable and worth doing, where recalling from nothing was mostly guessing?
 
 **Known gaps**
 
-- Choices show the dictionary form (*snacka*), and the gap fills with the form the sentence uses (*snackade*), except for the hand-written ones.
-- There's still no wider context than the one sentence.
+- Weekly words still show one sentence: each word comes with a single example, so there's no sentence before it yet.
+- Choices show the dictionary form (*snacka*), and the gap fills with the form the sentence uses (*snackade*).
 
 ## 0.12.0 · Two registers (2026-12-19)
 

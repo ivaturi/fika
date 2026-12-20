@@ -337,41 +337,43 @@
     };
   }
 
-  // Sunday: a gap sentence for each idiom of the week. Hand-written if the entry has one, else the
-  // sentence from its piece. Multiple choice (chosen 2026-12-20): three choices, try until right.
+  // Sunday: a gap sentence for each idiom of the week, from its piece, joined with the sentence
+  // before it (the one after, for a piece's first sentence) so there is context to go on.
+  // Multiple choice (chosen 2026-12-20, option C): two choices, try until right.
   function recallFor(e) {
-    if (e.recall) return { sentence: e.recall.sentence, fill: e.recall.choices[e.recall.answer], choices: e.recall.choices };
     const piece = pieces.find(p => p.expressions.includes(e.id));
-    const sentences = piece.body.join(" ").match(/[^.!?]+[.!?]+/g) || piece.body;
-    const s = sentences.find(x => x.includes(`[[${e.id}|`)).trim();
+    const sentences = (piece.body.join(" ").match(/[^.!?]+[.!?]+/g) || piece.body).map(x => x.trim());
+    const i = sentences.findIndex(x => x.includes(`[[${e.id}|`));
+    const plainText = x => x ? x.replace(MARK, (_, id, t) => t) : "";
     let fill = "";
-    const sentence = s.replace(MARK, (_, id, t) => id === e.id ? (fill = t, "___") : t);
-    return { sentence, fill };
+    const sentence = sentences[i].replace(MARK, (_, id, t) => id === e.id ? (fill = t, "___") : t);
+    return i > 0 ? { sentence, fill, ctxBefore: plainText(sentences[i - 1]) }
+                 : { sentence, fill, ctxAfter: plainText(sentences[i + 1]) };
   }
 
-  // Two wrong choices of the same kind (register, part of speech): first from the rest of the week,
+  // The wrong choice, of the same kind (register, part of speech): first from the rest of the week,
   // then from everything at that level; only then any kind. Stable per day, so going back shows the same choices.
   function distractors(item, week, pool, same) {
     const ok = x => x.id !== item.id && x.text !== item.text;
     const tiers = [week.filter(same), pool.filter(same), week, pool];
     const out = [];
     for (const tier of tiers) for (const x of stableShuffle(tier.filter(ok), today + item.id))
-      if (out.length < 2 && !out.some(o => o.text === x.text)) out.push(x);
+      if (out.length < 1 && !out.some(o => o.text === x.text)) out.push(x);
     return out.map(x => x.text);
   }
 
-  // The gap shows the form used in the sentence; the choices show the dictionary form, except for
-  // hand-written choices, which already fit the sentence.
-  function gapScreen({ name, label, index, total, sentence, fill, choices, right, answer, en, onNext }) {
+  // The gap shows the form used in the sentence; the choices show the dictionary form.
+  function gapScreen({ name, label, index, total, sentence, fill, ctxBefore, ctxAfter, choices, right, answer, en, onNext }) {
     const [before, after] = sentence.split("___");
+    const pre = ctxBefore ? ctxBefore + " " : "", post = ctxAfter ? " " + ctxAfter : "";
     const order = stableShuffle(choices, today + sentence);
     render(`
       <header class="top"><span>${label} · ${index + 1} / ${total}</span><span>${headerDate(today)}</span></header>
       <div class="card" lang="sv">
-        <p class="gap-sentence">${before}<span class="gap">&nbsp;</span>${after}</p>
+        <p class="gap-sentence">${pre}${before}<span class="gap">&nbsp;</span>${after}${post}</p>
         <div class="grow"></div>
         <p class="choose">${t("whichFits")}</p>
-        <ul class="choices">${order.map(c => `<li><button data-choice="${encodeURIComponent(c)}">${c}</button></li>`).join("")}</ul>
+        <ul class="choices pair">${order.map(c => `<li><button data-choice="${encodeURIComponent(c)}">${c}</button></li>`).join("")}</ul>
         <p class="choice-meaning">${answer}</p>
         <div class="grow"></div>
         ${english(en)}
@@ -395,10 +397,10 @@
     const e = items[index];
     const r = recallFor(e);
     const pool = Object.values(expressions).filter(x => x.street || x.level === e.level);
-    const choices = r.choices || [e.text, ...distractors(e, items, pool, x => !!x.street === !!e.street)];
+    const choices = [e.text, ...distractors(e, items, pool, x => !!x.street === !!e.street)];
     gapScreen({
       name: "recall-fras", label: t("weekFras"), index, total: items.length, ...r, choices,
-      right: r.choices ? r.fill : e.text,
+      right: e.text,
       answer: e.meaning, en: e.english,
       onNext: () => {
         if (index + 1 < items.length) return showRecall(items, index + 1);

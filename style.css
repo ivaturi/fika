@@ -63,9 +63,9 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 @media (prefers-reduced-motion: reduce) { .fade { animation: none; } }
 
 /* Sunday recall */
-.gap-sentence { margin-top: 1rem; font-size: 1.35rem; line-height: 1.6; font-weight: 300; padding-bottom: 1.6rem; border-bottom: 1px solid var(--rule); }
+.gap-sentence { margin-top: 1rem; font-size: 1.25rem; line-height: 1.6; font-weight: 300; padding-bottom: 1.6rem; border-bottom: 1px solid var(--rule); }
 .gap { display: inline-block; min-width: 5em; border-bottom: 1px solid var(--ink); }
-.gap.filled { min-width: 0; border-bottom-color: var(--red); }
+.gap.filled { display: inline; min-width: 0; border-bottom: 0; text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 1px; text-underline-offset: .3em; }
 .choose { font-size: .82rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); margin-bottom: .6rem; }
 .choose.shown { visibility: hidden; }
 .choices { list-style: none; width: 100%; border-top: 1px solid var(--rule); }
@@ -73,6 +73,11 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .choices button { display: block; width: 100%; text-align: left; padding: 1rem 0; font-size: 1.05rem; font-weight: 300; color: var(--ink); }
 .choices .out button { color: var(--faint); text-decoration: line-through; text-decoration-color: var(--faint); }
 .choices.done li:not(.right):not(.out) button { color: var(--faint); }
+.choices.pair { display: flex; gap: .8rem; border-top: 0; }
+.choices.pair li { flex: 1; border: 0; }
+.choices.pair button { height: 100%; border: 1px solid var(--rule); padding: 1rem .7rem; text-align: center; font-size: 1rem; line-height: 1.4; }
+.choices.pair .right button { border-color: var(--red); }
+.choices.pair .out button, .choices.pair.done li:not(.right) button { border-color: var(--rule); }
 .choices .right button::after { content: ""; display: inline-block; width: .45rem; height: .45rem; border-radius: 50%; background: var(--red); margin-left: .7rem; vertical-align: middle; }
 .choice-meaning { margin-top: 1rem; font-size: .95rem; line-height: 1.6; color: var(--soft); opacity: 0; transition: opacity .3s; }
 .choice-meaning.shown { opacity: 1; }
