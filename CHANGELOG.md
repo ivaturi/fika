@@ -2,6 +2,23 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.13.0 · Multiple choice review (2026-12-20)
+
+**What's new for you**
+
+- The Sunday review is now multiple choice. Each gap sentence offers three choices; tap the one that fits.
+- A wrong pick is struck through quietly and you try again. The right one fills the gap and shows its meaning and the English.
+- The wrong choices come from what you gathered that week where possible, and are of the same kind (formal or street, and the same word class for words).
+
+**What we're testing**
+
+- Does choosing between three make the weekly review answerable and worth doing, where recalling from nothing was mostly guessing?
+
+**Known gaps**
+
+- Choices show the dictionary form (*snacka*), and the gap fills with the form the sentence uses (*snackade*), except for the hand-written ones.
+- There's still no wider context than the one sentence.
+
 ## 0.12.0 · Two registers (2026-12-19)
 
 **What's new for you**
