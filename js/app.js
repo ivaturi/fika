@@ -337,34 +337,58 @@
     };
   }
 
-  // Sunday: a gap sentence for each idiom of the week. Hand-written if the entry has one, else the
-  // sentence from its piece; Visa fills the gap with the form used.
+  // Sunday: a gap sentence for each idiom of the week, from its piece, joined with the sentence
+  // before it (the one after, for a piece's first sentence) so there is context to go on.
+  // Multiple choice (chosen 2026-12-20, option C): two choices, try until right.
   function recallFor(e) {
-    if (e.recall) return { sentence: e.recall.sentence, fill: e.recall.choices[e.recall.answer] };
     const piece = pieces.find(p => p.expressions.includes(e.id));
-    const sentences = piece.body.join(" ").match(/[^.!?]+[.!?]+/g) || piece.body;
-    const s = sentences.find(x => x.includes(`[[${e.id}|`)).trim();
+    const sentences = (piece.body.join(" ").match(/[^.!?]+[.!?]+/g) || piece.body).map(x => x.trim());
+    const i = sentences.findIndex(x => x.includes(`[[${e.id}|`));
+    const plainText = x => x ? x.replace(MARK, (_, id, t) => t) : "";
     let fill = "";
-    const sentence = s.replace(MARK, (_, id, t) => id === e.id ? (fill = t, "___") : t);
-    return { sentence, fill };
+    const sentence = sentences[i].replace(MARK, (_, id, t) => id === e.id ? (fill = t, "___") : t);
+    return i > 0 ? { sentence, fill, ctxBefore: plainText(sentences[i - 1]) }
+                 : { sentence, fill, ctxAfter: plainText(sentences[i + 1]) };
   }
 
-  function gapScreen({ name, label, index, total, sentence, fill, prompt, answer, en, onNext }) {
+  // The wrong choice, of the same kind (register, part of speech): first from the rest of the week,
+  // then from everything at that level; only then any kind. Stable per day, so going back shows the same choices.
+  function distractors(item, week, pool, same) {
+    const ok = x => x.id !== item.id && x.text !== item.text;
+    const tiers = [week.filter(same), pool.filter(same), week, pool];
+    const out = [];
+    for (const tier of tiers) for (const x of stableShuffle(tier.filter(ok), today + item.id))
+      if (out.length < 1 && !out.some(o => o.text === x.text)) out.push(x);
+    return out.map(x => x.text);
+  }
+
+  // The gap shows the form used in the sentence; the choices show the dictionary form.
+  function gapScreen({ name, label, index, total, sentence, fill, ctxBefore, ctxAfter, choices, right, answer, en, onNext }) {
     const [before, after] = sentence.split("___");
+    const pre = ctxBefore ? ctxBefore + " " : "", post = ctxAfter ? " " + ctxAfter : "";
+    const order = stableShuffle(choices, today + sentence);
     render(`
       <header class="top"><span>${label} · ${index + 1} / ${total}</span><span>${headerDate(today)}</span></header>
       <div class="card" lang="sv">
-        <p class="gap-sentence">${before}<span class="gap">&nbsp;</span>${after}</p>
+        <p class="gap-sentence">${pre}${before}<span class="gap">&nbsp;</span>${after}${post}</p>
         <div class="grow"></div>
-        ${reveal(prompt, answer)}
+        <p class="choose">${t("whichFits")}</p>
+        <ul class="choices pair">${order.map(c => `<li><button data-choice="${encodeURIComponent(c)}">${c}</button></li>`).join("")}</ul>
+        <p class="choice-meaning">${answer}</p>
         <div class="grow"></div>
         ${english(en)}
       </div>
-      ${revealNav(t("next"))}`, name);
-    bindReveal(() => {
+      <nav class="bottom reveal-nav"><button class="right" id="next">${t("next")} &nbsp;→</button></nav>`, name);
+    const list = app.querySelector(".choices");
+    list.querySelectorAll("button").forEach(b => b.onclick = () => {
+      if (list.classList.contains("done") || b.parentNode.classList.contains("out")) return;
+      if (decodeURIComponent(b.dataset.choice) !== right) return b.parentNode.classList.add("out");
+      b.parentNode.classList.add("right");
+      list.classList.add("done");
       const gap = app.querySelector(".gap");
       gap.textContent = fill;
       gap.classList.add("filled");
+      app.querySelectorAll(".choose, .choice-meaning, .en, .reveal-nav").forEach(x => x.classList.add("shown"));
     });
     app.querySelector("#next").onclick = onNext;
   }
@@ -372,10 +396,12 @@
   function showRecall(items, index) {
     const e = items[index];
     const r = recallFor(e);
+    const pool = Object.values(expressions).filter(x => x.street || x.level === e.level);
+    const choices = [e.text, ...distractors(e, items, pool, x => !!x.street === !!e.street)];
     gapScreen({
-      name: "recall-fras", label: t("weekFras"), index, total: items.length, ...r,
-      prompt: t("missingExpr"),
-      answer: `${e.text}<span class="sv-note">${e.meaning}</span>`, en: e.english,
+      name: "recall-fras", label: t("weekFras"), index, total: items.length, ...r, choices,
+      right: e.text,
+      answer: e.meaning, en: e.english,
       onNext: () => {
         if (index + 1 < items.length) return showRecall(items, index + 1);
         FikaStore.finish(today, "fras", []);
@@ -441,10 +467,11 @@
     const w = items[index];
     let fill = "";
     const sentence = w.example.replace(WORD_MARK, (_, t) => (fill = t, "___"));
+    const pool = words.filter(x => x.street ? !!w.street : x.level === w.level);
+    const choices = [w.text, ...distractors(w, items, pool, x => x.pos === w.pos && !!x.street === !!w.street)];
     gapScreen({
-      name: "recall-ord", label: t("weekOrd"), index, total: items.length, sentence, fill,
-      prompt: t("missingWord"),
-      answer: `${w.text}<span class="sv-note">${w.meaning}</span>`, en: w.english,
+      name: "recall-ord", label: t("weekOrd"), index, total: items.length, sentence, fill, choices,
+      right: w.text, answer: w.meaning, en: w.english,
       onNext: () => {
         if (index + 1 < items.length) return showWordRecall(items, index + 1);
         FikaStore.finish(today, "ord", []);
@@ -612,14 +639,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.12.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.13.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.12.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.13.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
