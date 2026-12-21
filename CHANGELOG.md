@@ -2,6 +2,22 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.14.0 · About (2026-12-21)
+
+**What's new for you**
+
+- A quiet *about* sits at the top of home, opposite the date. It opens four short pages, one idea each: what Fika is, phrases, words, and the week (notebook, Sundays and the chain).
+- On a new device it opens once by itself, before you choose a level, and ends with *start*.
+- In English and Swedish, like the rest of the app.
+
+**What we're testing**
+
+- Does a short walkthrough make it clear what Fika is for and how a day works, without adding noise to home?
+
+**Known gaps**
+
+- Devices that already have a level won't see it by themselves; tap *about* to read it.
+
 ## 0.13.0 · Multiple choice review (2026-12-20)
 
 **What's new for you**
