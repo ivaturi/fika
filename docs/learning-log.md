@@ -25,3 +25,9 @@ One entry per increment: what we tried, what we learned, what's next. Newest fir
 - Tried: three layouts for the question screens (quiet list, centred like home, think then reveal).
 - Learned: the product owner loved *think, then reveal*: the multiple-choice options were easy to rule out at C1, so they tested elimination more than recall. Wants the English alongside, but quiet.
 - Next: playtest 0.3 for a week; watch whether reveal-first keeps sessions short.
+
+## 2026-12-21 · About walkthrough
+
+- Tried: three ways to explain the app from home (four short pages from the header, one scroll page from the bottom bar, a walk around home itself).
+- Learned: the product owner picked four short pages from a quiet header link: one idea per screen, home unchanged.
+- Next: see whether a first-time visitor reads it through, and whether it answers "what is this for?".

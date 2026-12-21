@@ -156,7 +156,7 @@
 
   function showHome() {
     const progress = FikaStore.load();
-    if (!progress.level) return showLevelPicker();
+    if (!progress.level) return aboutSeen() ? showLevelPicker() : showAbout(0, true);
     const piece = pickPiece(progress);
     const fras = isSunday && weekItems(progress, "fras").length ? t("weekFras") : piece.title;
     const todays = pickWords(progress);
@@ -176,7 +176,7 @@
     // 0.12 home (chosen 2026-12-19): "fika" beside a smaller tagline, centred; the tasks, their warm lines and
     // the chain sentence share the left edge of that line.
     render(`
-      <header class="top"><span>${headerDate(today)}</span></header>
+      <header class="top"><span>${headerDate(today)}</span><button id="about">${t("about")}</button></header>
       <div class="home-col">
         <p class="tagline"><span class="app-name">Fika</span>${t("tagline")}</p>
         <div class="home-tasks">${row("fras", t("fras"), fras)}${row("ord", t("ord"), ord)}</div>
@@ -186,6 +186,26 @@
     app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = showNotebook;
     app.querySelector("#settings").onclick = () => showSettings();
+    app.querySelector("#about").onclick = () => showAbout(0);
+  }
+
+  // ---- About (0.14, option A chosen 2026-12-21): four short pages, one idea each ----
+  // Opened from "about" in the home header, and once by itself on a device's first visit, before the level picker.
+  const ABOUT_SEEN = "fika.about.seen";
+  const aboutSeen = () => { try { return !!localStorage.getItem(ABOUT_SEEN); } catch (e) { return true; } };
+  function showAbout(i, firstRun) {
+    const pages = t("aboutPages"), [title, paras] = pages[i], last = i === pages.length - 1;
+    const leave = () => { try { localStorage.setItem(ABOUT_SEEN, "1"); } catch (e) {} showHome(); };
+    render(`
+      <header class="top ruled"><span>${t("aboutTitle")}</span><button id="close">${t("close")}</button></header>
+      <div class="about-ticks" aria-hidden="true">${pages.map((_, k) => `<i class="${k === i ? "on" : ""}"></i>`).join("")}</div>
+      <h1 class="about-title">${title}</h1>
+      <div class="body about-body">${paras.map(p => `<p>${p}</p>`).join("")}</div>
+      <div class="grow"></div>
+      <nav class="bottom"><button id="back"${i ? "" : " hidden"}>${t("back")}</button><button class="right" id="next">${last ? (firstRun ? t("start") : t("close")) : t("next")}</button></nav>`, "about");
+    app.querySelector("#close").onclick = leave;
+    app.querySelector("#back").onclick = () => showAbout(i - 1, firstRun);
+    app.querySelector("#next").onclick = () => last ? leave() : showAbout(i + 1, firstRun);
   }
 
   // ---- Notebook: an A–Ö list, like a phone's contact list (chosen 2026-12-17) ----
@@ -639,14 +659,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.13.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.14.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.13.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.14.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
