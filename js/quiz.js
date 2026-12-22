@@ -1,68 +1,89 @@
-// Quizzes (0.16): one every third week and a final exam, each harder than the one before.
-// Every question is something to try: a wrong tap answers with a nudge, never with "wrong". There is no score.
-// What was missed comes back asked another way ("again") until it holds, and that opens the next quiz (chosen 2026-12-22).
+// Quizzes (0.17): one after every week, one after every third week on everything so far, and one on the whole course.
+// Each has three difficulties: look, guess, use. A difficulty opens when every question in the one below holds.
+// Every question is something to try: a wrong tap answers with a nudge, never with "wrong". There are no points.
+// What was missed comes back asked another way ("again") until it holds (chosen 2026-12-22).
+// On Sundays the week's quiz takes the place of the gap review; its first difficulty keeps the day in the chain.
 // Questions live in data/quizzes.json. Kinds: pick (tap one), swap (change a phrase and watch what it says),
 // explain (say it out loud, then compare), invent (build your own, nothing is wrong).
 //
-// Place in progress.quizzes[number]: { at, round, step, asked, missed, done }
+// Place in progress.quizzes["w1.0"] (unit, difficulty 0-2): { at, round, step, asked, missed, done }
 //   round 0 asks every question; later rounds ask only those missed in the round before (asked).
 (function () {
-  const COURSE = [
-    { weeks: [1, 3], after: 3 }, { weeks: [4, 6], after: 6 }, { weeks: [7, 9], after: 9 }, { weeks: [10, 12], after: 12 },
-    { weeks: null, after: 13 },   // the final exam: one question from every week
-  ];
-  const DAYS_A_WEEK = 6;   // Sundays are the weekly review, so a week is six pieces
+  const WEEKS = 13, DAYS_A_WEEK = 6;   // a week is six days of reading; Sunday is the quiz
+  // w1, w2, w3, t3 (weeks 1 to 3 together), w4 ... w13, course
+  const UNITS = [];
+  for (let w = 1; w <= WEEKS; w++) {
+    UNITS.push({ id: "w" + w, week: w, after: w });
+    if (w % 3 === 0) UNITS.push({ id: "t" + w, together: w, after: w });
+  }
+  UNITS.push({ id: "course", after: WEEKS });
 
-  window.FikaQuiz = function ({ app, render, t, speak, today, shuffle, home }) {
+  window.FikaQuiz = function ({ app, render, t, speak, today, shuffle, home, streetOn }) {
     let quizzes = [];
-    const written = (level, n) => quizzes.find(q => q.level === level && q.number === n);
-    const place = (progress, n) => progress.quizzes[n] || {};
-    const weeksRead = progress => Object.keys(progress.read).filter(d => !d.startsWith("s:")).length / DAYS_A_WEEK;
-
-    // What a quiz waits for; "" when it is open. The dev site doesn't wait for the weeks.
-    function waits(progress, n) {
-      const { after } = COURSE[n - 1], quiz = written(progress.level, n);
-      if (!(FikaStore.devSite && quiz) && weeksRead(progress) < after) return t("quizAfter", after);
-      if (n > 1 && !place(progress, n - 1).done) return t("quizFirst", n - 1);
-      return quiz ? "" : t("quizSoon");
+    const written = (level, unit) => quizzes.find(q => q.level === level && q.unit === unit.id);
+    const key = (unit, d) => `${unit.id}.${d}`;
+    const place = (progress, unit, d) => progress.quizzes[key(unit, d)] || {};
+    const name = unit => unit.week ? t("quizWeek", unit.week) : unit.together ? t("quizTogether", unit.together) : t("quizCourse");
+    // Weeks finished in phrases, words and street speak alike, so a quiz never asks about something not met yet.
+    function weeksDone(progress) {
+      const read = Object.keys(progress.read), street = read.filter(d => d.startsWith("s:")).length;
+      const days = [read.length - street, Object.keys(progress.words).length];
+      if (streetOn(progress)) days.push(street);
+      return Math.floor(Math.min(...days) / DAYS_A_WEEK);
     }
+    // The dev site opens every written quiz without waiting for its weeks.
+    const reached = (progress, unit) => weeksDone(progress) >= unit.after || !!(FikaStore.devSite && written(progress.level, unit));
+    const isOpen = (progress, unit, d) => !!written(progress.level, unit) && reached(progress, unit) && (d === 0 || !!place(progress, unit, d - 1).done);
     const exists = level => quizzes.some(q => q.level === level);
-    const waiting = progress => COURSE.some((_, i) => !waits(progress, i + 1) && !place(progress, i + 1).done);
+    const waiting = progress => UNITS.some(u => [0, 1, 2].some(d => isOpen(progress, u, d) && !place(progress, u, d).done));
+
+    // Sunday: the latest finished week whose first difficulty isn't done, or the one done today.
+    // Null when there is none (no quizzes at this level, or a first week still going): then the gap review runs.
+    function sunday(progress) {
+      const weeks = UNITS.filter(u => u.week && written(progress.level, u) && weeksDone(progress) >= u.after).reverse();
+      const unit = weeks.find(u => place(progress, u, 0).sunday === today) || weeks.find(u => !place(progress, u, 0).done);
+      return unit ? { unit, name: name(unit), done: place(progress, unit, 0).sunday === today, start: () => open(unit, 0, true) } : null;
+    }
 
     function menu() {
       const progress = FikaStore.load();
+      const next = UNITS.findIndex(u => !reached(progress, u));
+      const shown = next < 0 ? UNITS : UNITS.slice(0, next + 1);   // what has been reached, and the next one
       render(`
         <header class="top"><span>${t("quizzes")}</span><button id="close">${t("close")}</button></header>
-        <ul class="quiz-list">${COURSE.map(({ weeks }, i) => {
-          const n = i + 1, wait = waits(progress, n), { done, round, step } = place(progress, n);
-          const state = done ? t("quizDone") : wait || (step || round ? t("carryOn") : t("quizOpen"));
-          return `<li><button data-quiz="${n}" class="${done ? "past" : wait ? "" : "now"}"${wait && !done ? " disabled" : ""}>
-            <span><span class="quiz-name">${t("quizNames")[i]}</span><small>${weeks ? t("quizWeeks", ...weeks) : t("quizAllWeeks")}</small></span>
-            <em>${state}</em></button></li>`;
+        <ul class="quiz-list">${shown.map(unit => {
+          const here = reached(progress, unit), quiz = written(progress.level, unit);
+          return `<li class="${unit.week ? "" : "wide"}${here && quiz ? "" : " off"}"><p>${name(unit)}${here ? quiz ? "" : `<em>${t("quizSoon")}</em>` : `<em>${t("quizAfter", unit.after)}</em>`}</p>
+            <div>${t("difficulties").map((label, d) => {
+              const { done } = place(progress, unit, d), ok = isOpen(progress, unit, d);
+              return `<button data-unit="${unit.id}" data-d="${d}" class="${done ? "past" : ok ? "now" : ""}"${ok ? "" : " disabled"}>${label}</button>`;
+            }).join("")}</div></li>`;
         }).join("")}</ul>
         <div class="grow"></div>`, "quizzes");
       app.querySelector("#close").onclick = home;
-      app.querySelectorAll("[data-quiz]").forEach(b => b.addEventListener("click", () => open(+b.dataset.quiz)));
+      app.querySelectorAll("[data-unit]").forEach(b => b.addEventListener("click", () => open(UNITS.find(u => u.id === b.dataset.unit), +b.dataset.d)));
     }
 
-    function open(n) {
-      const progress = FikaStore.load(), quiz = written(progress.level, n);
+    function open(unit, d, onSunday) {
+      const progress = FikaStore.load(), quiz = written(progress.level, unit), slot = key(unit, d);
       if (!quiz) return menu();
-      const all = quiz.questions.map((_, i) => i);
-      const { round = 0, step = 0, asked = all, missed = [] } = place(progress, n);
+      const questions = quiz.difficulties[d];
+      const all = questions.map((_, i) => i);
+      const { round = 0, step = 0, asked = all, missed = [] } = place(progress, unit, d);
       const at = { round, step, asked, missed: [...missed] };
       const save = done => FikaStore.update(p => {
-        const before = p.quizzes[n] || {};
-        p.quizzes[n] = Object.assign({ at: new Date().toISOString() }, done ? {} : at, done || before.done ? { done: before.done || today } : {});
+        const before = p.quizzes[slot] || {}, kept = before.sunday ? { sunday: before.sunday } : {};
+        p.quizzes[slot] = Object.assign({ at: new Date().toISOString() }, kept, done ? {} : at, done || before.done ? { done: before.done || today } : {},
+          done && onSunday ? { sunday: today } : {});
       });
       const miss = () => { const i = at.asked[at.step]; if (!at.missed.includes(i)) { at.missed.push(i); save(); } };
       // Goes to the next question, or closes the round.
       const next = () => { at.step++; save(); at.step < at.asked.length ? ask() : roundEnd(); };
-      const header = () => `<header class="top"><button id="home">Fika</button><span>${at.round ? t("anotherLook") : t("quizNames")[n - 1]}</span></header>`;
-      const toMenu = () => { app.querySelector("#home").onclick = menu; };
+      const header = () => `<header class="top"><button id="home">Fika</button><span>${at.round ? t("anotherLook") : `${name(unit)} · ${t("difficulties")[d]}`}</span></header>`;
+      const toMenu = () => { app.querySelector("#home").onclick = onSunday ? home : menu; };
 
       function ask() {
-        const i = at.asked[at.step], first = quiz.questions[i];
+        const i = at.asked[at.step], first = questions[i];
         const q = at.round % 2 && first.again ? first.again : first;
         const options = q.kind === "pick" ? shuffle(q.options, today + at.round + q.ask) : q.options;
         const listed = xs => `<ul class="choices quiz-choices">${xs.map((x, k) => `<li><button data-pick="${k}">${x.text || x}</button></li>`).join("")}</ul>`;
@@ -131,27 +152,29 @@
         if (back.length) {
           render(`${header()}
             <div class="quiz-end"><h2>${t("lookAgain", back.length)}</h2><p>${t("lookAgainLead", back.length)}</p>
-              <ul lang="sv">${back.map(i => `<li>${quiz.questions[i].topic}</li>`).join("")}</ul></div>
+              <ul lang="sv">${back.map(i => `<li>${questions[i].topic}</li>`).join("")}</ul></div>
             <div class="grow"></div>
             <nav class="bottom"><button id="later">${t("later")}</button><button class="right" id="next">${t("carryOn")} &nbsp;→</button></nav>`, "quiz-end");
-          app.querySelector("#later").onclick = menu;
+          app.querySelector("#later").onclick = onSunday ? home : menu;
           app.querySelector("#next").onclick = () => { Object.assign(at, { round: at.round + 1, step: 0, asked: [...back].sort((a, b) => a - b), missed: [] }); save(); ask(); };
           return toMenu();
         }
         save(true);
+        if (onSunday) for (const kind of ["fras", "ord"]) FikaStore.finish(today, kind, []);
         if (window.FikaStats) FikaStats.event("quiz-klar");
-        const after = FikaStore.load(), last = n === COURSE.length, wait = !last && waits(after, n + 1), name = t("quizNames")[n];
+        const more = d < 2, label = t("difficulties")[d + 1];
+        const text = [onSunday ? t("sundayDone") : "", more ? t("nextDifficulty", label) : t("unitDone", name(unit))].filter(Boolean).join(" ");
         render(`${header()}
-          <div class="quiz-end"><h2>${t("allHold")}</h2><p>${last ? t("examHolds") : t("nextQuiz", name, wait)}</p></div>
+          <div class="quiz-end"><h2>${t("allHold")}</h2><p>${text}</p></div>
           <div class="grow"></div>
-          <nav class="bottom"><button id="list">${t("allQuizzes")}</button><button class="right" id="next">${last || wait ? t("close") : `${t("nextOne")} &nbsp;→`}</button></nav>`, "quiz-end");
-        app.querySelector("#list").onclick = menu;
-        app.querySelector("#next").onclick = () => last || wait ? home() : open(n + 1);
+          <nav class="bottom"><button id="leave">${t("close")}</button><button class="right" id="next">${more ? `${label} &nbsp;→` : t("allQuizzes")}</button></nav>`, "quiz-end");
+        app.querySelector("#leave").onclick = onSunday ? home : menu;
+        app.querySelector("#next").onclick = () => more ? open(unit, d + 1) : menu();
         toMenu();
       }
       at.step < at.asked.length ? ask() : roundEnd();
     }
 
-    return { load: list => { quizzes = list; }, exists, waiting, menu };
+    return { load: list => { quizzes = list; }, exists, waiting, menu, sunday };
   };
 })();

@@ -75,9 +75,10 @@ for (const w of words) {
 
 // Quizzes (0.16): a question that can be missed needs a second version, and every wrong option a nudge.
 for (const q of load("quizzes")) {
-  if (!LEVELS.includes(q.level) || !(q.number >= 1 && q.number <= 5)) fail(`quiz ${q.id}`, "bad level or number");
-  q.questions.forEach((first, i) => [first, first.again].forEach((x, version) => {
-    const where = `quiz ${q.id} question ${i + 1}${version ? " (again)" : ""}`;
+  if (!LEVELS.includes(q.level) || !/^(w([1-9]|1[0-3])|t(3|6|9|12)|course)$/.test(q.unit)) fail(`quiz ${q.id}`, "bad level or unit");
+  if (q.difficulties.length !== 3) fail(`quiz ${q.id}`, "needs three difficulties");
+  q.difficulties.forEach((questions, d) => questions.forEach((first, i) => [first, first.again].forEach((x, version) => {
+    const where = `quiz ${q.id} ${["look", "guess", "use"][d]} ${i + 1}${version ? " (again)" : ""}`;
     if (!x) { if (["pick", "explain"].includes(first.kind)) fail(where, "missing second version"); return; }
     if (!version && !x.topic) fail(where, "missing topic");
     if (!x.ask || !x.text) fail(where, "missing ask or text");
@@ -85,7 +86,7 @@ for (const q of load("quizzes")) {
     if (x.kind === "swap" && (!x.sentence.includes("___") || !x.options[x.start] || !x.options[x.target] || x.start === x.target || x.options.some(o => !o.reads))) fail(where, "bad swap");
     if (x.kind === "invent" && !(x.slots || []).length) fail(where, "needs slots");
     if (!["pick", "swap", "explain", "invent"].includes(x.kind)) fail(where, `unknown kind ${x.kind}`);
-  }));
+  })));
 }
 
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
