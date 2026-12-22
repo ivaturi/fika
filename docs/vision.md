@@ -13,6 +13,7 @@ Fika takes good conversational Swedish and makes it richer and more nuanced: the
 - A short daily read on the phone: a passage in real, adult Swedish, written by us in the style of news, columns and everyday talk.
 - Idioms and fixed expressions met in context, with how and when a Swede would actually use them.
 - Small choices that sharpen nuance: which of two near-synonyms fits, which phrasing suits a dinner versus an email to a manager.
+- A quiz every third week and a final exam, with things to work out rather than recall. No score: what was missed comes back asked another way until it holds.
 - A quiet notebook of the expressions the learner has gathered.
 - A static website on GitHub Pages, designed for the phone.
 

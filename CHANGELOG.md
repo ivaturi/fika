@@ -16,7 +16,7 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 
 **Known gaps**
 
-- Only the first quiz, for C1, is written so far.
+- Quizzes are for C1 only so far; the other levels don't show them.
 - When you explain something out loud, you judge yourself.
 
 ## 0.15.0 · Phrases or words (2026-12-22)

@@ -18,15 +18,16 @@
       sv: ["Tillbaka efter paus", "B1, tre veckors läsning, sedan fem dagars uppehåll"], tracks: [["B1", 26, 6]] },
     { id: "levels", en: ["Two levels", "A2 for ten days, now B2, today already done"],
       sv: ["Två nivåer", "A2 i tio dagar, nu B2, dagens redan klart"], tracks: [["A2", 24, 15], ["B2", 11, 0]] },
-    { id: "finished", en: ["Has read it all", "C1, 110 days in a row, no new words left"],
-      sv: ["Har läst allt", "C1, 110 dagar i rad, inga nya ord kvar"], tracks: [["C1", 110, 1]] },
+    { id: "finished", en: ["Has read it all", "C1, 110 days in a row, no new words left, the final exam open"],
+      sv: ["Har läst allt", "C1, 110 dagar i rad, inga nya ord kvar, slutprovet öppet"], tracks: [["C1", 110, 1]], quizzes: 4 },
   ];
 
   // playDay(track, day) fills in one finished day on a track; the app passes it in.
   function build(sample, today, addDays, playDay) {
     const tracks = {};
     for (const [level, first, last] of sample.tracks) {
-      const track = tracks[level] = { level, days: [], done: {}, notebook: [], read: {}, words: {} };
+      const track = tracks[level] = { level, days: [], done: {}, notebook: [], read: {}, words: {}, quizzes: {} };
+      for (let n = 1; n <= (sample.quizzes || 0); n++) track.quizzes[n] = { at: "", done: addDays(today, -last) };
       for (let ago = first; ago >= last; ago--) playDay(track, addDays(today, -ago));
       delete track.level;
     }
