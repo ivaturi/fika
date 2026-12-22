@@ -18,6 +18,9 @@
       sv: ["Tillbaka efter paus", "B1, tre veckors läsning, sedan fem dagars uppehåll"], tracks: [["B1", 26, 6]] },
     { id: "levels", en: ["Two levels", "A2 for ten days, now B2, today already done"],
       sv: ["Två nivåer", "A2 i tio dagar, nu B2, dagens redan klart"], tracks: [["A2", 24, 15], ["B2", 11, 0]] },
+    { id: "quizzes", en: ["Quizzes in every state", "C1, four weeks in; the quizzes open as they do live"],
+      sv: ["Quiz i alla lägen", "C1, fyra veckor in; quizen öppnas som på riktigt"], tracks: [["C1", 30, 1]],
+      done: ["w1.0", "w1.1", "w1.2", "w2.0", "w2.1", "t3.0", "w4.0", "w4.1"], left: ["w2.2", "t3.1"] },
     { id: "finished", en: ["Has read it all", "C1, 110 days in a row, no new words left"],
       sv: ["Har läst allt", "C1, 110 dagar i rad, inga nya ord kvar"], tracks: [["C1", 110, 1]] },
   ];
@@ -29,6 +32,9 @@
       const track = tracks[level] = { level, days: [], done: {}, notebook: [], read: {}, words: {}, quizzes: {} };
       for (let ago = first; ago >= last; ago--) playDay(track, addDays(today, -ago));
       delete track.level;
+      const at = new Date().toISOString();
+      for (const slot of sample.done || []) track.quizzes[slot] = { at, done: addDays(today, -1) };
+      for (const slot of sample.left || []) track.quizzes[slot] = { at, round: 0, step: 4, asked: [0, 1, 2, 3], missed: [1] };
     }
     const current = sample.tracks[sample.tracks.length - 1];
     return { level: current ? current[0] : null, levelAt: "", resetAt: "", tracks };

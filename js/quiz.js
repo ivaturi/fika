@@ -31,9 +31,11 @@
       if (streetOn(progress)) days.push(street);
       return Math.floor(Math.min(...days) / DAYS_A_WEEK);
     }
-    // The dev site opens every written quiz without waiting for its weeks.
-    const reached = (progress, unit) => weeksDone(progress) >= unit.after || !!(FikaStore.devSite && written(progress.level, unit));
+    // The dev site opens every written quiz without waiting for its weeks, except for the sample user that shows the states.
+    const reached = (progress, unit) => weeksDone(progress) >= unit.after || !!(FikaStore.devSite && FikaStore.sample !== "quizzes" && written(progress.level, unit));
     const isOpen = (progress, unit, d) => !!written(progress.level, unit) && reached(progress, unit) && (d === 0 || !!place(progress, unit, d - 1).done);
+    // all: every question answered right, however many tries it took. some: been through once, with questions still to come back.
+    const stateOf = ({ done, round, step, asked }, ok) => done ? "all" : round || (asked && step >= asked.length) ? "some" : ok ? "open" : "locked";
     const exists = level => quizzes.some(q => q.level === level);
     const waiting = progress => UNITS.some(u => [0, 1, 2].some(d => isOpen(progress, u, d) && !place(progress, u, d).done));
 
@@ -45,18 +47,29 @@
       return unit ? { unit, name: name(unit), done: place(progress, unit, 0).sunday === today, start: () => open(unit, 0, true) } : null;
     }
 
+    // The list, laid out as in Bora: a line per week with its three quizzes at the end, folded three weeks at a time.
+    const PARTS = [[1, 3], [4, 6], [7, 9], [10, WEEKS]];
+    let latest = null;   // the quiz opened last, so its part is unfolded on the way back
     function menu() {
       const progress = FikaStore.load();
+      const row = unit => {
+        const quiz = written(progress.level, unit), here = quiz && reached(progress, unit);
+        const label = unit.week ? `<span class="name" lang="sv">${quiz ? quiz.name : ""}</span>` : `<span class="name">${t(unit.together ? "quizSoFar" : "quizCourse")}</span>`;
+        const steps = t("difficulties").map((step, d) => {
+          const ok = isOpen(progress, unit, d), state = stateOf(place(progress, unit, d), ok);
+          return `<button data-unit="${unit.id}" data-d="${d}" class="${state}" aria-label="${name(unit)}, ${step}: ${t("quizStates")[state]}"${ok ? "" : " disabled"}><i>${d + 1}</i></button>`;
+        }).join("");
+        return `<li class="${here ? "here" : ""}"><span class="n">${unit.week || ""}</span>${label}${here ? `<span class="steps">${steps}</span>` : `<span class="n">${quiz ? t("quizAfter", unit.after) : t("quizSoon")}</span>`}</li>`;
+      };
+      const inPart = ([from, to]) => UNITS.filter(u => u.id !== "course" && u.after >= from && u.after <= to);
+      const count = units => t("quizCount", units.reduce((sum, u) => sum + [0, 1, 2].filter(d => place(progress, u, d).done).length, 0), units.length * 3);
+      const unfolded = PARTS.find(p => inPart(p).includes(latest)) || [...PARTS].reverse().find(p => weeksDone(progress) >= p[0]) || PARTS[0];
       render(`
         <header class="top"><span>${t("quizzes")}</span><button id="close">${t("close")}</button></header>
-        <ul class="quiz-list">${UNITS.map(unit => {
-          const here = reached(progress, unit), quiz = written(progress.level, unit);
-          return `<li class="${unit.week ? "" : "wide"}${here && quiz ? "" : " off"}"><p>${name(unit)}${here ? quiz ? "" : `<em>${t("quizSoon")}</em>` : `<em>${t("quizAfter", unit.after)}</em>`}</p>
-            <div>${t("difficulties").map((label, d) => {
-              const { done } = place(progress, unit, d), ok = isOpen(progress, unit, d);
-              return `<button data-unit="${unit.id}" data-d="${d}" class="${done ? "past" : ok ? "now" : ""}"${ok ? "" : " disabled"}>${label}</button>`;
-            }).join("")}</div></li>`;
-        }).join("")}</ul>
+        <div class="quiz-list">${PARTS.map(part => `<details${part === unfolded ? " open" : ""}><summary><span>${t("quizWeeks", ...part)}</span><span class="n">${count(inPart(part))}</span></summary><ul>${inPart(part).map(row).join("")}</ul></details>`).join("")}
+          <ul class="final">${row(UNITS[UNITS.length - 1])}</ul></div>
+        <ul class="quiz-key">${Object.entries(t("quizStates")).map(([state, label]) => `<li class="${state}"><i aria-hidden="true">${state === "locked" ? 1 : ""}</i>${label}</li>`).join("")}</ul>
+        <p class="quiz-note">${t("quizNote")}</p>
         <div class="grow"></div>`, "quizzes");
       app.querySelector("#close").onclick = home;
       app.querySelectorAll("[data-unit]").forEach(b => b.addEventListener("click", () => open(UNITS.find(u => u.id === b.dataset.unit), +b.dataset.d)));
@@ -65,6 +78,7 @@
     function open(unit, d, onSunday) {
       const progress = FikaStore.load(), quiz = written(progress.level, unit), slot = key(unit, d);
       if (!quiz) return menu();
+      latest = unit;
       const questions = quiz.difficulties[d];
       const all = questions.map((_, i) => i);
       const { round = 0, step = 0, asked = all, missed = [] } = place(progress, unit, d);
