@@ -28,6 +28,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   padding-bottom: 1.1rem;
 }
 .test-mark { color: var(--red); }
+.test-mark[role="button"] { cursor: pointer; padding: .8rem 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+.sample-text { display: block; margin-top: .2rem; font-size: .85rem; color: var(--soft); text-transform: none; }
 .test-sep { margin: 0 .6em; color: var(--faint); }
 .top.ruled { border-bottom: 1px solid var(--rule); }
 .top button { letter-spacing: .03em; text-transform: lowercase; color: var(--soft); }
@@ -163,7 +165,12 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .index-list { list-style: none; }
 .index-list button { display: block; width: 100%; padding: .55rem 0; font-size: 1.2rem; line-height: 1.35; }
 .index-list button.ord { color: var(--soft); }
-.index-key { margin-top: 3rem; text-align: center; font-size: .8rem; color: var(--faint); }
+.filter { position: sticky; bottom: 0; margin: 2rem -1.75rem calc(-1.75rem - env(safe-area-inset-bottom)); display: flex; justify-content: center;
+  background: var(--paper); border-top: 1px solid var(--rule); padding: .5rem 0 calc(.7rem + env(safe-area-inset-bottom)); }
+.filter button { padding: .6rem 1.1rem; font-size: .95rem; font-weight: 400; text-transform: lowercase; color: var(--soft); }
+.filter span { padding-bottom: .2rem; border-bottom: 1px solid transparent; }
+.filter [aria-pressed="true"] { color: var(--ink); }
+.filter [aria-pressed="true"] span { border-color: var(--ink); }
 .rail { position: fixed; top: 50%; transform: translateY(-50%); right: max(0rem, calc((100vw - 34rem) / 2));
   width: 2.4rem; display: flex; flex-direction: column; align-items: center; padding: .5rem 0;
   touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }

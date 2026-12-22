@@ -2,6 +2,22 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.15.0 · Phrases or words (2026-12-22)
+
+**What's new for you**
+
+- A row at the bottom of the notebook shows *all*, only *phrases* or only *words*. It stays in view as you scroll, and the letters on the right follow what's shown.
+- It replaces the line that explained the black and grey entries; the colours are the same as before.
+
+**What we're testing**
+
+- Whether you look things up more when you can narrow the list.
+
+**Known gaps**
+
+- Street speak has no filter of its own; it's still marked in the list.
+- The notebook always opens on *all*.
+
 ## 0.14.2 · Connecting keeps your days (2026-12-22)
 
 **What's new for you**

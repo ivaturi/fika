@@ -55,7 +55,17 @@
     app.innerHTML = `<div class="fade" style="display:contents">${html}</div>`;
     // Dev data: a small vermilion word before the header on every screen, so dev is never mistaken for live.
     const head = FikaStore.test && app.querySelector(".top > :first-child");
-    if (head) head.insertAdjacentHTML("afterbegin", `<span class="test-mark">${t("testMark")}</span><span class="test-sep">·</span>`);
+    if (head) {
+      const user = FikaStore.sample && FikaSamples.find(FikaStore.sample);
+      head.insertAdjacentHTML("afterbegin", `<span class="test-mark"${FikaStore.devSite ? ` role="button" tabindex="0" aria-label="${t("samples")}"` : ""}>${t("testMark")}${user ? ` ${user[FikaI18n.lang][0]}` : ""}</span><span class="test-sep">·</span>`);
+      // On the dev site the word opens the sample users. It can sit inside a header button, so the tap stops here.
+      const mark = head.querySelector(".test-mark");
+      const open = ev => { ev.stopPropagation(); ev.preventDefault(); showSamples(); };
+      if (FikaStore.devSite) {
+        mark.addEventListener("click", open);
+        mark.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") open(ev); });
+      }
+    }
     window.scrollTo(0, 0);
   }
   const playButton = () => canSpeak ? `<button class="play" id="play" aria-label="${t("listen")}">▷</button>` : "";
@@ -99,23 +109,24 @@
   const streetOn = progress => STREET_FROM.includes(progress.level) && pieces.some(p => p.street);
   const S = iso => "s:" + iso;
   const streetTag = x => x && x.street ? `<p class="street-tag">${t("streetSpeak")}</p>` : "";
-  function pickStreetPiece(progress) {
+  // The day is today, except when a sample user's past days are played through.
+  function pickStreetPiece(progress, day = today) {
     const list = pieces.filter(p => p.street);
     const byId = id => list.find(p => p.id === id);
-    if (byId(progress.read[S(today)])) return byId(progress.read[S(today)]);
+    if (byId(progress.read[S(day)])) return byId(progress.read[S(day)]);
     const seen = new Set(Object.values(progress.read));
-    return list.find(p => !seen.has(p.id)) || list[((dayNumber(today) % list.length) + list.length) % list.length];
+    return list.find(p => !seen.has(p.id)) || list[((dayNumber(day) % list.length) + list.length) % list.length];
   }
-  function pickPiece(progress) {
+  function pickPiece(progress, day = today) {
     const list = bandPieces(progress);
     const byId = id => list.find(p => p.id === id);
-    if (byId(progress.read[today])) return byId(progress.read[today]);
+    if (byId(progress.read[day])) return byId(progress.read[day]);
     const seen = new Set(Object.values(progress.read));
-    return list.find(p => !seen.has(p.id)) || list[((dayNumber(today) % list.length) + list.length) % list.length];
+    return list.find(p => !seen.has(p.id)) || list[((dayNumber(day) % list.length) + list.length) % list.length];
   }
   // Words: today's three if already given, else the next three unseen at the learner's level, in Kelly order.
-  function pickWords(progress) {
-    if (progress.words[today]) return progress.words[today].map(id => wordsById[id]).filter(Boolean);
+  function pickWords(progress, day = today) {
+    if (progress.words[day]) return progress.words[day].map(id => wordsById[id]).filter(Boolean);
     const seen = new Set(Object.values(progress.words).flat());
     const formal = words.filter(w => !w.street && w.level === progress.level && !seen.has(w.id)).slice(0, 3);
     const street = streetOn(progress) ? words.filter(w => w.street && !seen.has(w.id)).slice(0, 2) : [];
@@ -184,14 +195,14 @@
       </div>
       <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button><button class="right" id="settings">${t("settings")}</button></nav>`, "home");
     app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
-    app.querySelector("#notebook").onclick = showNotebook;
+    app.querySelector("#notebook").onclick = () => showNotebook();
     app.querySelector("#settings").onclick = () => showSettings();
     app.querySelector("#about").onclick = () => showAbout(0);
   }
 
   // ---- About (0.14, option A chosen 2026-12-21): four short pages, one idea each ----
   // Opened from "about" in the home header, and once by itself on a device's first visit, before the level picker.
-  const ABOUT_SEEN = "fika.about.seen";
+  const ABOUT_SEEN = FikaStore.sample ? "fika.dev.sample.about.seen" : "fika.about.seen";
   const aboutSeen = () => { try { return !!localStorage.getItem(ABOUT_SEEN); } catch (e) { return true; } };
   function showAbout(i, firstRun) {
     const pages = t("aboutPages"), [title, paras] = pages[i], last = i === pages.length - 1;
@@ -212,14 +223,17 @@
   // One plain list, no letter headings. Idioms in ink, words in grey. The letter rail on the right jumps to a letter; drag along it to scrub.
   const ALPHABET = "abcdefghijklmnopqrstuvwxyzåäö".split("");
   const collator = new Intl.Collator("sv", { sensitivity: "base" });
-  let notebookScroll = 0;
+  // The filter row stays at the bottom, in reach of the thumb. It resets to all when the notebook is opened from home.
+  let notebookScroll = 0, notebookFilter = "all";
   function showNotebook(keepScroll) {
     const progress = FikaStore.load();
-    const entries = progress.notebook.map(x => {
+    if (!keepScroll) notebookFilter = "all";
+    const everything = progress.notebook.map(x => {
       const e = expressions[x.id], w = wordsById[x.id];
       if (!e && !w) return null;
       return { id: x.id, idiom: !!e, street: !!(e || w).street, text: e ? e.text.replace(" något", "") : w.text };
     }).filter(Boolean).sort((a, b) => collator.compare(a.text, b.text));
+    const entries = everything.filter(x => notebookFilter === "all" || x.idiom === (notebookFilter === "fras"));
     const groups = new Map();
     for (const x of entries) {
       const first = x.text[0].toLowerCase();
@@ -235,15 +249,24 @@
       `<span data-letter="${l}" class="${groups.has(l) ? "" : "off"}">${l}</span>`).join("")}</nav>` : "";
     render(`
       <header class="top"><span>${t("notebook")}</span><button id="close">${t("close")}</button></header>
-      ${entries.length ? `<div class="index" lang="sv">${sections}</div><p class="index-key">${t("notebookKey")}</p>` : `<p class="empty">${t("nothingYet")}</p>`}
+      ${entries.length ? `<div class="index" lang="sv">${sections}</div>` : `<p class="empty">${t("nothingYet")}</p>`}
       ${rail}
-      <div class="grow"></div>`, "notebook");
+      <div class="grow"></div>
+      ${everything.length ? `<nav class="filter" aria-label="${t("filter")}">${[["all", t("all")], ["fras", t("fras")], ["ord", t("ord")]].map(([key, label]) =>
+        `<button data-filter="${key}" aria-pressed="${key === notebookFilter}"><span>${label}</span></button>`).join("")}</nav>` : ""}`, "notebook");
     if (keepScroll) window.scrollTo(0, notebookScroll);
     app.querySelector("#close").onclick = showHome;
     app.querySelectorAll(".index-list button").forEach(b => b.addEventListener("click", () => {
       notebookScroll = window.scrollY;
       const id = b.dataset.id;
       if (expressions[id]) showExpression(null, 0, expressions[id]); else showWord([wordsById[id]], 0, true);
+    }));
+    app.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => {
+      if (b.dataset.filter === notebookFilter) return;
+      notebookFilter = b.dataset.filter;
+      notebookScroll = 0;
+      showNotebook(true);
+      app.firstElementChild.classList.remove("fade");   // only the list changes, so no fade
     }));
     const railEl = app.querySelector(".rail");
     if (railEl) {
@@ -539,7 +562,7 @@
     app.querySelector("#reset").onclick = showReset;
     app.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => { FikaI18n.set(b.dataset.lang); showSettings(); }));
     app.querySelectorAll("[data-level]").forEach(b => b.addEventListener("click", () => { FikaStore.setLevel(b.dataset.level); showSettings(); }));
-    app.querySelector("#sync").onclick = () => showSync();
+    app.querySelector("#sync").onclick = () => FikaStore.sample ? showSamples() : showSync();   // sample users never sync
     if (versions.length) app.querySelector("#versions").onclick = showVersions;
   }
 
@@ -658,15 +681,60 @@
     }
   }
 
+  // ---- Sample users: dev site only (see js/samples.js) ----
+  // One finished day, with the same picks as the app makes. Sundays are the weekly review and add nothing new.
+  function playDay(track, day) {
+    const gather = ids => { for (const id of ids) if (!track.notebook.some(n => n.id === id)) track.notebook.push({ id, date: day }); };
+    if (asDate(day).getUTCDay() !== 0 || !track.notebook.length) {
+      const piece = pickPiece(track, day);
+      track.read[day] = piece.id;
+      gather(piece.expressions);
+      if (streetOn(track)) {
+        const street = pickStreetPiece(track, day);
+        track.read[S(day)] = street.id;
+        gather(street.expressions);
+      }
+      const ws = pickWords(track, day).map(w => w.id);
+      if (ws.length) { track.words[day] = ws; gather(ws); }
+    }
+    track.done[day] = { fras: true, ord: true };
+    track.days.push(day);
+  }
+  // Loads a sample fresh, or (null) the tester's own dev data, and reloads the page on it.
+  function chooseSample(id) {
+    const sample = id && FikaSamples.find(id);
+    let day = isoDay(new Date()), query = "";
+    if (sample && sample.sunday) {
+      while (asDate(day).getUTCDay() !== 0) day = addDays(day, 1);
+      query = "?d=" + day;
+    }
+    FikaStore.useSample(sample ? id : null, sample && FikaSamples.build(sample, day, addDays, playDay));
+    const seen = "fika.dev.sample.about.seen";
+    if (sample && sample.tracks.length) localStorage.setItem(seen, "1"); else localStorage.removeItem(seen);
+    location.replace(location.pathname + query);
+  }
+  function showSamples() {
+    const row = (id, [name, text]) => `<li><button data-user="${id}" class="${id === (FikaStore.sample || "") ? "current" : ""}"><span>${name}<span class="sample-text">${text}</span></span></button></li>`;
+    render(`
+      <header class="top"><span>${t("samples")}</span><button id="close">${t("close")}</button></header>
+      <p class="hint">${t("samplesLead")}</p>
+      <ul class="rows compact samples">${row("", [t("ownData"), t("ownDataText")])}${FikaSamples.list.map(s => row(s.id, s[FikaI18n.lang])).join("")}</ul>
+      <div class="grow"></div>`, "samples");
+    app.querySelector("#close").onclick = showHome;
+    app.querySelectorAll("[data-user]").forEach(b => b.addEventListener("click", () => chooseSample(b.dataset.user || null)));
+  }
+
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.14.2`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.15.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
+    const user = new URLSearchParams(location.search).get("user");
+    if (FikaStore.devSite && user && FikaSamples.find(user)) return chooseSample(user);
     showHome();
-    fetch("CHANGELOG.md?v=0.14.2").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.15.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
