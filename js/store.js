@@ -13,11 +13,15 @@
 //
 // Dev data: the dev site (served under /dev/) and any visit with ?d= (the date override) use a separate record,
 // kept under its own localStorage keys and synced to its own gist file. Live progress is never read or written.
+// On the dev site a sample user (js/samples.js) can be in use: a third record, on this device only, never synced.
 // Dev reads the live gist token (same account), but connecting or disconnecting there only changes its own.
 (function () {
   const TEST = /\/dev\//.test(location.pathname) || new URLSearchParams(location.search).has("d");
   const NS = TEST ? "fika.dev." : "fika.";
-  const KEY = NS + "progress.v1";
+  const DEV_SITE = /\/dev\//.test(location.pathname);
+  const SAMPLE = "fika.dev.sample", SAMPLE_KEY = "fika.dev.sample.progress.v1";
+  const sample = DEV_SITE ? localStorage.getItem(SAMPLE) : null;   // fixed for the visit; useSample is followed by a reload
+  const KEY = sample ? SAMPLE_KEY : NS + "progress.v1";
   const TOKEN = NS + "gist.token";
   const LIVE_TOKEN = "fika.gist.token";
   const GIST = NS + "gist.id";
@@ -101,6 +105,7 @@
   // ---- Gist ----
   // On dev, an empty dev token means "off"; no dev token at all falls back to the live one.
   const token = () => {
+    if (sample) return null;   // a sample user never reaches a gist
     const own = localStorage.getItem(TOKEN);
     return TEST && own === null ? localStorage.getItem(LIVE_TOKEN) : own;
   };
@@ -151,6 +156,15 @@
 
   window.FikaStore = {
     test: TEST,
+    devSite: DEV_SITE,
+    sample,
+    // Puts a sample user's record in use, or (null) goes back to the tester's own dev data. Reload afterwards.
+    useSample(id, record) {
+      if (!DEV_SITE) return;
+      if (!id) { localStorage.removeItem(SAMPLE); localStorage.removeItem(SAMPLE_KEY); return; }
+      localStorage.setItem(SAMPLE_KEY, JSON.stringify(record));
+      localStorage.setItem(SAMPLE, id);
+    },
     load,
     merge,
     sync,
