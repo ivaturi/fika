@@ -2,6 +2,20 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.14.1 · Saving the token works again (2026-12-22)
+
+**What's new for you**
+
+- *Save* works again when you connect a GitHub token. Since 0.10.0 the button did nothing.
+
+**What we're testing**
+
+- Nothing new; this is a fix.
+
+**Known gaps**
+
+- None from this fix.
+
 ## 0.14.0 · About (2026-12-21)
 
 **What's new for you**
