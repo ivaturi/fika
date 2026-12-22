@@ -76,6 +76,7 @@ for (const w of words) {
 // Quizzes (0.16): a question that can be missed needs a second version, and every wrong option a nudge.
 for (const q of load("quizzes")) {
   if (!LEVELS.includes(q.level) || !/^(w([1-9]|1[0-3])|t(3|6|9|12)|course)$/.test(q.unit)) fail(`quiz ${q.id}`, "bad level or unit");
+  if (/^w/.test(q.unit) && !(q.name && q.name.length <= 17)) fail(`quiz ${q.id}`, "a week needs a name of 17 characters at most");
   if (q.difficulties.length !== 3) fail(`quiz ${q.id}`, "needs three difficulties");
   q.difficulties.forEach((questions, d) => questions.forEach((first, i) => [first, first.again].forEach((x, version) => {
     const where = `quiz ${q.id} ${["look", "guess", "use"][d]} ${i + 1}${version ? " (again)" : ""}`;
