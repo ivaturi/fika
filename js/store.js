@@ -2,7 +2,7 @@
 // Each level (A1–C2) is its own track, so trying another level never touches the rest.
 // Stored shape: {
 //   level: "C1", levelAt: ISO time             the track in use, and when it was chosen
-//   resetAt: ISO time                          when everything was last wiped; a newer reset beats older data
+//   resetAt: ISO time                          when everything was last wiped; data from before the newest reset is dropped
 //   tracks: { "C1": {
 //     days: ["YYYY-MM-DD"],                    days in the chain (both Fras and Ord done)
 //     done: { "YYYY-MM-DD": { fras, ord } },   what is done each day
@@ -70,10 +70,27 @@
     }
     return { days, done, notebook, read: Object.assign({}, b.read, a.read), words: Object.assign({}, b.words, a.words) };
   }
-  // Every track merged; the later level choice wins; after a reset, older data never comes back.
+  // What a record gathered after a reset made elsewhere: days after the reset's own day (local time).
+  // Anything from that day or before is what the reset wiped, so it goes.
+  function sinceReset(r, resetAt) {
+    const at = new Date(resetAt), two = n => String(n).padStart(2, "0");
+    const cut = `${at.getFullYear()}-${two(at.getMonth() + 1)}-${two(at.getDate())}`;
+    const after = date => date.replace(/^s:/, "") > cut;
+    const keep = o => Object.fromEntries(Object.entries(o).filter(([date]) => after(date)));
+    const tracks = {};
+    for (const l in r.tracks) {
+      const x = r.tracks[l];
+      const k = { days: x.days.filter(after), done: keep(x.done), notebook: x.notebook.filter(n => after(n.date)), read: keep(x.read), words: keep(x.words) };
+      if (k.days.length || k.notebook.length || Object.keys(k.done).length) tracks[l] = k;
+    }
+    const level = Object.keys(tracks).length || r.levelAt > resetAt ? r.level : null;
+    return { level, levelAt: level ? r.levelAt : "", resetAt, tracks };
+  }
+  // Every track merged; the later level choice wins; after a reset, data from before it never comes back.
   function merge(a, b) {
     a = normal(a); b = normal(b);
-    if (a.resetAt !== b.resetAt) return a.resetAt > b.resetAt ? a : b;
+    if (a.resetAt > b.resetAt) b = sinceReset(b, a.resetAt);
+    else if (b.resetAt > a.resetAt) a = sinceReset(a, b.resetAt);
     const tracks = {};
     for (const l of new Set([...Object.keys(a.tracks), ...Object.keys(b.tracks)])) tracks[l] = mergeTrack(a.tracks[l], b.tracks[l]);
     const lv = b.levelAt > a.levelAt ? b : a;

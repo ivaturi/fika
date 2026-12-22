@@ -2,6 +2,20 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.14.2 · Connecting keeps your days (2026-12-22)
+
+**What's new for you**
+
+- Connecting a device to your gist no longer drops days done on that device after you last used *start over* somewhere else.
+
+**What we're testing**
+
+- Nothing new; this is a fix.
+
+**Known gaps**
+
+- Days done on the same day as a *start over* on another device are still dropped, because the two can't be told apart.
+
 ## 0.14.1 · Saving the token works again (2026-12-22)
 
 **What's new for you**
