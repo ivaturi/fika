@@ -7,7 +7,7 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 **What's new for you**
 
 - The quiz list is laid out as in Bora: one line per week with its three quizzes at the end, folded three weeks at a time.
-- Colour shows where you are. Outlined is open and not done, amber is done with some questions left, green is 100% right. Locked ones are faint.
+- Colour shows where you are. An empty circle is open and not done, amber is done with some questions left, green is 100% right. Locked ones are faint.
 - Questions sit in the middle of the screen, and the answers have no boxes around them.
 
 **What we're testing**
