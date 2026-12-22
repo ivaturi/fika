@@ -2,6 +2,23 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.16.0 · A quiz every third week (2026-12-22)
+
+**What's new for you**
+
+- *Quizzes*, between the notebook and settings: one after every third week, each harder than the one before, then a final exam.
+- Every question is something to try. A wrong tap gives you a nudge, not a mark.
+- No score. What you missed comes back asked another way until it holds, and that opens the next quiz.
+
+**What we're testing**
+
+- Whether the questions make you think, rather than remember.
+
+**Known gaps**
+
+- Only the first quiz, for C1, is written so far.
+- When you explain something out loud, you judge yourself.
+
 ## 0.15.0 · Phrases or words (2026-12-22)
 
 **What's new for you**

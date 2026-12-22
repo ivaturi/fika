@@ -22,9 +22,12 @@
     versions: "/installningar/versioner",
     sync: "/installningar/synk",
     reset: "/installningar/borja-om",
+    quizzes: "/quiz",
+    quiz: "/quiz/fraga",
+    "quiz-end": "/quiz/slut",
     error: "/fel",
   };
-  const EVENTS = ["fras-klar", "ord-klar", "veckans-fras-klar", "veckans-ord-klar"];
+  const EVENTS = ["fras-klar", "ord-klar", "veckans-fras-klar", "veckans-ord-klar", "quiz-klar"];
 
   const optedOut = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
   // The dev site (/dev/) and visits with ?d= are never counted.

@@ -73,6 +73,21 @@ for (const w of words) {
   if (!w.english || !w.english.word || !w.english.definition) fail(`word ${w.id}`, "missing english word or definition");
 }
 
+// Quizzes (0.16): a question that can be missed needs a second version, and every wrong option a nudge.
+for (const q of load("quizzes")) {
+  if (!LEVELS.includes(q.level) || !(q.number >= 1 && q.number <= 5)) fail(`quiz ${q.id}`, "bad level or number");
+  q.questions.forEach((first, i) => [first, first.again].forEach((x, version) => {
+    const where = `quiz ${q.id} question ${i + 1}${version ? " (again)" : ""}`;
+    if (!x) { if (["pick", "explain"].includes(first.kind)) fail(where, "missing second version"); return; }
+    if (!version && !x.topic) fail(where, "missing topic");
+    if (!x.ask || !x.text) fail(where, "missing ask or text");
+    if (x.kind === "pick" && x.options.filter(o => !o.note).length !== 1) fail(where, "needs exactly one option without a note");
+    if (x.kind === "swap" && (!x.sentence.includes("___") || !x.options[x.start] || !x.options[x.target] || x.start === x.target || x.options.some(o => !o.reads))) fail(where, "bad swap");
+    if (x.kind === "invent" && !(x.slots || []).length) fail(where, "needs slots");
+    if (!["pick", "swap", "explain", "invent"].includes(x.kind)) fail(where, `unknown kind ${x.kind}`);
+  }));
+}
+
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
 // Mon–Sat give three words a day; Sunday is the weekly review.
 const weeks = LEVELS.map(l => `${l} ${Math.floor(words.filter(w => !w.street && w.level === l).length / 3 / 6)}`).join(", ");

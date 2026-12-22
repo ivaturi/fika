@@ -142,6 +142,9 @@
   }
   const doneToday = (progress, kind) => !!(progress.done[today] && progress.done[today][kind]);
 
+  // ---- Quizzes: every third week, then a final exam (see js/quiz.js) ----
+  const quiz = FikaQuiz({ app, render, t, speak, today, shuffle: stableShuffle, home: showHome });
+
   // ---- First launch: level ----
   function showLevelPicker() {
     render(`
@@ -193,11 +196,12 @@
         <div class="home-tasks">${row("fras", t("fras"), fras)}${row("ord", t("ord"), ord)}</div>
         <p class="chain-line">${t("chain", n)}</p>
       </div>
-      <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button><button class="right" id="settings">${t("settings")}</button></nav>`, "home");
+      <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button>${quiz.exists(progress.level) ? `<button id="quizzes"${quiz.waiting(progress) ? ` class="ready"` : ""}>${t("quizzes")}</button>` : ""}<button class="right" id="settings">${t("settings")}</button></nav>`, "home");
     app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = () => showNotebook();
     app.querySelector("#settings").onclick = () => showSettings();
     app.querySelector("#about").onclick = () => showAbout(0);
+    if (app.querySelector("#quizzes")) app.querySelector("#quizzes").onclick = quiz.menu;
   }
 
   // ---- About (0.14, option A chosen 2026-12-21): four short pages, one idea each ----
@@ -725,8 +729,9 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.15.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
-  Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
+  const get = f => fetch(`data/${f}.json?v=0.16.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  Promise.all([get("pieces"), get("expressions"), get("words"), get("quizzes")]).then(([p, e, w, q]) => {
+    quiz.load(q);
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
@@ -734,7 +739,7 @@
     const user = new URLSearchParams(location.search).get("user");
     if (FikaStore.devSite && user && FikaSamples.find(user)) return chooseSample(user);
     showHome();
-    fetch("CHANGELOG.md?v=0.15.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.16.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {

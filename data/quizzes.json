@@ -1,0 +1,185 @@
+[
+  {
+    "id": "c1-1",
+    "level": "C1",
+    "number": 1,
+    "source": { "name": "Fika" },
+    "questions": [
+      {
+        "kind": "pick",
+        "topic": "gå i stöpet, rinna ut i sanden",
+        "ask": "Elprojektet gick i stöpet. Skolprojektet rann ut i sanden. Vilket av dem kan du sätta ett datum på?",
+        "options": [
+          { "text": "elprojektet" },
+          { "text": "skolprojektet", "note": "Tänk på sand som rinner. Såg någon exakt när den tog slut?" }
+        ],
+        "text": "Det som går i stöpet spricker vid ett visst tillfälle. Det som rinner ut i sanden bara tynar bort, och ingen minns när.",
+        "again": {
+          "kind": "pick",
+          "ask": "Ni planerade en resa ihop. Ingen sa nej, men ingen bokade heller. Vad hände med resan?",
+          "options": [
+            { "text": "den rann ut i sanden" },
+            { "text": "den gick i stöpet", "note": "Då borde det finnas ett ögonblick när den sprack. När var det?" }
+          ],
+          "text": "Ingen bestämde något. Resan slutade bara att finnas."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "en droppe i havet, droppen som fick bägaren att rinna över",
+        "ask": "Två droppar. Den ena gör nästan ingen skillnad, den andra gör hela skillnaden. Vilken av dem får någon att gå i taket?",
+        "options": [
+          { "text": "droppen i havet", "note": "Häll en droppe i havet. Vem märker det?" },
+          { "text": "droppen i bägaren" }
+        ],
+        "text": "Dropparna är lika stora. Skillnaden är kärlet: havet blir aldrig fullt, men bägaren var det redan.",
+        "again": {
+          "kind": "pick",
+          "ask": "En skola behöver hundra miljoner och får hundra kronor. Vilken droppe är det?",
+          "options": [
+            { "text": "en droppe i havet" },
+            { "text": "droppen som får bägaren att rinna över", "note": "Leta efter något som redan var fullt. Finns det här?" }
+          ],
+          "text": "Droppen i havet handlar om hur lite något är jämfört med behovet."
+        }
+      },
+      {
+        "kind": "swap",
+        "topic": "ta tjuren vid hornen",
+        "ask": "Byt uttryck tills ledningen blir modig. Gissa vad som händer innan du trycker.",
+        "sentence": "Ledningen visste om felen och ___.",
+        "options": [
+          { "text": "sopade dem under mattan", "reads": "De gömde felen och hoppades att ingen skulle titta där." },
+          { "text": "lade locket på", "reads": "De såg till att ingen utanför fick veta." },
+          { "text": "gick som katten kring het gröt", "reads": "De pratade om allt utom felen." },
+          { "text": "tog tjuren vid hornen", "reads": "De började med det värsta direkt, fast det var obehagligt." }
+        ],
+        "start": 1,
+        "target": 3,
+        "text": "Samma ledning, samma fel. Prova de andra också: vilken av de fyra skulle du vilja arbeta för?"
+      },
+      {
+        "kind": "pick",
+        "topic": "falla mellan två stolar",
+        "ask": "Någon har fallit mellan två stolar. Se stolarna framför dig. Vad är det som saknas?",
+        "options": [
+          { "text": "någon som säger: det här är mitt" },
+          { "text": "en tredje stol", "note": "Då finns det ett mellanrum till. Vems stolar är det?" },
+          { "text": "bättre balans", "note": "Då vore det den fallnes eget fel. Vem trodde att den andra skulle ta emot?" }
+        ],
+        "text": "Stolarna är två ansvariga, och båda pekar på den andra. Därför är det så svårt att klaga.",
+        "again": {
+          "kind": "pick",
+          "ask": "Kommunen säger att medicinen är regionens sak. Regionen säger att den är kommunens. Var hamnar den som är sjuk?",
+          "options": [
+            { "text": "mellan två stolar" },
+            { "text": "i valet och kvalet", "note": "Den som står i valet och kvalet tvekar själv. Är det den sjuka som tvekar?" }
+          ],
+          "text": "Två stolar, och ingen som sitter på någon av dem."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "ett uttryck du inte har läst",
+        "ask": "Ett uttryck du inte har läst här: köpa grisen i säcken. Se det framför dig. Vad har du gjort?",
+        "options": [
+          { "text": "gjort ett fynd", "note": "Hur vet du det? Har du öppnat säcken?" },
+          { "text": "köpt något utan att se det först" },
+          { "text": "köpt för mycket", "note": "Det är bara en gris. Vad är det du inte kan se?" }
+        ],
+        "text": "Du löste det med bilden, inte med minnet. Många uttryck går att öppna så.",
+        "again": {
+          "kind": "pick",
+          "ask": "Ett till som du inte har läst här: väck inte den björn som sover. Björnen är ett gammalt bråk i släkten. Vad gör du på julafton?",
+          "options": [
+            { "text": "pratar om maten" },
+            { "text": "reder ut bråket", "note": "Då är björnen vaken. Vad ville uttrycket att du skulle göra?" }
+          ],
+          "text": "Bilden räckte: det som ligger stilla får ligga kvar."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "motgång, medgång",
+        "ask": "Du kan ordet motgång. Vad borde då medgång vara?",
+        "options": [
+          { "text": "när det går bra" },
+          { "text": "när man går tillsammans", "note": "Med, ja. Men i motgång är det ingen som promenerar. Vad är det som går?" },
+          { "text": "när man håller med", "note": "Det är nära ett annat ord: medhåll. Vad är gång i motgång?" }
+        ],
+        "text": "Gång är hur det går för dig. Mot och med säger från vilket håll det blåser.",
+        "again": {
+          "kind": "pick",
+          "ask": "Att överträffa är att nå över något. Vad är då att underskatta någon?",
+          "options": [
+            { "text": "att tro att någon kan mindre än vad som är sant" },
+            { "text": "att ta ut för lite skatt av någon", "note": "Det vore en annan skatt. Här betyder skatta att bedöma. Under vad?" }
+          ],
+          "text": "Under och över säger åt vilket håll. Resten av ordet säger vad du gör."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "rätt ton till chefen",
+        "ask": "Du vill vänta med ett beslut. Säg det till din chef.",
+        "options": [
+          { "text": "Ta det piano, asså.", "note": "Säg det högt, som om chefen satt mitt emot dig. Vem låter du som?" },
+          { "text": "Vi borde ha is i magen." },
+          { "text": "Vi borde kasta in handduken.", "note": "Vill du vänta, eller ge upp?" }
+        ],
+        "text": "Is i magen är vardagligt, men det låter som ett råd mellan kollegor och inte som en tillsägelse.",
+        "again": {
+          "kind": "pick",
+          "ask": "Nu är du chefen. Du skriver till alla anställda att ni måste hjälpas åt. Vad skriver du?",
+          "options": [
+            { "text": "Alla behöver dra sitt strå till stacken." },
+            { "text": "Nu ger vi järnet, typ.", "note": "Läs det högt med chefens röst. Vad gör ordet typ med allvaret?" },
+            { "text": "Nu går vi på tomgång.", "note": "Motorn är i gång. Men kommer bilen någonstans?" }
+          ],
+          "text": "Lite högtidligt, och varje strå är litet. Så ber man många om lite var."
+        }
+      },
+      {
+        "kind": "explain",
+        "topic": "sakta i backarna, ha is i magen",
+        "ask": "En vän säger: ”sakta i backarna” och ”ha is i magen” är väl samma sak? Förklara skillnaden högt, med egna ord.",
+        "text": "Sakta i backarna säger man till någon som har för bråttom. Is i magen har man när det är lätt att få panik, men man vågar vänta.",
+        "again": {
+          "kind": "explain",
+          "ask": "Hitta på en situation för vart och ett: en där någon behöver höra ”sakta i backarna”, och en där du själv behöver is i magen. Säg dem högt.",
+          "text": "Till exempel: en vän vill gifta sig efter två veckor. Sakta i backarna! Dina aktier rasar och alla andra säljer. Då gäller det att ha is i magen."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vända kappan efter vinden",
+        "ask": "Två politiker byter åsikt. Den ena har läst en ny rapport, den andra en ny opinionsmätning. Vem har vänt kappan efter vinden?",
+        "options": [
+          { "text": "den som läste rapporten", "note": "Vad är vinden i bilden: det man vet, eller det folk tycker?" },
+          { "text": "den som läste mätningen" }
+        ],
+        "text": "Vinden är vad andra tycker just nu. Den som ändrar sig av ny kunskap omprövar.",
+        "again": {
+          "kind": "pick",
+          "ask": "I går älskade din kollega förslaget. I dag skrattade chefen åt det, och kollegan skrattade med. Vad gjorde kollegan?",
+          "options": [
+            { "text": "vände kappan efter vinden" },
+            { "text": "stod i valet och kvalet", "note": "Då skulle kollegan ha tvekat. Hur lång tid tog det här?" }
+          ],
+          "text": "Ingen ny kunskap, bara en ny vind."
+        }
+      },
+      {
+        "kind": "invent",
+        "topic": "ett eget uttryck",
+        "ask": "Vad kallar man det när någon svarar ”ok” och sedan inte gör något? Bygg ett eget uttryck. Det finns inget rätt svar.",
+        "slots": [
+          ["dra", "hålla", "lägga"],
+          ["korten", "locket", "öronen"],
+          ["på bordet", "i magen", "i sanden"]
+        ],
+        "text": "Säg det till någon i dag och se om bilden räcker. Så måste de andra uttrycken också ha börjat."
+      }
+    ]
+  }
+]
