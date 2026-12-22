@@ -143,7 +143,7 @@
   const doneToday = (progress, kind) => !!(progress.done[today] && progress.done[today][kind]);
 
   // ---- Quizzes: every third week, then a final exam (see js/quiz.js) ----
-  const quiz = FikaQuiz({ app, render, t, speak, today, shuffle: stableShuffle, home: showHome });
+  const quiz = FikaQuiz({ app, render, t, speak, today, shuffle: stableShuffle, home: showHome, streetOn });
 
   // ---- First launch: level ----
   function showLevelPicker() {
@@ -187,17 +187,21 @@
       return `<button class="home-task${done ? " done" : ""}" data-kind="${kind}" aria-label="${name}: ${sub}${done ? t("doneSuffix") : ""}">${name}<span class="home-desc">${desc[kind]}</span></button>`;
     };
     const n = chainLength(progress.days);
+    // Sunday (0.17, option A chosen 2026-12-22): the week's quiz takes the place of the gap review.
+    const sundayQuiz = isSunday && quiz.sunday(progress);
+    if (sundayQuiz) desc.quiz = t("descQuiz", sundayQuiz.name);
+    const quizRow = () => `<button class="home-task${sundayQuiz.done ? " done" : ""}" data-kind="quiz" aria-label="${t("quiz")}: ${sundayQuiz.name}${sundayQuiz.done ? t("doneSuffix") : ""}">${t("quiz")}<span class="home-desc">${desc.quiz}</span></button>`;
     // 0.12 home (chosen 2026-12-19): "fika" beside a smaller tagline, centred; the tasks, their warm lines and
     // the chain sentence share the left edge of that line.
     render(`
       <header class="top"><span>${headerDate(today)}</span><button id="about">${t("about")}</button></header>
       <div class="home-col">
         <p class="tagline"><span class="app-name">Fika</span>${t("tagline")}</p>
-        <div class="home-tasks">${row("fras", t("fras"), fras)}${row("ord", t("ord"), ord)}</div>
+        <div class="home-tasks">${sundayQuiz ? quizRow() : row("fras", t("fras"), fras) + row("ord", t("ord"), ord)}</div>
         <p class="chain-line">${t("chain", n)}</p>
       </div>
       <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button>${quiz.exists(progress.level) ? `<button id="quizzes"${quiz.waiting(progress) ? ` class="ready"` : ""}>${t("quizzes")}</button>` : ""}<button class="right" id="settings">${t("settings")}</button></nav>`, "home");
-    app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
+    app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "quiz" ? sundayQuiz.start() : b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = () => showNotebook();
     app.querySelector("#settings").onclick = () => showSettings();
     app.querySelector("#about").onclick = () => showAbout(0);
@@ -729,7 +733,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.16.1`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.17.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words"), get("quizzes")]).then(([p, e, w, q]) => {
     quiz.load(q);
     pieces = p;
@@ -739,7 +743,7 @@
     const user = new URLSearchParams(location.search).get("user");
     if (FikaStore.devSite && user && FikaSamples.find(user)) return chooseSample(user);
     showHome();
-    fetch("CHANGELOG.md?v=0.16.1").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.17.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {

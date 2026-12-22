@@ -9,7 +9,7 @@
 //     notebook: [{ id, date }],                expressions and words gathered
 //     read: { "YYYY-MM-DD": pieceId },         the piece read each day
 //     words: { "YYYY-MM-DD": [wordId] },       the words given each day
-//     quizzes: { "1": { at, round, step, asked, missed, done } } } }   place in each quiz (js/quiz.js); at is a time, done a date
+//     quizzes: { "w1.0": { at, round, step, asked, missed, done, sunday } } } }   place in each quiz (js/quiz.js); at is a time, done and sunday dates
 // load() hands the app the current track flattened, with level on it, as before 0.7.
 //
 // Dev data: the dev site (served under /dev/) and any visit with ?d= (the date override) use a separate record,

@@ -10,7 +10,7 @@ Every entry has `id`, `text`, `meaning`, `level` (A1–C2) and `source` (`{ name
 | `expressions.json` | Idioms used in pieces | `register`, `note` (HTML allowed: `<em>`). Optional hand-written `question`, `choices`, `answer` and Sunday `recall`; without them the app asks "Vad betyder …?" and builds the Sunday gap from the piece's sentence. |
 | `words.json` | Daily words, three a day at the learner's level, in source order (`source.rank`) | `marker` (en/ett/att), `pos`, `example` with `[[form as it appears]]` marking the word once. |
 
-`quizzes.json` holds the quizzes (0.16): `level`, `number` (1–4, 5 is the final exam) and `questions`. Each question has a `kind`, `ask`, `text` (shown once it is worked out), `topic` (its name in the list of what comes back) and, if it can be missed, `again`: the same idea in a new situation.
+`quizzes.json` holds the quizzes (0.17): `level`, `unit` (`w1`–`w13` for a week, `t3`, `t6`, `t9`, `t12` for everything up to that week, `course` for the whole course) and `difficulties`: three lists of questions, look, guess and use. A question may only use phrases and words taught by then, and must hold the facts needed to work it out. Each question has a `kind`, `ask`, `text` (shown once it is worked out), `topic` (its name in the list of what comes back) and, if it can be missed, `again`: the same idea in a new situation.
 
 | Kind | Fields |
 | --- | --- |

@@ -2,6 +2,12 @@
 
 One entry per increment: what we tried, what we learned, what's next. Newest first.
 
+## 2026-12-22 · Quizzes by the testing rules
+
+- Tried: a quiz for every week, every third week and the whole course, each in three difficulties, with the week's quiz in place of the Sunday gap review. Shown as three options first.
+- Learned: the product owner chose the week as the lesson, and Sunday as its quiz. Checking the earlier questions found six flawed answers and four questions on phrases the course hadn't taught.
+- Next: see whether *guess* and *use* get opened without being asked for, then the other levels.
+
 ## 2026-12-22 · First quiz accepted
 
 - Tried: ten questions on C1 weeks 1 to 3, each a small thing to work out. A wrong tap answers with a nudge, and what was missed comes back asked another way.

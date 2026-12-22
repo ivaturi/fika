@@ -2,19 +2,25 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
-## 0.16.1 · Quiz answers, checked again (2026-12-22)
+## 0.17.0 · Sunday is a quiz (2026-12-22)
 
 **What's new for you**
 
-- Six quiz questions checked and corrected, among them where *underminera* comes from and when you can tell someone they are *ute och cyklar*.
+- On Sundays the week comes back as a quiz to think through, instead of gaps to fill in.
+- Each quiz has three difficulties: *look*, *guess* and *use*. One opens when every question in the one before it holds.
+- *Look* keeps the day in the chain. The other two are there whenever you like, under *quizzes*.
+- After every third week there is a quiz on everything so far, and after week 13 one on the whole course, in the same three difficulties.
+- The questions now use only phrases and words you have already met. Six answers in the earlier quizzes were corrected.
 
 **What we're testing**
 
-- Nothing new; this is a fix.
+- Whether you go on to *guess* and *use* on your own.
 
 **Known gaps**
 
-- Some questions still use an idiom the course hasn't taught.
+- For C1 only. The other levels keep the gap review on Sundays.
+- Quizzes finished in 0.16 start afresh, since the questions are new.
+- When you explain something out loud, you judge yourself.
 
 ## 0.16.0 · A quiz every third week (2026-12-22)
 

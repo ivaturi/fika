@@ -237,17 +237,20 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .about-body { margin-top: 1.6rem; }
 .bottom button[hidden] { display: block; visibility: hidden; }
 
-/* Quizzes (0.16): one question a screen, thin ticks for the place, no counter and no score */
+/* Quizzes (0.17): one question a screen, thin ticks for the place, no counter and no score */
 .bottom.quiet .right { margin-left: 0; }
 .bottom.quiet .ready { color: var(--ink); }
-.quiz-list { list-style: none; margin-top: 1.4rem; }
-.quiz-list button { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; width: 100%; padding: .95rem 0; color: var(--faint); }
+.quiz-list { list-style: none; margin-top: .6rem; }
+.quiz-list li { padding: .8rem 0; }
+.quiz-list li.wide { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.quiz-list p { display: flex; justify-content: space-between; align-items: baseline; font-size: 1.12rem; }
+.quiz-list .off p, .quiz-list em { color: var(--faint); }
+.quiz-list em { font-style: normal; font-size: .82rem; }
+.quiz-list div { display: flex; gap: 1.8rem; }
+.quiz-list button { padding: .55rem 0; font-size: 1rem; color: var(--faint); }
 .quiz-list button:disabled { cursor: default; }
-.quiz-list .now { color: var(--ink); }
-.quiz-name { font-size: 1.2rem; text-transform: lowercase; }
-.quiz-list .past .quiz-name { text-decoration: line-through; text-decoration-thickness: 1px; }
-.quiz-list small { display: block; margin-top: .25rem; font-size: .82rem; color: var(--faint); }
-.quiz-list em { font-style: normal; font-size: .82rem; white-space: nowrap; text-transform: lowercase; }
+.quiz-list .now { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+.quiz-list .past { text-decoration: line-through; text-decoration-thickness: 1px; }
 .quiz-ticks { display: flex; gap: .4rem; }
 .quiz-ticks i { flex: 1; height: 1px; background: var(--rule); }
 .quiz-ticks i.on { background: var(--ink); }
