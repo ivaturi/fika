@@ -649,24 +649,24 @@
       app.querySelector("#now").onclick = () => { busy(t("syncing")); FikaStore.sync().then(() => showSync(t("synced"))).catch(() => showSync(t("unreachable"))); };
     } else {
       app.querySelector("#save").onclick = () => {
-        const t = app.querySelector("#token").value.trim();
-        if (!t) return;
+        const token = app.querySelector("#token").value.trim();
+        if (!token) return;
         busy(t("connecting"));
-        FikaStore.connect(t).then(() => showSync(t("connected")))
+        FikaStore.connect(token).then(() => showSync(t("connected")))
           .catch(() => showSync(t("badToken")));
       };
     }
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.14.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.14.1`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.14.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.14.1").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
