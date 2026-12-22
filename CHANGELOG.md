@@ -2,6 +2,20 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.17.1 · The whole path (2026-12-22)
+
+**What's new for you**
+
+- *Quizzes* now lists every quiz in the course. The ones you haven't reached are greyed out and say which week they open after.
+
+**What we're testing**
+
+- Whether seeing the whole path makes it clear what comes next.
+
+**Known gaps**
+
+- For C1 only, as before.
+
 ## 0.17.0 · Sunday is a quiz (2026-12-22)
 
 **What's new for you**

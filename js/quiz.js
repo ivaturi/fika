@@ -47,11 +47,9 @@
 
     function menu() {
       const progress = FikaStore.load();
-      const next = UNITS.findIndex(u => !reached(progress, u));
-      const shown = next < 0 ? UNITS : UNITS.slice(0, next + 1);   // what has been reached, and the next one
       render(`
         <header class="top"><span>${t("quizzes")}</span><button id="close">${t("close")}</button></header>
-        <ul class="quiz-list">${shown.map(unit => {
+        <ul class="quiz-list">${UNITS.map(unit => {
           const here = reached(progress, unit), quiz = written(progress.level, unit);
           return `<li class="${unit.week ? "" : "wide"}${here && quiz ? "" : " off"}"><p>${name(unit)}${here ? quiz ? "" : `<em>${t("quizSoon")}</em>` : `<em>${t("quizAfter", unit.after)}</em>`}</p>
             <div>${t("difficulties").map((label, d) => {
