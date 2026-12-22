@@ -20,7 +20,7 @@
             "note": "Tänk på sand som rinner. Såg någon exakt när den tog slut?"
           }
         ],
-        "text": "Det som går i stöpet spricker vid ett visst tillfälle. Det som rinner ut i sanden bara tynar bort, och ingen minns när.",
+        "text": "Det som går i stöpet misslyckas, och då kommer det ett besked. Det som rinner ut i sanden bara tynar bort, och ingen minns när.",
         "again": {
           "kind": "pick",
           "ask": "Ni planerade en resa ihop. Ingen sa nej, men ingen bokade heller. Vad hände med resan?",
@@ -30,7 +30,7 @@
             },
             {
               "text": "den gick i stöpet",
-              "note": "Då borde det finnas ett ögonblick när den sprack. När var det?"
+              "note": "Då borde någon ha sagt att den inte blir av. Vem sa det?"
             }
           ],
           "text": "Ingen bestämde något. Resan slutade bara att finnas."
@@ -557,7 +557,7 @@
       {
         "kind": "invent",
         "topic": "ett eget uttryck",
-        "ask": "Den som tar på sig för mycket får vatten över huvudet. Men den som planerar allt och aldrig börjar, vad gör den? Bygg ett eget uttryck.",
+        "ask": "Den som tar på sig för mycket tar sig vatten över huvudet. Men den som planerar allt och aldrig börjar, vad gör den? Bygg ett eget uttryck.",
         "slots": [
           [
             "knyta",
@@ -604,7 +604,7 @@
             "note": "Korvspadet är skämtsamt. Är slutet av meningen det?"
           }
         ],
-        "text": "Ute och cyklar säger man gärna om någon, mer sällan till någon.",
+        "text": "Till en nära vän kan man säga det rakt ut. Vid svärmors bord låter det hårt.",
         "again": {
           "kind": "pick",
           "ask": "Samma kväll, i bilen hem. Nu pratar du med din syster. Vad säger du om svärmor?",
@@ -745,11 +745,11 @@
       {
         "kind": "pick",
         "topic": "underminera",
-        "ask": "En mina gräver man ner i marken. Vad gör då den som underminerar sin chef?",
+        "ask": "Förr grävde soldater gångar under fiendens mur, tills den rasade. En sådan gång hette mina. Vad gör då den som underminerar sin chef?",
         "options": [
           {
             "text": "skäller ut chefen",
-            "note": "Det hörs i hela huset. Vad händer under golvet?"
+            "note": "Det märker chefen direkt. Vad händer under muren?"
           },
           {
             "text": "gör chefen svagare, lite i taget"
@@ -759,7 +759,7 @@
             "note": "Det gör många. Men varför gräver just den här?"
           }
         ],
-        "text": "Huset står kvar och ser helt ut. Det är det som gör ordet otäckt.",
+        "text": "Muren står länge kvar och ser hel ut. Det är det som gör ordet otäckt.",
         "again": {
           "kind": "pick",
           "ask": "Två partier har kommit överens. Det ena underminerar överenskommelsen. Vad gör det?",
@@ -772,7 +772,7 @@
               "note": "Under, ja. Men en underskrift bär upp. Vad gör ett hål?"
             }
           ],
-          "text": "Samma grävande, ett annat hus."
+          "text": "Samma grävande, en annan mur."
         }
       },
       {
@@ -1511,7 +1511,7 @@
             "note": "Då vore den värd att spara. Vad skiljer man bort?"
           }
         ],
-        "text": "Du kom fram till ordet genom att använda uttrycket. Så lärde vi oss de flesta ord som barn.",
+        "text": "Du kom fram till ordet genom att använda uttrycket. Så lär sig barn många ord.",
         "again": {
           "kind": "pick",
           "ask": "”I den här klassen finns både agnar och vete”, säger en lärare. Är det snällt sagt?",

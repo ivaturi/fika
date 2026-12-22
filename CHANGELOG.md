@@ -2,6 +2,20 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.16.1 · Quiz answers, checked again (2026-12-22)
+
+**What's new for you**
+
+- Six quiz questions checked and corrected, among them where *underminera* comes from and when you can tell someone they are *ute och cyklar*.
+
+**What we're testing**
+
+- Nothing new; this is a fix.
+
+**Known gaps**
+
+- Some questions still use an idiom the course hasn't taught.
+
 ## 0.16.0 · A quiz every third week (2026-12-22)
 
 **What's new for you**
