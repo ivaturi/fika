@@ -184,7 +184,7 @@
       </div>
       <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button><button class="right" id="settings">${t("settings")}</button></nav>`, "home");
     app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "fras" ? startFras() : startOrd()));
-    app.querySelector("#notebook").onclick = showNotebook;
+    app.querySelector("#notebook").onclick = () => showNotebook();
     app.querySelector("#settings").onclick = () => showSettings();
     app.querySelector("#about").onclick = () => showAbout(0);
   }
@@ -212,14 +212,17 @@
   // One plain list, no letter headings. Idioms in ink, words in grey. The letter rail on the right jumps to a letter; drag along it to scrub.
   const ALPHABET = "abcdefghijklmnopqrstuvwxyzåäö".split("");
   const collator = new Intl.Collator("sv", { sensitivity: "base" });
-  let notebookScroll = 0;
+  // The filter row stays at the bottom, in reach of the thumb. It resets to all when the notebook is opened from home.
+  let notebookScroll = 0, notebookFilter = "all";
   function showNotebook(keepScroll) {
     const progress = FikaStore.load();
-    const entries = progress.notebook.map(x => {
+    if (!keepScroll) notebookFilter = "all";
+    const everything = progress.notebook.map(x => {
       const e = expressions[x.id], w = wordsById[x.id];
       if (!e && !w) return null;
       return { id: x.id, idiom: !!e, street: !!(e || w).street, text: e ? e.text.replace(" något", "") : w.text };
     }).filter(Boolean).sort((a, b) => collator.compare(a.text, b.text));
+    const entries = everything.filter(x => notebookFilter === "all" || x.idiom === (notebookFilter === "fras"));
     const groups = new Map();
     for (const x of entries) {
       const first = x.text[0].toLowerCase();
@@ -235,15 +238,24 @@
       `<span data-letter="${l}" class="${groups.has(l) ? "" : "off"}">${l}</span>`).join("")}</nav>` : "";
     render(`
       <header class="top"><span>${t("notebook")}</span><button id="close">${t("close")}</button></header>
-      ${entries.length ? `<div class="index" lang="sv">${sections}</div><p class="index-key">${t("notebookKey")}</p>` : `<p class="empty">${t("nothingYet")}</p>`}
+      ${entries.length ? `<div class="index" lang="sv">${sections}</div>` : `<p class="empty">${t("nothingYet")}</p>`}
       ${rail}
-      <div class="grow"></div>`, "notebook");
+      <div class="grow"></div>
+      ${everything.length ? `<nav class="filter" aria-label="${t("filter")}">${[["all", t("all")], ["fras", t("fras")], ["ord", t("ord")]].map(([key, label]) =>
+        `<button data-filter="${key}" aria-pressed="${key === notebookFilter}"><span>${label}</span></button>`).join("")}</nav>` : ""}`, "notebook");
     if (keepScroll) window.scrollTo(0, notebookScroll);
     app.querySelector("#close").onclick = showHome;
     app.querySelectorAll(".index-list button").forEach(b => b.addEventListener("click", () => {
       notebookScroll = window.scrollY;
       const id = b.dataset.id;
       if (expressions[id]) showExpression(null, 0, expressions[id]); else showWord([wordsById[id]], 0, true);
+    }));
+    app.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => {
+      if (b.dataset.filter === notebookFilter) return;
+      notebookFilter = b.dataset.filter;
+      notebookScroll = 0;
+      showNotebook(true);
+      app.firstElementChild.classList.remove("fade");   // only the list changes, so no fade
     }));
     const railEl = app.querySelector(".rail");
     if (railEl) {
@@ -659,14 +671,14 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.14.2`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.15.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words")]).then(([p, e, w]) => {
     pieces = p;
     expressions = Object.fromEntries(e.map(x => [x.id, x]));
     words = w.sort((a, b) => a.source.rank - b.source.rank);
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     showHome();
-    fetch("CHANGELOG.md?v=0.14.2").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.15.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
