@@ -9,6 +9,7 @@ Newest first. Each entry carries the stakeholder summary that also goes in the P
 - *Quizzes*, between the notebook and settings: one after every third week, each harder than the one before, then a final exam.
 - Every question is something to try. A wrong tap gives you a nudge, not a mark.
 - No score. What you missed comes back asked another way until it holds, and that opens the next quiz.
+- Two street phrases had the wrong meaning, now corrected: *sticka näsan i blöt* is to meddle, and *sno sig* is to hurry up.
 
 **What we're testing**
 
