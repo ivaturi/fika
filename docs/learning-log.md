@@ -2,6 +2,12 @@
 
 One entry per increment: what we tried, what we learned, what's next. Newest first.
 
+## 2026-12-22 · First quiz accepted
+
+- Tried: ten questions on C1 weeks 1 to 3, each a small thing to work out. A wrong tap answers with a nudge, and what was missed comes back asked another way.
+- Learned: accepted as is. The product owner chose this over a score to beat.
+- Next: the other three C1 quizzes and the final exam, then the other levels.
+
 ## 2026-12-17 · 0.2 increment 1 accepted
 
 - Tried: a home with Fras and Ord, three Kelly words a day at a chosen CEFR level, a notebook screen, settings with level and sources.

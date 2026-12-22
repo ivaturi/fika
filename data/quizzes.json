@@ -1,0 +1,1555 @@
+[
+  {
+    "id": "c1-1",
+    "level": "C1",
+    "number": 1,
+    "source": {
+      "name": "Fika"
+    },
+    "questions": [
+      {
+        "kind": "pick",
+        "topic": "gå i stöpet, rinna ut i sanden",
+        "ask": "Elprojektet gick i stöpet. Skolprojektet rann ut i sanden. Vilket av dem kan du sätta ett datum på?",
+        "options": [
+          {
+            "text": "elprojektet"
+          },
+          {
+            "text": "skolprojektet",
+            "note": "Tänk på sand som rinner. Såg någon exakt när den tog slut?"
+          }
+        ],
+        "text": "Det som går i stöpet spricker vid ett visst tillfälle. Det som rinner ut i sanden bara tynar bort, och ingen minns när.",
+        "again": {
+          "kind": "pick",
+          "ask": "Ni planerade en resa ihop. Ingen sa nej, men ingen bokade heller. Vad hände med resan?",
+          "options": [
+            {
+              "text": "den rann ut i sanden"
+            },
+            {
+              "text": "den gick i stöpet",
+              "note": "Då borde det finnas ett ögonblick när den sprack. När var det?"
+            }
+          ],
+          "text": "Ingen bestämde något. Resan slutade bara att finnas."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "en droppe i havet, droppen som fick bägaren att rinna över",
+        "ask": "Två droppar. Den ena gör nästan ingen skillnad, den andra gör hela skillnaden. Vilken av dem får någon att gå i taket?",
+        "options": [
+          {
+            "text": "droppen i havet",
+            "note": "Häll en droppe i havet. Vem märker det?"
+          },
+          {
+            "text": "droppen i bägaren"
+          }
+        ],
+        "text": "Dropparna är lika stora. Skillnaden är kärlet: havet blir aldrig fullt, men bägaren var det redan.",
+        "again": {
+          "kind": "pick",
+          "ask": "En skola behöver hundra miljoner och får hundra kronor. Vilken droppe är det?",
+          "options": [
+            {
+              "text": "en droppe i havet"
+            },
+            {
+              "text": "droppen som får bägaren att rinna över",
+              "note": "Leta efter något som redan var fullt. Finns det här?"
+            }
+          ],
+          "text": "Droppen i havet handlar om hur lite något är jämfört med behovet."
+        }
+      },
+      {
+        "kind": "swap",
+        "topic": "ta tjuren vid hornen",
+        "ask": "Byt uttryck tills ledningen blir modig. Gissa vad som händer innan du trycker.",
+        "sentence": "Ledningen visste om felen och ___.",
+        "options": [
+          {
+            "text": "sopade dem under mattan",
+            "reads": "De gömde felen och hoppades att ingen skulle titta där."
+          },
+          {
+            "text": "lade locket på",
+            "reads": "De såg till att ingen utanför fick veta."
+          },
+          {
+            "text": "gick som katten kring het gröt",
+            "reads": "De pratade om allt utom felen."
+          },
+          {
+            "text": "tog tjuren vid hornen",
+            "reads": "De började med det värsta direkt, fast det var obehagligt."
+          }
+        ],
+        "start": 1,
+        "target": 3,
+        "text": "Samma ledning, samma fel. Prova de andra också: vilken av de fyra skulle du vilja arbeta för?"
+      },
+      {
+        "kind": "pick",
+        "topic": "falla mellan två stolar",
+        "ask": "Någon har fallit mellan två stolar. Se stolarna framför dig. Vad är det som saknas?",
+        "options": [
+          {
+            "text": "någon som säger: det här är mitt"
+          },
+          {
+            "text": "en tredje stol",
+            "note": "Då finns det ett mellanrum till. Vems stolar är det?"
+          },
+          {
+            "text": "bättre balans",
+            "note": "Då vore det den fallnes eget fel. Vem trodde att den andra skulle ta emot?"
+          }
+        ],
+        "text": "Stolarna är två ansvariga, och båda pekar på den andra. Därför är det så svårt att klaga.",
+        "again": {
+          "kind": "pick",
+          "ask": "Kommunen säger att medicinen är regionens sak. Regionen säger att den är kommunens. Var hamnar den som är sjuk?",
+          "options": [
+            {
+              "text": "mellan två stolar"
+            },
+            {
+              "text": "i valet och kvalet",
+              "note": "Den som står i valet och kvalet tvekar själv. Är det den sjuka som tvekar?"
+            }
+          ],
+          "text": "Två stolar, och ingen som sitter på någon av dem."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "ett uttryck du inte har läst",
+        "ask": "Ett uttryck du inte har läst här: sälja skinnet innan björnen är skjuten. Se det framför dig. Var är björnen just nu?",
+        "options": [
+          {
+            "text": "i affären",
+            "note": "Skinnet är sålt, ja. Men har någon skjutit björnen?"
+          },
+          {
+            "text": "kvar i skogen"
+          },
+          {
+            "text": "hemma hos den som köpte",
+            "note": "Köparen har betalat. Har köparen fått något?"
+          }
+        ],
+        "text": "Och ändå har du redan fått betalt. Du löste det med bilden, inte med minnet. Många uttryck går att öppna så.",
+        "again": {
+          "kind": "pick",
+          "ask": "Ett till som du inte har läst: köpa grisen i säcken. Vad borde köparen ha gjort först?",
+          "options": [
+            {
+              "text": "öppnat säcken"
+            },
+            {
+              "text": "prutat på priset",
+              "note": "Billigare, kanske. Men vad vet köparen om grisen?"
+            }
+          ],
+          "text": "Bilden räckte: man ska se vad man betalar för."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "motgång, medgång",
+        "ask": "Du kan ordet motgång. Vad borde då medgång vara?",
+        "options": [
+          {
+            "text": "när det går bra"
+          },
+          {
+            "text": "när man går tillsammans",
+            "note": "Med, ja. Men i motgång är det ingen som promenerar. Vad är det som går?"
+          },
+          {
+            "text": "när man håller med",
+            "note": "Det är nära ett annat ord: medhåll. Vad är gång i motgång?"
+          }
+        ],
+        "text": "Gång är hur det går för dig. Mot och med säger från vilket håll det blåser.",
+        "again": {
+          "kind": "pick",
+          "ask": "Att överträffa är att nå över något. Vad är då att underskatta någon?",
+          "options": [
+            {
+              "text": "att tro att någon kan mindre än vad som är sant"
+            },
+            {
+              "text": "att ta ut för lite skatt av någon",
+              "note": "Det vore en annan skatt. Här betyder skatta att bedöma. Under vad?"
+            }
+          ],
+          "text": "Under och över säger åt vilket håll. Resten av ordet säger vad du gör."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "rätt ton till chefen",
+        "ask": "Du vill vänta med ett beslut. Säg det till din chef.",
+        "options": [
+          {
+            "text": "Ta det piano, asså.",
+            "note": "Säg det högt, som om chefen satt mitt emot dig. Vem låter du som?"
+          },
+          {
+            "text": "Vi borde ha is i magen."
+          },
+          {
+            "text": "Vi borde kasta in handduken.",
+            "note": "Vill du vänta, eller ge upp?"
+          }
+        ],
+        "text": "Is i magen är vardagligt, men det låter som ett råd mellan kollegor och inte som en tillsägelse.",
+        "again": {
+          "kind": "pick",
+          "ask": "Nu är du chefen. Du skriver till alla anställda att ni måste hjälpas åt. Vad skriver du?",
+          "options": [
+            {
+              "text": "Alla behöver dra sitt strå till stacken."
+            },
+            {
+              "text": "Nu ger vi järnet, typ.",
+              "note": "Läs det högt med chefens röst. Vad gör ordet typ med allvaret?"
+            },
+            {
+              "text": "Nu går vi på tomgång.",
+              "note": "Motorn är i gång. Men kommer bilen någonstans?"
+            }
+          ],
+          "text": "Lite högtidligt, och varje strå är litet. Så ber man många om lite var."
+        }
+      },
+      {
+        "kind": "explain",
+        "topic": "sakta i backarna, ha is i magen",
+        "ask": "En vän säger: ”sakta i backarna” och ”ha is i magen” är väl samma sak? Förklara skillnaden högt, med egna ord.",
+        "text": "Sakta i backarna säger man till någon som har för bråttom. Is i magen har man när det är lätt att få panik, men man vågar vänta.",
+        "again": {
+          "kind": "explain",
+          "ask": "Hitta på en situation för vart och ett: en där någon behöver höra ”sakta i backarna”, och en där du själv behöver is i magen. Säg dem högt.",
+          "text": "Till exempel: en vän vill gifta sig efter två veckor. Sakta i backarna! Dina aktier rasar och alla andra säljer. Då gäller det att ha is i magen."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vända kappan efter vinden",
+        "ask": "Två politiker byter åsikt. Den ena har läst en ny rapport, den andra en ny opinionsmätning. Vem har vänt kappan efter vinden?",
+        "options": [
+          {
+            "text": "den som läste rapporten",
+            "note": "Vad är vinden i bilden: det man vet, eller det folk tycker?"
+          },
+          {
+            "text": "den som läste mätningen"
+          }
+        ],
+        "text": "Vinden är vad andra tycker just nu. Den som ändrar sig av ny kunskap omprövar.",
+        "again": {
+          "kind": "pick",
+          "ask": "I går älskade din kollega förslaget. I dag skrattade chefen åt det, och kollegan skrattade med. Vad gjorde kollegan?",
+          "options": [
+            {
+              "text": "vände kappan efter vinden"
+            },
+            {
+              "text": "stod i valet och kvalet",
+              "note": "Då skulle kollegan ha tvekat. Hur lång tid tog det här?"
+            }
+          ],
+          "text": "Ingen ny kunskap, bara en ny vind."
+        }
+      },
+      {
+        "kind": "invent",
+        "topic": "ett eget uttryck",
+        "ask": "Vad kallar man det när någon svarar ”ok” och sedan inte gör något? Bygg ett eget uttryck. Det finns inget rätt svar.",
+        "slots": [
+          [
+            "dra",
+            "hålla",
+            "lägga"
+          ],
+          [
+            "korten",
+            "locket",
+            "öronen"
+          ],
+          [
+            "på bordet",
+            "i magen",
+            "i sanden"
+          ]
+        ],
+        "text": "Säg det till någon i dag och se om bilden räcker. Så måste de andra uttrycken också ha börjat."
+      }
+    ]
+  },
+  {
+    "id": "c1-2",
+    "level": "C1",
+    "number": 2,
+    "source": {
+      "name": "Fika"
+    },
+    "questions": [
+      {
+        "kind": "pick",
+        "topic": "sätta ner foten",
+        "ask": "En tioåring vill vara uppe till midnatt. Grannpojken, lillasystern och pappan är emot det. Vem av dem kan sätta ner foten?",
+        "options": [
+          {
+            "text": "lillasystern",
+            "note": "Hon kan protestera. Vad händer om tioåringen struntar i det?"
+          },
+          {
+            "text": "pappan"
+          },
+          {
+            "text": "grannpojken",
+            "note": "Han får tycka vad han vill. Vem bestämmer om läggdags?"
+          }
+        ],
+        "text": "Att sätta ner foten kräver makt. De andra kan bara säga ifrån.",
+        "again": {
+          "kind": "pick",
+          "ask": "Kommunen vill bygga i parken. Grannarna skriver arga brev. Domstolen säger nej. Vem satte ner foten?",
+          "options": [
+            {
+              "text": "domstolen"
+            },
+            {
+              "text": "grannarna",
+              "note": "Breven var arga. Men stoppade de något?"
+            }
+          ],
+          "text": "Foten är den som stoppar, inte den som ropar högst."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "bränna sina broar",
+        "ask": "Du säger upp dig. Samma dag mejlar du hela företaget vad du tycker om chefen. Vad var det som brände broarna?",
+        "options": [
+          {
+            "text": "uppsägningen",
+            "note": "Du slutade. Men kan du söka jobb där igen om två år?"
+          },
+          {
+            "text": "mejlet"
+          }
+        ],
+        "text": "Att sluta är att gå över en bro. Mejlet var elden.",
+        "again": {
+          "kind": "pick",
+          "ask": "Två personer har flyttat till Spanien. Vem av dem har bränt sina broar?",
+          "options": [
+            {
+              "text": "den som först blev ovän med hela släkten"
+            },
+            {
+              "text": "den som hyr ut sin lägenhet i Malmö",
+              "note": "Hyresgästen flyttar ut en dag. Vad finns kvar då?"
+            }
+          ],
+          "text": "Broar är det man kan gå tillbaka på: ett hem, en vän, ett gott rykte."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "en höna av en fjäder, en storm i ett vattenglas",
+        "ask": "Man kan göra en höna av en fjäder, och det kan bli storm i ett vattenglas. Vilket av dem klarar en person helt själv?",
+        "options": [
+          {
+            "text": "hönan"
+          },
+          {
+            "text": "stormen",
+            "note": "En storm är uppståndelse. Räcker det att en enda är upprörd?"
+          }
+        ],
+        "text": "Hönan gör man själv, av något litet. Stormen är alla som blåser.",
+        "again": {
+          "kind": "pick",
+          "ask": "Hela stan bråkar om färgen på en papperskorg. Vad är det?",
+          "options": [
+            {
+              "text": "en storm i ett vattenglas"
+            },
+            {
+              "text": "en räv bakom örat",
+              "note": "Då skulle någon dölja något. Vem försöker lura vem?"
+            }
+          ],
+          "text": "Mycket väder, litet glas."
+        }
+      },
+      {
+        "kind": "swap",
+        "topic": "föra någon bakom ljuset",
+        "ask": "Gissa först: vilket uttryck gör att man inte kan lita på Karin? Byt sedan tills du har hittat det.",
+        "sentence": "Karin ___.",
+        "options": [
+          {
+            "text": "talade ur skägget",
+            "reads": "Hon sa tydligt vad hon ville."
+          },
+          {
+            "text": "tog bladet från munnen",
+            "reads": "Hon sa till slut det som hon länge hade hållit inne med."
+          },
+          {
+            "text": "förde oss bakom ljuset",
+            "reads": "Hon fick oss att tro på något som inte var sant."
+          },
+          {
+            "text": "stötte på patrull",
+            "reads": "Någon satte sig emot henne."
+          }
+        ],
+        "start": 3,
+        "target": 2,
+        "text": "Se det framför dig: ljuset finns, men du har hamnat bakom det och ser ingenting."
+      },
+      {
+        "kind": "pick",
+        "topic": "ett uttryck du inte har läst",
+        "ask": "Du har läst om den som faller mellan två stolar. Här är ett uttryck du inte har läst: sitta på två stolar. Vad gör den personen?",
+        "options": [
+          {
+            "text": "har det extra bekvämt",
+            "note": "Prova med två stolar hemma. Hur skönt är det?"
+          },
+          {
+            "text": "försöker höra till båda sidor"
+          },
+          {
+            "text": "tar någon annans plats",
+            "note": "Kanske, men varför vill någon ha två? Tänk på två läger som inte är överens."
+          }
+        ],
+        "text": "Samma stolar, men nu är det någon som inte vill välja. Ändra en liten del av en bild, så säger den något nytt.",
+        "again": {
+          "kind": "pick",
+          "ask": "Ett till som du inte har läst: måla fan på väggen. Han är inte i rummet, men du målar honom. Vad håller du på med?",
+          "options": [
+            {
+              "text": "tänker ut det värsta som kan hända"
+            },
+            {
+              "text": "gör rummet roligare",
+              "note": "Vem vill ha honom på väggen? Hur känns det att titta på honom?"
+            }
+          ],
+          "text": "Ingen fara har kommit. Du målade den själv."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "biverkning, bisak",
+        "ask": "En medicin har en verkan och en biverkning. Vad är då en bisak?",
+        "options": [
+          {
+            "text": "en extra viktig sak",
+            "note": "Är biverkningen det man tar medicinen för?"
+          },
+          {
+            "text": "en sak som ingår",
+            "note": "Den kan höra till, ja. Men var står den: i mitten, eller?"
+          },
+          {
+            "text": "något som inte är det viktigaste"
+          }
+        ],
+        "text": "Bi är det som står bredvid: biroll, bisats, biväg.",
+        "again": {
+          "kind": "pick",
+          "ask": "Vad är en bisyssla?",
+          "options": [
+            {
+              "text": "ett litet jobb vid sidan av det vanliga"
+            },
+            {
+              "text": "det man helst arbetar med",
+              "note": "Det kan den vara, men ordet säger bara var den står. Var står bi?"
+            }
+          ],
+          "text": "Bredvid, inte i mitten."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "lysa med sin frånvaro",
+        "ask": "Två personer kom inte till begravningen: brevbäraren och brodern. Vem lyste med sin frånvaro?",
+        "options": [
+          {
+            "text": "brevbäraren",
+            "note": "Satt någon där och undrade var brevbäraren var?"
+          },
+          {
+            "text": "brodern"
+          }
+        ],
+        "text": "Frånvaron lyser bara där någon har väntat sig ett ljus.",
+        "again": {
+          "kind": "pick",
+          "ask": "Regeringen höll pressmöte om skolan. Alla var där utom skolministern och vaktmästaren. Vem lyste med sin frånvaro?",
+          "options": [
+            {
+              "text": "skolministern"
+            },
+            {
+              "text": "vaktmästaren",
+              "note": "Vem hade väntat sig att få höra vaktmästaren?"
+            }
+          ],
+          "text": "Det är de andras väntan som gör att det syns."
+        }
+      },
+      {
+        "kind": "explain",
+        "topic": "skjuta sig själv i foten, trampa i klaveret",
+        "ask": "En vän säger: ”skjuta sig själv i foten” och ”trampa i klaveret” är väl samma sak, båda handlar ju om fötter. Förklara skillnaden högt.",
+        "text": "Den som skjuter sig själv i foten förstör för sig själv. Den som trampar i klaveret säger eller gör något klumpigt, och då blir det pinsamt för fler.",
+        "again": {
+          "kind": "explain",
+          "ask": "Hitta på ett exempel på vart och ett. Säg dem högt.",
+          "text": "Till exempel: en butik skäller ut sina bästa kunder. Den skjuter sig själv i foten. Någon frågar en kvinna när barnet kommer, men hon är inte gravid. Rakt i klaveret."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "ligga i lä",
+        "ask": "Båten ligger i lä. Laget ligger i lä jämfört med Norge. Vem har det bäst?",
+        "options": [
+          {
+            "text": "laget",
+            "note": "Titta på orden jämfört med. Vem vinner?"
+          },
+          {
+            "text": "båten"
+          }
+        ],
+        "text": "Samma lä. Men den som är skyddad från vinden får inte heller någon fart.",
+        "again": {
+          "kind": "pick",
+          "ask": "En rapport säger att svenska batterier ligger i lä jämfört med de kinesiska. Ska fabriken fira?",
+          "options": [
+            {
+              "text": "nej, den ligger efter"
+            },
+            {
+              "text": "ja, den är skyddad",
+              "note": "Skyddad från vad? Titta på jämfört med."
+            }
+          ],
+          "text": "När lä får sällskap av jämfört med betyder det sämre."
+        }
+      },
+      {
+        "kind": "invent",
+        "topic": "ett eget uttryck",
+        "ask": "Den som tar på sig för mycket får vatten över huvudet. Men den som planerar allt och aldrig börjar, vad gör den? Bygg ett eget uttryck.",
+        "slots": [
+          [
+            "knyta",
+            "kasta",
+            "ha"
+          ],
+          [
+            "säcken",
+            "tärningen",
+            "ugglan"
+          ],
+          [
+            "i kikaren",
+            "i vattenglaset",
+            "i sinom tid"
+          ]
+        ],
+        "text": "Gissa vad någon annan skulle tro att det betyder. Pröva sedan på en riktig människa."
+      }
+    ]
+  },
+  {
+    "id": "c1-3",
+    "level": "C1",
+    "number": 3,
+    "source": {
+      "name": "Fika"
+    },
+    "questions": [
+      {
+        "kind": "pick",
+        "topic": "vara ute och cykla",
+        "ask": "Din svärmor säger att Oslo ligger i Danmark. Vad kan du svara och ändå få efterrätt?",
+        "options": [
+          {
+            "text": "Nu är du ute och cyklar.",
+            "note": "Säg det högt vid bordet. Vad händer med efterrätten?"
+          },
+          {
+            "text": "Är det så? Jag trodde att det låg i Norge."
+          },
+          {
+            "text": "Det är klart som korvspad att du har fel.",
+            "note": "Korvspadet är skämtsamt. Är slutet av meningen det?"
+          }
+        ],
+        "text": "Ute och cyklar säger man gärna om någon, mer sällan till någon.",
+        "again": {
+          "kind": "pick",
+          "ask": "Samma kväll, i bilen hem. Nu pratar du med din syster. Vad säger du om svärmor?",
+          "options": [
+            {
+              "text": "Hon var verkligen ute och cyklade."
+            },
+            {
+              "text": "Hon lämnade en felaktig uppgift.",
+              "note": "Vem låter man som om man pratar så med sin syster?"
+            }
+          ],
+          "text": "Samma fel, ny lyssnare. Uttrycket passar i bilen men inte vid bordet."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "summan av kardemumman, i ett nötskal",
+        "ask": "I dag ska du avsluta två saker: ett tal på en femtioårsfest och en rapport till styrelsen. Var passar ”summan av kardemumman”?",
+        "options": [
+          {
+            "text": "på festen"
+          },
+          {
+            "text": "i rapporten",
+            "note": "Läs det högt för styrelsen. Vad börjar de tänka på?"
+          }
+        ],
+        "text": "Det är varmt och lite skämtsamt. Rapporten klarar sig med: slutsatsen är.",
+        "again": {
+          "kind": "pick",
+          "ask": "Du har trettio sekunder i en hiss med skolministern. Hur börjar du?",
+          "options": [
+            {
+              "text": "I ett nötskal: vi behöver fler lärare."
+            },
+            {
+              "text": "Från A till Ö: vi behöver fler lärare.",
+              "note": "Hur långt hinner du i alfabetet innan dörren öppnas?"
+            }
+          ],
+          "text": "Ett nötskal rymmer inte mycket. Det är hela poängen."
+        }
+      },
+      {
+        "kind": "swap",
+        "topic": "stå på ruinens brant",
+        "ask": "Samma siffror, fyra röster. Byt tills du hör kommunens egen ekonomichef.",
+        "sentence": "Kommunen ___.",
+        "options": [
+          {
+            "text": "står på ruinens brant",
+            "reads": "Det är en rubrik. Läsaren ser ett stup."
+          },
+          {
+            "text": "ligger risigt till",
+            "reads": "Så säger man till grannen över staketet."
+          },
+          {
+            "text": "är ute på hal is",
+            "reads": "Så varnar en ledarsida: det kan gå fel när som helst."
+          },
+          {
+            "text": "har en svag ekonomi",
+            "reads": "Så står det i den egna årsrapporten."
+          }
+        ],
+        "start": 0,
+        "target": 3,
+        "text": "Ingen av dem ljuger. Uttrycket säger lika mycket om den som talar som om pengarna."
+      },
+      {
+        "kind": "pick",
+        "topic": "kasta sten i glashus",
+        "ask": "Du kommer nästan alltid för sent. I dag kom en kollega för sent, och du klagar högt. Vad säger de andra till dig?",
+        "options": [
+          {
+            "text": "Först till kvarn!",
+            "note": "Vad finns det att vara först till här?"
+          },
+          {
+            "text": "Sätt pricken över i!",
+            "note": "Då skulle du göra klart något. Vill de ha mer klagomål?"
+          },
+          {
+            "text": "Kasta inte sten i glashus."
+          }
+        ],
+        "text": "Huset är ditt, och det är glas åt alla håll.",
+        "again": {
+          "kind": "pick",
+          "ask": "Två personer skäller på dem som flyger. Vem av dem sitter i glashus?",
+          "options": [
+            {
+              "text": "den som själv flyger varje vecka"
+            },
+            {
+              "text": "den som tar tåget",
+              "note": "Vad skulle man kunna kasta tillbaka?"
+            }
+          ],
+          "text": "Kritiken kan vara riktig ändå. Det är den som säger den som sitter bakom glas."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "ett uttryck du inte har läst",
+        "ask": "Ett uttryck du inte har läst här: kasta pärlor för svin. En lärare säger det efter en lektion. Vilka är svinen?",
+        "options": [
+          {
+            "text": "de som fick för få pärlor",
+            "note": "Skulle fler pärlor göra en gris gladare?"
+          },
+          {
+            "text": "de som inte förstod vad de fick"
+          },
+          {
+            "text": "de som talade",
+            "note": "Den som talade hade pärlorna. Vem fick dem?"
+          }
+        ],
+        "text": "Nu förstår du också varför man säger det om en publik, aldrig till den.",
+        "again": {
+          "kind": "pick",
+          "ask": "Ett till som du inte har läst: tala är silver, tiga är guld. En vän undrar vad man ska säga om chefens nya frisyr. Vad råder uttrycket?",
+          "options": [
+            {
+              "text": "säg ingenting"
+            },
+            {
+              "text": "säg det snällt",
+              "note": "Då har din vän talat. Vilken metall blev det?"
+            }
+          ],
+          "text": "Silver är bra. Guld är bättre, och tystare."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "underminera",
+        "ask": "En mina gräver man ner i marken. Vad gör då den som underminerar sin chef?",
+        "options": [
+          {
+            "text": "skäller ut chefen",
+            "note": "Det hörs i hela huset. Vad händer under golvet?"
+          },
+          {
+            "text": "gör chefen svagare, lite i taget"
+          },
+          {
+            "text": "arbetar under chefen",
+            "note": "Det gör många. Men varför gräver just den här?"
+          }
+        ],
+        "text": "Huset står kvar och ser helt ut. Det är det som gör ordet otäckt.",
+        "again": {
+          "kind": "pick",
+          "ask": "Två partier har kommit överens. Det ena underminerar överenskommelsen. Vad gör det?",
+          "options": [
+            {
+              "text": "gräver bort det som avtalet vilar på"
+            },
+            {
+              "text": "skriver under avtalet",
+              "note": "Under, ja. Men en underskrift bär upp. Vad gör ett hål?"
+            }
+          ],
+          "text": "Samma grävande, ett annat hus."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "lägga band på sig, hålla huvudet kallt",
+        "ask": "Någon skriker åt dig. Du kokar av ilska och vill skrika tillbaka, men du låter bli. Vad gjorde du?",
+        "options": [
+          {
+            "text": "höll huvudet kallt",
+            "note": "Nära. Men var huvudet kallt, eller kokade det?"
+          },
+          {
+            "text": "lade band på mig"
+          }
+        ],
+        "text": "Det kalla huvudet tänker klart. Banden behövs när det inte är kallt.",
+        "again": {
+          "kind": "pick",
+          "ask": "Planet skakar. Piloten är lugn och läser sin checklista, rad för rad. Vad gör piloten?",
+          "options": [
+            {
+              "text": "håller huvudet kallt"
+            },
+            {
+              "text": "lägger band på sig",
+              "note": "Band behövs när något drar. Är det något som drar i piloten?"
+            }
+          ],
+          "text": "Inget att hålla tillbaka, bara klara tankar."
+        }
+      },
+      {
+        "kind": "explain",
+        "topic": "ta inte ut segern i förskott",
+        "ask": "Lillebror är nervös före finalen. Storasyster säger: ”Ta inte ut segern i förskott!” Förklara högt varför det inte hjälper honom.",
+        "text": "Det är en varning till den som redan firar. Den som är rädd att förlora behöver mod, inte en broms.",
+        "again": {
+          "kind": "explain",
+          "ask": "Vad borde hon ha sagt i stället? Och till vem passar varningen? Säg båda högt.",
+          "text": "Till exempel: jag håller tummarna för dig! Varningen passar den som redan har beställt tårtan."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "tiga som muren, ta med sig något i graven",
+        "ask": "Farfar vet vem som tog pengarna. Han lever och mår bra, men han säger inte ett ord. Vad gör han?",
+        "options": [
+          {
+            "text": "tiger som muren"
+          },
+          {
+            "text": "tar det med sig i graven",
+            "note": "Hur mådde farfar?"
+          }
+        ],
+        "text": "Än kan muren börja prata.",
+        "again": {
+          "kind": "pick",
+          "ask": "Tio år senare är farfar död, och ingen fick veta. Vad gjorde han?",
+          "options": [
+            {
+              "text": "tog det med sig i graven"
+            },
+            {
+              "text": "sjöng på sista versen",
+              "note": "Då är det snart slut, men inte riktigt. Är det snart här?"
+            }
+          ],
+          "text": "Nu är det för sent att fråga."
+        }
+      },
+      {
+        "kind": "invent",
+        "topic": "ett eget uttryck",
+        "ask": "Vad säger man till en kollega som talar länge och aldrig kommer till saken? Bygg något som du skulle våga säga.",
+        "slots": [
+          [
+            "sätt",
+            "smid",
+            "lägg"
+          ],
+          [
+            "punkten",
+            "pricken",
+            "nöten"
+          ],
+          [
+            "medan kaffet är varmt",
+            "före sista versen",
+            "i ett nötskal"
+          ]
+        ],
+        "text": "Säg det en gång argt och en gång vänligt. Orden är desamma. Vad var det som ändrades?"
+      }
+    ]
+  },
+  {
+    "id": "c1-4",
+    "level": "C1",
+    "number": 4,
+    "source": {
+      "name": "Fika"
+    },
+    "questions": [
+      {
+        "kind": "pick",
+        "topic": "mycket snack och lite verkstad",
+        "ask": "Ur en ledare: ”Ministern har hållit nio tal om järnvägen. Inte en räls är bytt.” Vilken mening kommer sedan?",
+        "options": [
+          {
+            "text": "Ministern gillar läget.",
+            "note": "Då vore ministern tyst. Vad har ministern gjort nio gånger?"
+          },
+          {
+            "text": "Det är lugnet före stormen.",
+            "note": "Nio tal. Var det lugnt?"
+          },
+          {
+            "text": "Det är mycket snack och lite verkstad."
+          }
+        ],
+        "text": "Det hörs från en verkstad också, men då är det verktygen som låter.",
+        "again": {
+          "kind": "pick",
+          "ask": "En ny chef säger knappt ett ord första veckan. På fredagen är skrivaren lagad och kön borta. Vad säger personalen?",
+          "options": [
+            {
+              "text": "Lite snack och mycket verkstad."
+            },
+            {
+              "text": "Mycket snack och lite verkstad.",
+              "note": "Räkna orden. Räkna sedan det som blev gjort."
+            }
+          ],
+          "text": "Vänd på uttrycket, så blir det beröm."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "gilla läget",
+        "ask": "Tåget har gått, det regnar och hotellet är dyrt. ”Det är bara att gilla läget”, säger din vän. Vad tycker din vän om läget?",
+        "options": [
+          {
+            "text": "att det är ganska trevligt",
+            "note": "Ställ dig i regnet en stund. Vad är det som är trevligt?"
+          },
+          {
+            "text": "att någon måste göra något",
+            "note": "Då hade vännen ringt någon. Vad betyder ordet bara i meningen?"
+          },
+          {
+            "text": "att det är dåligt, men så är det"
+          }
+        ],
+        "text": "Ordet är gilla, men meningen är acceptera. Ett uttryck kan säga nästan tvärtemot sina egna ord.",
+        "again": {
+          "kind": "pick",
+          "ask": "Vem behöver säga till sig själv att gilla läget?",
+          "options": [
+            {
+              "text": "den som har fått parkeringsböter"
+            },
+            {
+              "text": "den som har vunnit på lotto",
+              "note": "Behöver man övertala sig att gilla en vinst?"
+            }
+          ],
+          "text": "Man säger det bara när det inte går av sig självt."
+        }
+      },
+      {
+        "kind": "swap",
+        "topic": "sitta som berget, dansa efter någons pipa",
+        "ask": "Texten säger emot sig själv. Byt tills den håller ihop.",
+        "sentence": "Styrelsen ville att hon skulle ge sig. Hon vägrade. Hon ___.",
+        "options": [
+          {
+            "text": "dansade efter deras pipa",
+            "reads": "Då lydde hon ju. Vad stod det i meningen innan?"
+          },
+          {
+            "text": "satt som berget",
+            "reads": "Hon rubbades inte, hur mycket de än tryckte på."
+          },
+          {
+            "text": "sonderade terrängen",
+            "reads": "Hon kände sig försiktigt för. Gör man det efter att man har vägrat?"
+          },
+          {
+            "text": "var idel öra",
+            "reads": "Hon lyssnade på varje ord. Låter det som ett nej?"
+          }
+        ],
+        "start": 0,
+        "target": 1,
+        "text": "Pipan får den som hör den att röra på sig. Berget hör ingenting."
+      },
+      {
+        "kind": "pick",
+        "topic": "två sidor av samma mynt, äpplen och päron",
+        "ask": "”Frihet och ansvar är som äpplen och päron.” Skribenten ville säga att de inte går att skilja åt. Vilken bild behövs i stället?",
+        "options": [
+          {
+            "text": "agnar och vete",
+            "note": "Då ska det ena slängas. Vilket: friheten eller ansvaret?"
+          },
+          {
+            "text": "två sidor av samma mynt"
+          },
+          {
+            "text": "lyckans ost",
+            "note": "Den handlar om tur. Vem har haft tur här?"
+          }
+        ],
+        "text": "Äpplen och päron går inte att jämföra. Ett mynt går inte att dela.",
+        "again": {
+          "kind": "pick",
+          "ask": "”Skolan i Finland är bättre än sjukvården i Danmark.” Vad invänder du?",
+          "options": [
+            {
+              "text": "Det är att jämföra äpplen och päron."
+            },
+            {
+              "text": "Det är två sidor av samma mynt.",
+              "note": "Om du tar bort den ena, försvinner den andra då?"
+            }
+          ],
+          "text": "Båda kan vara bra, men det finns ingen våg som passar båda."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "ett uttryck du inte har läst",
+        "ask": "Ett uttryck du inte har läst här: när katten är borta dansar råttorna på bordet. Skriv om det utan djur.",
+        "options": [
+          {
+            "text": "När chefen är borta blir alla oroliga.",
+            "note": "Dansar oroliga råttor?"
+          },
+          {
+            "text": "När ingen ser på gör alla som de vill."
+          },
+          {
+            "text": "När chefen är borta måste andra ta ansvar.",
+            "note": "Titta på bordet. Ser det ansvarsfullt ut?"
+          }
+        ],
+        "text": "Nu går du åt båda hållen: från bild till mening, och tillbaka.",
+        "again": {
+          "kind": "pick",
+          "ask": "Ett till som du inte har läst: ingen rök utan eld. Någon säger det om ett rykte. Vad menar personen?",
+          "options": [
+            {
+              "text": "att något i ryktet är sant"
+            },
+            {
+              "text": "att ryktet är farligt",
+              "note": "Eld är farligt, ja. Men vad är det man ser först, och vad räknar man ut?"
+            }
+          ],
+          "text": "Man ser röken och räknar ut elden. Om det alltid stämmer är en annan fråga."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "häpnadsväckande, uppseendeväckande",
+        "ask": "Något häpnadsväckande väcker häpnad. Vad väcker en uppseendeväckande hatt?",
+        "options": [
+          {
+            "text": "misstankar",
+            "note": "Ta isär ordet: upp, seende. Vad gör folk med ögonen?"
+          },
+          {
+            "text": "allas blickar"
+          },
+          {
+            "text": "minnen",
+            "note": "Då är det något man tänker på. Vad finns det i ordet som man gör med ögonen?"
+          }
+        ],
+        "text": "Uppseende är när alla ser upp. Många långa ord är korta meningar som har vuxit ihop.",
+        "again": {
+          "kind": "pick",
+          "ask": "Vad har en tankeväckande film gjort när du går hem från bion?",
+          "options": [
+            {
+              "text": "fått igång mina funderingar"
+            },
+            {
+              "text": "fått mig att glömma vardagen",
+              "note": "Då har något somnat. Vad är det filmen väcker?"
+            }
+          ],
+          "text": "Ta isär ordet, så står svaret där."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "ta någon på orden",
+        "ask": "En politiker lovade: ”Om vi vinner rakar jag av mig håret.” Partiet vann. Nu står väljarna utanför med en rakapparat. Vad gör de?",
+        "options": [
+          {
+            "text": "synar politikern i sömmarna",
+            "note": "Då skulle de leta efter fel. Vad ska de ha rakapparaten till?"
+          },
+          {
+            "text": "sätter politikern på plats",
+            "note": "Har politikern gått för långt, eller bara lovat något?"
+          },
+          {
+            "text": "tar politikern på orden"
+          }
+        ],
+        "text": "Orden är politikerns egna. Väljarna har bara inte glömt dem.",
+        "again": {
+          "kind": "pick",
+          "ask": "”Kom förbi när du vill!” sa din vän. Klockan är sju en söndagsmorgon, och du ringer på. Vad har du gjort?",
+          "options": [
+            {
+              "text": "tagit min vän på orden"
+            },
+            {
+              "text": "kommit väl till pass",
+              "note": "Se din väns ansikte i dörren. Är du till nytta just nu?"
+            }
+          ],
+          "text": "Den som blir tagen på orden önskar ibland att de hade varit färre."
+        }
+      },
+      {
+        "kind": "explain",
+        "topic": "på rak arm, på stående fot",
+        "ask": "Någon som lär sig svenska undrar: varför svarar man ”på rak arm” men reser ”på stående fot”? Förklara högt.",
+        "text": "På rak arm handlar om vad man vet utan att kolla. På stående fot handlar om att göra något genast, utan att förbereda sig. Armen svarar, foten går.",
+        "again": {
+          "kind": "explain",
+          "ask": "Säg två saker högt: något du kan på rak arm, och något du skulle kunna göra på stående fot.",
+          "text": "Till exempel: min systers telefonnummer kan jag på rak arm. Om någon bjöd mig till Rom skulle jag åka på stående fot."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "under kniven, på bättringsvägen",
+        "ask": "Ett vykort från sjukhuset: ”Allt gick bra! Nu är jag under kniven och får äta glass.” Vad borde det stå?",
+        "options": [
+          {
+            "text": "på stående fot",
+            "note": "Kortet är skrivet i en säng. Vad är på väg åt rätt håll?"
+          },
+          {
+            "text": "på bättringsvägen"
+          },
+          {
+            "text": "i vått och torrt",
+            "note": "Det handlar om att hålla ihop med någon. Vad vill den som är sjuk berätta?"
+          }
+        ],
+        "text": "Kniven är under operationen. Vägen kommer efteråt.",
+        "again": {
+          "kind": "pick",
+          "ask": "Företaget gick back i tre år. I år går det nästan jämnt ut. Var är det nu?",
+          "options": [
+            {
+              "text": "på bättringsvägen"
+            },
+            {
+              "text": "under kniven",
+              "note": "Då är man mitt i operationen. Vad säger siffrorna?"
+            }
+          ],
+          "text": "Också ett företag kan ha varit sjukt."
+        }
+      },
+      {
+        "kind": "invent",
+        "topic": "ett eget uttryck",
+        "ask": "Skriv en rubrik om att kontorets kaffemaskin äntligen är lagad. Bygg den av bilder du kan.",
+        "slots": [
+          [
+            "frisk fläkt",
+            "lyckans ost",
+            "mer verkstad"
+          ],
+          [
+            "på tapeten",
+            "på bättringsvägen",
+            "i vått och torrt"
+          ],
+          [
+            "med guldkant",
+            "efter lugnet",
+            "på stående fot"
+          ]
+        ],
+        "text": "Läs den högt med nyhetsröst. En bild gör en mening levande. Vad gör tre?"
+      }
+    ]
+  },
+  {
+    "id": "c1-5",
+    "level": "C1",
+    "number": 5,
+    "source": {
+      "name": "Fika"
+    },
+    "questions": [
+      {
+        "kind": "pick",
+        "topic": "vecka 1: hanka sig fram, gå på tomgång",
+        "ask": "Två bilar på väg hem. Den ena hankar sig fram, den andra går på tomgång. Vilken kommer fram i kväll?",
+        "options": [
+          {
+            "text": "den som går på tomgång",
+            "note": "Motorn låter bra. Titta på hjulen."
+          },
+          {
+            "text": "den som hankar sig fram"
+          }
+        ],
+        "text": "Trögt framåt är ändå framåt.",
+        "again": {
+          "kind": "pick",
+          "ask": "En förening har möte varje vecka men beslutar aldrig något. Vad gör den?",
+          "options": [
+            {
+              "text": "går på tomgång"
+            },
+            {
+              "text": "hankar sig fram",
+              "note": "Då skulle den komma någonstans, om än knappt. Gör den det?"
+            }
+          ],
+          "text": "Mycket motor, ingen resa."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vecka 2: i grevens tid, bita i det sura äpplet",
+        "ask": "Du har fruktat tandläkaren i ett år. I dag gick du dit, precis innan tanden sprack. Två uttryck passar. Vilket av dem handlar om klockan?",
+        "options": [
+          {
+            "text": "bita i det sura äpplet",
+            "note": "Det passar, men det säger hur det kändes. Vad säger klockan?"
+          },
+          {
+            "text": "i grevens tid"
+          }
+        ],
+        "text": "Äpplet är obehaget. Greven är klockan.",
+        "again": {
+          "kind": "pick",
+          "ask": "Nu gick du till tandläkaren i god tid, men du hatade varje steg dit. Vad gjorde du?",
+          "options": [
+            {
+              "text": "bet i det sura äpplet"
+            },
+            {
+              "text": "kom i grevens tid",
+              "note": "Hade du bråttom?"
+            }
+          ],
+          "text": "Lika surt, men ingen greve."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vecka 3: gå som smort",
+        "ask": "”Det gick ju som smort”, säger din vän efter provet och himlar med ögonen. Hur gick det?",
+        "options": [
+          {
+            "text": "lätt",
+            "note": "Det är vad orden säger. Vad säger ögonen?"
+          },
+          {
+            "text": "dåligt"
+          }
+        ],
+        "text": "Med rätt ton kan ett uttryck betyda sin egen motsats.",
+        "again": {
+          "kind": "pick",
+          "ask": "Allt på bröllopet gick fel. ”Som smort”, säger brudgummen och skrattar. Vad menar han?",
+          "options": [
+            {
+              "text": "att det gick illa, men det gör inget"
+            },
+            {
+              "text": "att han inte märkte något",
+              "note": "Varför skrattar han då?"
+            }
+          ],
+          "text": "Ironi fungerar när alla redan vet hur det gick."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vecka 4: kasta ut barnet med badvattnet",
+        "ask": "Eleverna spelade spel på lektionerna, så skolan tog bort alla datorer. Någon säger att barnet åkte ut med badvattnet. Vad är barnet?",
+        "options": [
+          {
+            "text": "eleverna",
+            "note": "Lockande, för de är ju barn. Men har skolan kastat ut eleverna?"
+          },
+          {
+            "text": "spelen",
+            "note": "Var det dem skolan ville behålla?"
+          },
+          {
+            "text": "allt man kunde lära sig med datorn"
+          }
+        ],
+        "text": "En bild går att pröva: sätt in delarna, en i taget, och se om den håller.",
+        "again": {
+          "kind": "pick",
+          "ask": "En tidning stänger alla kommentarer, eftersom några var elaka. Vad är badvattnet?",
+          "options": [
+            {
+              "text": "de elaka kommentarerna"
+            },
+            {
+              "text": "de kloka kommentarerna",
+              "note": "Var det dem tidningen ville bli av med?"
+            }
+          ],
+          "text": "Vattnet ville man bli av med. Barnet råkade ligga i."
+        }
+      },
+      {
+        "kind": "swap",
+        "topic": "vecka 5: ana ugglor i mossen",
+        "ask": "Byt tills revisorn misstänker något, men ännu inte har gjort något åt det.",
+        "sentence": "Tio kvitton saknas, och revisorn ___.",
+        "options": [
+          {
+            "text": "tar saken i egna händer",
+            "reads": "Revisorn väntar inte på någon annan."
+          },
+          {
+            "text": "sätter punkt för det hela",
+            "reads": "Revisorn avslutar. Inga fler frågor."
+          },
+          {
+            "text": "anar ugglor i mossen",
+            "reads": "Revisorn tror att något döljs, men har bara en känsla."
+          },
+          {
+            "text": "drar det kortaste strået",
+            "reads": "Revisorn förlorar. Vem vann?"
+          }
+        ],
+        "start": 0,
+        "target": 2,
+        "text": "En uggla hör man i mörkret utan att se den. Så känns en misstanke."
+      },
+      {
+        "kind": "pick",
+        "topic": "vecka 6: spel för galleriet",
+        "ask": "En minister plockar skräp på stranden en hel dag. Vad behöver du veta för att kunna kalla det spel för galleriet?",
+        "options": [
+          {
+            "text": "hur mycket skräp det blev",
+            "note": "Man kan plocka mycket och ändå göra det för någon annans skull. Vem sitter på galleriet?"
+          },
+          {
+            "text": "vem som var bjuden att titta"
+          },
+          {
+            "text": "om ministern hade roligt",
+            "note": "Skådespelare har ofta roligt. Men för vem spelar de?"
+          }
+        ],
+        "text": "Galleriet är publiken. Utan publik blir det bara en ren strand.",
+        "again": {
+          "kind": "pick",
+          "ask": "Grannen klipper gräset varje lördag, just när alla har gäster på altanen, och aldrig annars. Vad anar du?",
+          "options": [
+            {
+              "text": "att det är spel för galleriet"
+            },
+            {
+              "text": "att grannen ligger på latsidan",
+              "note": "Gräset blir ju klippt. Men varför just då?"
+            }
+          ],
+          "text": "Titta på när det görs, så ser du vem det görs för."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vecka 7: ond cirkel",
+        "ask": "Du sover dåligt och dricker därför kaffe. Kaffet gör att du sover dåligt. Var börjar cirkeln?",
+        "options": [
+          {
+            "text": "hos kaffet",
+            "note": "Varför drack du det?"
+          },
+          {
+            "text": "ingenstans"
+          },
+          {
+            "text": "hos sömnen",
+            "note": "Varför sov du dåligt?"
+          }
+        ],
+        "text": "En cirkel har ingen början. Men den kan brytas var som helst.",
+        "again": {
+          "kind": "pick",
+          "ask": "Vilket av dem är en ond cirkel?",
+          "options": [
+            {
+              "text": "folk flyttar, affären stänger, fler flyttar"
+            },
+            {
+              "text": "det regnar, bussen är sen och du glömmer väskan",
+              "note": "Regnade det för att du glömde väskan? Vad leder tillbaka till början?"
+            }
+          ],
+          "text": "Otur läggs på hög. En ond cirkel matar sig själv."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vecka 8: få blodad tand",
+        "ask": "”Laget har fått blodad tand”, står det efter 4–0. Vems blod är det?",
+        "options": [
+          {
+            "text": "spelarnas eget",
+            "note": "Då borde de vila. Tänk på ett djur som just har jagat."
+          },
+          {
+            "text": "motståndarnas"
+          }
+        ],
+        "text": "Tanden har smakat på en vinst och vill ha mer. Ingen är skadad, utom kanske det andra lagets stolthet.",
+        "again": {
+          "kind": "pick",
+          "ask": "Du sålde en gammal stol på nätet, och det gick lätt. Nu fotograferar du bordet, lampan och sängen. Vad har du fått?",
+          "options": [
+            {
+              "text": "blodad tand"
+            },
+            {
+              "text": "kalla fötter",
+              "note": "Då hade du lagt undan kameran. Vad gör du med den?"
+            }
+          ],
+          "text": "En liten framgång, och så växer aptiten."
+        }
+      },
+      {
+        "kind": "explain",
+        "topic": "vecka 9: smida medan järnet är varmt",
+        "ask": "Förklara högt varför man ska smida medan järnet är varmt. Börja hos smeden och sluta hos någon som vill ha högre lön.",
+        "text": "Kallt järn går inte att forma, så smeden måste slå medan det glöder. Den som nyss har lyckats med något ska fråga om lönen nu, medan chefen minns det.",
+        "again": {
+          "kind": "explain",
+          "ask": "Gör likadant med ”först till kvarn”. Börja hos mjölnaren och sluta i en biljettkö.",
+          "text": "Mjölnaren malde åt bönderna i den ordning de kom. I biljettkön är det likadant: det spelar ingen roll vem man är, bara när man kom."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vecka 10: ta till storsläggan",
+        "ask": "Kommunen skickar tre poliser för att stoppa ett barn som säljer saft. Vad skriver den som tycker att det är löjligt?",
+        "options": [
+          {
+            "text": "Kommunen tog i med hårdhandskarna.",
+            "note": "Det är strängt, men det kan vara befogat. Vilket verktyg är för stort för ett glas saft?"
+          },
+          {
+            "text": "Kommunen tog till storsläggan."
+          },
+          {
+            "text": "Kommunen sonderade terrängen.",
+            "note": "Tre poliser. Var det försiktigt?"
+          }
+        ],
+        "text": "Handskarna är stränga. Släggan är för stor.",
+        "again": {
+          "kind": "pick",
+          "ask": "Föräldrarna är glada: äntligen gör polisen något på allvar åt bilarna som kör för fort vid skolan. Vad har polisen gjort?",
+          "options": [
+            {
+              "text": "tagit i med hårdhandskarna"
+            },
+            {
+              "text": "tagit till storsläggan",
+              "note": "Då vore det för mycket. Låter föräldrarna som om de tycker det?"
+            }
+          ],
+          "text": "Båda är hårda. Bara den ena är kritik."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vecka 11: stå sitt kast, få skylla sig själv",
+        "ask": "”Jag får stå mitt kast.” ”Jag får skylla mig själv.” Säg båda högt. Vilken av dem kan man säga med rak rygg?",
+        "options": [
+          {
+            "text": "jag får skylla mig själv",
+            "note": "Säg den en gång till. Hör du en suck?"
+          },
+          {
+            "text": "jag får stå mitt kast"
+          }
+        ],
+        "text": "Den som står sitt kast tar ansvar. Den som får skylla sig själv har bara ingen annan att skylla på.",
+        "again": {
+          "kind": "pick",
+          "ask": "Alla sa åt dig att ta med paraplyet. Du kommer hem genomblöt, och din syster flinar. Vad säger hon?",
+          "options": [
+            {
+              "text": "Du får skylla dig själv."
+            },
+            {
+              "text": "Du får stå ditt kast.",
+              "note": "Det låter som om du ska ställas till svars. Är ett glömt paraply så allvarligt?"
+            }
+          ],
+          "text": "Inget brott, bara en blöt tröja."
+        }
+      },
+      {
+        "kind": "pick",
+        "topic": "vecka 12: skilja agnarna från vetet",
+        "ask": "Du har kanske aldrig sett en agn. Men du kan skilja agnarna från vetet bland tjugo ansökningar. Vad är då en agn?",
+        "options": [
+          {
+            "text": "det man bakar bröd av",
+            "note": "Bröd vill man ju ha. Vilken ansökan lägger du undan?"
+          },
+          {
+            "text": "skalet som blåser bort"
+          },
+          {
+            "text": "ett ovanligt fint vetekorn",
+            "note": "Då vore den värd att spara. Vad skiljer man bort?"
+          }
+        ],
+        "text": "Du kom fram till ordet genom att använda uttrycket. Så lärde vi oss de flesta ord som barn.",
+        "again": {
+          "kind": "pick",
+          "ask": "”I den här klassen finns både agnar och vete”, säger en lärare. Är det snällt sagt?",
+          "options": [
+            {
+              "text": "inte mot alla"
+            },
+            {
+              "text": "ja, vete är ju bra",
+              "note": "Vem får vara vete? Och vem blir över?"
+            }
+          ],
+          "text": "Bilden delar alltid i två. Den passar bättre på papper än på människor."
+        }
+      },
+      {
+        "kind": "invent",
+        "topic": "vecka 13: ett eget uttryck",
+        "ask": "Sista frågan. Vad säger man om någon som har läst svenska till kaffet i tretton veckor? Bygg det.",
+        "slots": [
+          [
+            "har",
+            "visar",
+            "lägger"
+          ],
+          [
+            "råg",
+            "framfötterna",
+            "guldkant"
+          ],
+          [
+            "i ryggen",
+            "på kaffet",
+            "hack i häl"
+          ]
+        ],
+        "text": "Säg det högt, om dig själv. Råkade du bygga ett som redan finns? Då är det ditt nu."
+      }
+    ]
+  }
+]

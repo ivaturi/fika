@@ -8232,10 +8232,10 @@
  {
   "id": "s-sticka-nasan-i-blot",
   "text": "sticka näsan i blöt",
-  "meaning": "ta en risk, våga säga något",
+  "meaning": "lägga sig i något som inte angår en",
   "english": {
-   "word": "stick one's neck out",
-   "definition": "to take a risk"
+   "word": "stick one's nose in",
+   "definition": "to meddle in what doesn't concern one"
   },
   "level": "B1",
   "street": true,
@@ -8244,7 +8244,7 @@
    "url": "https://en.wiktionary.org/wiki/sticka_n%C3%A4san_i_bl%C3%B6t"
   },
   "register": "Vardagligt",
-  "note": "Kan också betyda att lägga sig i något."
+  "note": "Samma sak som <em>lägga näsan i blöt</em>. Säg det helst inte till någon du vill hålla dig vän med."
  },
  {
   "id": "s-bakom-ryggen",
@@ -9422,10 +9422,10 @@
  {
   "id": "s-sno-sig",
   "text": "sno sig",
-  "meaning": "slingra sig, undvika att svara",
+  "meaning": "skynda sig",
   "english": {
-   "word": "wriggle out",
-   "definition": "to dodge, to evade"
+   "word": "hurry up",
+   "definition": "to be quick, to get a move on"
   },
   "level": "B1",
   "street": true,
@@ -9434,7 +9434,7 @@
    "url": "https://en.wiktionary.org/wiki/sno_sig"
   },
   "register": "Vardagligt",
-  "note": "<em>Sno dig!</em> betyder däremot skynda dig."
+  "note": "Vanligt som uppmaning: <em>sno dig!</em> Jämför <em>skynda sig</em>: neutralt."
  },
  {
   "id": "s-hanga-med",

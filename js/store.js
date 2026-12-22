@@ -8,7 +8,8 @@
 //     done: { "YYYY-MM-DD": { fras, ord } },   what is done each day
 //     notebook: [{ id, date }],                expressions and words gathered
 //     read: { "YYYY-MM-DD": pieceId },         the piece read each day
-//     words: { "YYYY-MM-DD": [wordId] } } }    the words given each day
+//     words: { "YYYY-MM-DD": [wordId] },       the words given each day
+//     quizzes: { "1": { at, round, step, asked, missed, done } } } }   place in each quiz (js/quiz.js); at is a time, done a date
 // load() hands the app the current track flattened, with level on it, as before 0.7.
 //
 // Dev data: the dev site (served under /dev/) and any visit with ?d= (the date override) use a separate record,
@@ -29,7 +30,7 @@
   const API = "https://api.github.com";
   const NONE = "-";   // the track before a level is chosen
 
-  const emptyTrack = () => ({ days: [], done: {}, notebook: [], read: {}, words: {} });
+  const emptyTrack = () => ({ days: [], done: {}, notebook: [], read: {}, words: {}, quizzes: {} });
   const track = t => { const e = emptyTrack(); for (const k in e) if (t && t[k]) e[k] = t[k]; return e; };
   const empty = () => ({ level: null, levelAt: "", resetAt: "", tracks: {} });
   // Also reads the flat record from before 0.7: it becomes the track of the level it was on.
@@ -57,6 +58,15 @@
     saveRaw(r);
   }
 
+  // A finished quiz stays finished; otherwise the latest place wins.
+  function mergeQuizzes(a, b) {
+    const out = {};
+    for (const n of new Set([...Object.keys(a), ...Object.keys(b)])) {
+      const x = a[n] || {}, y = b[n] || {}, done = [x.done, y.done].filter(Boolean).sort()[0];
+      out[n] = Object.assign({}, (y.at || "") > (x.at || "") ? y : x, done ? { done } : {});
+    }
+    return out;
+  }
   // Union of two tracks, so two devices never wipe each other.
   function mergeTrack(a, b) {
     a = track(a); b = track(b);
@@ -72,7 +82,7 @@
       const x = a.done[d] || {}, y = b.done[d] || {};
       done[d] = { fras: !!(x.fras || y.fras), ord: !!(x.ord || y.ord) };
     }
-    return { days, done, notebook, read: Object.assign({}, b.read, a.read), words: Object.assign({}, b.words, a.words) };
+    return { days, done, notebook, read: Object.assign({}, b.read, a.read), words: Object.assign({}, b.words, a.words), quizzes: mergeQuizzes(a.quizzes, b.quizzes) };
   }
   // What a record gathered after a reset made elsewhere: days after the reset's own day (local time).
   // Anything from that day or before is what the reset wiped, so it goes.
@@ -84,7 +94,8 @@
     const tracks = {};
     for (const l in r.tracks) {
       const x = r.tracks[l];
-      const k = { days: x.days.filter(after), done: keep(x.done), notebook: x.notebook.filter(n => after(n.date)), read: keep(x.read), words: keep(x.words) };
+      const k = { days: x.days.filter(after), done: keep(x.done), notebook: x.notebook.filter(n => after(n.date)), read: keep(x.read), words: keep(x.words),
+        quizzes: Object.fromEntries(Object.entries(x.quizzes).filter(([, q]) => after((q.at || "").slice(0, 10)))) };
       if (k.days.length || k.notebook.length || Object.keys(k.done).length) tracks[l] = k;
     }
     const level = Object.keys(tracks).length || r.levelAt > resetAt ? r.level : null;
