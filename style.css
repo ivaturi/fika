@@ -1,7 +1,7 @@
-/* Fika's built-in look, the simple theme. /themes.css on the launchpad's site is loaded after this file and sets the same
+/* Fika's built-in look, in the colors of the simple theme. /themes.css on the launchpad's site is loaded after this file and sets the same
    names for the theme in use, and the typefaces. */
 :root {
-  --title: var(--text); --text: "Inter", -apple-system, "Helvetica Neue", sans-serif;
+  --text: "Inter", -apple-system, "Helvetica Neue", sans-serif;
   --paper: #f6f5f1; --ink: #1b1b1b; --soft: #6f6d68; --accent: #c0392b; --synced: #3d8b57;
 }
 [data-mode=dark] { --paper: #1a1a19; --ink: #efeeea; --soft: #a5a39d; --accent: #ec7565; --synced: #6cbf8a; color-scheme: dark; }
@@ -327,15 +327,15 @@ body::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: 
 #mode { display: grid; place-items: center; width: 44px; height: 44px; margin: -12px -11px -12px 0; }
 #mode svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
 [data-mode=dark] #mode circle { fill: currentColor; }
-/* Autumn and ocean: the serif for names, headlines and the Swedish being learned; the rest stays in the plain typeface. */
-html:not([data-theme=simple]) {
-  & .app-name { font: 900 1.35rem/1 var(--title); letter-spacing: -.03em; }
-  & .home-col .home-task { font-family: var(--title); font-size: 3.5rem; font-weight: 900; letter-spacing: -.035em; }
+/* The chosen typeface is for names, headlines and the Swedish being learned; the rest stays in the plain typeface. */
+html[data-font] {
+  & .app-name { font: 600 1.35rem/1 var(--title); letter-spacing: -.03em; }
+  & .home-col .home-task { font-family: var(--title); font-size: 3.5rem; font-weight: 600; letter-spacing: -.035em; }
   & .home-col .home-task.done { font-weight: 300; font-style: italic; }
   & .home-desc { font-family: var(--text); font-style: normal; letter-spacing: 0; }
-  & h1, & .phrase, & .about-title, & .quiz-end h2 { font-family: var(--title); font-weight: 800; letter-spacing: -.025em; }
+  & h1, & .phrase, & .about-title, & .quiz-end h2 { font-family: var(--title); font-weight: 600; letter-spacing: -.025em; }
   & h1:not(.about-title) { font-size: 1.85rem; line-height: 1.15; }
-  & .word { font-family: var(--title); font-weight: 800; letter-spacing: -.03em; }
-  & .quiz-ask { font-family: var(--title); font-weight: 600; letter-spacing: -.015em; }
+  & .word { font-family: var(--title); font-weight: 600; letter-spacing: -.03em; }
+  & .quiz-ask { font-family: var(--title); font-weight: 500; letter-spacing: -.015em; }
   & .mark { text-decoration-thickness: 2px; }
 }

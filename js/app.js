@@ -549,8 +549,11 @@
   function themeRows() {
     if (!FikaTheme.available) return "";
     const row = (id, name, note) => choice(`class="s-row s-${id}" data-theme-pick="${id}"`, (id || null) === FikaTheme.own(), `<b>${name}</b><small>${note}</small>`, id && `<i aria-hidden="true"></i>`);
+    const face = (id, name, note) => choice(`class="s-row s-${id}" data-font-pick="${id}"`, (id || null) === FikaTheme.ownFont(), `<b>${name}</b><small>${note}</small>`);
     return `<p class="s-label">${t("theme")}</p>
-      <div role="radiogroup" aria-label="${t("theme")}">${row("", t("sameAsLaunchpad"), t("sameNote"))}${FikaTheme.THEMES.map(x => row(x, t("themes")[x], t("themeNotes")[x])).join("")}</div>`;
+      <div role="radiogroup" aria-label="${t("theme")}">${row("", t("sameAsLaunchpad"), t("sameNote"))}${FikaTheme.THEMES.map(x => row(x, t("themes")[x], t("themeNotes")[x])).join("")}</div>
+      <p class="s-label">${t("typeface")}</p>
+      <div role="radiogroup" aria-label="${t("typeface")}">${face("", t("sameAsLaunchpad"), t("sameFaceNote"))}${FikaTheme.FONTS.map(x => face(x, x, t("faceNotes")[x])).join("")}</div>`;
   }
   function showSettings() {
     const progress = FikaStore.load(), tracks = FikaStore.tracks();
@@ -574,13 +577,13 @@
     app.querySelector("#reset").onclick = showReset;
     app.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => { FikaI18n.set(b.dataset.lang); showSettings(); }));
     app.querySelectorAll("[data-level]").forEach(b => b.addEventListener("click", () => { FikaStore.setLevel(b.dataset.level); showSettings(); }));
-    app.querySelectorAll("[data-theme-pick]").forEach(b => b.addEventListener("click", () => {
-      const y = window.scrollY;
-      FikaTheme.pick(b.dataset.themePick || null);
+    app.querySelectorAll("[data-theme-pick], [data-font-pick]").forEach(b => b.addEventListener("click", () => {
+      const y = window.scrollY, kind = "themePick" in b.dataset ? "theme" : "font", id = b.dataset[kind + "Pick"];
+      if (kind === "theme") FikaTheme.pick(id || null); else FikaTheme.pickFont(id || null);
       showSettings();
-      app.firstElementChild.classList.remove("fade");   // only the colors change, so no fade
+      app.firstElementChild.classList.remove("fade");   // only the look changes, so no fade
       window.scrollTo(0, y);
-      app.querySelector(`[data-theme-pick="${b.dataset.themePick}"]`).focus({ preventScroll: true });
+      app.querySelector(`[data-${kind}-pick="${id}"]`).focus({ preventScroll: true });
     }));
     app.querySelector("#sync").onclick = () => FikaStore.sample ? showSamples() : showSync();   // sample users never sync
     if (versions.length) app.querySelector("#versions").onclick = showVersions;
