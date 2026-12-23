@@ -116,7 +116,6 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .kind { font-size: .8rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); }
 .lead { margin-top: 1rem; color: var(--soft); line-height: 1.7; }
 .levels { margin-top: 1.8rem; }
-.levels.compact { margin-top: .4rem; }
 .lv { width: 2.2rem; color: var(--soft); font-weight: 400; font-size: .9rem; letter-spacing: .05em; }
 .levels button.current { font-weight: 500; }
 .levels button.current .lv { color: var(--red); }
@@ -125,9 +124,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .keep small { display: block; margin-top: .1rem; font-size: .9rem; color: var(--soft); }
 .rows.compact button, .rows.compact a { padding: .8rem 0; }
 .right-note { margin-left: auto; color: var(--soft); font-size: .9rem; }
-.credits { margin-top: .6rem; font-size: .85rem; line-height: 1.6; color: var(--soft); }
-.credits p + p { margin-top: .5rem; }
-.credits a, a.src { color: var(--soft); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: .25em; }
+a.src { color: var(--soft); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: .25em; }
 .marker { color: var(--faint); font-size: 1.2rem; }
 .example { margin-top: 1.6rem; font-size: 1.1rem; line-height: 1.7; color: var(--body); }
 .mark.plain { cursor: default; }
@@ -206,8 +203,6 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .version li + li { margin-top: .4rem; }
 .version em { font-style: normal; color: var(--ink); }
 /* Börja om: small grey link at the bottom of settings, swipe to confirm (0.7) */
-.reset-link { margin-top: 2.6rem; text-align: center; }
-.reset-link button { font-size: .9rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; padding: .5rem 0; }
 .swipe { position: relative; height: 3.2rem; display: flex; align-items: center; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; outline: none; }
 .swipe::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--rule); }
 .swipe-fill { position: absolute; left: 0; bottom: 0; height: 1px; width: 0; background: var(--red); z-index: 1; }
@@ -217,17 +212,11 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .swipe:focus-visible .swipe-text { color: var(--soft); }
 @media (prefers-reduced-motion: reduce) { .swipe.animate .swipe-knob, .swipe.animate .swipe-fill { transition: none; } }
 /* A track per level: its chain length, faint, at the right (0.7) */
-.levels .track-days { margin-left: auto; color: var(--faint); font-size: .85rem; }
-.levels button.current:has(.track-days)::after { margin-left: .8rem; }
-.stats-note a { color: var(--faint); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: .25em; }
 
 /* Interface language: two words side by side; the current one in ink, the other faint. */
-.lang-switch { display: flex; gap: 2rem; padding: .8rem 0 .2rem; font-size: 1.05rem; }
-.lang-switch button { color: var(--faint); }
-.lang-switch button.current { color: var(--ink); font-weight: 500; }
 
 /* All lowercase (chosen 2026-12-17): the app's own labels and buttons are lowercase; Swedish content keeps its capitals. */
-.home-task, .bottom button, .tagline, .lang-switch button, .rows button, .rows a { text-transform: lowercase; }
+.home-task, .bottom button, .tagline, .rows button, .rows a { text-transform: lowercase; }
 .rows .lv { text-transform: none; }
 
 /* Street speak (0.12): a faint label, never louder than the topic line */
@@ -338,12 +327,6 @@ body::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: 
 #mode { display: grid; place-items: center; width: 44px; height: 44px; margin: -12px -11px -12px 0; }
 #mode svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
 [data-mode=dark] #mode circle { fill: currentColor; }
-/* Settings: each theme's name is in its own typeface, with no samples. */
-.themes small { display: block; margin-top: .1rem; font-size: .85rem; color: var(--soft); }
-.themes [data-theme-pick=autumn], .themes [data-theme-pick=ocean] { font-family: "Fraunces", Georgia, serif; }
-.themes .right-note { font-family: var(--text); font-weight: 300; }
-.themes [aria-checked=true] b { font-weight: 600; }
-.themes b { font-weight: inherit; }
 /* Autumn and ocean: the serif for names, headlines and the Swedish being learned; the rest stays in the plain typeface. */
 html:not([data-theme=simple]) {
   & .app-name { font: 900 1.35rem/1 var(--title); letter-spacing: -.03em; }

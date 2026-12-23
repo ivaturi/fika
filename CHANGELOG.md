@@ -2,6 +2,22 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.20.0 · One settings page for every app (2026-12-23)
+
+**What's new for you**
+
+- Settings is laid out as in the launchpad and the other apps: theme, github sync and the launchpad first, then language and level, then the version and sources.
+- Each theme shows a strip of its colors.
+- The sources have a page of their own, so settings is much shorter. No more lines between the rows.
+
+**What we're testing**
+
+- Do you find a setting without looking for it, whichever app you are in?
+
+**Known gaps**
+
+- Checked in a simulated phone only.
+
 ## 0.19.0 · Themes, light and dark (2026-12-23)
 
 **What's new for you**

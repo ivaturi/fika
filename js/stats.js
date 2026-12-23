@@ -21,6 +21,7 @@
     settings: "/installningar",
     versions: "/installningar/versioner",
     sync: "/installningar/synk",
+    sources: "/installningar/kallor",
     reset: "/installningar/borja-om",
     quizzes: "/quiz",
     quiz: "/quiz/fraga",

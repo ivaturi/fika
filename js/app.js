@@ -537,50 +537,39 @@
   // Quiet note on anonymous counting (GoatCounter, chosen 2026-12-17). Shown only when counting is set up.
   function statsNote() {
     const S = window.FikaStats, gc = `<a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>`;
-    if (S && S.enabled) return `<p class="hint stats-note">${t("statsOn", gc)}</p>`;
-    if (S && S.optedOut) return `<p class="hint stats-note">${t("statsOff")}</p>`;
+    if (S && S.enabled) return `<p class="s-print">${t("statsOn", gc)}</p>`;
+    if (S && S.optedOut) return `<p class="s-print">${t("statsOff")}</p>`;
     return "";
   }
 
-  // ---- Settings: level, sync, sources ----
+  // ---- Settings, laid out as in every app: theme, sync and launchpad; language and level; version and sources. The look is /settings.css, on the launchpad's site. ----
+  // A choice: the one in use is bold, and says so.
+  const choice = (attrs, on, inside, after = "") => `<button ${attrs} role="radio" aria-checked="${on}"><span>${inside.replace("</b>", `</b> <em>${t("inUse")}</em>`)}</span>${after}</button>`;
   // Theme: the launchpad's, or one of Fika's own (js/theme.js). Hidden where the themes can't be loaded.
   function themeRows() {
     if (!FikaTheme.available) return "";
-    const row = (id, name, note) => {
-      const on = (id || null) === FikaTheme.own();
-      return `<li><button role="radio" aria-checked="${on}" data-theme-pick="${id}"><span><b>${name}</b>${note ? `<small>${note}</small>` : ""}</span>${on ? `<span class="right-note">${t("inUse")}</span>` : ""}</button></li>`;
-    };
-    return `<p class="section">${t("theme")}</p>
-      <ul class="rows compact themes" role="radiogroup" aria-label="${t("theme")}">${row("", t("sameAsLaunchpad"), t("sameNote"))}${FikaTheme.THEMES.map(x => row(x, t("themes")[x])).join("")}</ul>`;
+    const row = (id, name, note) => choice(`class="s-row s-${id}" data-theme-pick="${id}"`, (id || null) === FikaTheme.own(), `<b>${name}</b><small>${note}</small>`, id && `<i aria-hidden="true"></i>`);
+    return `<p class="s-label">${t("theme")}</p>
+      <div role="radiogroup" aria-label="${t("theme")}">${row("", t("sameAsLaunchpad"), t("sameNote"))}${FikaTheme.THEMES.map(x => row(x, t("themes")[x], t("themeNotes")[x])).join("")}</div>`;
   }
   function showSettings() {
     const progress = FikaStore.load(), tracks = FikaStore.tracks();
-    render(`
+    const row = (id, text, note = "") => `<button class="s-row" id="${id}"><span>${text}</span><span class="s-note">${note} &nbsp;→</span></button>`;
+    render(`<div class="settings">
       <header class="top"><span>${t("settings")}</span><button id="close">${t("close")}</button></header>
-      <p class="section">${t("language")}</p>
-      <div class="lang-switch">${[["en", "English"], ["sv", "Svenska"]].map(([l, name]) =>
-        `<button data-lang="${l}" lang="${l}" class="${l === FikaI18n.lang ? "current" : ""}" aria-pressed="${l === FikaI18n.lang}">${name}</button>`).join("")}</div>
       ${themeRows()}
-      <p class="section">${t("level")}</p>
-      <ul class="rows levels compact">${levels().map(([l, name]) => {
+      <div class="s-group">${row("sync", t("githubSync"), FikaStore.hasToken() ? t("isConnected") : t("notConnected"))}
+        <a class="s-row" href="/"><span>Launchpad</span><span class="s-note">${t("otherApps")} &nbsp;→</span></a></div>
+      <p class="s-label">${t("language")}</p>
+      <div class="s-side" role="radiogroup" aria-label="${t("language")}">${[["en", "English"], ["sv", "Svenska"]].map(([l, name]) =>
+        `<button class="s-row" data-lang="${l}" lang="${l}" role="radio" aria-checked="${l === FikaI18n.lang}"><span><b>${name}</b></span></button>`).join("")}</div>
+      <p class="s-label">${t("level")}</p>
+      <div class="s-tight" role="radiogroup" aria-label="${t("level")}">${levels().map(([l, name]) => {
         const n = tracks[l] ? chainLength(tracks[l].days) : 0;
-        return `<li><button data-level="${l}" class="${l === progress.level ? "current" : ""}"><span class="lv">${l}</span><span>${name}</span>${n ? `<span class="track-days">${n}</span>` : ""}</button></li>`; }).join("")}</ul>
-      <p class="hint">${t("levelHint")}</p>
-      <p class="section">${t("sync")}</p>
-      <ul class="rows compact"><li><button id="sync"><span>${t("gist")}</span><span class="right-note">${FikaStore.hasToken() ? t("on") : t("off")} &nbsp;→</span></button></li></ul>
-      ${versions.length ? `<p class="section">${t("version")}</p>
-      <ul class="rows compact"><li><button id="versions"><span>Fika ${versions[0].number}</span><span class="right-note">${t("history")} &nbsp;→</span></button></li></ul>` : ""}
-      <p class="section">${t("moreApps")}</p>
-      <ul class="rows compact"><li><a href="/"><span>Launchpad</span><span class="right-note">${t("open")} &nbsp;→</span></a></li></ul>
-      <p class="section">${t("sources")}</p>
-      <div class="credits">
-        <p>${t("creditIdioms", text => `<a href="https://en.wiktionary.org/wiki/Category:Swedish_idioms" target="_blank" rel="noopener">${text}</a>`)}</p>
-        <p>${t("creditStreet", text => `<a href="https://en.wiktionary.org/wiki/Category:Swedish_terms_by_usage" target="_blank" rel="noopener">${text}</a>`)}</p>
-        <p>${t("creditWords", text => `<a href="https://spraakbanken.gu.se/en/resources/kelly" target="_blank" rel="noopener">${text}</a>`)}</p>
-        <p>${t("creditOwn")}</p>
-      </div>${statsNote()}
-      <div class="grow"></div>
-      <div class="reset-link"><button id="reset">${t("startOver")}</button></div>`, "settings");
+        return choice(`class="s-row" data-level="${l}"`, l === progress.level, `<b><span class="s-code">${l}</span>${name}</b>`, n ? `<span class="s-note">${n}</span>` : ""); }).join("")}</div>
+      <p class="s-hint">${t("levelHint")}</p>
+      ${row("reset", t("startOver"))}
+      <div class="s-group">${versions.length ? row("versions", `Fika ${versions[0].number}`, t("history")) : ""}${row("sources", t("sources"))}</div></div>`, "settings");
     app.querySelector("#close").onclick = showHome;
     app.querySelector("#reset").onclick = showReset;
     app.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => { FikaI18n.set(b.dataset.lang); showSettings(); }));
@@ -595,6 +584,18 @@
     }));
     app.querySelector("#sync").onclick = () => FikaStore.sample ? showSamples() : showSync();   // sample users never sync
     if (versions.length) app.querySelector("#versions").onclick = showVersions;
+    app.querySelector("#sources").onclick = showSources;
+  }
+  function showSources() {
+    const link = url => text => `<a href="${url}" target="_blank" rel="noopener">${text}</a>`;
+    render(`<div class="settings">
+      <header class="top"><span>${t("sources")}</span><button id="close">${t("close")}</button></header>
+      <p class="s-print">${t("creditIdioms", link("https://en.wiktionary.org/wiki/Category:Swedish_idioms"))}</p>
+      <p class="s-print">${t("creditStreet", link("https://en.wiktionary.org/wiki/Category:Swedish_terms_by_usage"))}</p>
+      <p class="s-print">${t("creditWords", link("https://spraakbanken.gu.se/en/resources/kelly"))}</p>
+      <p class="s-print">${t("creditOwn")}</p>
+      ${statsNote()}</div>`, "sources");
+    app.querySelector("#close").onclick = () => showSettings();
   }
 
   // ---- Börja om: wipe everything, confirmed with a swipe ----
@@ -777,7 +778,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.19.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.20.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words"), get("quizzes")]).then(([p, e, w, q]) => {
     quiz.load(q);
     pieces = p;
@@ -787,7 +788,7 @@
     const user = new URLSearchParams(location.search).get("user");
     if (FikaStore.devSite && user && FikaSamples.find(user)) return chooseSample(user);
     showHome();
-    fetch("CHANGELOG.md?v=0.19.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.20.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
