@@ -3,6 +3,7 @@
 // Stored shape: {
 //   level: "C1", levelAt: ISO time             the track in use, and when it was chosen
 //   resetAt: ISO time                          when everything was last wiped; data from before the newest reset is dropped
+//   changedAt: ISO time                        when anything was last done, in any track (since 0.18.3); the launchpad shows it
 //   tracks: { "C1": {
 //     days: ["YYYY-MM-DD"],                    days in the chain (both Fras and Ord done)
 //     done: { "YYYY-MM-DD": { fras, ord } },   what is done each day
@@ -32,11 +33,11 @@
 
   const emptyTrack = () => ({ days: [], done: {}, notebook: [], read: {}, words: {}, quizzes: {} });
   const track = t => { const e = emptyTrack(); for (const k in e) if (t && t[k]) e[k] = t[k]; return e; };
-  const empty = () => ({ level: null, levelAt: "", resetAt: "", tracks: {} });
+  const empty = () => ({ level: null, levelAt: "", resetAt: "", changedAt: "", tracks: {} });
   // Also reads the flat record from before 0.7: it becomes the track of the level it was on.
   function normal(r) {
     r = r || {};
-    const out = { level: r.level || null, levelAt: r.levelAt || "", resetAt: r.resetAt || "", tracks: {} };
+    const out = { level: r.level || null, levelAt: r.levelAt || "", resetAt: r.resetAt || "", changedAt: r.changedAt || "", tracks: {} };
     if (r.tracks) for (const l in r.tracks) out.tracks[l] = track(r.tracks[l]);
     else if (r.days || r.notebook) out.tracks[r.level || NONE] = track(r);
     return out;
@@ -55,6 +56,7 @@
   function saveLocal(p) {
     const r = loadRaw();
     r.tracks[r.level || NONE] = track(p);
+    r.changedAt = new Date().toISOString();
     saveRaw(r);
   }
 
@@ -104,12 +106,13 @@
   // Every track merged; the later level choice wins; after a reset, data from before it never comes back.
   function merge(a, b) {
     a = normal(a); b = normal(b);
+    const changedAt = a.changedAt > b.changedAt ? a.changedAt : b.changedAt;
     if (a.resetAt > b.resetAt) b = sinceReset(b, a.resetAt);
     else if (b.resetAt > a.resetAt) a = sinceReset(a, b.resetAt);
     const tracks = {};
     for (const l of new Set([...Object.keys(a.tracks), ...Object.keys(b.tracks)])) tracks[l] = mergeTrack(a.tracks[l], b.tracks[l]);
     const lv = b.levelAt > a.levelAt ? b : a;
-    return { level: lv.level || a.level || b.level, levelAt: lv.levelAt, resetAt: a.resetAt, tracks };
+    return { level: lv.level || a.level || b.level, levelAt: lv.levelAt, resetAt: a.resetAt, changedAt, tracks };
   }
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 

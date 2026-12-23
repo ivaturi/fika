@@ -2,6 +2,21 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.18.3 · The time, not only the day (2026-12-23)
+
+**What's new for you**
+
+- Fika notes the time when you finish something, so the launchpad can say "5 minutes ago" instead of only "today".
+
+**What we're testing**
+
+- Is the time on the launchpad the one you expect?
+
+**Known gaps**
+
+- What you finished before this version has only its day.
+- Another device still on the older version doesn't note the time.
+
 ## 0.18.2 · Back to the launchpad (2026-12-23)
 
 **What's new for you**
