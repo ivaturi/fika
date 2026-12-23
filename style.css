@@ -1,16 +1,31 @@
+/* Fika's built-in look, the simple theme. /themes.css on the launchpad's site is loaded after this file and sets the same
+   names for the theme in use, and the typefaces. */
 :root {
-  --paper: #f6f5f1;
-  --ink: #1b1b1b;
-  --soft: #6f6d68;
-  --faint: #a9a7a1;
-  --rule: #d9d7d1;
-  --red: #c0392b;
-  --right: #5f7d64; --left: #f1e2c0; --held: #b4c8b5;
+  --title: var(--text); --text: "Inter", -apple-system, "Helvetica Neue", sans-serif;
+  --paper: #f6f5f1; --ink: #1b1b1b; --soft: #6f6d68; --accent: #c0392b; --synced: #3d8b57;
+}
+[data-mode=dark] { --paper: #1a1a19; --ink: #efeeea; --soft: #a5a39d; --accent: #ec7565; --synced: #6cbf8a; color-scheme: dark; }
+/* Fika's own colors, made from the theme's. left and held: the quiz circles. */
+html {
+  --red: var(--accent);
+  --faint: color-mix(in srgb, var(--soft) 78%, var(--paper));
+  --rule: color-mix(in srgb, var(--ink) 20%, var(--paper));
+  --body: color-mix(in srgb, var(--ink) 90%, var(--paper));
+  --right: var(--synced); --left: #e39a3b80; --held: color-mix(in srgb, var(--synced) 38%, var(--paper));
+}
+html[data-theme=autumn][data-mode=dark] { --left: #e39a3b55; }
+html[data-theme=ocean] { --left: #f3d08ab0; }
+html[data-theme=ocean][data-mode=dark] { --left: #8a6f3c; }
+html[data-theme=simple] { --faint: #a9a7a1; --rule: #d9d7d1; --body: #3a3936; --right: #5f7d64; --left: #f1e2c0; --held: #b4c8b5; }
+html[data-theme=simple][data-mode=dark] {
+  --faint: #85837d; --rule: #383836; --body: color-mix(in srgb, var(--ink) 90%, var(--paper));
+  --right: var(--synced); --left: #6b5a2e; --held: color-mix(in srgb, var(--synced) 38%, var(--paper));
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { height: 100%; background: var(--paper); color: var(--ink); }
+html { height: 100%; background: var(--paper); color: var(--ink); }
 body {
-  font-family: "Inter", -apple-system, "Helvetica Neue", sans-serif;
+  position: relative; min-height: 100%;
+  font-family: var(--text);
   font-weight: 300;
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
@@ -41,7 +56,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* Piece */
 .kicker { margin-top: 2rem; font-size: .82rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; }
 h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; letter-spacing: -.01em; }
-.body { margin-top: 1.4rem; font-size: 1.08rem; line-height: 1.85; color: #3a3936; }
+.body { margin-top: 1.4rem; font-size: 1.08rem; line-height: 1.85; color: var(--body); }
 .body p + p { margin-top: 1rem; }
 .mark { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 1px; text-underline-offset: .3em; cursor: pointer; }
 
@@ -114,7 +129,7 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
 .credits p + p { margin-top: .5rem; }
 .credits a, a.src { color: var(--soft); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: .25em; }
 .marker { color: var(--faint); font-size: 1.2rem; }
-.example { margin-top: 1.6rem; font-size: 1.1rem; line-height: 1.7; color: #3a3936; }
+.example { margin-top: 1.6rem; font-size: 1.1rem; line-height: 1.7; color: var(--body); }
 .mark.plain { cursor: default; }
 .top button#home { font: inherit; }
 .bottom.quiet button { font-size: .9rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; }
@@ -313,4 +328,31 @@ h1 { margin-top: .6rem; font-size: 1.6rem; line-height: 1.25; font-weight: 500; 
   .quiz .tray { margin-top: .4rem; gap: .35rem; }
   .quiz .tray button { padding: .4rem .55rem; font-size: .95rem; }
   .quiz .tray ~ .quiz-say { line-height: 1.5; }
+}
+
+/* Themes (0.19, mock-up accepted 2026-12-23) */
+/* The paper's grain. */
+body::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: var(--grain, 0); pointer-events: none; background: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E"); }
+/* The sun switches between light and dark, and is filled in dark. Its right edge lines up with the page's. */
+.head-right { display: flex; align-items: center; gap: .9rem; }
+#mode { display: grid; place-items: center; width: 44px; height: 44px; margin: -12px -11px -12px 0; }
+#mode svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
+[data-mode=dark] #mode circle { fill: currentColor; }
+/* Settings: each theme's name is in its own typeface, with no samples. */
+.themes small { display: block; margin-top: .1rem; font-size: .85rem; color: var(--soft); }
+.themes [data-theme-pick=autumn], .themes [data-theme-pick=ocean] { font-family: "Fraunces", Georgia, serif; }
+.themes .right-note { font-family: var(--text); font-weight: 300; }
+.themes [aria-checked=true] b { font-weight: 600; }
+.themes b { font-weight: inherit; }
+/* Autumn and ocean: the serif for names, headlines and the Swedish being learned; the rest stays in the plain typeface. */
+html:not([data-theme=simple]) {
+  & .app-name { font: 900 1.35rem/1 var(--title); letter-spacing: -.03em; }
+  & .home-col .home-task { font-family: var(--title); font-size: 3.5rem; font-weight: 900; letter-spacing: -.035em; }
+  & .home-col .home-task.done { font-weight: 300; font-style: italic; }
+  & .home-desc { font-family: var(--text); font-style: normal; letter-spacing: 0; }
+  & h1, & .phrase, & .about-title, & .quiz-end h2 { font-family: var(--title); font-weight: 800; letter-spacing: -.025em; }
+  & h1:not(.about-title) { font-size: 1.85rem; line-height: 1.15; }
+  & .word { font-family: var(--title); font-weight: 800; letter-spacing: -.03em; }
+  & .quiz-ask { font-family: var(--title); font-weight: 600; letter-spacing: -.015em; }
+  & .mark { text-decoration-thickness: 2px; }
 }

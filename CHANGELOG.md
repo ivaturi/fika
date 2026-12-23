@@ -2,6 +2,24 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.19.0 · Themes, light and dark (2026-12-23)
+
+**What's new for you**
+
+- Fika wears the launchpad's themes: autumn, ocean and simple, each in light and dark. Simple in light is Fika as it was.
+- Fika follows the launchpad, so a theme you pick there shows up here. To give Fika its own, choose one in settings under "theme".
+- A sun at the top right of the home screen switches Fika between light and dark. It is filled in dark.
+
+**What we're testing**
+
+- Do you let Fika follow the launchpad, or give it a theme of its own?
+
+**Known gaps**
+
+- If you open Fika from its own Home Screen icon, it can't see the launchpad's choice. Choose the theme in Fika's settings there.
+- The choice is kept on each device, not in the gist.
+- Checked in a simulated phone only.
+
 ## 0.18.3 · The time, not only the day (2026-12-23)
 
 **What's new for you**
