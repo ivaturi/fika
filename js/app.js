@@ -557,6 +557,8 @@
       <ul class="rows compact"><li><button id="sync"><span>${t("gist")}</span><span class="right-note">${FikaStore.hasToken() ? t("on") : t("off")} &nbsp;→</span></button></li></ul>
       ${versions.length ? `<p class="section">${t("version")}</p>
       <ul class="rows compact"><li><button id="versions"><span>Fika ${versions[0].number}</span><span class="right-note">${t("history")} &nbsp;→</span></button></li></ul>` : ""}
+      <p class="section">${t("moreApps")}</p>
+      <ul class="rows compact"><li><a href="/"><span>Launchpad</span><span class="right-note">${t("open")} &nbsp;→</span></a></li></ul>
       <p class="section">${t("sources")}</p>
       <div class="credits">
         <p>${t("creditIdioms", text => `<a href="https://en.wiktionary.org/wiki/Category:Swedish_idioms" target="_blank" rel="noopener">${text}</a>`)}</p>
@@ -754,7 +756,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.18.1`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.18.2`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words"), get("quizzes")]).then(([p, e, w, q]) => {
     quiz.load(q);
     pieces = p;
@@ -764,7 +766,7 @@
     const user = new URLSearchParams(location.search).get("user");
     if (FikaStore.devSite && user && FikaSamples.find(user)) return chooseSample(user);
     showHome();
-    fetch("CHANGELOG.md?v=0.18.1").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.18.2").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
