@@ -2,6 +2,22 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.18.1 · Keep here, or keep saved (2026-12-23)
+
+**What's new for you**
+
+- When you connect a token and this device has progress that isn't in your gist, Fika asks which to keep: what's here, or what's saved. Before, it added the two together.
+- After "disconnect all" on the launchpad, connecting Fika by itself brings your own progress back first.
+
+**What we're testing**
+
+- Is it clear what each choice does?
+
+**Known gaps**
+
+- After "keep what's here", other devices follow: what they had from before is dropped when they next sync.
+- Checked in a simulated phone only, with a made-up GitHub.
+
 ## 0.18.0 · Quizzes at a glance (2026-12-22)
 
 **What's new for you**

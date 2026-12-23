@@ -683,10 +683,31 @@
         const token = app.querySelector("#token").value.trim();
         if (!token) return;
         busy(t("connecting"));
-        FikaStore.connect(token).then(() => showSync(t("connected")))
-          .catch(() => showSync(t("badToken")));
+        const connect = () => FikaStore.connect(token).then(() => showSync(t("connected")));
+        const failed = e => showSync(t(e.status === 0 ? "unreachable" : "badToken"));
+        // connect.js comes from the launchpad's site. Without it (running locally), or with dev data, the two are added together.
+        const check = typeof Connect === "undefined" || FikaStore.test ? Promise.resolve() : Connect.check("fika", token);
+        check.then(plan => plan ? showKeep(plan, connect, failed) : connect()).catch(failed);
       };
     }
+  }
+
+  // This device has something the gist doesn't: one of them stays.
+  function showKeep(plan, connect, failed) {
+    const row = (which, text, note) => `<li><button data-keep="${which}"><span>${text}<small>${note}</small></span><span class="right-note">→</span></button></li>`;
+    render(`
+      <header class="top"><span>${t("sync")}</span><button id="close">${t("close")}</button></header>
+      <h2 class="phrase">${t("keepTitle")}</h2>
+      <div class="body small"><p>${t("keepLead")}</p></div>
+      <ul class="rows keep">${row("here", t("keepHere"), t("keepHereNote"))}${row("saved", t("keepSaved"), t("keepSavedNote"))}</ul>
+      <div class="grow"></div>
+      <nav class="bottom"></nav>`, "sync");
+    app.querySelector("#close").onclick = () => showSettings();
+    app.querySelectorAll("[data-keep]").forEach(b => b.onclick = () => {
+      app.querySelectorAll("button").forEach(b => b.disabled = true);
+      app.querySelector(".bottom").innerHTML = `<span class="right status">${t("connecting")}</span>`;
+      plan.keep(b.dataset.keep).then(connect).catch(failed);
+    });
   }
 
   // ---- Sample users: dev site only (see js/samples.js) ----
@@ -733,7 +754,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.18.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.18.1`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words"), get("quizzes")]).then(([p, e, w, q]) => {
     quiz.load(q);
     pieces = p;
@@ -743,7 +764,7 @@
     const user = new URLSearchParams(location.search).get("user");
     if (FikaStore.devSite && user && FikaSamples.find(user)) return chooseSample(user);
     showHome();
-    fetch("CHANGELOG.md?v=0.18.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.18.1").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
