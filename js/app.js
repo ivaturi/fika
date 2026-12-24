@@ -542,25 +542,21 @@
     return "";
   }
 
-  // ---- Settings, laid out as in every app: theme, sync and launchpad; language and level; version and sources. The look is /settings.css, on the launchpad's site. ----
+  // ---- Settings, laid out as in every app: customize, sync and launchpad; language and level; version and sources. The look is /settings.css, on the launchpad's site. ----
   // A choice: the one in use is bold, and says so.
   const choice = (attrs, on, inside, after = "") => `<button ${attrs} role="radio" aria-checked="${on}"><span>${inside.replace("</b>", `</b> <em>${t("inUse")}</em>`)}</span>${after}</button>`;
-  // Theme: the launchpad's, or one of Fika's own (js/theme.js). Hidden where the themes can't be loaded.
-  function themeRows() {
-    if (!FikaTheme.available) return "";
-    const row = (id, name, note) => choice(`class="s-row s-${id}" data-theme-pick="${id}"`, (id || null) === FikaTheme.own(), `<b>${name}</b><small>${note}</small>`, id && `<i aria-hidden="true"></i>`);
-    const face = (id, name, note) => choice(`class="s-row s-${id}" data-font-pick="${id}"`, (id || null) === FikaTheme.ownFont(), `<b>${name}</b><small>${note}</small>`);
-    return `<p class="s-label">${t("theme")}</p>
-      <div role="radiogroup" aria-label="${t("theme")}">${row("", t("sameAsLaunchpad"), t("sameNote"))}${FikaTheme.THEMES.map(x => row(x, t("themes")[x], t("themeNotes")[x])).join("")}</div>
-      <p class="s-label">${t("typeface")}</p>
-      <div role="radiogroup" aria-label="${t("typeface")}">${face("", t("sameAsLaunchpad"), t("sameFaceNote"))}${FikaTheme.FONTS.map(x => face(x, x, t("faceNotes")[x])).join("")}</div>`;
+  // The theme, the texture and the typeface have a page of their own, filled by /looks.js. The row is hidden where the themes can't be loaded.
+  function showCustomize() {
+    render(`<div class="settings"><header class="top"><span>${t("customize")}</span><button id="close">${t("close")}</button></header><div id="looks"></div></div>`, "customize");
+    app.querySelector("#close").onclick = showSettings;
+    Looks.show(app.querySelector("#looks"), FikaTheme, FikaI18n.lang);
   }
   function showSettings() {
     const progress = FikaStore.load(), tracks = FikaStore.tracks();
     const row = (id, text, note = "") => `<button class="s-row" id="${id}"><span>${text}</span><span class="s-note">${note} &nbsp;→</span></button>`;
     render(`<div class="settings">
       <header class="top"><span>${t("settings")}</span><button id="close">${t("close")}</button></header>
-      ${themeRows()}
+      ${FikaTheme.available ? `<div class="s-group">${row("customize", t("customize"), Looks.name(FikaTheme, FikaI18n.lang))}</div>` : ""}
       <div class="s-group">${row("sync", t("githubSync"), FikaStore.hasToken() ? t("isConnected") : t("notConnected"))}
         <a class="s-row" href="/"><span>Launchpad</span><span class="s-note">${t("otherApps")} &nbsp;→</span></a></div>
       <p class="s-label">${t("language")}</p>
@@ -577,14 +573,7 @@
     app.querySelector("#reset").onclick = showReset;
     app.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => { FikaI18n.set(b.dataset.lang); showSettings(); }));
     app.querySelectorAll("[data-level]").forEach(b => b.addEventListener("click", () => { FikaStore.setLevel(b.dataset.level); showSettings(); }));
-    app.querySelectorAll("[data-theme-pick], [data-font-pick]").forEach(b => b.addEventListener("click", () => {
-      const y = window.scrollY, kind = "themePick" in b.dataset ? "theme" : "font", id = b.dataset[kind + "Pick"];
-      if (kind === "theme") FikaTheme.pick(id || null); else FikaTheme.pickFont(id || null);
-      showSettings();
-      app.firstElementChild.classList.remove("fade");   // only the look changes, so no fade
-      window.scrollTo(0, y);
-      app.querySelector(`[data-${kind}-pick="${id}"]`).focus({ preventScroll: true });
-    }));
+    if (FikaTheme.available) app.querySelector("#customize").onclick = showCustomize;
     app.querySelector("#sync").onclick = () => FikaStore.sample ? showSamples() : showSync();   // sample users never sync
     if (versions.length) app.querySelector("#versions").onclick = showVersions;
     app.querySelector("#sources").onclick = showSources;

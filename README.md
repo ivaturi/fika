@@ -8,7 +8,7 @@ A calm daily read on the phone for making good Swedish richer: idioms, nuance an
 - [Changelog](CHANGELOG.md)
 - [Content format and sources](data/README.md), [credits](data/CREDITS.md)
 
-Run locally: serve the folder (e.g. `python3 -m http.server`) and open it in a browser; the app loads `data/*.json`. The themes come from `/themes.css` on the launchpad's site (repo `ivaturi.github.io`); without it, Fika shows its built-in simple look. Add `?d=2026-12-20` to the URL to try a given day (e.g. a Sunday).
+Run locally: serve the folder (e.g. `python3 -m http.server`) and open it in a browser; the app loads `data/*.json`. The themes and the page where you choose one come from `/themes.css` and `/looks.js` on the launchpad's site (repo `ivaturi.github.io`); without them, Fika shows its built-in simple look. Add `?d=2026-12-20` to the URL to try a given day (e.g. a Sunday).
 
 Visit counts: anonymous screen counts go to GoatCounter (site code `SITE` in `js/stats.js`); nothing is counted on localhost or when the browser sends Do Not Track.
 
