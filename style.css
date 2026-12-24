@@ -16,6 +16,8 @@ html {
 html[data-theme=autumn][data-mode=dark] { --left: #e39a3b55; }
 html[data-theme=ocean] { --left: #f3d08ab0; }
 html[data-theme=ocean][data-mode=dark] { --left: #8a6f3c; }
+html[data-theme=slate] { --left: #e8cf7f; }
+html[data-theme=slate][data-mode=dark] { --left: #857641; }
 html[data-theme=simple] { --faint: #a9a7a1; --rule: #d9d7d1; --body: #3a3936; --right: #5f7d64; --left: #f1e2c0; --held: #b4c8b5; }
 html[data-theme=simple][data-mode=dark] {
   --faint: #85837d; --rule: #383836; --body: color-mix(in srgb, var(--ink) 90%, var(--paper));

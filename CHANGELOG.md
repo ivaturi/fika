@@ -2,6 +2,23 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.22.0 · Slate (2026-12-24)
+
+**What's new for you**
+
+- A new theme, slate: a blackboard in dark, with soft chalk colors, and pebble gray in light. Fika follows the launchpad's choice, or takes one of its own.
+- Your underlined phrases are in chalk coral, and quizzes in chalk green and yellow.
+- A device where you haven't chosen anything starts in slate, dark, with space. What you have chosen in the launchpad stays.
+
+**What we're testing**
+
+- Is slate comfortable to read for longer, by day and in the evening?
+
+**Known gaps**
+
+- If you open Fika from its own Home Screen icon, it can't see the launchpad's choice. Choose the theme in Fika's settings there.
+- Checked in a simulated phone only.
+
 ## 0.21.0 · Choose the typeface (2026-12-23)
 
 **What's new for you**
