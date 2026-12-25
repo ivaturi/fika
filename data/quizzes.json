@@ -12,6 +12,10 @@
         {
           "kind": "pick",
           "topic": "gå som katten kring het gröt, hålla god min",
+          "needs": [
+            "katten-grot",
+            "halla-god-min"
+          ],
           "ask": "Två personer vill inte svara. Den ena byter ämne hela tiden. Den andra ler och säger att allt är bra. Vem går som katten kring het gröt?",
           "options": [
             {
@@ -41,6 +45,9 @@
         {
           "kind": "pick",
           "topic": "sätta käppar i hjulen",
+          "needs": [
+            "satta-kappar"
+          ],
           "ask": "En vagn rullar. Sedan sitter det en käpp i hjulet. Vem ville att vagnen skulle stanna?",
           "options": [
             {
@@ -70,6 +77,9 @@
         {
           "kind": "pick",
           "topic": "ligga steget före",
+          "needs": [
+            "ligga-steget-fore"
+          ],
           "ask": "Två bagerier på samma gata. Det ena börjar baka med surdeg. En månad senare gör det andra likadant. Vilket låg steget före?",
           "options": [
             {
@@ -99,6 +109,9 @@
         {
           "kind": "pick",
           "topic": "trots",
+          "needs": [
+            "kelly-5621"
+          ],
           "ask": "Pappa säger: ta på dig jackan. Anna går ut utan jacka, just för att han sa det. Bo går ut utan jacka för att han inte har sett regnet. Vem visar trots?",
           "options": [
             {
@@ -128,6 +141,11 @@
         {
           "kind": "pick",
           "topic": "vara pank, hanka sig fram",
+          "needs": [
+            "s-vara-pank",
+            "s-rakmacka",
+            "hanka-sig-fram"
+          ],
           "ask": "Den ena är pank. Den andra hankar sig fram. Vem av dem kan köpa en kopp kaffe i dag?",
           "options": [
             {
@@ -159,6 +177,9 @@
         {
           "kind": "pick",
           "topic": "gå på tomgång",
+          "needs": [
+            "ga-pa-tomgang"
+          ],
           "ask": "Ett bolag går på tomgång. Ägarna häller i mer pengar, som bensin i tanken. Vad händer?",
           "options": [
             {
@@ -188,6 +209,9 @@
         {
           "kind": "pick",
           "topic": "sopa något under mattan",
+          "needs": [
+            "sopa-under-mattan"
+          ],
           "ask": "Varje vecka sopar någon lite mer under samma matta. Alla ser det, ingen säger något. Vad händer till slut?",
           "options": [
             {
@@ -217,6 +241,9 @@
         {
           "kind": "pick",
           "topic": "lägga korten på bordet",
+          "needs": [
+            "lagga-korten"
+          ],
           "ask": "Fyra personer spelar kort. En av dem lägger alla sina kort på bordet, så att de syns. Vad kan de andra göra nu, som de inte kunde nyss?",
           "options": [
             {
@@ -246,6 +273,9 @@
         {
           "kind": "pick",
           "topic": "ta något med en nypa salt",
+          "needs": [
+            "nypa-salt"
+          ],
           "ask": "Din vän säger att det var hundra personer på festen. Du tar det med en nypa salt. Hur många tror du att det var?",
           "options": [
             {
@@ -279,6 +309,9 @@
         {
           "kind": "pick",
           "topic": "muta",
+          "needs": [
+            "kelly-5622"
+          ],
           "ask": "Ett byggbolag bjuder en politiker på en resa. Vilken fråga hjälper dig mest att gissa om det är en muta?",
           "options": [
             {
@@ -310,6 +343,11 @@
         {
           "kind": "pick",
           "topic": "dra sitt strå till stacken",
+          "needs": [
+            "s-ta-det-piano",
+            "s-rakmacka",
+            "dra-sitt-stra"
+          ],
           "ask": "Kontoret ska flytta och alla måste hjälpa till lite. Vilken mening passar i chefens mejl?",
           "options": [
             {
@@ -343,6 +381,10 @@
         {
           "kind": "swap",
           "topic": "dra öronen åt sig",
+          "needs": [
+            "s-fatta-noll",
+            "dra-oronen"
+          ],
           "ask": "Byt tills hon har blivit misstänksam men ännu inte har sagt något.",
           "sentence": "Säljaren sa att bilen var som ny, och hon ___.",
           "options": [
@@ -370,6 +412,9 @@
         {
           "kind": "pick",
           "topic": "metafor",
+          "needs": [
+            "kelly-5631"
+          ],
           "ask": "Tjuren i ”ta tjuren vid hornen” är en metafor. Tjuren i bondens hage är det inte. Vad är skillnaden?",
           "options": [
             {
@@ -399,6 +444,10 @@
         {
           "kind": "explain",
           "topic": "gå som katten kring het gröt, ta tjuren vid hornen",
+          "needs": [
+            "katten-grot",
+            "ta-tjuren"
+          ],
           "ask": "Förklara högt för ett barn: varför går katten runt gröten? Och vad gör en vuxen som gör likadant?",
           "text": "Katten vill ha gröten, men den är för het. En vuxen vet vad som måste sägas, men pratar om annat, för det känns obehagligt.",
           "again": {
@@ -446,6 +495,9 @@
         {
           "kind": "pick",
           "topic": "lägga alla ägg i samma korg",
+          "needs": [
+            "agg-korg"
+          ],
           "ask": "Nio ägg. Anna bär alla i en korg. Bo delar upp dem i tre korgar. Båda snubblar och tappar en korg. Vem har ägg till frukost?",
           "options": [
             {
@@ -475,6 +527,9 @@
         {
           "kind": "pick",
           "topic": "gå över ån efter vatten",
+          "needs": [
+            "over-an"
+          ],
           "ask": "Någon går över en å för att hämta vatten på andra sidan. Vad är konstigt?",
           "options": [
             {
@@ -504,6 +559,9 @@
         {
           "kind": "pick",
           "topic": "inte sticka under stol med",
+          "needs": [
+            "under-stol"
+          ],
           "ask": "”Jag sticker inte under stol med att jag är trött.” Vad vet du nu?",
           "options": [
             {
@@ -533,6 +591,9 @@
         {
           "kind": "pick",
           "topic": "löntagare",
+          "needs": [
+            "kelly-5649"
+          ],
           "ask": "På ett kafé finns det en som äger och betalar ut lön, och en som arbetar och får lön. Vem är löntagare?",
           "options": [
             {
@@ -564,6 +625,9 @@
         {
           "kind": "pick",
           "topic": "ha is i magen",
+          "needs": [
+            "is-i-magen"
+          ],
           "ask": "Dina aktier sjunker hela morgonen. Du har is i magen. Vad gör du före lunch?",
           "options": [
             {
@@ -593,6 +657,9 @@
         {
           "kind": "pick",
           "topic": "lägga locket på",
+          "needs": [
+            "lagga-locket"
+          ],
           "ask": "En gryta kokar för högt. Någon lägger på locket men sänker inte värmen. Vad händer snart?",
           "options": [
             {
@@ -622,6 +689,9 @@
         {
           "kind": "pick",
           "topic": "kasta in handduken",
+          "needs": [
+            "handduken"
+          ],
           "ask": "I boxning är det tränaren som kastar in handduken, inte boxaren. Varför, tror du?",
           "options": [
             {
@@ -651,6 +721,9 @@
         {
           "kind": "pick",
           "topic": "återkalla",
+          "needs": [
+            "kelly-5644"
+          ],
           "ask": "En fabrik återkallar tusen bilar. Vad händer med dem som redan är sålda?",
           "options": [
             {
@@ -682,6 +755,11 @@
         {
           "kind": "pick",
           "topic": "i grevens tid",
+          "needs": [
+            "s-typ",
+            "s-asså",
+            "grevens-tid"
+          ],
           "ask": "Mormor fyller åttio och du håller tal. Tårtan kom precis innan gästerna satte sig. Vad säger du?",
           "options": [
             {
@@ -715,6 +793,9 @@
         {
           "kind": "swap",
           "topic": "falla mellan två stolar",
+          "needs": [
+            "mellan-stolar"
+          ],
           "ask": "Byt tills felet är att ingen kände sig ansvarig.",
           "sentence": "Ärendet ___.",
           "options": [
@@ -742,6 +823,10 @@
         {
           "kind": "explain",
           "topic": "lägga locket på, sticka under stol med",
+          "needs": [
+            "lagga-locket",
+            "under-stol"
+          ],
           "ask": "Man kan lägga locket på något, och man kan sticka under stol med något. Båda döljer. Förklara skillnaden högt.",
           "text": "Den som lägger locket på hindrar andra från att berätta. Den som sticker under stol med något håller själv inne med det.",
           "again": {
@@ -753,6 +838,9 @@
         {
           "kind": "pick",
           "topic": "bita i det sura äpplet",
+          "needs": [
+            "sura-applet"
+          ],
           "ask": "En vän skriver: ”Jag fick bita i det sura äpplet och åka på en underbar semester.” Vad är det som skaver?",
           "options": [
             {
@@ -795,6 +883,9 @@
         {
           "kind": "pick",
           "topic": "stå i valet och kvalet",
+          "needs": [
+            "valet-kvalet"
+          ],
           "ask": "Anna vet vad som är rätt men vågar inte göra det. Bo har två bra jobb att välja på och kan inte bestämma sig. Vem står i valet och kvalet?",
           "options": [
             {
@@ -824,6 +915,9 @@
         {
           "kind": "pick",
           "topic": "nära ögat",
+          "needs": [
+            "nara-ogat"
+          ],
           "ask": "En gren far förbi ditt ansikte. ”Det var nära ögat!” säger du. Hur mår ögat?",
           "options": [
             {
@@ -853,6 +947,9 @@
         {
           "kind": "pick",
           "topic": "lägga manken till",
+          "needs": [
+            "manken"
+          ],
           "ask": "Manken är den höga delen av hästens rygg, vid skuldrorna. Hästen lägger manken till framför ett tungt lass. Vad gör den?",
           "options": [
             {
@@ -882,6 +979,9 @@
         {
           "kind": "pick",
           "topic": "soppa",
+          "needs": [
+            "kelly-5656"
+          ],
           "ask": "”Vilken soppa!” säger chefen och pekar på schemat. Finns det något att äta?",
           "options": [
             {
@@ -913,6 +1013,9 @@
         {
           "kind": "pick",
           "topic": "i det långa loppet",
+          "needs": [
+            "langa-loppet"
+          ],
           "ask": "Anna sparar tusen kronor en enda gång. Bo sparar hundra i månaden och slutar inte. Vem har sparat mest i det långa loppet?",
           "options": [
             {
@@ -942,6 +1045,9 @@
         {
           "kind": "pick",
           "topic": "hålla tummarna",
+          "needs": [
+            "tummarna"
+          ],
           "ask": "Din vän skriver prov i morgon. Du håller tummarna. Vad har du gjort för provet?",
           "options": [
             {
@@ -1000,6 +1106,9 @@
         {
           "kind": "pick",
           "topic": "likgiltig",
+          "needs": [
+            "kelly-5664"
+          ],
           "ask": "Du frågar en likgiltig person: pizza eller sushi? Vad blir svaret?",
           "options": [
             {
@@ -1031,6 +1140,9 @@
         {
           "kind": "pick",
           "topic": "komma till korta",
+          "needs": [
+            "korta"
+          ],
           "ask": "Skriv klart: ”Hon hade tränat i ett år, men de andra var snabbare, och i finalen …”",
           "options": [
             {
@@ -1064,6 +1176,9 @@
         {
           "kind": "swap",
           "topic": "ta itu med",
+          "needs": [
+            "ta-itu"
+          ],
           "ask": "Byt tills disken faktiskt blir diskad.",
           "sentence": "Disken hade stått i tre dagar, och Erik ___.",
           "options": [
@@ -1091,6 +1206,9 @@
         {
           "kind": "explain",
           "topic": "vända kappan efter vinden",
+          "needs": [
+            "kappan"
+          ],
           "ask": "Varför är det kritik att säga att någon vänder kappan efter vinden, men inte att någon har tänkt om? Förklara högt.",
           "text": "Den som har tänkt om har fått ett nytt skäl. Den som vänder kappan ändrar sig bara för att andra har gjort det, och gör det igen när vinden vänder.",
           "again": {
@@ -1137,6 +1255,10 @@
         {
           "kind": "pick",
           "topic": "gå i stöpet, rinna ut i sanden",
+          "needs": [
+            "stopet",
+            "rinna-sanden"
+          ],
           "ask": "Elprojektet gick i stöpet. Skolprojektet rann ut i sanden. Vilket av dem kan du sätta ett datum på?",
           "options": [
             {
@@ -1166,6 +1288,10 @@
         {
           "kind": "pick",
           "topic": "en droppe i havet, droppen som fick bägaren att rinna över",
+          "needs": [
+            "droppe-havet",
+            "droppen"
+          ],
           "ask": "Två droppar. Den ena gör nästan ingen skillnad, den andra gör hela skillnaden. Vilken av dem får någon att gå i taket?",
           "options": [
             {
@@ -1195,6 +1321,9 @@
         {
           "kind": "pick",
           "topic": "falla mellan två stolar",
+          "needs": [
+            "mellan-stolar"
+          ],
           "ask": "Någon har fallit mellan två stolar. Se stolarna framför dig. Vad är det som saknas?",
           "options": [
             {
@@ -1228,6 +1357,10 @@
         {
           "kind": "pick",
           "topic": "dra öronen åt sig, gå i taket",
+          "needs": [
+            "dra-oronen",
+            "taket"
+          ],
           "ask": "Två personer hör samma rykte om sin bank. Anna drar öronen åt sig. Bo går i taket. Vem hör man genom väggen?",
           "options": [
             {
@@ -1259,6 +1392,9 @@
         {
           "kind": "pick",
           "topic": "motgång, medgång",
+          "needs": [
+            "kelly-5623"
+          ],
           "ask": "Du kan ordet motgång. Vad borde då medgång vara?",
           "options": [
             {
@@ -1292,6 +1428,9 @@
         {
           "kind": "pick",
           "topic": "vända kappan efter vinden",
+          "needs": [
+            "kappan"
+          ],
           "ask": "Två politiker byter åsikt. Den ena har läst en ny rapport, den andra en ny opinionsmätning. Vem har vänt kappan efter vinden?",
           "options": [
             {
@@ -1321,6 +1460,10 @@
         {
           "kind": "pick",
           "topic": "sopa under mattan, lägga locket på",
+          "needs": [
+            "kelly-5881",
+            "lagga-locket"
+          ],
           "ask": "Ledningen sopar ett fel under mattan. En tidning hittar det, och då lägger ledningen locket på. Hur mycket finns det nu att avslöja?",
           "options": [
             {
@@ -1350,6 +1493,10 @@
         {
           "kind": "pick",
           "topic": "ligga steget före, gå på tomgång",
+          "needs": [
+            "ligga-steget-fore",
+            "ga-pa-tomgang"
+          ],
           "ask": "Ett bolag ligger steget före, men går på tomgång. De andra rullar sakta framåt. Vem ligger före i det långa loppet?",
           "options": [
             {
@@ -1381,6 +1528,9 @@
         {
           "kind": "swap",
           "topic": "ta tjuren vid hornen",
+          "needs": [
+            "ta-tjuren"
+          ],
           "ask": "Byt uttryck tills ledningen blir modig.",
           "sentence": "Ledningen visste om felen och ___.",
           "options": [
@@ -1408,6 +1558,12 @@
         {
           "kind": "pick",
           "topic": "rätt ton till chefen",
+          "needs": [
+            "s-ta-det-piano",
+            "s-typ",
+            "s-asså",
+            "s-ge-jarnet"
+          ],
           "ask": "Du vill vänta med ett beslut. Säg det till din chef.",
           "options": [
             {
@@ -1445,6 +1601,10 @@
         {
           "kind": "explain",
           "topic": "sakta i backarna, ha is i magen",
+          "needs": [
+            "sakta-backarna",
+            "is-i-magen"
+          ],
           "ask": "En vän säger: ”sakta i backarna” och ”ha is i magen” är väl samma sak? Förklara skillnaden högt, med egna ord.",
           "text": "Sakta i backarna säger man till någon som har för bråttom. Is i magen har man när det är lätt att få panik, men man vågar vänta.",
           "again": {
@@ -1492,6 +1652,9 @@
         {
           "kind": "pick",
           "topic": "ha en räv bakom örat",
+          "needs": [
+            "raven"
+          ],
           "ask": "Någon har en räv bakom örat. Du står mitt emot och pratar med personen. Vad ser du?",
           "options": [
             {
@@ -1521,6 +1684,9 @@
         {
           "kind": "pick",
           "topic": "ta bladet från munnen",
+          "needs": [
+            "bladet"
+          ],
           "ask": "”Nu tar jag bladet från munnen”, säger en kollega. Har kollegan sagt vad den tycker förut?",
           "options": [
             {
@@ -1550,6 +1716,9 @@
         {
           "kind": "pick",
           "topic": "ta sig vatten över huvudet",
+          "needs": [
+            "vatten-huvudet"
+          ],
           "ask": "Två personer orkar simma hundra meter. Anna simmar femtio. Bo simmar ut trehundra. Vem har tagit sig vatten över huvudet?",
           "options": [
             {
@@ -1579,6 +1748,9 @@
         {
           "kind": "pick",
           "topic": "undanta",
+          "needs": [
+            "kelly-5679"
+          ],
           "ask": "”Alla betalar full avgift, barn undantagna.” Vad gäller för barnen?",
           "options": [
             {
@@ -1610,6 +1782,9 @@
         {
           "kind": "pick",
           "topic": "gå över Rubicon",
+          "needs": [
+            "rubicon"
+          ],
           "ask": "Rubicon var en gränsflod. Den som förde en armé över den bröt mot Roms lag. Caesar gick över. Kunde han gå tillbaka och låtsas som ingenting?",
           "options": [
             {
@@ -1639,6 +1814,9 @@
         {
           "kind": "pick",
           "topic": "tärningen är kastad",
+          "needs": [
+            "tarningen"
+          ],
           "ask": "En tärning är kastad men har inte landat. Kan du ändra dig?",
           "options": [
             {
@@ -1668,6 +1846,9 @@
         {
           "kind": "pick",
           "topic": "stöta på patrull",
+          "needs": [
+            "patrull"
+          ],
           "ask": "En idé går lätt genom tre möten. På det fjärde stöter den på patrull. Vad hände där?",
           "options": [
             {
@@ -1697,6 +1878,9 @@
         {
           "kind": "pick",
           "topic": "lojal",
+          "needs": [
+            "kelly-5676"
+          ],
           "ask": "Chefen lurar kunderna. En kollega är lojal mot chefen, en annan är lojal mot kunderna. Vad gör de?",
           "options": [
             {
@@ -1728,6 +1912,9 @@
         {
           "kind": "pick",
           "topic": "tala ur skägget",
+          "needs": [
+            "skagget"
+          ],
           "ask": "En vän mumlar: ”Det är väl kanske så att jag eventuellt inte riktigt …” Du vill veta vad din vän menar. Vad säger du?",
           "options": [
             {
@@ -1761,6 +1948,12 @@
         {
           "kind": "swap",
           "topic": "sätta ner foten",
+          "needs": [
+            "s-ligga-lagt",
+            "s-hanga-lapp",
+            "s-fa-fnatt",
+            "foten"
+          ],
           "ask": "Byt tills hyresvärden använder sin makt.",
           "sentence": "Klockan var tre på natten, festen fortsatte, och hyresvärden ___.",
           "options": [
@@ -1788,6 +1981,9 @@
         {
           "kind": "explain",
           "topic": "kasta ut barnet med badvattnet",
+          "needs": [
+            "badvattnet"
+          ],
           "ask": "I uttrycket finns både ett barn och ett badvatten. Vad händer om man tar bort det ena? Förklara högt.",
           "text": "Vattnet är det dåliga som man vill bli av med. Barnet är det bra som ligger i. Utan vatten finns det inget skäl att kasta, och utan barn är det inget misstag.",
           "again": {
@@ -1799,6 +1995,10 @@
         {
           "kind": "pick",
           "topic": "föra bakom ljuset, dra en vals",
+          "needs": [
+            "s-dra-en-vals",
+            "ljuset"
+          ],
           "ask": "En man har lurat sina kunder. Vilken mening kan stå i en dom?",
           "options": [
             {
@@ -1845,6 +2045,9 @@
         {
           "kind": "pick",
           "topic": "dra det kortaste strået",
+          "needs": [
+            "kortaste-straet"
+          ],
           "ask": "Fyra vänner drar strån ur en hand. Den som får det kortaste ska diska. Vem valde att diska?",
           "options": [
             {
@@ -1874,6 +2077,9 @@
         {
           "kind": "pick",
           "topic": "ha något i kikaren",
+          "needs": [
+            "kikaren"
+          ],
           "ask": "Någon har en lägenhet i kikaren. Har personen köpt den?",
           "options": [
             {
@@ -1903,6 +2109,9 @@
         {
           "kind": "pick",
           "topic": "sitta i samma båt",
+          "needs": [
+            "samma-bat"
+          ],
           "ask": "Båten läcker. ”Det är inte på min sida”, säger en passagerare. Vad har passageraren missat?",
           "options": [
             {
@@ -1932,6 +2141,9 @@
         {
           "kind": "pick",
           "topic": "bilateral",
+          "needs": [
+            "kelly-5703"
+          ],
           "ask": "I bilateral betyder bi två. Hur många länder skriver under ett bilateralt avtal?",
           "options": [
             {
@@ -1963,6 +2175,9 @@
         {
           "kind": "pick",
           "topic": "knyta ihop säcken",
+          "needs": [
+            "sacken"
+          ],
           "ask": "En talare har pratat om tre olika saker. ”Nu ska jag knyta ihop säcken.” Vad kommer nu?",
           "options": [
             {
@@ -1992,6 +2207,9 @@
         {
           "kind": "pick",
           "topic": "sätta punkt för",
+          "needs": [
+            "punkt"
+          ],
           "ask": "Affären sätter punkt för sin reklam på papper. Vad kommer i brevlådan nästa vecka?",
           "options": [
             {
@@ -2021,6 +2239,9 @@
         {
           "kind": "pick",
           "topic": "ta saken i egna händer",
+          "needs": [
+            "egna-hander"
+          ],
           "ask": "Polisen dröjer. En granne tar saken i egna händer och jagar tjuven själv. Vad kan gå fel?",
           "options": [
             {
@@ -2050,6 +2271,9 @@
         {
           "kind": "pick",
           "topic": "vapenvila",
+          "needs": [
+            "kelly-5692"
+          ],
           "ask": "Två länder har kommit överens om vapenvila. Är det fred?",
           "options": [
             {
@@ -2081,6 +2305,9 @@
         {
           "kind": "pick",
           "topic": "därom tvista de lärde",
+          "needs": [
+            "tvista-larde"
+          ],
           "ask": "Två vänner grälar om man ska hälla mjölk eller te först i koppen. Du vill skämta. Vad säger du?",
           "options": [
             {
@@ -2114,6 +2341,9 @@
         {
           "kind": "swap",
           "topic": "lägga näsan i blöt",
+          "needs": [
+            "nasan"
+          ],
           "ask": "Byt tills grannen lägger sig i något som bara angår er.",
           "sentence": "Vi valde ny tapet, och grannen ___.",
           "options": [
@@ -2141,6 +2371,9 @@
         {
           "kind": "explain",
           "topic": "rycka upp sig",
+          "needs": [
+            "rycka-upp"
+          ],
           "ask": "En vän har legat i soffan en vecka och är ledsen. ”Ryck upp dig!” kan hjälpa, och det kan såra. Förklara högt hur samma ord kan göra båda.",
           "text": "Sagt varmt betyder det: kom, jag drar dig upp på benen. Sagt hårt betyder det: det är ditt eget fel att du ligger där.",
           "again": {
@@ -2152,6 +2385,9 @@
         {
           "kind": "pick",
           "topic": "det tål att tänka på",
+          "needs": [
+            "tal-tanka"
+          ],
           "ask": "Ett barn frågar: ”Om alla är speciella, är någon speciell då?” Du tycker att det är en bra fråga. Vad säger du?",
           "options": [
             {
@@ -2198,6 +2434,9 @@
         {
           "kind": "pick",
           "topic": "få kalla fötter",
+          "needs": [
+            "kalla-fotter"
+          ],
           "ask": "Två personer hoppade aldrig fallskärm. Anna har aldrig velat. Bo stod redan i dörren till planet. Vem fick kalla fötter?",
           "options": [
             {
@@ -2227,6 +2466,9 @@
         {
           "kind": "pick",
           "topic": "inte ligga på latsidan",
+          "needs": [
+            "latsidan"
+          ],
           "ask": "”Hon har inte legat på latsidan”, säger chefen. Är det beröm?",
           "options": [
             {
@@ -2256,6 +2498,9 @@
         {
           "kind": "pick",
           "topic": "få bukt med",
+          "needs": [
+            "bukt"
+          ],
           "ask": "”Vi försöker få bukt med råttorna”, säger kommunen. Finns det råttor kvar?",
           "options": [
             {
@@ -2285,6 +2530,9 @@
         {
           "kind": "pick",
           "topic": "trådlös",
+          "needs": [
+            "kelly-5718"
+          ],
           "ask": "På slutet av ett ord betyder lös ofta utan. Vad är skillnaden mellan en trådlös och en hopplös telefon?",
           "options": [
             {
@@ -2316,6 +2564,9 @@
         {
           "kind": "pick",
           "topic": "skjuta sig själv i foten",
+          "needs": [
+            "foten-sjalv"
+          ],
           "ask": "En butik vill spara och stänger alla kassor utom en. Kunderna går till butiken bredvid. Vem sköt?",
           "options": [
             {
@@ -2345,6 +2596,9 @@
         {
           "kind": "pick",
           "topic": "i sinom tid",
+          "needs": [
+            "sinom-tid"
+          ],
           "ask": "När blir bron klar? ”I sinom tid”, svarar politikern. Vad vet du nu om datumet?",
           "options": [
             {
@@ -2374,6 +2628,9 @@
         {
           "kind": "pick",
           "topic": "ta sitt förnuft till fånga",
+          "needs": [
+            "fornuft"
+          ],
           "ask": "”Till slut tog hon sitt förnuft till fånga och gick hem.” Hur var det före till slut?",
           "options": [
             {
@@ -2403,6 +2660,9 @@
         {
           "kind": "pick",
           "topic": "cynisk",
+          "needs": [
+            "kelly-5726"
+          ],
           "ask": "En rik person ger pengar till ett sjukhus. Den som är cynisk tror inte på folks goda avsikter. Vad gissar den cyniska?",
           "options": [
             {
@@ -2434,6 +2694,9 @@
         {
           "kind": "pick",
           "topic": "trampa i klaveret",
+          "needs": [
+            "klaveret"
+          ],
           "ask": "På middagen frågar du värden var hans fru är. De skildes i våras. Vad viskar din vän efteråt?",
           "options": [
             {
@@ -2467,6 +2730,9 @@
         {
           "kind": "swap",
           "topic": "hoppa i galen tunna",
+          "needs": [
+            "galen-tunna"
+          ],
           "ask": "Byt tills det bara blev fel val, och inte värre än så.",
           "sentence": "Hon läste inte om kursen innan hon anmälde sig, och hon ___.",
           "options": [
@@ -2494,6 +2760,9 @@
         {
           "kind": "explain",
           "topic": "lysa med sin frånvaro",
+          "needs": [
+            "franvaro"
+          ],
           "ask": "Hur kan någon lysa genom att inte vara där? Förklara högt.",
           "text": "Alla väntade sig att personen skulle komma. Därför tittar de på den tomma stolen, och den syns mer än de andra.",
           "again": {
@@ -2540,6 +2809,9 @@
         {
           "kind": "pick",
           "topic": "sätta ner foten",
+          "needs": [
+            "foten"
+          ],
           "ask": "En tioåring vill vara uppe till midnatt. Grannpojken, lillasystern och pappan är emot det. Vem av dem kan sätta ner foten?",
           "options": [
             {
@@ -2573,6 +2845,10 @@
         {
           "kind": "pick",
           "topic": "en höna av en fjäder, en storm i ett vattenglas",
+          "needs": [
+            "hona",
+            "vattenglas"
+          ],
           "ask": "Man kan göra en höna av en fjäder, och det kan bli storm i ett vattenglas. Vilket av dem klarar en person helt själv?",
           "options": [
             {
@@ -2602,6 +2878,9 @@
         {
           "kind": "pick",
           "topic": "lysa med sin frånvaro",
+          "needs": [
+            "franvaro"
+          ],
           "ask": "Två personer kom inte till begravningen: brevbäraren och brodern. Vem lyste med sin frånvaro?",
           "options": [
             {
@@ -2631,6 +2910,9 @@
         {
           "kind": "pick",
           "topic": "ligga i lä",
+          "needs": [
+            "i-la"
+          ],
           "ask": "Båten ligger i lä. Laget ligger i lä jämfört med Norge. Vem har det bäst?",
           "options": [
             {
@@ -2662,6 +2944,9 @@
         {
           "kind": "pick",
           "topic": "bränna sina broar",
+          "needs": [
+            "broar"
+          ],
           "ask": "Du säger upp dig. Samma dag mejlar du hela företaget vad du tycker om chefen. Vad var det som brände broarna?",
           "options": [
             {
@@ -2691,6 +2976,9 @@
         {
           "kind": "pick",
           "topic": "biverkning, bisak",
+          "needs": [
+            "kelly-5720"
+          ],
           "ask": "En medicin har en verkan och en biverkning. Vad är då en bisak?",
           "options": [
             {
@@ -2724,6 +3012,10 @@
         {
           "kind": "pick",
           "topic": "ha is i magen, ligga på latsidan",
+          "needs": [
+            "is-i-magen",
+            "latsidan"
+          ],
           "ask": "Två personer gör ingenting i dag. Den ena har is i magen, den andra ligger på latsidan. Vilken fråga visar vem som är vem?",
           "options": [
             {
@@ -2753,6 +3045,10 @@
         {
           "kind": "pick",
           "topic": "få kalla fötter, gå över Rubicon",
+          "needs": [
+            "kalla-fotter",
+            "rubicon"
+          ],
           "ask": "Kalla fötter kan vara en nyttig varning. När är det för sent att lyssna på dem?",
           "options": [
             {
@@ -2782,6 +3078,9 @@
         {
           "kind": "pick",
           "topic": "göra en höna av en fjäder, droppen som får bägaren att rinna över",
+          "needs": [
+            "hona"
+          ],
           "ask": "Någon blir rasande över en enda smutsig kopp. Är det en höna av en fjäder, eller droppen som får bägaren att rinna över? Vad behöver du ta reda på?",
           "options": [
             {
@@ -2840,6 +3139,10 @@
         {
           "kind": "pick",
           "topic": "knyta ihop säcken, sätta ner foten",
+          "needs": [
+            "sacken",
+            "foten"
+          ],
           "ask": "Mötet har varit bra men långt. Du leder det och vill sluta i tid. Vad säger du?",
           "options": [
             {
@@ -2873,6 +3176,10 @@
         {
           "kind": "explain",
           "topic": "skjuta sig själv i foten, trampa i klaveret",
+          "needs": [
+            "foten-sjalv",
+            "klaveret"
+          ],
           "ask": "En vän säger: ”skjuta sig själv i foten” och ”trampa i klaveret” är väl samma sak, båda handlar ju om fötter. Förklara skillnaden högt.",
           "text": "Den som skjuter sig själv i foten förstör för sig själv. Den som trampar i klaveret säger eller gör något klumpigt, och då blir det pinsamt för fler.",
           "again": {
@@ -2920,6 +3227,9 @@
         {
           "kind": "pick",
           "topic": "lika som bär",
+          "needs": [
+            "bar"
+          ],
           "ask": "Du har två blåbär i handen och blandar dem. Två systrar är lika som bär. Vad är svårt?",
           "options": [
             {
@@ -2949,6 +3259,9 @@
         {
           "kind": "pick",
           "topic": "till råga på allt",
+          "needs": [
+            "raga"
+          ],
           "ask": "”Bussen var sen, det regnade, och till råga på allt …” Vad kommer sedan?",
           "options": [
             {
@@ -2978,6 +3291,9 @@
         {
           "kind": "pick",
           "topic": "röd tråd",
+          "needs": [
+            "rod-trad"
+          ],
           "ask": "En uppsats handlar om bin, skatter och fotboll. Varje stycke är bra, men du undrar varför de står i samma text. Vad saknas?",
           "options": [
             {
@@ -3007,6 +3323,9 @@
         {
           "kind": "pick",
           "topic": "medgivande",
+          "needs": [
+            "kelly-5743"
+          ],
           "ask": "Ett medgivande kan vara ett ja, eller att man erkänner något. ”Det var vårt fel”, säger ministern. Vilket är det?",
           "options": [
             {
@@ -3038,6 +3357,9 @@
         {
           "kind": "pick",
           "topic": "på hal is",
+          "needs": [
+            "hal-is"
+          ],
           "ask": "Någon är ute på hal is i en debatt. Har personen fallit?",
           "options": [
             {
@@ -3067,6 +3389,9 @@
         {
           "kind": "pick",
           "topic": "stå på ruinens brant",
+          "needs": [
+            "ruinens"
+          ],
           "ask": "En brant är ett stup. Ett bolag står på ruinens brant. Vad händer efter ett steg till åt fel håll?",
           "options": [
             {
@@ -3096,6 +3421,9 @@
         {
           "kind": "pick",
           "topic": "prioritet",
+          "needs": [
+            "kelly-5730"
+          ],
           "ask": "”Alla tio uppgifterna har högsta prioritet”, säger chefen. Vilken ska du börja med?",
           "options": [
             {
@@ -3125,6 +3453,9 @@
         {
           "kind": "pick",
           "topic": "klart som korvspad",
+          "needs": [
+            "korvspad"
+          ],
           "ask": "Spadet från kokt korv är ganska grumligt. Ändå säger man klart som korvspad om det som är självklart. Varför fungerar det?",
           "options": [
             {
@@ -3156,6 +3487,9 @@
         {
           "kind": "pick",
           "topic": "ligga risigt till",
+          "needs": [
+            "risigt"
+          ],
           "ask": "Ert lag ligger sist med tre matcher kvar. Du skriver till en lagkamrat. Vad skriver du?",
           "options": [
             {
@@ -3189,6 +3523,9 @@
         {
           "kind": "swap",
           "topic": "vara ute och cykla",
+          "needs": [
+            "cykla"
+          ],
           "ask": "Byt tills han har fel, men inte är i fara.",
           "sentence": "”Kaffe växer under jorden, som potatis.” Han ___.",
           "options": [
@@ -3216,6 +3553,9 @@
         {
           "kind": "explain",
           "topic": "från A till Ö",
+          "needs": [
+            "a-till-o"
+          ],
           "ask": "På engelska säger man from A to Z, på svenska från A till Ö. Varför olika, och vad gör bokstäverna i uttrycket? Förklara högt.",
           "text": "De är den första och den sista bokstaven. Nämner man båda har man fått med allt emellan. Det svenska alfabetet slutar med Ö, så där är det slut.",
           "again": {
@@ -3227,6 +3567,9 @@
         {
           "kind": "pick",
           "topic": "uppriktigt",
+          "needs": [
+            "kelly-5734"
+          ],
           "ask": "”Uppriktigt sagt …”, börjar din vän när du har bjudit på soppa. Vad gissar du kommer sedan?",
           "options": [
             {
@@ -3269,6 +3612,9 @@
         {
           "kind": "pick",
           "topic": "slå två flugor i en smäll",
+          "needs": [
+            "flugor"
+          ],
           "ask": "Du går till jobbet i stället för att åka buss. Du får motion och slipper köpa biljett. Räkna smällarna och flugorna.",
           "options": [
             {
@@ -3298,6 +3644,9 @@
         {
           "kind": "pick",
           "topic": "mitt på ljusa dagen",
+          "needs": [
+            "ljusa-dagen"
+          ],
           "ask": "”Tjuven tog cykeln mitt på ljusa dagen.” Varför säger man inte bara klockan tolv?",
           "options": [
             {
@@ -3327,6 +3676,9 @@
         {
           "kind": "pick",
           "topic": "gå händelserna i förväg",
+          "needs": [
+            "forvag"
+          ],
           "ask": "Ett brev har kommit från skolan. Innan någon har öppnat det ringer pappa till rektorn och klagar. Vad har pappa gjort?",
           "options": [
             {
@@ -3356,6 +3708,9 @@
         {
           "kind": "pick",
           "topic": "räckvidd",
+          "needs": [
+            "kelly-5759"
+          ],
           "ask": "En tidning har hundra läsare som läser varje ord. En annan har tiotusen som bara läser rubrikerna. Vilken har störst räckvidd?",
           "options": [
             {
@@ -3387,6 +3742,9 @@
         {
           "kind": "pick",
           "topic": "kamp mot klockan",
+          "needs": [
+            "klockan"
+          ],
           "ask": "Räddningen av gruvarbetarna är en kamp mot klockan. Vem vinner om ingen gör något?",
           "options": [
             {
@@ -3416,6 +3774,9 @@
         {
           "kind": "pick",
           "topic": "sopa banan med någon",
+          "needs": [
+            "sopa-banan"
+          ],
           "ask": "Laget sopar banan med motståndarna. Gissa siffrorna.",
           "options": [
             {
@@ -3449,6 +3810,9 @@
         {
           "kind": "pick",
           "topic": "hämma",
+          "needs": [
+            "kelly-5772"
+          ],
           "ask": "En medicin hämmar smärtan. Är smärtan borta?",
           "options": [
             {
@@ -3478,6 +3842,11 @@
         {
           "kind": "pick",
           "topic": "trampa vatten, köra fast",
+          "needs": [
+            "s-trampa-vatten",
+            "s-kora-fast",
+            "s-svava-pa-moln"
+          ],
           "ask": "Den ena har kört fast med sin uppsats. Den andra trampar vatten med sin. Ingen kommer framåt. Se bilderna: vem blir tröttast i benen?",
           "options": [
             {
@@ -3509,6 +3878,9 @@
         {
           "kind": "pick",
           "topic": "linda in det",
+          "needs": [
+            "s-linda-in"
+          ],
           "ask": "Din vän har skrivit en dålig dikt och undrar vad du tycker. Vad säger du om du lindar in det?",
           "options": [
             {
@@ -3542,6 +3914,10 @@
         {
           "kind": "swap",
           "topic": "gå på offensiven",
+          "needs": [
+            "s-ta-igen-sig",
+            "offensiven"
+          ],
           "ask": "Byt tills partiledaren slutar försvara sig och börjar angripa.",
           "sentence": "Partiledaren fick kritik i en timme, och sedan ___.",
           "options": [
@@ -3569,6 +3945,9 @@
         {
           "kind": "pick",
           "topic": "förbehåll",
+          "needs": [
+            "kelly-5771"
+          ],
           "ask": "”Jag lovar att komma, med förbehåll för vädret.” Det blir snöstorm, och personen kommer inte. Är löftet brutet?",
           "options": [
             {
@@ -3598,6 +3977,9 @@
         {
           "kind": "explain",
           "topic": "dra alla över en kam",
+          "needs": [
+            "s-over-en-kam"
+          ],
           "ask": "Någon säger: ”Tonåringar läser aldrig.” Förklara högt vad det är för fel, och ta hjälp av kammen.",
           "text": "En kam drar likadant genom alla hårstrån. Det finns tonåringar som läser hela nätterna, men dem ser man inte om man drar alla över en kam.",
           "again": {
@@ -3622,6 +4004,9 @@
         {
           "kind": "pick",
           "topic": "först till kvarn",
+          "needs": [
+            "kvarn"
+          ],
           "ask": "Sista biljetten säljs enligt först till kvarn. Anna har drömt om konserten i tre år. Bo hörde talas om den i morse, men klickade först. Vem får biljetten?",
           "options": [
             {
@@ -3651,6 +4036,9 @@
         {
           "kind": "pick",
           "topic": "sjunga på sista versen",
+          "needs": [
+            "sista-versen"
+          ],
           "ask": "”Min bil sjunger på sista versen.” Går den att köra?",
           "options": [
             {
@@ -3680,6 +4068,9 @@
         {
           "kind": "pick",
           "topic": "ta åt sig",
+          "needs": [
+            "s-ta-at-sig"
+          ],
           "ask": "Chefen säger till alla: ”Någon glömmer alltid att diska sin kopp.” Anna rodnar. Bo dricker vidare. Vem tog åt sig?",
           "options": [
             {
@@ -3709,6 +4100,9 @@
         {
           "kind": "pick",
           "topic": "handfull",
+          "needs": [
+            "kelly-5778"
+          ],
           "ask": "”Bara en handfull personer läste min bok”, säger författaren. Hur många kan det vara, och hur låter författaren?",
           "options": [
             {
@@ -3740,6 +4134,9 @@
         {
           "kind": "pick",
           "topic": "högt spel",
+          "needs": [
+            "hogt-spel"
+          ],
           "ask": "Anna satsar tio kronor av sin miljon. Bo satsar tio kronor, och det är hans sista. För vem är det högt spel?",
           "options": [
             {
@@ -3773,6 +4170,9 @@
         {
           "kind": "pick",
           "topic": "sätta tonen",
+          "needs": [
+            "tonen"
+          ],
           "ask": "Den första talaren på mötet skriker. Hur tror du att den tredje låter?",
           "options": [
             {
@@ -3802,6 +4202,9 @@
         {
           "kind": "pick",
           "topic": "ironisk",
+          "needs": [
+            "kelly-5786"
+          ],
           "ask": "”Vilket underbart väder!” När är det ironiskt?",
           "options": [
             {
@@ -3831,6 +4234,9 @@
         {
           "kind": "pick",
           "topic": "betoning",
+          "needs": [
+            "kelly-5782"
+          ],
           "ask": "”Jag sa inte att DU åt upp kakan.” Säg det högt med betoning på du. Vad förstår man?",
           "options": [
             {
@@ -3862,6 +4268,9 @@
         {
           "kind": "pick",
           "topic": "kasta första stenen",
+          "needs": [
+            "forsta-stenen"
+          ],
           "ask": "Alla i rummet har någon gång ljugit om sin ålder. I dag blev Erik avslöjad, och alla skrattar åt honom. Du vill få tyst på dem. Vad säger du?",
           "options": [
             {
@@ -3895,6 +4304,10 @@
         {
           "kind": "swap",
           "topic": "sätta pricken över i",
+          "needs": [
+            "s-efterkalken",
+            "pricken"
+          ],
           "ask": "Byt tills middagen redan var bra och efterrätten gjorde den perfekt.",
           "sentence": "Middagen var god, och efterrätten ___.",
           "options": [
@@ -3922,6 +4335,10 @@
         {
           "kind": "explain",
           "topic": "tappa tråden, röd tråd",
+          "needs": [
+            "s-tappa-traden",
+            "rod-trad"
+          ],
           "ask": "En talare tappade tråden. En annan talare hade ingen röd tråd. Förklara skillnaden högt.",
           "text": "Den som tappar tråden glömmer mitt i vad den skulle säga. Den som saknar en röd tråd kan prata på utan problem, men delarna hänger inte ihop.",
           "again": {
@@ -3968,6 +4385,9 @@
         {
           "kind": "pick",
           "topic": "kasta sten i glashus",
+          "needs": [
+            "glashus"
+          ],
           "ask": "Du kommer nästan alltid för sent. I dag kom en kollega för sent, och du klagar högt. Vad säger de andra till dig?",
           "options": [
             {
@@ -4001,6 +4421,10 @@
         {
           "kind": "pick",
           "topic": "lägga band på sig, hålla huvudet kallt",
+          "needs": [
+            "band",
+            "huvudet-kallt"
+          ],
           "ask": "Någon skriker åt dig. Du kokar av ilska och vill skrika tillbaka, men du låter bli. Vad gjorde du?",
           "options": [
             {
@@ -4030,6 +4454,10 @@
         {
           "kind": "pick",
           "topic": "tiga som muren, ta med sig något i graven",
+          "needs": [
+            "muren",
+            "graven"
+          ],
           "ask": "Farfar vet vem som tog pengarna. Han lever och mår bra, men han säger inte ett ord. Vad gör han?",
           "options": [
             {
@@ -4059,6 +4487,10 @@
         {
           "kind": "pick",
           "topic": "tiga som muren, gå som katten kring het gröt",
+          "needs": [
+            "muren",
+            "katten-grot"
+          ],
           "ask": "Polisen frågar två vittnen. Det ena tiger som muren. Det andra går som katten kring het gröt. Från vilket får polisen flest ord?",
           "options": [
             {
@@ -4090,6 +4522,9 @@
         {
           "kind": "pick",
           "topic": "underminera",
+          "needs": [
+            "kelly-5742"
+          ],
           "ask": "Förr grävde soldater gångar under fiendens mur, tills den rasade. En sådan gång hette mina. Vad gör då den som underminerar sin chef?",
           "options": [
             {
@@ -4123,6 +4558,10 @@
         {
           "kind": "pick",
           "topic": "få blodad tand, ta sig vatten över huvudet",
+          "needs": [
+            "blodad",
+            "vatten-huvudet"
+          ],
           "ask": "Ett kafé går bra. Ägaren får blodad tand och öppnar fem till samma år. Vad är risken?",
           "options": [
             {
@@ -4152,6 +4591,10 @@
         {
           "kind": "pick",
           "topic": "ond cirkel, en droppe i havet",
+          "needs": [
+            "ond-cirkel",
+            "droppe-havet"
+          ],
           "ask": "Skolan har för få lärare. De som finns blir trötta och slutar, och då blir det ännu färre. En ny lärare anställs. När är det mer än en droppe i havet?",
           "options": [
             {
@@ -4181,6 +4624,10 @@
         {
           "kind": "pick",
           "topic": "smida medan järnet är varmt, ha is i magen",
+          "needs": [
+            "smida",
+            "is-i-magen"
+          ],
           "ask": "”Smid medan järnet är varmt.” ”Ha is i magen.” Råden säger emot varandra. Vad avgör vilket som är klokt?",
           "options": [
             {
@@ -4212,6 +4659,9 @@
         {
           "kind": "pick",
           "topic": "vara ute och cykla",
+          "needs": [
+            "cykla"
+          ],
           "ask": "Din svärmor säger att Oslo ligger i Danmark. Vad kan du svara och ändå få efterrätt?",
           "options": [
             {
@@ -4245,6 +4695,10 @@
         {
           "kind": "pick",
           "topic": "summan av kardemumman, i ett nötskal",
+          "needs": [
+            "kardemumman",
+            "notskal"
+          ],
           "ask": "I dag ska du avsluta två saker: ett tal på en femtioårsfest och en rapport till styrelsen. Var passar ”summan av kardemumman”?",
           "options": [
             {
@@ -4274,6 +4728,9 @@
         {
           "kind": "swap",
           "topic": "stå på ruinens brant",
+          "needs": [
+            "ruinens"
+          ],
           "ask": "Samma siffror, fyra röster. Byt tills du hör kommunens egen ekonomichef.",
           "sentence": "Kommunen ___.",
           "options": [
@@ -4301,6 +4758,9 @@
         {
           "kind": "explain",
           "topic": "ta inte ut segern i förskott",
+          "needs": [
+            "forskott"
+          ],
           "ask": "Lillebror är nervös före finalen. Storasyster säger: ”Ta inte ut segern i förskott!” Förklara högt varför det inte hjälper honom.",
           "text": "Det är en varning till den som redan firar. Den som är rädd att förlora behöver mod, inte en broms.",
           "again": {
@@ -4348,6 +4808,9 @@
         {
           "kind": "pick",
           "topic": "leva som man lär",
+          "needs": [
+            "som-man-lar"
+          ],
           "ask": "En tandläkare äter godis till frukost. Vad är det tandläkaren inte gör?",
           "options": [
             {
@@ -4377,6 +4840,9 @@
         {
           "kind": "pick",
           "topic": "lugnet före stormen",
+          "needs": [
+            "stormen"
+          ],
           "ask": "Restaurangen är tom klockan elva. ”Lugnet före stormen”, säger kocken. Vad är det kocken vet?",
           "options": [
             {
@@ -4406,6 +4872,9 @@
         {
           "kind": "pick",
           "topic": "utebli",
+          "needs": [
+            "kelly-5803"
+          ],
           "ask": "Den ena talaren är försenad. Den andra uteblir. Vem hinner publiken få höra?",
           "options": [
             {
@@ -4435,6 +4904,9 @@
         {
           "kind": "pick",
           "topic": "vara på tapeten",
+          "needs": [
+            "tapeten"
+          ],
           "ask": "Skolan är på tapeten igen. Vad har hänt?",
           "options": [
             {
@@ -4466,6 +4938,9 @@
         {
           "kind": "pick",
           "topic": "sondera terrängen",
+          "needs": [
+            "terrangen"
+          ],
           "ask": "Du vill ha högre lön. Vad gör du om du först sonderar terrängen?",
           "options": [
             {
@@ -4495,6 +4970,9 @@
         {
           "kind": "pick",
           "topic": "gå som på räls",
+          "needs": [
+            "rals"
+          ],
           "ask": "Allt går som på räls. Vad är det svårt att göra just då?",
           "options": [
             {
@@ -4524,6 +5002,9 @@
         {
           "kind": "pick",
           "topic": "underkasta",
+          "needs": [
+            "kelly-5804"
+          ],
           "ask": "”Bilen underkastas en kontroll.” Vem kontrollerar?",
           "options": [
             {
@@ -4553,6 +5034,9 @@
         {
           "kind": "pick",
           "topic": "frisk fläkt",
+          "needs": [
+            "flakt"
+          ],
           "ask": "”Hon är en frisk fläkt på kontoret.” Vad säger det om hur det var innan?",
           "options": [
             {
@@ -4584,6 +5068,10 @@
         {
           "kind": "pick",
           "topic": "dansa efter någons pipa",
+          "needs": [
+            "s-ta-sig-i-kragen",
+            "pipa"
+          ],
           "ask": "En kollega gör allt som kunden ber om, även det dumma. Du vill säga något vänligt. Vad säger du?",
           "options": [
             {
@@ -4617,6 +5105,11 @@
         {
           "kind": "swap",
           "topic": "stå på sig",
+          "needs": [
+            "s-stod-pa-sig",
+            "s-flippa-ur",
+            "s-ta-sig-i-kragen"
+          ],
           "ask": "Byt tills hon behåller sin åsikt utan att bråka.",
           "sentence": "Alla andra i gruppen tyckte tvärtom, men hon ___.",
           "options": [
@@ -4644,6 +5137,9 @@
         {
           "kind": "pick",
           "topic": "ovannämnd",
+          "needs": [
+            "kelly-5814"
+          ],
           "ask": "Var hör ”ovannämnda person” hemma?",
           "options": [
             {
@@ -4673,6 +5169,10 @@
         {
           "kind": "explain",
           "topic": "gilla läget, kasta in handduken",
+          "needs": [
+            "gilla-laget",
+            "handduken"
+          ],
           "ask": "Är det samma sak att gilla läget och att kasta in handduken? Förklara högt.",
           "text": "Den som kastar in handduken slutar försöka. Den som gillar läget slutar klaga på det som inte går att ändra, och kan fortsätta med resten.",
           "again": {
@@ -4697,6 +5197,9 @@
         {
           "kind": "pick",
           "topic": "morot",
+          "needs": [
+            "kelly-5816"
+          ],
           "ask": "Chefen lovar en bonus till den som säljer mest. ”Där kom moroten”, säger någon. Tänk på åsnan som går efter en morot. Vem är åsnan?",
           "options": [
             {
@@ -4726,6 +5229,9 @@
         {
           "kind": "pick",
           "topic": "inte komma på fråga",
+          "needs": [
+            "fraga"
+          ],
           "ask": "”Får jag låna bilen?” ”Det kommer inte på fråga!” Vad är det för svar?",
           "options": [
             {
@@ -4755,6 +5261,9 @@
         {
           "kind": "pick",
           "topic": "överflödig",
+          "needs": [
+            "kelly-5825"
+          ],
           "ask": "Ett av orden i ”en gratis gåva” är överflödigt. Vilket?",
           "options": [
             {
@@ -4784,6 +5293,9 @@
         {
           "kind": "pick",
           "topic": "stick i stäv",
+          "needs": [
+            "stav"
+          ],
           "ask": "På skylten står det: gå till höger. Anna går till vänster. Bo går till höger, men mycket långsamt. Vem handlar stick i stäv mot skylten?",
           "options": [
             {
@@ -4815,6 +5327,9 @@
         {
           "kind": "pick",
           "topic": "syna i sömmarna",
+          "needs": [
+            "sommarna"
+          ],
           "ask": "Du ska köpa en begagnad jacka. Varför tittar du extra noga på sömmarna?",
           "options": [
             {
@@ -4844,6 +5359,9 @@
         {
           "kind": "pick",
           "topic": "lyckans ost",
+          "needs": [
+            "lyckans-ost"
+          ],
           "ask": "Din vän har pluggat i fem år och får sitt drömjobb. ”Din lyckans ost!” säger någon. Varför blir din vän lite sur?",
           "options": [
             {
@@ -4873,6 +5391,9 @@
         {
           "kind": "pick",
           "topic": "komma väl till pass",
+          "needs": [
+            "pass"
+          ],
           "ask": "Du bar på ett paraply hela dagen. Det regnade aldrig. Kom det väl till pass?",
           "options": [
             {
@@ -4902,6 +5423,9 @@
         {
           "kind": "pick",
           "topic": "förenkling",
+          "needs": [
+            "kelly-5821"
+          ],
           "ask": "”Kaffe är bra för hälsan.” Vad är det som gör meningen till en förenkling?",
           "options": [
             {
@@ -4933,6 +5457,9 @@
         {
           "kind": "pick",
           "topic": "ta priset",
+          "needs": [
+            "priset"
+          ],
           "ask": "Din bror har glömt sina nycklar många gånger. I dag glömde han var han hade parkerat bilen, och tog tåget hem. Vad säger du till din syster?",
           "options": [
             {
@@ -4966,6 +5493,12 @@
         {
           "kind": "swap",
           "topic": "ha ett horn i sidan till någon",
+          "needs": [
+            "s-horn-i-sidan",
+            "s-angan-uppe",
+            "s-bakom-flotet",
+            "s-ga-bananas"
+          ],
           "ask": "Byt tills det inte hjälper att klippa häcken.",
           "sentence": "Grannen klagar på min häck, min musik och min hatt. Hon ___.",
           "options": [
@@ -4993,6 +5526,10 @@
         {
           "kind": "pick",
           "topic": "guldkant, slöseri",
+          "needs": [
+            "guldkant",
+            "kelly-5828"
+          ],
           "ask": "Ett par köper blommor varje fredag. Den ena säger ”guldkant”, den andra säger ”slöseri”. Hur mycket kostar blommorna?",
           "options": [
             {
@@ -5022,6 +5559,9 @@
         {
           "kind": "explain",
           "topic": "ingen ko på isen",
+          "needs": [
+            "s-ingen-ko-pa-isen"
+          ],
           "ask": "Någon som lär sig svenska undrar vad kon gör på isen. Förklara högt vad bilden visar, och vad man menar när man säger att det inte är någon ko där.",
           "text": "En ko på isen kan gå igenom, och då är det bråttom. Finns det ingen ko på isen är det ingen fara, och man kan ta det lugnt.",
           "again": {
@@ -5046,6 +5586,9 @@
         {
           "kind": "pick",
           "topic": "vara idel öra",
+          "needs": [
+            "idel-ora"
+          ],
           "ask": "Idel betyder bara. ”Jag är idel öra”, säger din vän och lägger undan telefonen. Vad finns kvar av din vän?",
           "options": [
             {
@@ -5075,6 +5618,9 @@
         {
           "kind": "pick",
           "topic": "i vått och torrt",
+          "needs": [
+            "vatt-torrt"
+          ],
           "ask": "Två vänner håller ihop i vått och torrt. Vilka dagar gäller det?",
           "options": [
             {
@@ -5104,6 +5650,9 @@
         {
           "kind": "pick",
           "topic": "sårbar",
+          "needs": [
+            "kelly-5856"
+          ],
           "ask": "En ätbar svamp är en svamp som man kan äta. Vad är då en sårbar person?",
           "options": [
             {
@@ -5133,6 +5682,9 @@
         {
           "kind": "pick",
           "topic": "sno sig",
+          "needs": [
+            "s-sno-sig"
+          ],
           "ask": "”Hon snodde en kaka.” ”Hon snodde sig.” Vem av dem har en kaka i handen?",
           "options": [
             {
@@ -5164,6 +5716,9 @@
         {
           "kind": "pick",
           "topic": "leva sig in i",
+          "needs": [
+            "leva-in"
+          ],
           "ask": "En person ska spela en rädd kung på teatern. En annan ska skriva om kungen i en lärobok. Vem behöver leva sig in mest?",
           "options": [
             {
@@ -5193,6 +5748,9 @@
         {
           "kind": "pick",
           "topic": "livslängd",
+          "needs": [
+            "kelly-5844"
+          ],
           "ask": "En lampa har en livslängd på tusen timmar. Du köper den och tänder den aldrig. Ungefär hur många timmar har den kvar efter ett år?",
           "options": [
             {
@@ -5222,6 +5780,9 @@
         {
           "kind": "pick",
           "topic": "avspegla",
+          "needs": [
+            "kelly-5848"
+          ],
           "ask": "Priset på jordgubbar avspeglar vädret. Våren har varit iskall, och det finns få bär. Vad händer med priset?",
           "options": [
             {
@@ -5251,6 +5812,10 @@
         {
           "kind": "pick",
           "topic": "åka på en smäll, bita i gräset",
+          "needs": [
+            "s-en-small",
+            "s-bita-i-graset"
+          ],
           "ask": "Laget åkte på en smäll i första halvlek. Efter andra halvlek fick laget bita i gräset. När var matchen förlorad?",
           "options": [
             {
@@ -5282,6 +5847,9 @@
         {
           "kind": "pick",
           "topic": "sätta någon på plats",
+          "needs": [
+            "pa-plats"
+          ],
           "ask": "En gäst hånar servitören, för tredje gången. Du vill sätta gästen på plats. Vad gör du?",
           "options": [
             {
@@ -5315,6 +5883,12 @@
         {
           "kind": "swap",
           "topic": "ta ton",
+          "needs": [
+            "s-ta-skeden",
+            "s-pa-hugget",
+            "s-en-grej-av",
+            "ta-ton"
+          ],
           "ask": "Byt tills kunden låter som om personalen var hennes tjänare.",
           "sentence": "Kunden hade väntat i två minuter, och då ___.",
           "options": [
@@ -5342,6 +5916,10 @@
         {
           "kind": "explain",
           "topic": "ta skeden i vacker hand, bita i det sura äpplet",
+          "needs": [
+            "s-ta-skeden",
+            "sura-applet"
+          ],
           "ask": "Båda uttrycken handlar om att göra något man inte vill. Se på skeden och äpplet. Vad är skillnaden? Förklara högt.",
           "text": "Skeden handlar om att sluta bråka och göra som man ska. Äpplet handlar om hur illa det smakar. Den ena bilden visar hur man beter sig, den andra hur det känns.",
           "again": {
@@ -5388,6 +5966,9 @@
         {
           "kind": "pick",
           "topic": "gilla läget",
+          "needs": [
+            "gilla-laget"
+          ],
           "ask": "Tåget har gått, det regnar och hotellet är dyrt. ”Det är bara att gilla läget”, säger din vän. Vad tycker din vän om läget?",
           "options": [
             {
@@ -5421,6 +6002,10 @@
         {
           "kind": "pick",
           "topic": "två sidor av samma mynt, äpplen och päron",
+          "needs": [
+            "mynt",
+            "appel-paron"
+          ],
           "ask": "”Frihet och ansvar är som äpplen och päron.” Skribenten ville säga att de inte går att skilja åt. Vilken bild behövs i stället?",
           "options": [
             {
@@ -5454,6 +6039,10 @@
         {
           "kind": "pick",
           "topic": "under kniven, på bättringsvägen",
+          "needs": [
+            "kniven",
+            "battring"
+          ],
           "ask": "Ett vykort från sjukhuset: ”Allt gick bra! Nu är jag under kniven och får äta glass.” Vad borde det stå?",
           "options": [
             {
@@ -5487,6 +6076,10 @@
         {
           "kind": "pick",
           "topic": "leva som man lär, kasta sten i glashus",
+          "needs": [
+            "som-man-lar",
+            "glashus"
+          ],
           "ask": "En läkare som röker säger åt dig att sluta röka. Vad är det för fel på rådet?",
           "options": [
             {
@@ -5518,6 +6111,9 @@
         {
           "kind": "pick",
           "topic": "häpnadsväckande, uppseendeväckande",
+          "needs": [
+            "kelly-5836"
+          ],
           "ask": "Något häpnadsväckande väcker häpnad. Vad väcker en uppseendeväckande hatt?",
           "options": [
             {
@@ -5551,6 +6147,9 @@
         {
           "kind": "pick",
           "topic": "ta någon på orden",
+          "needs": [
+            "orden"
+          ],
           "ask": "En politiker lovade: ”Om vi vinner rakar jag av mig håret.” Partiet vann. Nu står väljarna utanför med en rakapparat. Vad gör de?",
           "options": [
             {
@@ -5584,6 +6183,10 @@
         {
           "kind": "pick",
           "topic": "morot, ta i med hårdhandskarna",
+          "needs": [
+            "kelly-5816",
+            "hardhandskarna"
+          ],
           "ask": "Kommunen vill att fler ska cykla. Den kan bjuda på cykelpumpar eller ge böter till bilar i centrum. Vilket är moroten?",
           "options": [
             {
@@ -5613,6 +6216,9 @@
         {
           "kind": "pick",
           "topic": "ta med en nypa salt, syna i sömmarna",
+          "needs": [
+            "sommarna"
+          ],
           "ask": "Ni hör ett otroligt rykte. Du tar det med en nypa salt. Din vän synar det i sömmarna. Vem vet mest i morgon?",
           "options": [
             {
@@ -5642,6 +6248,10 @@
         {
           "kind": "pick",
           "topic": "lugnet före stormen, gå händelserna i förväg",
+          "needs": [
+            "stormen",
+            "forvag"
+          ],
           "ask": "”Det här är lugnet före stormen”, säger en kollega. När går kollegan händelserna i förväg?",
           "options": [
             {
@@ -5673,6 +6283,9 @@
         {
           "kind": "pick",
           "topic": "mycket snack och lite verkstad",
+          "needs": [
+            "snack-verkstad"
+          ],
           "ask": "Ur en ledare: ”Ministern har hållit nio tal om järnvägen. Inte en räls är bytt.” Vilken mening kommer sedan?",
           "options": [
             {
@@ -5706,6 +6319,10 @@
         {
           "kind": "swap",
           "topic": "sitta som berget, dansa efter någons pipa",
+          "needs": [
+            "berget",
+            "pipa"
+          ],
           "ask": "Texten säger emot sig själv. Byt tills den håller ihop.",
           "sentence": "Styrelsen ville att hon skulle ge sig. Hon vägrade. Hon ___.",
           "options": [
@@ -5733,6 +6350,10 @@
         {
           "kind": "explain",
           "topic": "på rak arm, på stående fot",
+          "needs": [
+            "rak-arm",
+            "staende-fot"
+          ],
           "ask": "Någon som lär sig svenska undrar: varför svarar man ”på rak arm” men reser ”på stående fot”? Förklara högt.",
           "text": "På rak arm handlar om vad man vet utan att kolla. På stående fot handlar om att göra något genast, utan att förbereda sig. Armen svarar, foten går.",
           "again": {
@@ -5780,6 +6401,9 @@
         {
           "kind": "pick",
           "topic": "hack i häl",
+          "needs": [
+            "hack-hal"
+          ],
           "ask": "Två löpare kommer hack i häl. Vem av dem ser den andras hälar?",
           "options": [
             {
@@ -5809,6 +6433,9 @@
         {
           "kind": "pick",
           "topic": "vind för våg",
+          "needs": [
+            "vind-vag"
+          ],
           "ask": "En båt driver vind för våg. Vem har bestämt vart den ska?",
           "options": [
             {
@@ -5838,6 +6465,9 @@
         {
           "kind": "pick",
           "topic": "jämställa",
+          "needs": [
+            "kelly-5869"
+          ],
           "ask": "Ett norskt intyg jämställs med ett svenskt. Vad är det som är lika?",
           "options": [
             {
@@ -5867,6 +6497,9 @@
         {
           "kind": "pick",
           "topic": "på sparlåga",
+          "needs": [
+            "sparlaga"
+          ],
           "ask": "Spisen står på sparlåga. Är den av?",
           "options": [
             {
@@ -5898,6 +6531,9 @@
         {
           "kind": "pick",
           "topic": "koloss på lerfötter",
+          "needs": [
+            "koloss"
+          ],
           "ask": "En koloss är en jättestaty. Den här står på fötter av lera, och nu bygger man den högre. Vad händer?",
           "options": [
             {
@@ -5927,6 +6563,9 @@
         {
           "kind": "pick",
           "topic": "vända sig i graven",
+          "needs": [
+            "graven-vanda"
+          ],
           "ask": "”Mormor skulle vända sig i graven.” Vad har troligast hänt med hennes berömda sås?",
           "options": [
             {
@@ -5956,6 +6595,9 @@
         {
           "kind": "pick",
           "topic": "tidens tand",
+          "needs": [
+            "tidens-tand"
+          ],
           "ask": "Två broar från samma år: en av trä och en av sten. Ingen av dem har reparerats. På vilken syns tidens tand mest?",
           "options": [
             {
@@ -5985,6 +6627,9 @@
         {
           "kind": "pick",
           "topic": "ha millimetrarna på sin sida",
+          "needs": [
+            "millimetrarna"
+          ],
           "ask": "Skottet går i stolpen och in. Vem hade millimetrarna på sin sida?",
           "options": [
             {
@@ -6016,6 +6661,9 @@
         {
           "kind": "pick",
           "topic": "ha råg i ryggen",
+          "needs": [
+            "rag"
+          ],
           "ask": "Din vän ska säga nej till sin chef för första gången. Vad är det snällaste du kan säga?",
           "options": [
             {
@@ -6049,6 +6697,11 @@
         {
           "kind": "swap",
           "topic": "reta gallfeber på någon",
+          "needs": [
+            "s-leva-rovare",
+            "s-pa-topp",
+            "gallfeber"
+          ],
           "ask": "Byt tills du inte orkar höra ett enda slag till.",
           "sentence": "Grannens son övar på trummor varje kväll. Han ___.",
           "options": [
@@ -6076,6 +6729,9 @@
         {
           "kind": "pick",
           "topic": "tjocka släkten",
+          "needs": [
+            "tjocka-slakten"
+          ],
           "ask": "”Tjocka släkten kommer på lördag”, skriver du till en vän. Nu ska du boka rum åt dem. Vad skriver du till hotellet?",
           "options": [
             {
@@ -6105,6 +6761,10 @@
         {
           "kind": "explain",
           "topic": "ta det säkra före det osäkra, spela hasard",
+          "needs": [
+            "s-det-sakra",
+            "hasard"
+          ],
           "ask": "När är det klokt att ta det säkra före det osäkra, och när missar man något? Förklara högt.",
           "text": "Det är klokt när man kan förlora något man behöver. Man missar något när det värsta som kan hända bara är ett nej.",
           "again": {
@@ -6128,6 +6788,10 @@
         {
           "kind": "pick",
           "topic": "hanka sig fram, gå på tomgång",
+          "needs": [
+            "hanka-sig-fram",
+            "ga-pa-tomgang"
+          ],
           "ask": "Två bilar på väg hem. Den ena hankar sig fram, den andra går på tomgång. Vilken kommer fram i kväll?",
           "options": [
             {
@@ -6157,6 +6821,10 @@
         {
           "kind": "pick",
           "topic": "i grevens tid, bita i det sura äpplet",
+          "needs": [
+            "grevens-tid",
+            "sura-applet"
+          ],
           "ask": "Du har fruktat tandläkaren i ett år. I dag gick du dit, precis innan tanden sprack. Två uttryck passar. Vilket av dem handlar om klockan?",
           "options": [
             {
@@ -6186,6 +6854,9 @@
         {
           "kind": "pick",
           "topic": "gå som smort",
+          "needs": [
+            "smort"
+          ],
           "ask": "”Det gick ju som smort”, säger din vän efter provet och himlar med ögonen. Hur gick det?",
           "options": [
             {
@@ -6215,6 +6886,9 @@
         {
           "kind": "pick",
           "topic": "ond cirkel",
+          "needs": [
+            "ond-cirkel"
+          ],
           "ask": "Du sover dåligt och dricker därför kaffe. Kaffet gör att du sover dåligt. Var börjar cirkeln?",
           "options": [
             {
@@ -6248,6 +6922,10 @@
         {
           "kind": "pick",
           "topic": "stå sitt kast, få skylla sig själv",
+          "needs": [
+            "kast",
+            "skylla"
+          ],
           "ask": "”Jag får stå mitt kast.” ”Jag får skylla mig själv.” Säg båda högt. Vilken av dem kan man säga med rak rygg?",
           "options": [
             {
@@ -6279,6 +6957,9 @@
         {
           "kind": "pick",
           "topic": "kasta ut barnet med badvattnet",
+          "needs": [
+            "badvattnet"
+          ],
           "ask": "Eleverna spelade spel på lektionerna, så skolan tog bort alla datorer. Någon säger att barnet åkte ut med badvattnet. Vad är barnet?",
           "options": [
             {
@@ -6312,6 +6993,9 @@
         {
           "kind": "pick",
           "topic": "spel för galleriet",
+          "needs": [
+            "galleriet"
+          ],
           "ask": "En minister plockar skräp på stranden en hel dag. Vad behöver du veta för att kunna kalla det spel för galleriet?",
           "options": [
             {
@@ -6345,6 +7029,9 @@
         {
           "kind": "pick",
           "topic": "få blodad tand",
+          "needs": [
+            "blodad"
+          ],
           "ask": "”Laget har fått blodad tand”, står det efter 4–0. Vems blod är det?",
           "options": [
             {
@@ -6374,6 +7061,9 @@
         {
           "kind": "pick",
           "topic": "skilja agnarna från vetet",
+          "needs": [
+            "agnarna"
+          ],
           "ask": "Du har kanske aldrig sett en agn. Men du kan skilja agnarna från vetet bland tjugo ansökningar. Vad är då en agn?",
           "options": [
             {
@@ -6407,6 +7097,10 @@
         {
           "kind": "pick",
           "topic": "få blodad tand, en koloss på lerfötter",
+          "needs": [
+            "blodad",
+            "koloss"
+          ],
           "ask": "Först låg bolaget steget före. Sedan fick det blodad tand. Nu kallas det en koloss på lerfötter. Vad hände troligast i mitten?",
           "options": [
             {
@@ -6438,6 +7132,9 @@
         {
           "kind": "swap",
           "topic": "ana ugglor i mossen",
+          "needs": [
+            "ugglor"
+          ],
           "ask": "Byt tills revisorn misstänker något, men ännu inte har gjort något åt det.",
           "sentence": "Tio kvitton saknas, och revisorn ___.",
           "options": [
@@ -6465,6 +7162,9 @@
         {
           "kind": "explain",
           "topic": "smida medan järnet är varmt",
+          "needs": [
+            "smida"
+          ],
           "ask": "Förklara högt varför man ska smida medan järnet är varmt. Börja hos smeden och sluta hos någon som vill ha högre lön.",
           "text": "Kallt järn går inte att forma, så smeden måste slå medan det glöder. Den som nyss har lyckats med något ska fråga om lönen nu, medan chefen minns det.",
           "again": {
@@ -6476,6 +7176,9 @@
         {
           "kind": "pick",
           "topic": "ta till storsläggan",
+          "needs": [
+            "storslaggan"
+          ],
           "ask": "Kommunen skickar tre poliser för att stoppa ett barn som säljer saft. Vad skriver den som tycker att det är löjligt?",
           "options": [
             {

@@ -259,14 +259,17 @@ a.src { color: var(--soft); text-decoration: underline; text-decoration-color: v
 .quiz-list .here { color: var(--ink); }
 .quiz-list .n { font-size: .85rem; }
 .quiz-list .here .n { color: var(--soft); }
+.quiz-list small { display: block; font-size: .85rem; }
+.quiz-list li:not(.here) { min-height: 60px; }
 .quiz-list .final { margin: 0; }
 .quiz-list .final li { grid-template-columns: minmax(0, 1fr) auto; }
 .quiz-list .final .n:first-child { display: none; }
 .quiz-list .steps { display: flex; margin-right: -.4rem; }
 .quiz-list button { width: 44px; height: 48px; color: var(--faint); }
 .quiz-list button:disabled { cursor: default; }
-/* Locked: a bare number. Open: a ring. Done, with some questions left to come back: amber. Every question right: green. */
+/* Locked: a faint ring. Open: a ring. Done, with some questions left to come back: amber. Every question right: green. */
 .quiz-list i, .quiz-key i { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin: 0 auto; border: 1px solid transparent; border-radius: 50%; font-style: normal; }
+.quiz-list .locked i, .quiz-key .locked i { border-color: var(--rule); }
 .quiz-list .open i, .quiz-key .open i { border-color: var(--soft); color: var(--ink); }
 .quiz-list .some i, .quiz-key .some i { background: var(--left); color: var(--ink); }
 .quiz-list .all i, .quiz-key .all i { background: var(--held); color: var(--ink); }

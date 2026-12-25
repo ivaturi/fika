@@ -9,7 +9,7 @@
 // Place in progress.quizzes["w1.0"] (unit, difficulty 0-2): { at, round, step, asked, missed, done }
 //   round 0 asks every question; later rounds ask only those missed in the round before (asked).
 (function () {
-  const WEEKS = 13, DAYS_A_WEEK = 6;   // a week is six days of reading; Sunday is the quiz
+  const WEEKS = 13, DAYS_A_WEEK = 7;   // six days of reading, and Sunday, which is the quiz
   // w1, w2, w3, t3 (weeks 1 to 3 together), w4 ... w13, course
   const UNITS = [];
   for (let w = 1; w <= WEEKS; w++) {
@@ -18,21 +18,28 @@
   }
   UNITS.push({ id: "course", after: WEEKS });
 
-  window.FikaQuiz = function ({ app, render, t, speak, today, shuffle, home, streetOn }) {
+  window.FikaQuiz = function ({ app, render, t, speak, today, shuffle, home }) {
     let quizzes = [];
+    const isSunday = new Date(today + "T12:00:00Z").getUTCDay() === 0;
     const written = (level, unit) => quizzes.find(q => q.level === level && q.unit === unit.id);
     const key = (unit, d) => `${unit.id}.${d}`;
     const place = (progress, unit, d) => progress.quizzes[key(unit, d)] || {};
     const name = unit => unit.week ? t("quizWeek", unit.week) : unit.together ? t("quizTogether", unit.together) : t("quizCourse");
-    // Weeks finished in phrases, words and street speak alike, so a quiz never asks about something not met yet.
-    function weeksDone(progress) {
-      const read = Object.keys(progress.read), street = read.filter(d => d.startsWith("s:")).length;
-      const days = [read.length - street, Object.keys(progress.words).length];
-      if (streetOn(progress)) days.push(street);
-      return Math.floor(Math.min(...days) / DAYS_A_WEEK);
+    // Weeks are counted in finished days, as on home; street speak that started later holds nothing back (0.25).
+    // Every finished day counts, so a quiz that has opened stays open if the chain breaks.
+    // A Sunday counts from the morning, or the first week's quiz would miss the Sunday that ends it.
+    const daysDone = ({ days }) => days.length + (isSunday && !days.includes(today) ? 1 : 0);
+    const weeksDone = progress => Math.floor(daysDone(progress) / DAYS_A_WEEK);
+    // The dev site opens every written quiz without waiting for its weeks, except for sample users that follow the live rules.
+    const asLive = !FikaStore.devSite || !!(FikaSamples.find(FikaStore.sample) || {}).live;
+    const reached = (progress, unit) => weeksDone(progress) >= unit.after || 
+      !!progress.quizzes[key(unit, 0)] || !!(!asLive && written(progress.level, unit));
+    // The questions to ask, by number. One that turns on a phrase or word not met yet ("needs") is left out.
+    function met(progress, questions) {
+      const known = new Set([...progress.notebook.map(n => n.id), ...Object.values(progress.words).flat()]);
+      const all = questions.map((_, i) => i), ready = all.filter(i => !asLive || (questions[i].needs || []).every(id => known.has(id)));
+      return ready.length ? ready : all;
     }
-    // The dev site opens every written quiz without waiting for its weeks, except for the sample user that shows the states.
-    const reached = (progress, unit) => weeksDone(progress) >= unit.after || !!(FikaStore.devSite && FikaStore.sample !== "quizzes" && written(progress.level, unit));
     const isOpen = (progress, unit, d) => !!written(progress.level, unit) && reached(progress, unit) && (d === 0 || !!place(progress, unit, d - 1).done);
     // all: every question answered right, however many tries it took. some: been through once, with questions still to come back.
     const stateOf = ({ done, round, step, asked }, ok) => done ? "all" : round || (asked && step >= asked.length) ? "some" : ok ? "open" : "locked";
@@ -54,12 +61,13 @@
       const progress = FikaStore.load();
       const row = unit => {
         const quiz = written(progress.level, unit), here = quiz && reached(progress, unit);
-        const label = unit.week ? `<span class="name" lang="sv">${quiz ? quiz.name : ""}</span>` : `<span class="name">${t(unit.together ? "quizSoFar" : "quizCourse")}</span>`;
+        const wait = !quiz ? t("quizSoon") : unit.after === weeksDone(progress) + 1 ? t("quizLeft", unit.after * DAYS_A_WEEK - daysDone(progress)) : t("quizAfter", unit.after);
+        const label = `<span class="name"><span${unit.week ? ` lang="sv"` : ""}>${unit.week ? quiz ? quiz.name : "" : t(unit.together ? "quizSoFar" : "quizCourse")}</span>${here ? "" : `<small>${wait}</small>`}</span>`;
         const steps = t("difficulties").map((step, d) => {
           const ok = isOpen(progress, unit, d), state = stateOf(place(progress, unit, d), ok);
           return `<button data-unit="${unit.id}" data-d="${d}" class="${state}" aria-label="${name(unit)}, ${step}: ${t("quizStates")[state]}"${ok ? "" : " disabled"}><i>${d + 1}</i></button>`;
         }).join("");
-        return `<li class="${here ? "here" : ""}"><span class="n">${unit.week || ""}</span>${label}${here ? `<span class="steps">${steps}</span>` : `<span class="n">${quiz ? t("quizAfter", unit.after) : t("quizSoon")}</span>`}</li>`;
+        return `<li class="${here ? "here" : ""}"><span class="n">${unit.week || ""}</span>${label}<span class="steps">${steps}</span></li>`;
       };
       const inPart = ([from, to]) => UNITS.filter(u => u.id !== "course" && u.after >= from && u.after <= to);
       const count = units => t("quizCount", units.reduce((sum, u) => sum + [0, 1, 2].filter(d => place(progress, u, d).done).length, 0), units.length * 3);
@@ -80,8 +88,7 @@
       if (!quiz) return menu();
       latest = unit;
       const questions = quiz.difficulties[d];
-      const all = questions.map((_, i) => i);
-      const { round = 0, step = 0, asked = all, missed = [] } = place(progress, unit, d);
+      const { round = 0, step = 0, asked = met(progress, questions), missed = [] } = place(progress, unit, d);
       const at = { round, step, asked, missed: [...missed] };
       const save = done => FikaStore.update(p => {
         const before = p.quizzes[slot] || {}, kept = before.sunday ? { sunday: before.sunday } : {};
