@@ -671,26 +671,24 @@
       </div>`, "versions");
   }
 
-  // The notebook as text, for languages/swedish/notebook.md: by level, the newest day first.
+  // The notebook as paragraphs of text, for languages/swedish/notebook.md: by level, the newest day first.
   function notebookText(tracks) {
     const clean = html => plain(html || "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
     const line = ({ id }) => {
       const x = expressions[id] || wordsById[id];
       return x && `- **${x.marker ? x.marker + " " : ""}${clean(x.text)}**: ${clean(x.meaning)}${x.english ? ` *(${clean(x.english.word)})*` : ""}`;
     };
-    const parts = LEVEL_CODES.filter(l => tracks[l] && tracks[l].notebook.length).map(l => {
+    return LEVEL_CODES.filter(l => tracks[l] && tracks[l].notebook.length).flatMap(l => {
       const days = new Map();
       for (const n of tracks[l].notebook) if (line(n)) days.set(n.date, [...(days.get(n.date) || []), line(n)]);
-      return `## ${l}\n\n` + [...days].sort((a, b) => b[0].localeCompare(a[0])).map(([day, lines]) => `### ${day}\n\n${lines.join("\n")}\n`).join("\n");
+      return [`## ${l}`, ...[...days].sort((a, b) => b[0].localeCompare(a[0])).map(([day, lines]) => `### ${day}\n\n${lines.join("\n")}`)];
     });
-    return `# Swedish notebook\n\nWhat I've gathered in [Fika](https://ivaturi.github.io/fika/), newest first. Fika writes this file, so my own notes go in [notes.md](${FikaStore.test ? "../" : ""}notes.md).\n\n${parts.join("\n") || "Nothing yet.\n"}`;
   }
 
-  // Everything is preset but the repository, which GitHub lets nobody preset.
-  const TOKEN_URL = "https://github.com/settings/personal-access-tokens/new?name=Learning&description=Keeps+what+you+learn+in+your+private+repository&expires_in=none&contents=write";
-  function showSync(message) {
+  function showSync(message, paste) {
     const to = FikaStore.savesTo(), on = to === "repo";
-    const link = `<a href="https://github.com/${FikaStore.repo}/tree/HEAD/${FikaStore.folder}" target="_blank" rel="noopener">learning</a>`;
+    const reuse = !on && !paste && FikaStore.canReuse();   // another learning app here has a token for the same repository
+    const link = `<a href="${FikaStore.url()}" target="_blank" rel="noopener">learning</a>`;
     render(`
       ${BACK()}
       <h2 class="phrase">${on ? t("syncedTitle") : t("syncTitle")}</h2>
@@ -698,24 +696,24 @@
         ${on
           ? `<p>${t("syncOnText", link)}</p>`
           : `<p>${t(to === "gist" ? "syncMoveText" : "syncOffText")}</p>
-             <ol class="steps"><li><a href="${TOKEN_URL}" target="_blank" rel="noopener">${t("createToken")}</a></li><li>${t("pickRepo")}</li><li>${t("pasteToken")}</li></ol>
-             <input id="token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" aria-label="${t("tokenLabel")}">`}
+             ${reuse ? `<p>${t("reuseToken")}</p>` : `<ol class="steps"><li>${t("makeRepo", `<a href="${FikaStore.newRepoUrl}" target="_blank" rel="noopener">`)}</li><li><a href="${FikaStore.tokenUrl}" target="_blank" rel="noopener">${t("createToken")}</a></li><li>${t("pickRepo")}</li><li>${t("pasteToken")}</li></ol>
+             <input id="token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" aria-label="${t("tokenLabel")}">`}`}
         ${message ? `<p class="status" role="status">${message}</p>` : ""}
       </div>
       <div class="grow"></div>
       <nav class="bottom">${to ? `<button id="off">${t("disconnect")}</button>` : ""}${on ? `<button class="right" id="now">${t("syncNow")}</button>` : `<button class="right" id="save">${t("connect")} &nbsp;→</button>`}</nav>`, "sync");
     const busy = text => { app.querySelector(".bottom").innerHTML = `<span class="right status">${text}</span>`; };
-    const why = e => t(e.status === 401 ? "badToken" : e.status === 403 || e.status === 404 ? "wrongToken" : "unreachable");
+    const why = e => t(e.open ? "openRepo" : e.status === 401 ? "badToken" : e.status === 403 || e.status === 404 ? "wrongToken" : "unreachable");
     const done = text => showSync(FikaStore.foundOld() ? text : t("noOldProgress"));
     if (to) app.querySelector("#off").onclick = () => { FikaStore.disconnect(); showSync(t("disconnected")); };
     if (on) {
       app.querySelector("#now").onclick = () => { busy(t("syncing")); FikaStore.syncNow().then(() => done(t("synced"))).catch(e => showSync(why(e))); };
     } else {
       app.querySelector("#save").onclick = () => {
-        const token = app.querySelector("#token").value.trim();
-        if (!token) return app.querySelector("#token").focus();
+        const token = reuse ? "" : app.querySelector("#token").value.trim();
+        if (!reuse && !token) return app.querySelector("#token").focus();
         busy(t("connecting"));
-        const connected = () => done(t("connected")), failed = e => showSync(why(e));
+        const connected = () => done(t("connected")), failed = e => showSync(why(e), reuse && e.status !== 0);   // if the other app's token doesn't work, there is a box to paste one
         FikaStore.connect(token).then(plan => plan ? showKeep(plan, connected, failed) : connected()).catch(failed);
       };
     }
@@ -781,7 +779,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.27.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.28.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words"), get("quizzes")]).then(([p, e, w, q]) => {
     quiz.load(q);
     pieces = p;
@@ -793,7 +791,7 @@
     FikaStore.notebookText = notebookText;
     // The launchpad's "connect" opens /fika/#sync.
     if (location.hash === "#sync" && !FikaStore.sample) { history.replaceState(null, "", location.pathname + location.search); showSync(); } else showHome();
-    fetch("CHANGELOG.md?v=0.27.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.28.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from GitHub in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {

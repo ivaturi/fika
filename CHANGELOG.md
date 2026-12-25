@@ -2,6 +2,23 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.28.0 · Friends can save too (2026-12-25)
+
+**What's new for you**
+
+- Fika saves in the private learning repo of whoever connects it. Friends can use it with their own GitHub account: the sync page says how, from making the repo to pasting the token. A device that is already connected goes on as before, with nothing to do.
+- If another learning app on the device is connected, there is nothing to paste: one tap connects Fika.
+- Fika won't save in a learning repo that is public, where anyone could read it.
+
+**What we're testing**
+
+- Can a friend connect with only the steps on the page?
+
+**Known gaps**
+
+- A friend needs a GitHub account to save. Without one, everything stays on their device.
+- Checked against an imitation of GitHub only.
+
 ## 0.27.0 · Saved in the learning repo (2026-12-25)
 
 **What's new for you**

@@ -1,7 +1,7 @@
-// Progress store: localStorage always, plus the private repository ivaturi/learning when a token for it is set (since 0.27).
-// There Fika writes two files in languages/swedish/: progress.json, the record below, and notebook.md, the notebook as text to read.
+// Progress store: localStorage always, plus your private repository "learning" when a token for it is set (since 0.27).
+// /learning.js, on the launchpad's site, does that for all the learning apps (since 0.28). There Fika writes two files in languages/swedish/: progress.json, the record below, and notebook.md, the notebook as text to read.
 // README.md and notes.md beside them are the learner's own, and are never touched.
-// Before 0.27 the record was kept in a private gist. A device with only a gist token goes on using that until it is moved: connect().
+// Before 0.27 the record was kept in a private gist. A device with only a gist token goes on using that until it is moved.
 // Each level (A1–C2) is its own track, so trying another level never touches the rest.
 // Stored shape: {
 //   level: "C1", levelAt: ISO time             the track in use, and when it was chosen
@@ -32,12 +32,7 @@
   const GIST = NS + "gist.id";
   const FILE = TEST ? "fika-dev-progress.json" : "fika-progress.json";
   const API = "https://api.github.com";
-  const REPO = "ivaturi/learning", FOLDER = TEST ? "languages/swedish/dev/" : "languages/swedish/";
-  const PROGRESS = FOLDER + "progress.json", NOTEBOOK = FOLDER + "notebook.md";
   const REPO_TOKEN = NS + "repo.token", LIVE_REPO_TOKEN = "fika.repo.token";
-  const MOVED = NS + "repo.moved";   // set once the progress from the time of the gist is known to be in the repository
-  const LAG = 60000;                 // GitHub's list of files can be a little behind what was just saved
-  const PAUSE = 8000;                // changes made close together, such as the answers in a quiz, are saved together
   const NONE = "-";   // the track before a level is chosen
 
   const emptyTrack = () => ({ days: [], done: {}, notebook: [], read: {}, words: {}, quizzes: {} });
@@ -184,118 +179,30 @@
   }
 
   // ---- Repository ----
-  const base64 = text => { let s = ""; for (const b of new TextEncoder().encode(text)) s += String.fromCharCode(b); return btoa(s); };
-  const sent = {};   // path → { sha, was, at }: what this page last saved, and the version it took the place of
-  // The versions of Fika's two files, by path. The list may still show the one from before what was just saved.
-  async function versions(t, trust) {
-    const { tree } = await ask(t, `/repos/${REPO}/git/trees/HEAD?recursive=1`), shas = {};
-    for (const f of tree) if (f.path === PROGRESS || f.path === NOTEBOOK) shas[f.path] = f.sha;
-    if (trust) for (const path in sent) if (shas[path] === sent[path].was && Date.now() - sent[path].at < LAG) shas[path] = sent[path].sha;
-    return shas;
-  }
-  const readFile = (t, sha) => ask(t, `/repos/${REPO}/git/blobs/${sha}`, { raw: true });
-  async function writeFile(t, path, text, was, message) {
-    const res = await ask(t, `/repos/${REPO}/contents/${path}`, { method: "PUT", body: { message, content: base64(text), ...(was && { sha: was }) } });
-    sent[path] = { sha: res.content.sha, was, at: Date.now() };
-  }
-  // Always in the same order, whichever device writes it: so two devices with the same progress agree that nothing changed, and
-  // each thing has its own line, so that GitHub shows what did.
+  // Always in the same order, whichever device writes it, so that two devices with the same progress agree that nothing changed.
   const sorted = x => Array.isArray(x) || !x || typeof x !== "object" ? x : Object.fromEntries(Object.keys(x).sort().map(k => [k, sorted(x[k])]));
   function inOrder(r) {
     const out = sorted(r), order = (a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id);
     for (const l in out.tracks) out.tracks[l] = Object.assign({}, out.tracks[l], { notebook: [...out.tracks[l].notebook].sort(order).map(sorted) });
     return out;
   }
-  const toText = r => JSON.stringify(inOrder(r), null, 1) + "\n";
-  async function syncRepo(trust = true) {
-    const t = repoToken(), shas = await versions(t, trust);
-    try {
-      const remote = shas[PROGRESS] ? normal(JSON.parse(await readFile(t, shas[PROGRESS]))) : null;
-      // What is here is read after the wait, because it may have changed meanwhile. Where only one can stand, such as the piece
-      // read on a day, the saved one does, so that two devices don't keep changing it back and forth.
-      const merged = remote ? merge(remote, loadRaw()) : loadRaw();
-      saveRaw(merged);
-      if (!remote || toText(merged) !== toText(remote)) await writeFile(t, PROGRESS, toText(merged), shas[PROGRESS], "Fika: progress");
-      const text = FikaStore.notebookText && FikaStore.notebookText(inOrder(merged).tracks);
-      if (text && (!shas[NOTEBOOK] || await readFile(t, shas[NOTEBOOK]) !== text)) await writeFile(t, NOTEBOOK, text, shas[NOTEBOOK], "Fika: notebook");
-    } catch (e) {
-      // Another device or app saved at the same moment: read again, and add the two together.
-      if (trust && (e.status === 409 || e.status === 422)) return syncRepo(false);
-      throw e;
-    }
-  }
-
+  // Without /learning.js (it couldn't be loaded, or this runs locally) everything stays on this device, and is saved another time.
+  const alone = () => {
+    const offline = async () => { throw Object.assign(new Error("offline"), { status: 0 }); };
+    return { sync: async () => {}, later() {}, connect: offline, syncNow: offline, url: () => "https://github.com", newRepoUrl: "https://github.com/new", tokenUrl: "https://github.com/settings/personal-access-tokens",
+      savesTo: () => repoToken() ? "repo" : token() ? "gist" : "", canReuse: () => false, foundOld: () => true,
+      disconnect() { ["repo.token", "repo.name", "repo.moved", "gist.token", "gist.id", "synced"].forEach(name => localStorage.removeItem(NS + name)); } };
+  };
+  const repo = (typeof Learning === "undefined" ? alone : Learning)({
+    app: "fika", name: "Fika", ns: NS, folder: TEST ? "languages/swedish/dev/" : "languages/swedish/", key: KEY, gistFile: FILE,
+    load: () => inOrder(loadRaw()), save: saveRaw, merge: (a, b) => inOrder(merge(a, b)), text: r => JSON.stringify(inOrder(r)), syncGist,
+    notebook: r => FikaStore.notebookText ? FikaStore.notebookText(r.tracks) : null,   // app.js has the words, once they are loaded
+    // Keeping what is here counts as a fresh start, so that other devices drop what they still have.
+    fresh: r => Object.assign(r, { resetAt: new Date().toISOString() }),
+    tokens: name => name === "repo.token" ? repoToken() : token()
+  });
   // Pull, merge, push. Resolves to the merged progress; offline or errors leave local intact.
-  // One at a time: a sync asked for while another runs comes after it.
-  let running = Promise.resolve(), timer = null;
-  function sync() {
-    clearTimeout(timer); timer = null;
-    return running = running.catch(() => {}).then(async () => {
-      if (repoToken()) await syncRepo(); else if (token()) await syncGist();
-      return load();
-    });
-  }
-  function syncSoon() {
-    if (!repoToken()) return sync().catch(() => {});
-    clearTimeout(timer);
-    timer = setTimeout(() => sync().catch(() => {}), PAUSE);
-  }
-  // Leaving the page doesn't wait for the pause. If it is cut short, the next visit saves it.
-  document.addEventListener("visibilitychange", () => { if (document.hidden && timer) sync().catch(() => {}); });
-
-  // The progress in the gist from before 0.27, or null. Fika's own gist token may be gone or not work, so the other apps' are tried too.
-  async function oldGist() {
-    if (TEST) return null;
-    const own = token(), tokens = new Set([own, ...Object.keys(localStorage).filter(k => k.endsWith(".gist.token")).map(k => localStorage.getItem(k))].filter(Boolean));
-    for (const t of tokens) {
-      try {
-        for (let page = 1; page <= 5; page++) {
-          const list = await ask(t, `/gists?per_page=100&page=${page}`), hit = list.find(g => g.files && g.files[FILE]);
-          if (hit) return { record: await readGist(hit.id, t), own: t === own };
-          if (list.length < 100) break;
-        }
-      } catch (e) { if (!e.status || e.status >= 500) throw e; }   // GitHub won't take this token: on to the next
-    }
-    return null;
-  }
-
-  // Connects this device to the repository, bringing along what the gist has. The gist itself stays as it is.
-  // Resolves to null when done, or, when this device has something that isn't saved, to { keep }: ask, then keep("here") or keep("saved").
-  async function connectRepo(t) {
-    t = t.replace(/\s+/g, "");
-    const shas = await versions(t, false), inRepo = shas[PROGRESS] ? normal(JSON.parse(await readFile(t, shas[PROGRESS]))) : null;
-    const old = await oldGist(), saved = inRepo && old ? merge(inRepo, old.record) : inRepo || (old && old.record);
-    const finish = async record => {
-      const before = [KEY, TOKEN, GIST].map(k => [k, localStorage.getItem(k)]);
-      saveRaw(record);
-      localStorage.setItem(REPO_TOKEN, t);
-      try { await sync(); }
-      catch (e) {
-        localStorage.removeItem(REPO_TOKEN);
-        for (const [k, v] of before) if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v);
-        throw e;
-      }
-      if (saved) localStorage.setItem(MOVED, "1");
-      if (!TEST) { localStorage.removeItem(TOKEN); localStorage.removeItem(GIST); }
-      return null;
-    };
-    const here = loadRaw();
-    // Synced with that gist until now, or on dev: nothing to choose, so the two are added together.
-    if (!saved || TEST || (old && old.own)) return finish(saved ? merge(here, saved) : here);
-    const differs = typeof Connect === "undefined" ? null : Connect.newer("fika", saved);
-    if (differs === null) return finish(merge(here, saved));
-    if (differs !== "here" && differs !== "both") return finish(saved);
-    // As in connect.js: keeping what is here counts as a fresh start, so that other devices drop what they still have.
-    return { keep: which => finish(which === "here" ? Object.assign(here, { resetAt: new Date().toISOString() }) : saved) };
-  }
-  // For "sync now": looks for the old gist again if it wasn't found when connecting.
-  async function syncNow() {
-    if (repoToken() && !TEST && !localStorage.getItem(MOVED)) {
-      const old = await oldGist();
-      if (old) { saveRaw(merge(loadRaw(), old.record)); localStorage.setItem(MOVED, "1"); }
-    }
-    return sync();
-  }
+  const sync = () => repo.sync().then(load);
 
   window.FikaStore = {
     test: TEST,
@@ -310,23 +217,14 @@
     },
     load,
     merge,
+    ...repo,
     sync,
-    syncNow,
-    repo: REPO,
-    folder: FOLDER,
-    // Where this device saves: "repo", "gist" (until it is moved), or "" for nowhere but here.
-    savesTo: () => repoToken() ? "repo" : token() ? "gist" : "",
-    hasToken: () => !!(repoToken() || token()),
-    connect: connectRepo,
-    // Whether progress from before 0.27 was found and brought along, or there was already some in the repository.
-    foundOld: () => TEST || !!localStorage.getItem(MOVED),
+    hasToken: () => !!repo.savesTo(),
     disconnect() {
-      clearTimeout(timer); timer = null;
-      for (const k of [REPO_TOKEN, TOKEN]) if (TEST) localStorage.setItem(k, ""); else localStorage.removeItem(k);
-      localStorage.removeItem(GIST);
-      localStorage.removeItem(MOVED);
+      repo.disconnect();
+      if (TEST) for (const k of [REPO_TOKEN, TOKEN]) localStorage.setItem(k, "");
     },
-    update(fn) { const p = load(); fn(p); saveLocal(p); syncSoon(); return p; },
+    update(fn) { const p = load(); fn(p); saveLocal(p); repo.later(); return p; },
     // Wipes all progress here and, when synced, on GitHub; other devices follow on their next sync.
     reset() {
       saveRaw(Object.assign(empty(), { resetAt: new Date().toISOString() }));
@@ -339,7 +237,7 @@
       if (!r.level && r.tracks[NONE] && !r.tracks[level]) r.tracks[level] = r.tracks[NONE];
       delete r.tracks[NONE];
       r.level = level; r.levelAt = new Date().toISOString();
-      saveRaw(r); syncSoon();
+      saveRaw(r); repo.later();
       return load();
     },
     // Chain length is worked out by the app; this gives each track's days for the settings list.
