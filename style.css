@@ -328,8 +328,10 @@ a.src { color: var(--soft); text-decoration: underline; text-decoration-color: v
 /* The paper's grain. */
 body::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: var(--grain, 0); pointer-events: none; background: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E"); }
 /* The sun switches between light and dark, and is filled in dark. Its right edge lines up with the page's. */
-.head-right { display: flex; align-items: center; gap: .9rem; }
-#mode { display: grid; place-items: center; width: 44px; height: 44px; margin: -12px -11px -12px 0; }
+/* What stands before it in the header stays beside it, at the right. */
+.top > :first-child:not(#mode) { margin-right: auto; }
+.top #mode { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin: -12px -11px -12px .5rem; padding: 0; }
+.top #mode:first-child { margin-left: auto; }
 #mode svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
 [data-mode=dark] #mode circle { fill: currentColor; }
 /* The chosen typeface is for names, headlines and the Swedish being learned; the rest stays in the plain typeface. */

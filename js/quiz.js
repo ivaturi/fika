@@ -25,7 +25,7 @@
     const key = (unit, d) => `${unit.id}.${d}`;
     const place = (progress, unit, d) => progress.quizzes[key(unit, d)] || {};
     const name = unit => unit.week ? t("quizWeek", unit.week) : unit.together ? t("quizTogether", unit.together) : t("quizCourse");
-    // Weeks are counted in finished days, as on home; street speak that started later holds nothing back (0.24).
+    // Weeks are counted in finished days, as on home; street speak that started later holds nothing back (0.25).
     // Every finished day counts, so a quiz that has opened stays open if the chain breaks.
     // A Sunday counts from the morning, or the first week's quiz would miss the Sunday that ends it.
     const daysDone = ({ days }) => days.length + (isSunday && !days.includes(today) ? 1 : 0);
