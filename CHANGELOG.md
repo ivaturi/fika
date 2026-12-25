@@ -2,6 +2,24 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.27.0 · Saved in the learning repo (2026-12-25)
+
+**What's new for you**
+
+- Fika can save in your private learning repo instead of a gist. In settings, open GitHub sync and connect a token for that repo, once on each device. The chain, the levels, the notebook and the quizzes come along.
+- Your notebook is there to read too, in the Swedish folder: each phrase and word with its meaning, newest first.
+- Until you connect a device, it goes on saving in the gist. The gist is never deleted.
+
+**What we're testing**
+
+- Is the notebook in the repo something you go back to?
+
+**Known gaps**
+
+- A device that still saves in the gist doesn't see what the others do in the repo, until you connect it too.
+- "Connect all" in the launchpad no longer covers Fika.
+- Checked against an imitation of GitHub only.
+
 ## 0.26.0 · The name on every screen (2026-12-25)
 
 **What's new for you**

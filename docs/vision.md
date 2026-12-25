@@ -22,7 +22,7 @@ Fika takes good conversational Swedish and makes it richer and more nuanced: the
 - Not exam prep. Högskoleprovet's verbal sections are a yardstick for the level, not the format.
 - Not gamified: no scores, points, leaderboards or praise pop-ups. The one tally is a quiet Seinfeld-style chain, a mark on a calendar for each day with a session.
 - Not a beginner course or a grammar textbook.
-- Not a server app: no backend of our own. Progress is a small JSON file in a private GitHub gist, so it survives a new phone.
+- Not a server app: no backend of our own. Progress and the notebook are two small files in the private GitHub repository `learning`, so they survive a new phone.
 
 ## Design principles
 
@@ -38,7 +38,7 @@ Each rule traces to a line in the persona below. When a design choice is unclear
 | 6 | Warm and calm, never gamified. No scores, points or "good job". The only tally is the day chain. | Turn-offs: Duolingo vibe |
 | 7 | A complete session in about 5 minutes, whenever there's time; one phone screen at a time, one thing in focus. | Device: phone |
 | 8 | Our own text only. Passages are written for Fika in the style of the news, never copied from articles or lyrics. | Constraint: public repo, copyright |
-| 9 | Static site on GitHub Pages; progress synced to a private gist with a GitHub token limited to gists, pasted once per device. | Constraint: host on GitHub Pages |
+| 9 | Static site on GitHub Pages; progress synced to the private repository `learning` with a GitHub token that opens only that, pasted once per device. | Constraint: host on GitHub Pages |
 | 10 | Count visits, never people. Anonymous, cookieless counts of which screens are used (GoatCounter); no learning content, words or notebook entries ever leave the device that way. Do Not Track is respected, and a quiet line in Inställningar says so. | Constraint: handing Fika to other learners |
 
 **Look (updated 2026-12-17):** Japanese minimalism. Off-white paper, ink black, one vermilion accent, light sans type, lots of space. One thing in focus per screen: big, well-spaced type, centred on task screens. Done is shown muted and struck through. Lists are plain text, left-aligned, with no rules between rows. No shadows, cards, circles, dots, divider rules or emoji. All lowercase for the app's own labels, buttons and headers, no all-caps; sentences and Swedish content keep normal capitals.

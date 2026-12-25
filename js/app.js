@@ -557,7 +557,7 @@
     render(`<div class="settings">
       <header class="top"></header><h1 class="heading">${t("settings")}</h1>
       ${FikaTheme.available ? `<div class="s-group">${row("customize", t("customize"), Looks.name(FikaTheme, FikaI18n.lang))}</div>` : ""}
-      <div class="s-group">${row("sync", t("githubSync"), FikaStore.hasToken() ? t("isConnected") : t("notConnected"))}
+      <div class="s-group">${row("sync", t("githubSync"), t({ repo: "isConnected", gist: "oldGist", "": "notConnected" }[FikaStore.savesTo()]))}
         <a class="s-row" href="/"><span>Launchpad</span><span class="s-note">${t("otherApps")} &nbsp;→</span></a></div>
       <p class="s-label">${t("language")}</p>
       <div class="s-side" role="radiogroup" aria-label="${t("language")}">${[["en", "English"], ["sv", "Svenska"]].map(([l, name]) =>
@@ -671,41 +671,58 @@
       </div>`, "versions");
   }
 
+  // The notebook as text, for swedish/notebook.md: by level, the newest day first.
+  function notebookText(tracks) {
+    const clean = html => plain(html || "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+    const line = ({ id }) => {
+      const x = expressions[id] || wordsById[id];
+      return x && `- **${x.marker ? x.marker + " " : ""}${clean(x.text)}**: ${clean(x.meaning)}${x.english ? ` *(${clean(x.english.word)})*` : ""}`;
+    };
+    const parts = LEVEL_CODES.filter(l => tracks[l] && tracks[l].notebook.length).map(l => {
+      const days = new Map();
+      for (const n of tracks[l].notebook) if (line(n)) days.set(n.date, [...(days.get(n.date) || []), line(n)]);
+      return `## ${l}\n\n` + [...days].sort((a, b) => b[0].localeCompare(a[0])).map(([day, lines]) => `### ${day}\n\n${lines.join("\n")}\n`).join("\n");
+    });
+    return `# Swedish notebook\n\nWhat I've gathered in [Fika](https://ivaturi.github.io/fika/), newest first. Fika writes this file, so my own notes go in [notes.md](${FikaStore.test ? "../" : ""}notes.md).\n\n${parts.join("\n") || "Nothing yet.\n"}`;
+  }
+
+  // Everything is preset but the repository, which GitHub lets nobody preset.
+  const TOKEN_URL = "https://github.com/settings/personal-access-tokens/new?name=Learning&description=Keeps+what+you+learn+in+your+private+repository&expires_in=none&contents=write";
   function showSync(message) {
-    const on = FikaStore.hasToken();
+    const to = FikaStore.savesTo(), on = to === "repo";
+    const link = `<a href="https://github.com/${FikaStore.repo}/tree/HEAD/${FikaStore.folder}" target="_blank" rel="noopener">learning</a>`;
     render(`
       ${BACK()}
       <h2 class="phrase">${on ? t("syncedTitle") : t("syncTitle")}</h2>
       <div class="body small">
         ${on
-          ? `<p>${t("syncOnText")}</p>`
-          : `<p>${t("syncOffText")}</p>
-             <p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">${t("createToken")}</a></p>
+          ? `<p>${t("syncOnText", link)}</p>`
+          : `<p>${t(to === "gist" ? "syncMoveText" : "syncOffText")}</p>
+             <ol class="steps"><li><a href="${TOKEN_URL}" target="_blank" rel="noopener">${t("createToken")}</a></li><li>${t("pickRepo")}</li><li>${t("pasteToken")}</li></ol>
              <input id="token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" aria-label="${t("tokenLabel")}">`}
-        ${message ? `<p class="status">${message}</p>` : ""}
+        ${message ? `<p class="status" role="status">${message}</p>` : ""}
       </div>
       <div class="grow"></div>
-      <nav class="bottom">${on ? `<button id="off">${t("disconnect")}</button><button class="right" id="now">${t("syncNow")}</button>` : `<button class="right" id="save">${t("save")} &nbsp;→</button>`}</nav>`, "sync");
+      <nav class="bottom">${to ? `<button id="off">${t("disconnect")}</button>` : ""}${on ? `<button class="right" id="now">${t("syncNow")}</button>` : `<button class="right" id="save">${t("connect")} &nbsp;→</button>`}</nav>`, "sync");
     const busy = text => { app.querySelector(".bottom").innerHTML = `<span class="right status">${text}</span>`; };
+    const why = e => t(e.status === 401 ? "badToken" : e.status === 403 || e.status === 404 ? "wrongToken" : "unreachable");
+    const done = text => showSync(FikaStore.foundOld() ? text : t("noOldProgress"));
+    if (to) app.querySelector("#off").onclick = () => { FikaStore.disconnect(); showSync(t("disconnected")); };
     if (on) {
-      app.querySelector("#off").onclick = () => { FikaStore.disconnect(); showSync(t("disconnected")); };
-      app.querySelector("#now").onclick = () => { busy(t("syncing")); FikaStore.sync().then(() => showSync(t("synced"))).catch(() => showSync(t("unreachable"))); };
+      app.querySelector("#now").onclick = () => { busy(t("syncing")); FikaStore.syncNow().then(() => done(t("synced"))).catch(e => showSync(why(e))); };
     } else {
       app.querySelector("#save").onclick = () => {
         const token = app.querySelector("#token").value.trim();
-        if (!token) return;
+        if (!token) return app.querySelector("#token").focus();
         busy(t("connecting"));
-        const connect = () => FikaStore.connect(token).then(() => showSync(t("connected")));
-        const failed = e => showSync(t(e.status === 0 ? "unreachable" : "badToken"));
-        // connect.js comes from the launchpad's site. Without it (running locally), or with dev data, the two are added together.
-        const check = typeof Connect === "undefined" || FikaStore.test ? Promise.resolve() : Connect.check("fika", token);
-        check.then(plan => plan ? showKeep(plan, connect, failed) : connect()).catch(failed);
+        const connected = () => done(t("connected")), failed = e => showSync(why(e));
+        FikaStore.connect(token).then(plan => plan ? showKeep(plan, connected, failed) : connected()).catch(failed);
       };
     }
   }
 
-  // This device has something the gist doesn't: one of them stays.
-  function showKeep(plan, connect, failed) {
+  // This device has something that isn't saved on GitHub: one of them stays.
+  function showKeep(plan, connected, failed) {
     const row = (which, text, note) => `<li><button data-keep="${which}"><span>${text}<small>${note}</small></span><span class="right-note">→</span></button></li>`;
     render(`
       ${BACK()}
@@ -717,7 +734,7 @@
     app.querySelectorAll("[data-keep]").forEach(b => b.onclick = () => {
       app.querySelectorAll("button").forEach(b => b.disabled = true);
       app.querySelector(".bottom").innerHTML = `<span class="right status">${t("connecting")}</span>`;
-      plan.keep(b.dataset.keep).then(connect).catch(failed);
+      plan.keep(b.dataset.keep).then(connected).catch(failed);
     });
   }
 
@@ -764,7 +781,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.26.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.27.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words"), get("quizzes")]).then(([p, e, w, q]) => {
     quiz.load(q);
     pieces = p;
@@ -773,9 +790,11 @@
     wordsById = Object.fromEntries(words.map(x => [x.id, x]));
     const user = new URLSearchParams(location.search).get("user");
     if (FikaStore.devSite && user && FikaSamples.find(user)) return chooseSample(user);
-    showHome();
-    fetch("CHANGELOG.md?v=0.26.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
-    // Pull from the gist in the background; refresh home if it is showing.
+    FikaStore.notebookText = notebookText;
+    // The launchpad's "connect" opens /fika/#sync.
+    if (location.hash === "#sync" && !FikaStore.sample) { history.replaceState(null, "", location.pathname + location.search); showSync(); } else showHome();
+    fetch("CHANGELOG.md?v=0.27.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    // Pull from GitHub in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
     render(`<header class="top"></header><h2 class="phrase">${t("loadFailed")}</h2><p class="lead">${t("loadFailedLead")}</p>`, "error");

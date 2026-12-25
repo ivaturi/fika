@@ -10,6 +10,8 @@ A calm daily read on the phone for making good Swedish richer: idioms, nuance an
 
 Run locally: serve the folder (e.g. `python3 -m http.server`) and open it in a browser; the app loads `data/*.json`. The themes and the page where you choose one come from `/themes.css` and `/looks.js` on the launchpad's site (repo `ivaturi.github.io`); without them, Fika shows its built-in simple look. Add `?d=2026-12-20` to the URL to try a given day (e.g. a Sunday).
 
+Progress stays in the browser and, once a token is connected, in the `swedish` folder of the private repository `ivaturi/learning`: `progress.json`, and `notebook.md` to read. The top of `js/store.js` explains both, and how a device that still uses a gist is moved.
+
 Visit counts: anonymous screen counts go to GoatCounter (site code `SITE` in `js/stats.js`); nothing is counted on localhost or when the browser sends Do Not Track.
 
 Check content after any change: `node tools/check-content.mjs`.
