@@ -168,7 +168,6 @@
     return n;
   }
 
-  const SUN = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M19.2 12.0L21.6 12.0M17.1 17.1L18.8 18.8M12.0 19.2L12.0 21.6M6.9 17.1L5.2 18.8M4.8 12.0L2.4 12.0M6.9 6.9L5.2 5.2M12.0 4.8L12.0 2.4M17.1 6.9L18.8 5.2"/></svg>`;
   function showHome() {
     const progress = FikaStore.load();
     if (!progress.level) return aboutSeen() ? showLevelPicker() : showAbout(0, true);
@@ -195,7 +194,7 @@
     // 0.12 home (chosen 2026-12-19): "fika" beside a smaller tagline, centred; the tasks, their warm lines and
     // the chain sentence share the left edge of that line.
     render(`
-      <header class="top"><span>${headerDate(today)}</span><span class="head-right"><button id="about">${t("about")}</button><button id="mode" role="switch" aria-checked="${FikaTheme.dark()}" aria-label="${t("darkMode")}">${SUN}</button></span></header>
+      <header class="top"><span>${headerDate(today)}</span><button id="about">${t("about")}</button></header>
       <div class="home-col">
         <p class="tagline"><span class="app-name">Fika</span>${t("tagline")}</p>
         <div class="home-tasks">${sundayQuiz ? quizRow() : row("fras", t("fras"), fras) + row("ord", t("ord"), ord)}</div>
@@ -206,7 +205,6 @@
     app.querySelector("#notebook").onclick = () => showNotebook();
     app.querySelector("#settings").onclick = () => showSettings();
     app.querySelector("#about").onclick = () => showAbout(0);
-    app.querySelector("#mode").onclick = FikaTheme.toggle;
     if (app.querySelector("#quizzes")) app.querySelector("#quizzes").onclick = quiz.menu;
   }
 
@@ -784,6 +782,6 @@
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
-    render(`<h2 class="phrase">${t("loadFailed")}</h2><p class="lead">${t("loadFailedLead")}</p>`, "error");
+    render(`<header class="top"><span>Fika</span></header><h2 class="phrase">${t("loadFailed")}</h2><p class="lead">${t("loadFailedLead")}</p>`, "error");
   });
 })();
