@@ -1,5 +1,5 @@
 // Progress store: localStorage always, plus the private repository ivaturi/learning when a token for it is set (since 0.27).
-// There Fika writes two files in swedish/: progress.json, the record below, and notebook.md, the notebook as text to read.
+// There Fika writes two files in languages/swedish/: progress.json, the record below, and notebook.md, the notebook as text to read.
 // README.md and notes.md beside them are the learner's own, and are never touched.
 // Before 0.27 the record was kept in a private gist. A device with only a gist token goes on using that until it is moved: connect().
 // Each level (A1–C2) is its own track, so trying another level never touches the rest.
@@ -17,7 +17,7 @@
 // load() hands the app the current track flattened, with level on it, as before 0.7.
 //
 // Dev data: the dev site (served under /dev/) and any visit with ?d= (the date override) use a separate record,
-// kept under its own localStorage keys and synced to its own files (swedish/dev/, or its own gist file). Live progress is never read or written.
+// kept under its own localStorage keys and synced to its own files (languages/swedish/dev/, or its own gist file). Live progress is never read or written.
 // On the dev site a sample user (js/samples.js) can be in use: a third record, on this device only, never synced.
 // Dev reads the live token (same account), but connecting or disconnecting there only changes its own.
 (function () {
@@ -32,7 +32,7 @@
   const GIST = NS + "gist.id";
   const FILE = TEST ? "fika-dev-progress.json" : "fika-progress.json";
   const API = "https://api.github.com";
-  const REPO = "ivaturi/learning", FOLDER = TEST ? "swedish/dev/" : "swedish/";
+  const REPO = "ivaturi/learning", FOLDER = TEST ? "languages/swedish/dev/" : "languages/swedish/";
   const PROGRESS = FOLDER + "progress.json", NOTEBOOK = FOLDER + "notebook.md";
   const REPO_TOKEN = NS + "repo.token", LIVE_REPO_TOKEN = "fika.repo.token";
   const MOVED = NS + "repo.moved";   // set once the progress from the time of the gist is known to be in the repository

@@ -671,7 +671,7 @@
       </div>`, "versions");
   }
 
-  // The notebook as text, for swedish/notebook.md: by level, the newest day first.
+  // The notebook as text, for languages/swedish/notebook.md: by level, the newest day first.
   function notebookText(tracks) {
     const clean = html => plain(html || "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
     const line = ({ id }) => {
