@@ -143,7 +143,7 @@
   const doneToday = (progress, kind) => !!(progress.done[today] && progress.done[today][kind]);
 
   // ---- Quizzes: every third week, then a final exam (see js/quiz.js) ----
-  const quiz = FikaQuiz({ app, render, t, speak, today, shuffle: stableShuffle, home: showHome, streetOn });
+  const quiz = FikaQuiz({ app, render, t, speak, today, shuffle: stableShuffle, home: showHome });
 
   // ---- First launch: level ----
   function showLevelPicker() {
@@ -728,18 +728,18 @@
 
   // ---- Sample users: dev site only (see js/samples.js) ----
   // One finished day, with the same picks as the app makes. Sundays are the weekly review and add nothing new.
-  function playDay(track, day) {
+  function playDay(track, day, street = true) {
     const gather = ids => { for (const id of ids) if (!track.notebook.some(n => n.id === id)) track.notebook.push({ id, date: day }); };
     if (asDate(day).getUTCDay() !== 0 || !track.notebook.length) {
       const piece = pickPiece(track, day);
       track.read[day] = piece.id;
       gather(piece.expressions);
-      if (streetOn(track)) {
-        const street = pickStreetPiece(track, day);
-        track.read[S(day)] = street.id;
-        gather(street.expressions);
+      if (street && streetOn(track)) {
+        const piece = pickStreetPiece(track, day);
+        track.read[S(day)] = piece.id;
+        gather(piece.expressions);
       }
-      const ws = pickWords(track, day).map(w => w.id);
+      const ws = pickWords(track, day).filter(w => street || !w.street).map(w => w.id);
       if (ws.length) { track.words[day] = ws; gather(ws); }
     }
     track.done[day] = { fras: true, ord: true };
@@ -770,7 +770,7 @@
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.20.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.24.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words"), get("quizzes")]).then(([p, e, w, q]) => {
     quiz.load(q);
     pieces = p;
@@ -780,7 +780,7 @@
     const user = new URLSearchParams(location.search).get("user");
     if (FikaStore.devSite && user && FikaSamples.find(user)) return chooseSample(user);
     showHome();
-    fetch("CHANGELOG.md?v=0.20.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.24.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {

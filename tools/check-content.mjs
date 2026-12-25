@@ -74,10 +74,15 @@ for (const w of words) {
 }
 
 // Quizzes (0.16): a question that can be missed needs a second version, and every wrong option a nudge.
+const entryOf = id => [...expressions, ...words].find(e => e.id === id), street = id => !!(entryOf(id) || {}).street;
 for (const q of load("quizzes")) {
   if (!LEVELS.includes(q.level) || !/^(w([1-9]|1[0-3])|t(3|6|9|12)|course)$/.test(q.unit)) fail(`quiz ${q.id}`, "bad level or unit");
   if (/^w/.test(q.unit) && !(q.name && q.name.length <= 17)) fail(`quiz ${q.id}`, "a week needs a name of 17 characters at most");
   if (q.difficulties.length !== 3) fail(`quiz ${q.id}`, "needs three difficulties");
+  q.difficulties.forEach((questions, d) => {
+    if (questions.every(x => (x.needs || []).some(id => street(id)))) fail(`quiz ${q.id} ${d + 1}`, "every question waits for street speak");
+    for (const id of questions.flatMap(x => x.needs || [])) if (!entryOf(id)) fail(`quiz ${q.id} ${d + 1}`, `needs unknown ${id}`);
+  });
   q.difficulties.forEach((questions, d) => questions.forEach((first, i) => [first, first.again].forEach((x, version) => {
     const where = `quiz ${q.id} ${["look", "guess", "use"][d]} ${i + 1}${version ? " (again)" : ""}`;
     if (!x) { if (["pick", "explain"].includes(first.kind)) fail(where, "missing second version"); return; }

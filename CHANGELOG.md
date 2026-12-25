@@ -2,6 +2,24 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.24.0 · A full week opens the quiz (2026-12-25)
+
+**What's new for you**
+
+- The day count on home opens the quizzes: seven days for week 1, fourteen for week 2, and so on. On a Sunday, today counts from the morning.
+- A quiz that has opened stays open, even if you miss a day later.
+- Questions on phrases and words you haven't met yet, such as street speak you started later, are left out.
+- The next quiz says how many days are left. Quizzes that are still locked show their three circles, faint.
+
+**What we're testing**
+
+- Is it clear when the next quiz opens?
+
+**Known gaps**
+
+- For C1 only, as before.
+- A quiz finished without those questions counts as done. Take it again later to get them too.
+
 ## 0.23.0 · Customize, with the seasons (2026-12-24)
 
 **What's new for you**

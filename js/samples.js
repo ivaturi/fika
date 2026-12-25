@@ -20,17 +20,20 @@
       sv: ["Två nivåer", "A2 i tio dagar, nu B2, dagens redan klart"], tracks: [["A2", 24, 15], ["B2", 11, 0]] },
     { id: "quizzes", en: ["Quizzes in every state", "C1, four weeks in; the quizzes open as they do live"],
       sv: ["Quiz i alla lägen", "C1, fyra veckor in; quizen öppnas som på riktigt"], tracks: [["C1", 30, 1]],
-      done: ["w1.0", "w1.1", "w1.2", "w2.0", "w2.1", "t3.0", "w4.0", "w4.1"], left: ["w2.2", "t3.1"] },
+      done: ["w1.0", "w1.1", "w1.2", "w2.0", "w2.1", "t3.0", "w4.0", "w4.1"], left: ["w2.2", "t3.1"], live: true },
+    { id: "late", en: ["Street speak came late", "C1, eight days in a row, street speak for the last five; quizzes as live"],
+      sv: ["Slangen kom senare", "C1, åtta dagar i rad, slang de senaste fem; quizen som på riktigt"], tracks: [["C1", 7, 0]], streetSince: 4, live: true },
     { id: "finished", en: ["Has read it all", "C1, 110 days in a row, no new words left"],
       sv: ["Har läst allt", "C1, 110 dagar i rad, inga nya ord kvar"], tracks: [["C1", 110, 1]] },
   ];
 
-  // playDay(track, day) fills in one finished day on a track; the app passes it in.
+  // playDay(track, day, street) fills in one finished day on a track, with street speak or without; the app passes it in.
+  // live: quizzes open by the same rules as on the live site. streetSince: days ago that street speak began.
   function build(sample, today, addDays, playDay) {
     const tracks = {};
     for (const [level, first, last] of sample.tracks) {
       const track = tracks[level] = { level, days: [], done: {}, notebook: [], read: {}, words: {}, quizzes: {} };
-      for (let ago = first; ago >= last; ago--) playDay(track, addDays(today, -ago));
+      for (let ago = first; ago >= last; ago--) playDay(track, addDays(today, -ago), ago <= (sample.streetSince ?? Infinity));
       delete track.level;
       const at = new Date().toISOString();
       for (const slot of sample.done || []) track.quizzes[slot] = { at, done: addDays(today, -1) };
