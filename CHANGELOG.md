@@ -2,6 +2,22 @@
 
 Newest first. Each entry carries the stakeholder summary that also goes in the PR and the GitHub Release.
 
+## 0.26.0 · The name on every screen (2026-12-25)
+
+**What's new for you**
+
+- Settings opens from the gear beside Fika's name on the home screen, so the word is gone from the bottom. Fika's name stays where it was.
+- Every other screen has Fika's small horse and name at the top right, next to the sun. Tap them to go home; they take the place of "close".
+- At the top left is the way back, when it leads somewhere other than home. The line under the header is gone.
+
+**What we're testing**
+
+- Do you find the way home and the way back without "close"?
+
+**Known gaps**
+
+- Checked in a simulated phone and iPad only.
+
 ## 0.25.0 · A full week opens the quiz (2026-12-25)
 
 **What's new for you**

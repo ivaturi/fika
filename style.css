@@ -48,7 +48,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .test-mark[role="button"] { cursor: pointer; padding: .8rem 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
 .sample-text { display: block; margin-top: .2rem; font-size: .85rem; color: var(--soft); text-transform: none; }
 .test-sep { margin: 0 .6em; color: var(--faint); }
-.top.ruled { border-bottom: 1px solid var(--rule); }
 .top button { letter-spacing: .03em; text-transform: lowercase; color: var(--soft); }
 .grow { flex: 1; }
 .bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 1.5rem; font-size: 1.05rem; font-weight: 400; }
@@ -130,7 +129,6 @@ a.src { color: var(--soft); text-decoration: underline; text-decoration-color: v
 .marker { color: var(--faint); font-size: 1.2rem; }
 .example { margin-top: 1.6rem; font-size: 1.1rem; line-height: 1.7; color: var(--body); }
 .mark.plain { cursor: default; }
-.top button#home { font: inherit; }
 .bottom.quiet button { font-size: .9rem; letter-spacing: .03em; text-transform: lowercase; color: var(--faint); font-weight: 400; }
 .streak { display: flex; align-items: baseline; gap: .6rem; padding-top: 1rem; }
 .streak-n { font-size: 2.6rem; font-weight: 300; line-height: 1; }
@@ -329,7 +327,18 @@ a.src { color: var(--soft); text-decoration: underline; text-decoration-color: v
 body::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: var(--grain, 0); pointer-events: none; background: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E"); }
 /* The sun switches between light and dark, and is filled in dark. Its right edge lines up with the page's. */
 /* What stands before it in the header stays beside it, at the right. */
-.top > :first-child:not(#mode) { margin-right: auto; }
+.top > :first-child:not(#mode, .app-mark) { margin-right: auto; }
+.top > :is(a, button):first-child:has(+ span) { flex: none; margin-right: 0; }
+.top > :is(a, button):first-child + span { margin-right: auto; }
+.top > span { line-height: 1.25; }
+/* The small icon and name, which go home; the gear beside the large name on the home screen, out of the flow so that the name stays where it is; the title of a page. */
+.top .app-mark.app-mark { margin-block: -12px !important; display: flex; flex: none; align-items: center; gap: .4rem; min-height: 44px; margin: 0 0 0 auto; padding: 0 0 0 .6rem; font: 600 1rem/1 var(--title, inherit); letter-spacing: -.02em; text-transform: none; color: var(--ink); }
+.top > :not(#mode) ~ .app-mark { margin-left: 0; }
+.app-mark svg { width: 20px; height: 20px; fill: none; stroke: var(--red); stroke-width: 30; stroke-linecap: round; stroke-linejoin: round; }
+.app-mark .dots { stroke-dasharray: 1 48; }
+.gear { position: absolute; display: inline-grid; place-items: center; width: 44px; height: 44px; margin: calc(.5lh - 21px) 0 0 -.1rem; color: var(--soft); }
+.gear svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; }
+.heading { display: flex; align-items: center; gap: .2rem; margin: .9rem 0 .5rem; font: 600 1.65rem/1.2 var(--title, inherit); letter-spacing: -.025em; color: var(--ink); }
 .top #mode { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin: -12px -11px -12px .5rem; padding: 0; }
 .top #mode:first-child { margin-left: auto; }
 #mode svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
@@ -346,3 +355,5 @@ html[data-font] {
   & .quiz-ask { font-family: var(--title); font-weight: 500; letter-spacing: -.015em; }
   & .mark { text-decoration-thickness: 2px; }
 }
+/* On the narrowest phones the tagline makes room for the gear. */
+@media (max-width: 379px) { .home-col .tagline { white-space: normal; padding-right: 2.2rem; } }

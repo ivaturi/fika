@@ -73,13 +73,12 @@
       const count = units => t("quizCount", units.reduce((sum, u) => sum + [0, 1, 2].filter(d => place(progress, u, d).done).length, 0), units.length * 3);
       const unfolded = PARTS.find(p => inPart(p).includes(latest)) || [...PARTS].reverse().find(p => weeksDone(progress) >= p[0]) || PARTS[0];
       render(`
-        <header class="top"><span>${t("quizzes")}</span><button id="close">${t("close")}</button></header>
+        <header class="top"></header><h1 class="heading">${t("quizzes")}</h1>
         <div class="quiz-list">${PARTS.map(part => `<details${part === unfolded ? " open" : ""}><summary><span>${t("quizWeeks", ...part)}</span><span class="n">${count(inPart(part))}</span></summary><ul>${inPart(part).map(row).join("")}</ul></details>`).join("")}
           <ul class="final">${row(UNITS[UNITS.length - 1])}</ul></div>
         <ul class="quiz-key">${Object.entries(t("quizStates")).map(([state, label]) => `<li class="${state}"><i aria-hidden="true">${state === "locked" ? 1 : ""}</i>${label}</li>`).join("")}</ul>
         <p class="quiz-note">${t("quizNote")}</p>
         <div class="grow"></div>`, "quizzes");
-      app.querySelector("#close").onclick = home;
       app.querySelectorAll("[data-unit]").forEach(b => b.addEventListener("click", () => open(UNITS.find(u => u.id === b.dataset.unit), +b.dataset.d)));
     }
 
@@ -98,8 +97,8 @@
       const miss = () => { const i = at.asked[at.step]; if (!at.missed.includes(i)) { at.missed.push(i); save(); } };
       // Goes to the next question, or closes the round.
       const next = () => { at.step++; save(); at.step < at.asked.length ? ask() : roundEnd(); };
-      const header = () => `<header class="top"><button id="home">Fika</button><span>${at.round ? t("anotherLook") : `${name(unit)} · ${t("difficulties")[d]}`}</span></header>`;
-      const toMenu = () => { app.querySelector("#home").onclick = onSunday ? home : menu; };
+      const header = () => `<header class="top"><button id="menu">‹ ${t("quizzes")}</button><span>${at.round ? t("anotherLook") : `${name(unit)} · ${t("difficulties")[d]}`}</span></header>`;
+      const toMenu = () => { app.querySelector("#menu").onclick = menu; };
 
       function ask() {
         const i = at.asked[at.step], first = questions[i];

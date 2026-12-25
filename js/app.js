@@ -46,6 +46,8 @@
 
   // ---- Rendering ----
   let view = null, screenListeners = null;
+  // The way back at the top left of a screen, when it leads somewhere other than home. js/theme.js adds the app's name, which goes home, and the sun.
+  const BACK = () => `<header class="top"><button id="up">‹ ${t("settings")}</button></header>`;
   function render(html, name) {
     view = name;
     if (screenListeners) screenListeners.abort();   // listeners on #app last only one screen
@@ -54,7 +56,7 @@
     if (canSpeak) speechSynthesis.cancel();
     app.innerHTML = `<div class="fade" style="display:contents">${html}</div>`;
     // Dev data: a small vermilion word before the header on every screen, so dev is never mistaken for live.
-    const head = FikaStore.test && app.querySelector(".top > :first-child");
+    const head = FikaStore.test && (app.querySelector(".top > :first-child") || app.querySelector(".top"));
     if (head) {
       const user = FikaStore.sample && FikaSamples.find(FikaStore.sample);
       head.insertAdjacentHTML("afterbegin", `<span class="test-mark"${FikaStore.devSite ? ` role="button" tabindex="0" aria-label="${t("samples")}"` : ""}>${t("testMark")}${user ? ` ${user[FikaI18n.lang][0]}` : ""}</span><span class="test-sep">·</span>`);
@@ -66,6 +68,11 @@
         mark.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") open(ev); });
       }
     }
+    // Where the gear and the name in the header lead (js/theme.js).
+    Object.assign(FikaTheme, { home: showHome, settings: () => showSettings() });
+    const up = app.querySelector("#up"), notes = app.querySelector("#notes");
+    if (up) up.onclick = () => showSettings();
+    if (notes) notes.onclick = () => showNotebook(true);
     window.scrollTo(0, 0);
   }
   const playButton = () => canSpeak ? `<button class="play" id="play" aria-label="${t("listen")}">▷</button>` : "";
@@ -148,7 +155,7 @@
   // ---- First launch: level ----
   function showLevelPicker() {
     render(`
-      <header class="top ruled"><span>Fika</span><span>${headerDate(today)}</span></header>
+      <header class="top"><span>${headerDate(today)}</span></header>
       <h2 class="phrase">${t("levelQuestion")}</h2>
       <p class="lead">${t("levelLead")}</p>
       <ul class="rows levels">${levels().map(([l, name]) => `<li><button data-level="${l}"><span class="lv">${l}</span><span>${name}</span></button></li>`).join("")}</ul>
@@ -200,10 +207,9 @@
         <div class="home-tasks">${sundayQuiz ? quizRow() : row("fras", t("fras"), fras) + row("ord", t("ord"), ord)}</div>
         <p class="chain-line">${t("chain", n)}</p>
       </div>
-      <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button>${quiz.exists(progress.level) ? `<button id="quizzes"${quiz.waiting(progress) ? ` class="ready"` : ""}>${t("quizzes")}</button>` : ""}<button class="right" id="settings">${t("settings")}</button></nav>`, "home");
+      <nav class="bottom quiet"><button id="notebook">${t("notebook")}</button>${quiz.exists(progress.level) ? `<button id="quizzes"${quiz.waiting(progress) ? ` class="ready"` : ""}>${t("quizzes")}</button>` : ""}</nav>`, "home");
     app.querySelectorAll(".home-task").forEach(b => b.addEventListener("click", () => b.dataset.kind === "quiz" ? sundayQuiz.start() : b.dataset.kind === "fras" ? startFras() : startOrd()));
     app.querySelector("#notebook").onclick = () => showNotebook();
-    app.querySelector("#settings").onclick = () => showSettings();
     app.querySelector("#about").onclick = () => showAbout(0);
     if (app.querySelector("#quizzes")) app.querySelector("#quizzes").onclick = quiz.menu;
   }
@@ -216,13 +222,13 @@
     const pages = t("aboutPages"), [title, paras] = pages[i], last = i === pages.length - 1;
     const leave = () => { try { localStorage.setItem(ABOUT_SEEN, "1"); } catch (e) {} showHome(); };
     render(`
-      <header class="top ruled"><span>${t("aboutTitle")}</span><button id="close">${t("close")}</button></header>
+      <header class="top"><span>${t("aboutTitle")}</span></header>
       <div class="about-ticks" aria-hidden="true">${pages.map((_, k) => `<i class="${k === i ? "on" : ""}"></i>`).join("")}</div>
       <h1 class="about-title">${title}</h1>
       <div class="body about-body">${paras.map(p => `<p>${p}</p>`).join("")}</div>
       <div class="grow"></div>
       <nav class="bottom"><button id="back"${i ? "" : " hidden"}>${t("back")}</button><button class="right" id="next">${last ? (firstRun ? t("start") : t("close")) : t("next")}</button></nav>`, "about");
-    app.querySelector("#close").onclick = leave;
+    FikaTheme.home = leave;
     app.querySelector("#back").onclick = () => showAbout(i - 1, firstRun);
     app.querySelector("#next").onclick = () => last ? leave() : showAbout(i + 1, firstRun);
   }
@@ -256,14 +262,13 @@
     const rail = entries.length ? `<nav class="rail" aria-label="${t("letters")}">${ALPHABET.map(l =>
       `<span data-letter="${l}" class="${groups.has(l) ? "" : "off"}">${l}</span>`).join("")}</nav>` : "";
     render(`
-      <header class="top"><span>${t("notebook")}</span><button id="close">${t("close")}</button></header>
+      <header class="top"></header><h1 class="heading">${t("notebook")}</h1>
       ${entries.length ? `<div class="index" lang="sv">${sections}</div>` : `<p class="empty">${t("nothingYet")}</p>`}
       ${rail}
       <div class="grow"></div>
       ${everything.length ? `<nav class="filter" aria-label="${t("filter")}">${[["all", t("all")], ["fras", t("fras")], ["ord", t("ord")]].map(([key, label]) =>
         `<button data-filter="${key}" aria-pressed="${key === notebookFilter}"><span>${label}</span></button>`).join("")}</nav>` : ""}`, "notebook");
     if (keepScroll) window.scrollTo(0, notebookScroll);
-    app.querySelector("#close").onclick = showHome;
     app.querySelectorAll(".index-list button").forEach(b => b.addEventListener("click", () => {
       notebookScroll = window.scrollY;
       const id = b.dataset.id;
@@ -322,7 +327,7 @@
   function showPiece(piece) {
     const marked = text => text.replace(MARK, (_, id, t) => `<span class="mark" data-expr="${id}" role="button" tabindex="0">${t}</span>`);
     render(`
-      <header class="top ruled"><button id="home">Fika</button><span>${piece.minutes} min</span></header>
+      <header class="top"><span>${piece.minutes} min</span></header>
       <p class="kicker" lang="sv">${piece.street ? `<span lang="en">${t("streetSpeak")}</span> · ` : ""}${piece.topic}</p>
       <h1 lang="sv">${piece.title}</h1>
       <div class="body" lang="sv">${piece.body.map(p => `<p>${marked(p)}</p>`).join("")}</div>
@@ -334,7 +339,6 @@
     app.querySelectorAll(".mark").forEach(m => m.addEventListener("click", () => showExpression(piece, piece.expressions.indexOf(m.dataset.expr))));
     if (canSpeak) app.querySelector("#listen").onclick = () => speak(piece.title + ". " + piece.body.map(plain).join(" "));
     app.querySelector("#next").onclick = () => showExpression(piece, 0);
-    app.querySelector("#home").onclick = showHome;
   }
 
   // The sentence in its piece that holds an expression, with the expression marked; "" if none.
@@ -353,7 +357,7 @@
     const context = contextFor(e);
     const src = e.source && e.source.name === "Wiktionary" ? ` <a class="src" href="${e.source.url}" target="_blank" rel="noopener">Wiktionary</a>` : "";
     render(`
-      <header class="top"><span>${review ? t("notebook") : t("expressionN", index + 1, total)}</span>${playButton()}</header>
+      <header class="top">${review ? `<button id="notes">‹ ${t("notebook")}</button>` : `<span>${t("expressionN", index + 1, total)}</span>`}${playButton()}</header>
       <div class="card" lang="sv">
         ${streetTag(e)}
         <h2 class="word long">${e.text}</h2>
@@ -419,7 +423,7 @@
     const pre = ctxBefore ? ctxBefore + " " : "", post = ctxAfter ? " " + ctxAfter : "";
     const order = stableShuffle(choices, today + sentence);
     render(`
-      <header class="top"><span>${label} · ${index + 1} / ${total}</span><span>${headerDate(today)}</span></header>
+      <header class="top"><span>${label} · ${index + 1} / ${total}</span></header>
       <div class="card" lang="sv">
         <p class="gap-sentence">${pre}${before}<span class="gap">&nbsp;</span>${after}${post}</p>
         <div class="grow"></div>
@@ -477,12 +481,11 @@
 
   function showNoWords(level) {
     render(`
-      <header class="top"><button id="home">Fika</button></header>
+      <header class="top"></header>
       <h2 class="phrase">${t("noWordsTitle", level)}</h2>
       <p class="lead">${t("noWordsLead")}</p>
       <div class="grow"></div>
       <nav class="bottom"><button class="right" id="settings">${t("settings")} &nbsp;→</button></nav>`, "noword");
-    app.querySelector("#home").onclick = showHome;
     app.querySelector("#settings").onclick = () => showSettings();
   }
 
@@ -491,7 +494,7 @@
     const example = w.example.replace(WORD_MARK, `<span class="mark plain">$1</span>`);
     const meta = [w.marker, w.pos].filter(Boolean).join(" · ");
     render(`
-      <header class="top"><span>${review ? t("notebook") : t("wordN", index + 1, list.length)}</span>${playButton()}</header>
+      <header class="top">${review ? `<button id="notes">‹ ${t("notebook")}</button>` : `<span>${t("wordN", index + 1, list.length)}</span>`}${playButton()}</header>
       <div class="card" lang="sv">
         ${streetTag(w)}
         <h2 class="word">${w.text}</h2>
@@ -545,15 +548,14 @@
   const choice = (attrs, on, inside, after = "") => `<button ${attrs} role="radio" aria-checked="${on}"><span>${inside.replace("</b>", `</b> <em>${t("inUse")}</em>`)}</span>${after}</button>`;
   // The theme, the texture and the typeface have a page of their own, filled by /looks.js. The row is hidden where the themes can't be loaded.
   function showCustomize() {
-    render(`<div class="settings"><header class="top"><span>${t("customize")}</span><button id="close">${t("close")}</button></header><div id="looks"></div></div>`, "customize");
-    app.querySelector("#close").onclick = showSettings;
+    render(`<div class="settings">${BACK()}<h1 class="heading">${t("customize")}</h1><div id="looks"></div></div>`, "customize");
     Looks.show(app.querySelector("#looks"), FikaTheme, FikaI18n.lang);
   }
   function showSettings() {
     const progress = FikaStore.load(), tracks = FikaStore.tracks();
     const row = (id, text, note = "") => `<button class="s-row" id="${id}"><span>${text}</span><span class="s-note">${note} &nbsp;→</span></button>`;
     render(`<div class="settings">
-      <header class="top"><span>${t("settings")}</span><button id="close">${t("close")}</button></header>
+      <header class="top"></header><h1 class="heading">${t("settings")}</h1>
       ${FikaTheme.available ? `<div class="s-group">${row("customize", t("customize"), Looks.name(FikaTheme, FikaI18n.lang))}</div>` : ""}
       <div class="s-group">${row("sync", t("githubSync"), FikaStore.hasToken() ? t("isConnected") : t("notConnected"))}
         <a class="s-row" href="/"><span>Launchpad</span><span class="s-note">${t("otherApps")} &nbsp;→</span></a></div>
@@ -567,7 +569,6 @@
       <p class="s-hint">${t("levelHint")}</p>
       ${row("reset", t("startOver"))}
       <div class="s-group">${versions.length ? row("versions", `Fika ${versions[0].number}`, t("history")) : ""}${row("sources", t("sources"))}</div></div>`, "settings");
-    app.querySelector("#close").onclick = showHome;
     app.querySelector("#reset").onclick = showReset;
     app.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => { FikaI18n.set(b.dataset.lang); showSettings(); }));
     app.querySelectorAll("[data-level]").forEach(b => b.addEventListener("click", () => { FikaStore.setLevel(b.dataset.level); showSettings(); }));
@@ -579,20 +580,19 @@
   function showSources() {
     const link = url => text => `<a href="${url}" target="_blank" rel="noopener">${text}</a>`;
     render(`<div class="settings">
-      <header class="top"><span>${t("sources")}</span><button id="close">${t("close")}</button></header>
+      ${BACK()}<h1 class="heading">${t("sources")}</h1>
       <p class="s-print">${t("creditIdioms", link("https://en.wiktionary.org/wiki/Category:Swedish_idioms"))}</p>
       <p class="s-print">${t("creditStreet", link("https://en.wiktionary.org/wiki/Category:Swedish_terms_by_usage"))}</p>
       <p class="s-print">${t("creditWords", link("https://spraakbanken.gu.se/en/resources/kelly"))}</p>
       <p class="s-print">${t("creditOwn")}</p>
       ${statsNote()}</div>`, "sources");
-    app.querySelector("#close").onclick = () => showSettings();
   }
 
   // ---- Börja om: wipe everything, confirmed with a swipe ----
   function showReset() {
     const started = Object.values(FikaStore.tracks()).filter(t => t.days.length || t.notebook.length).length;
     render(`
-      <header class="top"><span>${t("resetTitle")}</span><button id="close">${t("close")}</button></header>
+      ${BACK()}
       <h2 class="phrase">${t("resetQuestion")}</h2>
       <p class="lead">${t("resetLead", started, FikaStore.hasToken())}</p>
       <div class="grow"></div>
@@ -601,7 +601,7 @@
         <span class="swipe-fill"></span><span class="swipe-knob">→</span>
       </div>
       <nav class="bottom"><button id="cancel">${t("cancel")}</button></nav>`, "reset");
-    app.querySelector("#close").onclick = app.querySelector("#cancel").onclick = () => showSettings();
+    app.querySelector("#cancel").onclick = () => showSettings();
     const track = app.querySelector(".swipe"), knob = track.querySelector(".swipe-knob"), fill = track.querySelector(".swipe-fill"), text = track.querySelector(".swipe-text");
     let x0 = null, done = false;
     const max = () => track.clientWidth - knob.offsetWidth;
@@ -661,7 +661,7 @@
   }
   function showVersions() {
     render(`
-      <header class="top"><span>${t("versions")}</span><button id="close">${t("close")}</button></header>
+      ${BACK()}<h1 class="heading">${t("versions")}</h1>
       <div class="versions">${versions.map(v => {
         const news = (v.parts[0] || { items: [] }).items;
         return `<section class="version">
@@ -669,13 +669,12 @@
           <ul>${news.map(i => `<li>${inline(i)}</li>`).join("")}</ul>
         </section>`; }).join("")}
       </div>`, "versions");
-    app.querySelector("#close").onclick = () => showSettings();
   }
 
   function showSync(message) {
     const on = FikaStore.hasToken();
     render(`
-      <header class="top"><span>${t("sync")}</span><button id="close">${t("close")}</button></header>
+      ${BACK()}
       <h2 class="phrase">${on ? t("syncedTitle") : t("syncTitle")}</h2>
       <div class="body small">
         ${on
@@ -687,7 +686,6 @@
       </div>
       <div class="grow"></div>
       <nav class="bottom">${on ? `<button id="off">${t("disconnect")}</button><button class="right" id="now">${t("syncNow")}</button>` : `<button class="right" id="save">${t("save")} &nbsp;→</button>`}</nav>`, "sync");
-    app.querySelector("#close").onclick = () => showSettings();
     const busy = text => { app.querySelector(".bottom").innerHTML = `<span class="right status">${text}</span>`; };
     if (on) {
       app.querySelector("#off").onclick = () => { FikaStore.disconnect(); showSync(t("disconnected")); };
@@ -710,13 +708,12 @@
   function showKeep(plan, connect, failed) {
     const row = (which, text, note) => `<li><button data-keep="${which}"><span>${text}<small>${note}</small></span><span class="right-note">→</span></button></li>`;
     render(`
-      <header class="top"><span>${t("sync")}</span><button id="close">${t("close")}</button></header>
+      ${BACK()}
       <h2 class="phrase">${t("keepTitle")}</h2>
       <div class="body small"><p>${t("keepLead")}</p></div>
       <ul class="rows keep">${row("here", t("keepHere"), t("keepHereNote"))}${row("saved", t("keepSaved"), t("keepSavedNote"))}</ul>
       <div class="grow"></div>
       <nav class="bottom"></nav>`, "sync");
-    app.querySelector("#close").onclick = () => showSettings();
     app.querySelectorAll("[data-keep]").forEach(b => b.onclick = () => {
       app.querySelectorAll("button").forEach(b => b.disabled = true);
       app.querySelector(".bottom").innerHTML = `<span class="right status">${t("connecting")}</span>`;
@@ -759,16 +756,15 @@
   function showSamples() {
     const row = (id, [name, text]) => `<li><button data-user="${id}" class="${id === (FikaStore.sample || "") ? "current" : ""}"><span>${name}<span class="sample-text">${text}</span></span></button></li>`;
     render(`
-      <header class="top"><span>${t("samples")}</span><button id="close">${t("close")}</button></header>
+      <header class="top"></header><h1 class="heading">${t("samples")}</h1>
       <p class="hint">${t("samplesLead")}</p>
       <ul class="rows compact samples">${row("", [t("ownData"), t("ownDataText")])}${FikaSamples.list.map(s => row(s.id, s[FikaI18n.lang])).join("")}</ul>
       <div class="grow"></div>`, "samples");
-    app.querySelector("#close").onclick = showHome;
     app.querySelectorAll("[data-user]").forEach(b => b.addEventListener("click", () => chooseSample(b.dataset.user || null)));
   }
 
   // ---- Start: load the content files, then home ----
-  const get = f => fetch(`data/${f}.json?v=0.25.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
+  const get = f => fetch(`data/${f}.json?v=0.26.0`).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   Promise.all([get("pieces"), get("expressions"), get("words"), get("quizzes")]).then(([p, e, w, q]) => {
     quiz.load(q);
     pieces = p;
@@ -778,10 +774,10 @@
     const user = new URLSearchParams(location.search).get("user");
     if (FikaStore.devSite && user && FikaSamples.find(user)) return chooseSample(user);
     showHome();
-    fetch("CHANGELOG.md?v=0.25.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
+    fetch("CHANGELOG.md?v=0.26.0").then(r => r.ok ? r.text() : "").then(md => { versions = parseChangelog(md); }).catch(() => {});
     // Pull from the gist in the background; refresh home if it is showing.
     if (FikaStore.hasToken()) FikaStore.sync().then(() => { if (view === "home" || view === "level") showHome(); }).catch(() => {});
   }).catch(() => {
-    render(`<header class="top"><span>Fika</span></header><h2 class="phrase">${t("loadFailed")}</h2><p class="lead">${t("loadFailedLead")}</p>`, "error");
+    render(`<header class="top"></header><h2 class="phrase">${t("loadFailed")}</h2><p class="lead">${t("loadFailedLead")}</p>`, "error");
   });
 })();
